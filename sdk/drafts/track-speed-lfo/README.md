@@ -6,11 +6,13 @@ Maps each audio track’s **scale (speed)** to a new LFO **PMTR** destination,
 **TSPD**, so stock LFOs can address track speed. ColdFire only (no DSP, no
 effect slot). Original OS 1.40C.
 
-**Draft.** Source and documentation are in the tree; stock-guard hashes,
+**Draft** under `sdk/drafts/track-speed-lfo/` (outside the publication
+tree). Source and documentation are in the tree; stock-guard hashes,
 native packages, emulator and hardware evidence are not done yet. The
 module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+configurator until those land. Release notes for this draft live in
+[CHANGELOG.md](CHANGELOG.md) (no catalog changelog until listing). See
+[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Track Speed LFO thumbnail: scale steps feeding LFO PMTR TSPD](presentation/thumbnail.svg)
 

@@ -7,7 +7,7 @@ built in this environment (no original OS 1.40C extraction).
 
 ```sh
 # When a local 1.40C MAIN OS is available:
-python3 sdk/octabam/modules/track-speed-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+python3 sdk/drafts/track-speed-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
 # paste guards into manifest.py, then:
 npm run module:doctor -- track-speed-lfo
 npm run module:verify -- track-speed-lfo --os <your 1.40C update>
