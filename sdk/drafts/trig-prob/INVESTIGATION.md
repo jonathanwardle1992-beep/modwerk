@@ -4,7 +4,7 @@ Measured facts below come from published octabam docs and existing Modwerk
 modules. Spans that need a local OS extraction are marked **fill**. Run:
 
 ```sh
-python3 sdk/octabam/modules/trig-prob/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
+python3 sdk/drafts/trig-prob/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
 ```
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.
