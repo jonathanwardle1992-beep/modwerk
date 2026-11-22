@@ -1,24 +1,30 @@
 {
-  "schemaVersion": 1,
-  "moduleId": "seq-reset",
+  "schema": 1,
+  "module": "seq-reset",
+  "version": "0.1.0-experimental",
   "kind": "coldfire",
-  "status": "unmeasured",
   "cycles": {
-    "worstCase": null,
-    "maxConfiguration": null,
-    "budget": 95778,
     "unit": "cycles/event",
-    "method": "unmeasured",
-    "methodNote": "Placeholder. Measure the PMTR=RST lea redirect and rising-edge store watch under ot_emu / cfmeter; fill before publication."
+    "static": null,
+    "measured": null,
+    "budget": null,
+    "method": "Unmeasured. Measure the PMTR=RST lea redirect and rising-edge store watch under ot_emu / cfmeter before publication."
   },
-  "stock": {
-    "comparator": "stock LFO engine + stock step counter",
-    "ratio": null,
-    "justification": "Unmeasured. Target: well under the coldfire audit load-fail for a MIDI-flood style stress with all tracks targeting RST."
+  "load": {
+    "frameUs": 362.8,
+    "stockLongestUs": null,
+    "moduleLongestUs": null,
+    "stockIdlePercent": null,
+    "moduleIdlePercent": null,
+    "method": "Unmeasured. cfmeter.py capture, same flood on the stock image and on the image with the module."
   },
   "stress": {
-    "harness": "ot_emu",
-    "result": "not-run",
-    "method": "Eight tracks, three LFOs on RST, dense trigs, 60 s; no hang, count rising-edge resets."
+    "floodMessagesPerSecond": null,
+    "clockBpm": null,
+    "seconds": null,
+    "stuckNotes": null,
+    "hangs": null,
+    "dropped": null,
+    "droppedExplanation": "Not run. Planned: eight tracks, three LFOs on RST, dense trigs, 60 s."
   }
 }
