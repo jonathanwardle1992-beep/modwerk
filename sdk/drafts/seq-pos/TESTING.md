@@ -68,3 +68,7 @@ frontend MCP once packages exist â€” **do not Keep / do not force-list**.
 
 Pending: FUNC+TRACK+LEVEL toast, FUNC+TRACK+NO toast, and LFO SETUP with
 PMTR=SPOS.
+
+## MOP-16 (22 Nov 2026)
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
