@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.1.0-experimental",
+    "date": "2026-11-22",
+    "changes": [
+      "Draft: per-track sequencer position as LFO PMTR destination SPOS (index 30), FUNC+TRACK+LEVEL enable/edit, FUNC+TRACK+NO to follow stock playhead, and tick audio step address remap.",
+      "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Enable/SPOS state is DRAM-only in this draft (does not survive reboot).",
+      "Declared conflict with playmodes (tick audio step remap site). Intended conflict with Trig Prob (separate draft) on PMTR index 30 / FUNC+TRACK+LEVEL once that module is in-tree; base-owned step-map and PMTR-extension events are the intended follow-up."
+    ]
+  }
+]

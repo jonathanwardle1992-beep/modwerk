@@ -1,0 +1,94 @@
+# Seq Pos — site plan (OS 1.40C)
+
+Measured facts below come from published octabam docs and existing Modwerk
+modules (especially Play Modes and the Trig Prob draft). Spans that need a
+local OS extraction are marked **fill**. Run:
+
+```sh
+python3 sdk/octabam/modules/seq-pos/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
+```
+
+and paste the printed `stock_guard(...)` lines into `manifest.py`.
+
+## Behaviour
+
+| Piece | Mechanism |
+| --- | --- |
+| Per-track SPOS | `sp_pos_w[t]` halfword (LFO destination; knob in bits 8–15) |
+| Address enable | `sp_en[t]`; 0 = follow stock playhead |
+| Length | `sp_len[t]` (default 16; grows from observed playhead) |
+| LFO mapping | PMTR index 30 = SPOS; engine store writes `sp_pos_w[t]` and arms enable |
+| Step remap | On the tick audio pass, when enabled: `step = (value * len) >> 7` |
+| Defaults | enable off → stock-identical until edited or an LFO targets SPOS |
+| Manual edit | FUNC + TRACK n + LEVEL → set SPOS, enable; FUNC + TRACK n + NO → off |
+
+Live position is the high byte of `sp_pos_w[t]` (bits 8–15), the same form
+stock LFO stores into destination words (`docs/firmware/LFO.md`).
+
+## LFO destination (audio)
+
+From octabam `docs/firmware/LFO.md` (cited by Trig Prob / Play Modes notes):
+
+| what | address | note |
+| --- | --- | --- |
+| PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
+| destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sp_dest_audio** |
+| continue | `0x4000d046` | after the lea |
+| voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → 31 (**fill** expect) |
+| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label SPOS (**fill**) |
+
+Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
+record halfword `d − 12`. Index 30 is past the stock 0..29 list, so the
+lea must be redirected before stock indexes off the end of a record.
+
+Trig Prob drafts the same index for PROB. Both modules cannot grow the
+count and claim index 30 together: declare a conflict until a shared
+PMTR-extension table exists (or assign distinct indices in a reviewed
+base change).
+
+## Step remap
+
+| what | address | note |
+| --- | --- | --- |
+| tick audio step load | `0x400a2d6a` | playmodes `pm_audio_step`; **sp_audio_step** |
+| playhead bytes | `0x800064d0[t]` | stock raw step |
+| step handler | `0x4009d1e8` | consumes the remapped step |
+| MIDI tick step | `0x400a39b6` | optional; v0.1 audio-only |
+
+v0.1 uses the audio tick site and **conflicts with playmodes** while both
+would own that remap. Prefer a base-owned `ev_seq_step` (or similar) in a
+separate owner-reviewed PR rather than stacking patches. MIDI remap and
+rebuild/look-ahead sites (playmodes §4) are **not** wired in 0.1.0.
+
+## Panel gestures
+
+| what | plan |
+| --- | --- |
+| Edit / enable | FUNC + TRACK n + LEVEL |
+| Disable | FUNC + TRACK n + NO |
+| uiClaims | `key:FUNC+TRACK+LEVEL`, `key:FUNC+TRACK+NO` |
+| Toast | stock notifier `0x4005a2b8` |
+
+FUNC+TRACK+LEVEL is also claimed by the Trig Prob draft → conflict.
+Play Modes already takes TRACK + UP / DOWN (no FUNC).
+
+## fill_guards.py checklist
+
+1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
+2. Print `stock_guard` for:
+   - `0x4000d042` length 4 (the lea) or 6 if padded
+   - `0x400a2d6a` length 6 (confirm playmodes' known displace)
+   - `0x400d38a8` length 4 (count word `30`)
+   - PMTR formatter entry / label table span once located
+   - LEVEL and NO handlers once located
+3. Confirm MIDI engine lea / step sites if audio-only is lifted.
+4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
+
+## Open questions
+
+- Exact PMTR name table and formatter for appending `SPOS`.
+- Whether index 30 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
+- Reading exact track length from the pattern blob (`+0x50`) vs learning from the playhead.
+- MIDI-track LFOs and MIDI step remap (v0.1 is audio tracks only).
+- Coexistence with Play Modes once a shared step-map event exists.
