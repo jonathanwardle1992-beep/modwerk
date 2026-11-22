@@ -9,76 +9,75 @@ Honest stop line for this draft. **Do not** force-list into
 | Gate | Status |
 | --- | --- |
 | Source draft (`unit.s`, docs, changelog, thumbnail) | In PR #3 |
-| `fill_guards.py` against original 1.40C + wired `manifest.py` | Pending (self-hosted unit trial in flight) |
-| Native / USB packages | Blocked on guards |
-| `modules:check` qualification for `trig-prob` | Will fail until real qualification or owner-approved-update |
-| Catalog list / configurator / publish | **Not allowed** without real evidence |
+| `fill_guards.py` against original 1.40C + wired `manifest.py` | Done (self-hosted) |
+| Private ABI7 USB package | Done (872 B, sha `934ed0cee55dc6cc…`) — not published |
+| USB RAM trial + Undo | Done on base `6d23e888…` (see Hardware) |
+| Catalog list / configurator / publish | **Not allowed** without fuller evidence + review |
 | Unrelated CI: `play-start` on `main` | Blocks Module PR checks until a separate Fix (owner `repeat98` approval or real qualification). Measured for that Fix: version `0.1.9-experimental`, `sourceSha256` `c8a519e7b4a38769e71469b1fdce047297222188a55600b9f253e8087ef40945`, `folderSha256` `f0bf3f1a5732161475e6e32b03cef15fe13474c8bc723bd93ee0accc433cd5ae`. Not forged here. |
-
-Unit trial ownership: self-hosted agent on DESKTOP-JH92J0W
-(`bc-f962ad21-b411-58cf-9fd4-e569bd794592`). Cloud agents stand by for its
-evidence (fill_guards output, RAM trial + Undo results) and merge it onto
-this branch when it lands. No second self-hosted spawn while that turn is
-in flight.
 
 ## Commands and exact revision
 
-Source draft on branch `cursor/trig-prob-lfo-f056` (head at the commit that
-pins `evidenceRevision`). No native image has been built in the cloud
-environment (no original OS 1.40C extraction there).
+Branch `cursor/trig-prob-lfo-f056`. Guards filled from local original OS 1.40C
+(`sha256 164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`).
 
 ```sh
-# When a local 1.40C MAIN OS is available:
 python3 sdk/octabam/modules/trig-prob/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
-# paste guards into manifest.py, then:
-npm run module:doctor -- trig-prob
-npm run module:verify -- trig-prob --os <your 1.40C update>
-npm run modules:compat -- trig-prob
+# wired into manifest.py (detours + PMTR count poke), then private:
+python3 -B sdk/runtime/loader/build.py --octabam trig-prob --name "TRIG PROB" \
+  --upstream ~/.cache/modwerk-upstream/elekloader -o trig-prob.mwrm
 ```
 
-`verify.py` only prints readiness notes; it is not a behavioural gate.
+Private package (not catalog-listed): **872 bytes**, module `9f1abc2a`,
+sha256 `934ed0cee55dc6cc2f8a0f592bf4730154a37432c1228d7d4e56a2c90ba78cd0`,
+ABI 7, 4 stock-code sites, 0 hooks. No `sdk/catalog.json` entry.
 
-## Hardware and audio quality
+## Hardware (DESKTOP-JH92J0W, 22 Nov 2026)
 
-Not yet recorded on this PR. Planned (and delegated to the self-hosted
-trial) on one MKII (or MKI):
+| Field | Value |
+| --- | --- |
+| Unit | Octatrack MKII over USB (Modwerk vendor interface) |
+| OS | 1.40C |
+| Base SHA-256 | `6d23e888c47ab959762044c4facaa0b2b55fed85527284f38f3cea4d80beb58a` |
+| Package digest | `934ed0cee55dc6cc2f8a0f592bf4730154a37432c1228d7d4e56a2c90ba78cd0` |
+| Path | `npm run device -- try …/trig-prob.mwrm --seconds 10` (no `--accept`) |
+| Agent | `bc-f962ad21-b411-58cf-9fd4-e569bd794592` (MOP-8) |
 
-- Eight tracks with different PROB bases; isolation when editing one track.
-- LFO → PROB with RND/SQR/HOLD, p-locks on DEP, scene A/B on DEP.
-- Trig conditions (A:B, FILL) still respected; probability after them.
-- Part save/reload and power-cycle survival of bases (panel bases are
-  DRAM-only in 0.1.0 — **expected gap**: bases do not survive reboot until
-  a project/PERSONALIZE store is designed).
-- Beside Play Modes and without Mute Modes (declared conflict).
-- USB: `device_review` → `device_trial` → self-test → **`device_undo`**
-  (safe RAM rollback). Keep only if the trial identity allows it and the
-  card set is not foreign.
+### Observed
+
+1. **First try** with Mute Modes + FM Synth live: loader **refusal 3 (CONFLICT)**.
+   - Mute Modes claims `0x40006844` (declared).
+   - FM Synth (`synth`) claims `0x4000d03e` pad 8, which **overlaps** Trig Prob’s
+     destination lea at `0x4000d042` (new finding; in `compatibility.conflicts`).
+2. After temporary USB removal of Mute Modes and FM Synth (accepted removals so
+   sites were free): **trial ran 10 s**, DIAG `slot running`, ticks advancing,
+   then **rolled back** (Undo). Active digest restored to the pre-trial set.
+3. **Self-test after Undo:** passed; modules 22/22 intact (Mute Modes still
+   absent; FM Synth later re-accepted). Peaks CPU 83.4% T1–4 51.9% T5–8 83.5%.
+4. **FM Synth restore:** `try public/.../synth/0.1.2-experimental.mwrm --accept` OK.
+5. **Mute Modes restore:** published `0.2.1-experimental.mwrm` → refusal **1 (MALFORMED)**.
+   Not restored in this session. Owner should put Mute Modes back from the card
+   set / known-good package if needed.
+
+### Not observed
+
+- FUNC+TRACK+LEVEL panel edit (key path still unwired).
+- Audible probability / LFO→PROB behaviour (trial only proved load + Undo).
+- Frontend MCP `device_review` / `device_trial` (module not in catalog /
+  prepared-ports allowlist; used `device.mjs try` instead).
+- Keep / card persistence of Trig Prob (Undo only, by design).
+- OT UI captures of toast / LFO SETUP PMTR=PROB.
 
 ## Stock flows
 
-Not run. Flows to compare with/without the module: TRACK TRIG EDIT, LFO
-SETUP PMTR list length, mute/solo, pattern change, SAVE/LOAD project.
-
-Deliberate stock-flow change: LFO SETUP PMTR gains one destination
-(PROB). Documented above; opt out by omitting the module.
+Not compared in detail. Deliberate change when installed: LFO SETUP PMTR count
+30→31 and label PROB for index 30.
 
 ## Performance
 
-Not run. ColdFire template started at `evidence/performance.json`. Worst
-case should be one roll per new trig plus the redirected lea per LFO
-frame when PMTR=PROB. Compare against stock under `cfmeter` / `ot_emu` as
-Deja Vu and slow-lfo did.
+Unmeasured beyond DIAG during the 10 s trial (slot running, no new refusal
+spike attributed to the module). `evidence/performance.json` remains a template.
 
 ## Resources
 
 Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8
 base bytes + RNG + toast), a few stock pokes/detours, no DSP memory.
-
-## Hardware
-
-Untested on this branch until the self-hosted trial posts results. Do not
-treat emulator or cloud-VM absence of USB as a pass.
-
-## OT UI capture evidence
-
-Pending: FUNC+TRACK+LEVEL toast and LFO SETUP with PMTR=PROB.

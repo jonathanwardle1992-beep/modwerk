@@ -51,17 +51,19 @@
     "effectId": null,
     "location": "Audio tracks",
     "conflicts": [
-      "mute-modes"
+      "mute-modes",
+      "synth"
     ],
     "uiClaims": [
       "key:FUNC+TRACK+LEVEL"
     ],
     "limitations": [
-      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Not in the configurator (no sdk/catalog.json entry) until a reviewed release.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
-      "Panel bases are DRAM-only in this draft and do not survive reboot.",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "Conflicts with FM Synth (synth): its LFO depth detour at 0x4000d03e pad 8 overlaps the PMTR destination lea at 0x4000d042.",
+      "Panel bases are DRAM-only in this draft and do not survive reboot; FUNC+TRACK+LEVEL key path still unwired.",
+      "USB RAM trial+Undo observed; audible probability and Keep not tested."
     ]
   },
   "resources": {
@@ -108,9 +110,9 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
-    "hardwareStatus": "untested",
-    "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
+    "summary": "Guards filled from local 1.40C; private ABI7 package built; USB RAM trial 10s then Undo on base 6d23e888… after temporarily clearing Mute Modes and FM Synth conflicts. Audible PROB and Keep not tested.",
+    "hardwareStatus": "partial",
+    "evidenceRevision": "pending-commit",
     "gates": [
       "modules/trig-prob/verify.py"
     ]

@@ -3,9 +3,9 @@
     "version": "0.1.0-experimental",
     "date": "2026-11-22",
     "changes": [
-      "Draft: per-track trig probability (0–100%) with LFO PMTR destination PROB (index 30), FUNC+TRACK+LEVEL panel edit, and a new-trig fire gate.",
-      "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Bases are DRAM-only in this draft (do not survive reboot).",
-      "Declared conflict with mute-modes while both would claim the new-trig voice starter; a base-owned trig-gate event is the intended follow-up."
+      "Per-track trig probability (0–100%) with LFO PMTR destination PROB (index 30) and a new-trig fire gate.",
+      "Stock sites guarded from local OS 1.40C; private USB package RAM-trialled with Undo (audible PROB and Keep not tested).",
+      "Conflicts with Mute Modes (trig site) and FM Synth (LFO destination overlap). FUNC+TRACK+LEVEL key path still unwired; not in the configurator yet."
     ]
   }
 ]

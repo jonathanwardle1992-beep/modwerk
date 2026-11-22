@@ -6,11 +6,11 @@ Per-track trig probability (0–100%) that any audio-track LFO can modulate
 through a new PMTR destination, **PROB**. ColdFire only (no DSP, no effect
 slot). Original OS 1.40C.
 
-**Draft.** Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence are not done yet. The
-module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+**Experimental / not catalog-listed.** Stock guards are filled from local
+1.40C; a private ABI7 USB package was built and RAM-trialled with Undo on
+a Modwerk base (see [TESTING.md](TESTING.md)). Still conflicts with Mute
+Modes and FM Synth; panel LEVEL path unwired; not in `sdk/catalog.json`.
+See [INVESTIGATION.md](INVESTIGATION.md).
 
 ![Trig Prob thumbnail: probability bars feeding LFO PMTR PROB](presentation/thumbnail.svg)
 

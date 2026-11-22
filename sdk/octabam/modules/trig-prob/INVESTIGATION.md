@@ -52,6 +52,12 @@ v0.1 uses the voice-starter site and **conflicts with mute-modes** until a
 base-owned `ev_trig_gate` (or similar) exists. Prefer proposing that event
 in a separate owner-reviewed PR rather than stacking patches.
 
+Also **conflicts with FM Synth (`synth`)**: its `po_lfo3b` detour at
+`0x4000d03e` (pad 8) covers into `0x4000d042`, the audio LFO destination lea
+this module needs. Measured on hardware 22 Nov 2026 (loader refusal 3 until
+FM Synth was removed). A base-owned LFO-destination hook would clear both
+overlaps.
+
 ## Panel gesture
 
 | what | plan |
