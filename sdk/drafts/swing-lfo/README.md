@@ -6,11 +6,11 @@ Maps each audio track’s **swing amount** to a new LFO **PMTR** destination,
 **SWING**, so stock LFOs can modulate track swing. ColdFire only (no DSP, no
 effect slot). Original OS 1.40C.
 
-**Draft.** Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence are not done yet. The
-module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+**Draft** under `sdk/drafts/swing-lfo/` (outside the publication tree).
+Stock-guard hashes, native packages, emulator and hardware evidence are
+not done yet. The module is **not** listed in `sdk/catalog.json` and does
+not appear in the configurator until those land. See
+[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Swing LFO thumbnail: track swing grid feeding LFO PMTR SWING](presentation/thumbnail.svg)
 
@@ -92,3 +92,14 @@ UI captures of TRACK TRIG EDIT → SWING and LFO SETUP with PMTR=SWING are
 not made yet. They must be real black-and-white LCD pixels (emulator
 framebuffer or hardware). The module makes no sound of its own; it only
 moves timing.
+
+## Draft release notes (0.1.0-experimental)
+
+Catalog notes are added only when the module is listed. Until then:
+
+- Maps per-track swing amount (TRACK TRIG EDIT → SWING, internal 0–30) to
+  LFO PMTR destination SWING (index 33), with shadow halfwords, dirty
+  publish into the pattern track byte, and sync from the stock menu when
+  not driven.
+- PMTR assignment: 30=PROB, 31=RST, 32=SLIC, 33=SWING (next free ≥ 34).
+- Prefer LFO dest-store publish over Euclid’s post-LFO frame site.

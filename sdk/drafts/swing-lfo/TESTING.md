@@ -8,7 +8,7 @@ have **not** been run.
 
 ```sh
 # once a local 1.40C MAIN OS extraction exists:
-python3 sdk/octabam/modules/swing-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+python3 sdk/drafts/swing-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
 # paste guards into manifest.py, then:
 npm run module:doctor -- swing-lfo
 npm run module:verify -- swing-lfo --os <your 1.40C update>
