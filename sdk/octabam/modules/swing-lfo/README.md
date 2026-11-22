@@ -21,8 +21,8 @@ Stock Octatrack swing is set per track in **TRACK TRIG EDIT → SWING** (or
 
 - Each audio track’s swing amount (internal 0–30, shown as 50–80%) stays the
   stock sequencer value Euclid and the transport already follow.
-- On LFO SETUP, **PMTR** gains **SWING** (index 30). Point an LFO at it and
-  use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move DEP
+- On LFO SETUP, **PMTR** gains **SWING** (index **33**). Point an LFO at it
+  and use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move DEP
   apply through stock.
 - After the LFO stores the destination word, the module publishes the high
   byte (clamped 0–30) into the track’s swing byte so timing follows live.
@@ -61,15 +61,15 @@ belongs to Trig Prob’s PROB editor when that module is present).
 
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
-- **PMTR index 30** is also what the Trig Prob draft wants for PROB. This
-  folder does not yet declare `compatibility.conflicts` (Trig Prob is not
-  in tree on this branch). Before both are catalogued, add the conflict or
-  agree separate indices / shared PMTR growth.
+- **PMTR index 33** for SWING. Sibling drafts: 30=PROB (`trig-prob`),
+  31=RST (`seq-reset`), 32=SLIC (`slice-num`). See
+  [INVESTIGATION.md](INVESTIGATION.md) for the assignment table. Count-word
+  growth still overlaps until a base-owned LFO-destination table exists.
 - Swing **step masks** are not LFO destinations in this version.
 - While an LFO is writing SWING for a track, stock SWING menu edits to that
   track are overwritten on publish (same class of behaviour as modulating
   any live param). Clear dirty by leaving PMTR≠SWING and letting sync run.
-- Opening a project that stored PMTR=30 without the module is undefined
+- Opening a project that stored PMTR=33 without the module is undefined
   until label/count behaviour without the module is measured.
 - Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
 

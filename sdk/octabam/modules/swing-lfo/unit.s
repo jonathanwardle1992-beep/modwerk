@@ -25,7 +25,7 @@
         .global sw_swing_w, sw_dirty
 
         .equ    VOICE_BASE,     0x80000110
-        .equ    SWING_PMTR,     30
+        .equ    SWING_PMTR,     33
         .equ    BANK_BLOB,      0x400e21e0
         .equ    BANK_STRIDE,    635712
         .equ    PATTERN_STRIDE, 36568

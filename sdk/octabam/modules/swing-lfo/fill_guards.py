@@ -21,7 +21,7 @@ BASE = 0x40000400
 # (name, address, length, note)
 SITES = (
     ("sw_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → sw_dest_audio"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 31"),
+    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke ≥ 34 for SWING index 33"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
     ("euclid frame (avoid)", 0x4000D562, 6, "post-LFO frame site Euclid owns; prefer store hook"),
 )
@@ -54,7 +54,8 @@ def main() -> int:
     print("# Locate the halfword store that follows lea at 0x4000d046 (a1 = dest).")
     print("# Wire that site to sw_after_store so publish does not need Euclid's frame hook.")
     print("# Also locate: PMTR formatter/label table (descriptor A[6] @ 0x400d38d8)")
-    print("# and append the SWING label for index 30.")
+    print("# and append the SWING label for index 33.")
+    print("# Draft PMTR map: 30=PROB, 31=RST, 32=SLIC, 33=SWING; next free ≥ 34.")
     return 0
 
 

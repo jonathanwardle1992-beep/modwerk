@@ -1,8 +1,8 @@
 # Swing LFO — site plan (OS 1.40C)
 
 Measured facts below come from published octabam docs, Euclid’s sequencer-record
-layout and the Trig Prob draft’s LFO PMTR notes. Spans that need a local OS
-extraction are marked **fill**. Run:
+layout and sibling LFO-PMTR drafts. Spans that need a local OS extraction are
+marked **fill**. Run:
 
 ```sh
 python3 sdk/octabam/modules/swing-lfo/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
@@ -10,12 +10,30 @@ python3 sdk/octabam/modules/swing-lfo/fill_guards.py --os ~/path/to/section_3_MA
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.
 
+## Draft PMTR index assignment
+
+Stock audio PMTR count is **30** (indices 0..29). New destinations claim the
+next free indices. **Do not reuse** a sibling’s index.
+
+| Index | Label | Module | PR (draft) |
+| --- | --- | --- | --- |
+| 30 | PROB | `trig-prob` | [#3](https://github.com/jonathanwardle1992-beep/modwerk/pull/3) |
+| 31 | RST | `seq-reset` | [#4](https://github.com/jonathanwardle1992-beep/modwerk/pull/4) |
+| 32 | SLIC | `slice-num` | [#7](https://github.com/jonathanwardle1992-beep/modwerk/pull/7) |
+| **33** | **SWING** | **`swing-lfo` (this module)** | [#6](https://github.com/jonathanwardle1992-beep/modwerk/pull/6) |
+| ≥ 34 | — | next free | — |
+
+Alone, this module must poke the audio PMTR count at `0x400d38a8` from 30 to
+**at least 34** so index 33 is in range. Selecting several of these modules
+still collides on that count poke until a **base-owned LFO-destination table**
+owns growth; index uniqueness alone is not enough for USB/card co-install.
+
 ## Behaviour
 
 | Piece | Mechanism |
 | --- | --- |
 | Per-track swing | Stock pattern track byte at `tr+0x52` (0..30; UI shows 50..80) |
-| LFO mapping | PMTR index 30 = **SWING**; engine store writes `sw_swing_w[t]` |
+| LFO mapping | PMTR index **33** = **SWING**; engine store writes `sw_swing_w[t]` |
 | Publish | After store (preferred) or on demand: high byte clamped → track byte |
 | Sync | When `sw_dirty[t]` is clear, shadow ← track byte (menu stays authoritative) |
 | Defaults | Follow the project’s existing track swing; no new DRAM base editor |
@@ -31,17 +49,14 @@ stock LFO stores into destination words. Values above 30 clamp on publish.
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sw_dest_audio** |
 | continue | `0x4000d046` | after the lea |
-| dest store | **fill** after `0x4000d046` | halfword store via `a1` → **sw_after_store** |
+| dest store | **fill** after `0x4000d046` (seq-reset notes `0x4000d07a`) | halfword store via `a1` → **sw_after_store** |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 31 (**fill**) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → **≥ 34** for index 33 (**fill**) |
 | PMTR count (MIDI) | `0x400d4214` (inferred) | optional; v0.1 audio-only |
-| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label **SWING** (**fill**) |
+| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label **SWING** at index 33 (**fill**) |
 
-Index 30 is past the stock 0..29 list, so the lea must be redirected before
-stock indexes off the end of a record. **Trig Prob** wants the same index for
-**PROB**. This branch cannot yet list `compatibility.conflicts: ["trig-prob"]`
-because that folder is not on `main`; add the conflict (or split indices)
-before both are catalogued.
+Index 33 is past the stock 0..29 list, so the lea must be redirected before
+stock indexes off the end of a record.
 
 ## Track swing record
 
@@ -75,8 +90,8 @@ right shared fix if more modules need a post-LFO pass.
 ## Still to measure (**fill**)
 
 - Exact halfword store after `0x4000d046` (opcode, length, rejoin).
-- PMTR name table / formatter for appending `SWING`.
-- Whether index 30 needs the scene-lock map extended.
+- PMTR name table / formatter for appending `SWING` at index 33.
+- Whether indices ≥ 30 need the scene-lock map extended.
 - MIDI-track LFOs (v0.1 is audio tracks only).
 - Interaction of published swing with Play Modes remapped steps and with
   Euclid’s own swing reader while both are installed (store-hook path should
