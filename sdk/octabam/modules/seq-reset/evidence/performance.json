@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "seq-reset",
+  "kind": "coldfire",
+  "status": "unmeasured",
+  "cycles": {
+    "worstCase": null,
+    "maxConfiguration": null,
+    "budget": 95778,
+    "unit": "cycles/event",
+    "method": "unmeasured",
+    "methodNote": "Placeholder. Measure the PMTR=RST lea redirect and rising-edge store watch under ot_emu / cfmeter; fill before publication."
+  },
+  "stock": {
+    "comparator": "stock LFO engine + stock step counter",
+    "ratio": null,
+    "justification": "Unmeasured. Target: well under the coldfire audit load-fail for a MIDI-flood style stress with all tracks targeting RST."
+  },
+  "stress": {
+    "harness": "ot_emu",
+    "result": "not-run",
+    "method": "Eight tracks, three LFOs on RST, dense trigs, 60 s; no hang, count rising-edge resets."
+  }
+}

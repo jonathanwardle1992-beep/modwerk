@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.1.0-experimental",
+    "date": "2026-11-22",
+    "changes": [
+      "Draft: per-track sequencer playhead reset with LFO PMTR destination RST (index 30), rising-edge fire across threshold 64, and FUNC+TRACK+YES one-shot.",
+      "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required.",
+      "Declared conflict with trig-prob while both would claim the shared PMTR lea / count extension; a base-owned LFO-destination table is the intended follow-up."
+    ]
+  }
+]

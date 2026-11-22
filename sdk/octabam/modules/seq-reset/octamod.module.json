@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "id": "seq-reset",
+  "key": "SEQ RESET",
+  "name": "Seq Reset",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: per-track sequencer reset as LFO PMTR RST destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "SEQ RESET",
+    "family": "Sequencer",
+    "summary": "Per-track sequencer playhead reset that LFOs can drive through a new PMTR destination, RST.",
+    "overview": "Seq Reset adds an LFO SETUP PMTR destination, RST. When an audio-track LFO rises through the midpoint on that destination, that track's playhead returns to the start of the pattern. Tempo, track speed, swing and length stay stock. A one-shot FUNC+TRACK+YES reset is available without dedicating an LFO. Installing the module alone changes nothing until PMTR is set to RST or the one-shot is used.",
+    "highlights": [
+      "LFO SETUP: PMTR = RST (index 30)",
+      "Rising-edge reset of the track step counter (threshold 64)",
+      "FUNC + TRACK + YES one-shot reset with toast Tn RST",
+      "Default inert: no PMTR=RST means stock playhead behaviour"
+    ],
+    "usage": [
+      "Hold FUNC and press LFO; set PMTR to RST, WAVE to SQR or RND, raise DEP.",
+      "Hold FUNC + TRACK n and press YES for a one-shot reset of that track."
+    ]
+  },
+  "access": {
+    "location": "LFO SETUP → PMTR = RST; FUNC + TRACK + YES for one-shot",
+    "steps": [
+      "Select an audio track with a playing pattern.",
+      "Hold FUNC and press LFO; set PMTR to RST and adjust DEP / WAVE / TRIG.",
+      "Or hold FUNC and the TRACK key, press YES (toast Tn RST) for a one-shot."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "RST",
+      "default": 0,
+      "count": 128,
+      "doc": "Per-track LFO destination. Rising edge of the high byte across 64 clears that track's step counter. Edited only via LFO PMTR RST or FUNC+TRACK+YES one-shot.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks",
+    "conflicts": [
+      "trig-prob"
+    ],
+    "uiClaims": [
+      "key:FUNC+TRACK+YES"
+    ],
+    "limitations": [
+      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
+      "Conflicts with Trig Prob on the shared PMTR lea / count extension until a base-owned LFO-destination table exists.",
+      "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
+      "Hardware, ot_emu and USB Keep/Undo are untested."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 prev bytes and toast buffer. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per LFO store when PMTR=RST and per one-shot",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "Rising-edge compare after an LFO store to RST; destination lea redirect when PMTR is RST.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks with up to three LFOs per track on RST; occasional one-shots.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A short compare after LFO stores that target RST and a compare on the destination lea when PMTR is RST. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "pending-first-commit",
+    "gates": [
+      "modules/seq-reset/verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}
