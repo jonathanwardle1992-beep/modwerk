@@ -9,13 +9,30 @@ python3 sdk/octabam/modules/seq-reset/fill_guards.py --os ~/path/to/section_3_MA
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.
 
+## Sibling PMTR allocation (coordinate before listing)
+
+Stock audio PMTR count is **30** (indices 0–29). Draft modules extend it;
+only one can own the lea/count until a **base-owned LFO-destination table**
+exists. Agreed indices for this family:
+
+| Index | Label | Module / PR |
+| --- | --- | --- |
+| 30 | PROB | Trig Prob (#3) — keeps 30 |
+| **31** | **RST** | **Seq Reset (#4) — this module** |
+| 32+ | SWING, SPOS, SLIC, … | Swing (#6) and later — **do not use 31** |
+
+Alone, this module pokes count **30 → 32** and sinks index 30 so a missing
+PROB sibling cannot index past the stock voice record. Prefer the shared
+table over pairwise lea conflicts.
+
 ## Behaviour
 
 | Piece | Mechanism |
 | --- | --- |
 | Per-track RST word | `sr_rst_w[t]` (LFO destination halfword) |
 | Edge memory | `sr_prev[t]` previous high byte |
-| LFO mapping | PMTR index 30 = RST; engine store writes `sr_rst_w[t]` |
+| LFO mapping | PMTR index **31** = RST; engine store writes `sr_rst_w[t]` |
+| Reserved sink | PMTR index 30 → `sr_sink` (PROB reserved) |
 | Reset fire | Rising edge high-byte across 64 → clear `0x800064d0[t]` and `0x800064f0[t]` |
 | Defaults | Words and prev zero: stock-identical until PMTR=RST or one-shot |
 | Manual one-shot | FUNC + TRACK n + YES → reset that track, toast `Tn RST` |
@@ -36,17 +53,18 @@ From `docs/firmware/LFO.md` (octabam):
 | continue | `0x4000d046` | after the lea |
 | destination store | `0x4000d07a` | `movew d0,a1@` → **sr_lfo_store** watch |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 31 (**fill** expect) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → **32** (**fill** expect) |
 | PMTR count (MIDI) | `0x400d4214` (inferred beside WAVE `0x400d4218`) | optional; v0.1 audio-only |
-| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label RST (**fill**) |
+| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label RST at 31 (**fill**) |
 
 Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
-record halfword `d − 12`. Index 30 is past the stock 0..29 list, so the
-lea must be redirected before stock indexes off the end of a record.
+record halfword `d − 12`. Indices ≥ 30 are past the stock list, so the lea
+must be redirected before stock indexes off the end of a record.
 
-**Conflict:** Trig Prob claims the same lea / count for **PROB** at index
-30. Declare `conflicts: ["trig-prob"]` until a base-owned LFO-destination
-table assigns distinct indices.
+**Conflict:** every sibling that extends PMTR still claims the same lea /
+count sites. Do not put out-of-tree ids in `compatibility.conflicts` until
+those modules exist in-tree; document the clash here and list them once
+catalogued. A base-owned LFO-destination table is the intended fix.
 
 ## Sequencer reset target
 
@@ -85,12 +103,13 @@ FUNC+TRACK+YES is believed free (not measured).
    - PMTR formatter entry / label table span once located
    - YES handler displace once located
 3. Confirm MIDI engine lea offset if audio-only is lifted.
-4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
+4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py` (count → 32,
+   label RST at index 31; reserve/blank label at 30 if PROB absent).
 
 ## Open questions
 
-- Exact PMTR name table and formatter for appending `RST`.
-- Whether index 30 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
+- Exact PMTR name table and formatter for appending `RST` at index 31.
+- Whether extended indices need the scene-lock map grown (PARAM_PAGES: destinations 0..29 use scene bytes).
 - MIDI-track LFOs and MIDI step counters (v0.1 is audio tracks only).
 - Interaction with Play Modes remapped steps (expected fine; verify on unit).
 - Whether clearing only `0x800064d0[t]` / `0x800064f0[t]` is enough, or a stock refill `jsr 0x400a536c(t)` is also required mid-play.

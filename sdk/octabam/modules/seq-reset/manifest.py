@@ -1,6 +1,6 @@
 """SEQ RESET -- per-track sequencer playhead reset as LFO PMTR destination RST.
 
-Adds an LFO SETUP PMTR destination, RST (index 30). When an audio-track
+Adds an LFO SETUP PMTR destination, RST (index 31). When an audio-track
 LFO writes that destination, a rising edge of the high byte across 64
 clears that track's stock step-in-pattern counter (0x800064d0[t]) and its
 sub-step divider, so the playhead restarts from the beginning of the
@@ -11,12 +11,16 @@ Panel: hold FUNC + TRACK n and press YES for a one-shot reset (toast
 `Tn RST`). Installing the module alone changes nothing until PMTR is set
 to RST or the one-shot is used.
 
+Sibling PMTR allocation: 30=PROB (trig-prob), 31=RST (this), 32+=Swing
+and later. Alone, count poke is 30->32 with index 30 sunk. A base-owned
+LFO-destination table remains the shared fix for the lea/count clash.
+
 Stock sites (OS 1.40C; see INVESTIGATION.md):
 
   0x4000d042  audio LFO engine destination lea (LFO.md §5)
   0x4000d07a  audio LFO destination store (rising-edge watch)
-  0x400d38a8  audio LFO page PMTR value count (30)
-  PMTR label / formatter path for index 30 (measured with fill_guards.py)
+  0x400d38a8  audio LFO page PMTR value count (30 -> 32)
+  PMTR label / formatter path for index 31 (measured with fill_guards.py)
   FUNC+TRACK+YES key path (measured with fill_guards.py)
 
 Detours and pokes stay empty until fill_guards.py has been run against a
@@ -24,10 +28,7 @@ local original 1.40C extraction: Modwerk refuses stock spans that are not
 SHA-256 guarded, and this cloud checkout has no OS file. The linked unit
 is complete and position-independent.
 
-Conflicts with trig-prob while both would claim the same PMTR lea / count
-extension (PROB vs RST at index 30). A base-owned LFO-destination table
-would let both subscribe with distinct indices. Not listed in
-sdk/catalog.json until native packages and evidence exist.
+Not listed in sdk/catalog.json until native packages and evidence exist.
 """
 
 import os

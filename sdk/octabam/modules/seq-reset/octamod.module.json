@@ -18,7 +18,7 @@
     "summary": "Per-track sequencer playhead reset that LFOs can drive through a new PMTR destination, RST.",
     "overview": "Seq Reset adds an LFO SETUP PMTR destination, RST. When an audio-track LFO rises through the midpoint on that destination, that track's playhead returns to the start of the pattern. Tempo, track speed, swing and length stay stock. A one-shot FUNC+TRACK+YES reset is available without dedicating an LFO. Installing the module alone changes nothing until PMTR is set to RST or the one-shot is used.",
     "highlights": [
-      "LFO SETUP: PMTR = RST (index 30)",
+      "LFO SETUP: PMTR = RST (index 31; Trig Prob keeps 30)",
       "Rising-edge reset of the track step counter (threshold 64)",
       "FUNC + TRACK + YES one-shot reset with toast Tn RST",
       "Default inert: no PMTR=RST means stock playhead behaviour"
@@ -50,16 +50,14 @@
     "firmware": "1.40C",
     "effectId": null,
     "location": "Audio tracks",
-    "conflicts": [
-      "trig-prob"
-    ],
+    "conflicts": [],
     "uiClaims": [
       "key:FUNC+TRACK+YES"
     ],
     "limitations": [
       "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "Conflicts with Trig Prob on the shared PMTR lea / count extension until a base-owned LFO-destination table exists.",
+      "PMTR index 31 = RST (Trig Prob keeps 30; Swing and later take 32+). Alone, count poke is 30→32 with index 30 sunk. Shared lea/count still needs a base-owned LFO-destination table before co-listing with other extenders; do not force-list without evidence.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
       "Hardware, ot_emu and USB Keep/Undo are untested."
     ]

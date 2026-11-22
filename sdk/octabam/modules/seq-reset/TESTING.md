@@ -25,8 +25,8 @@ unnecessary flash):
 - Eight tracks; LFO → RST on one track must not move the others’ playheads.
 - SQR / RND / HOLD waves, several MULT values, p-locks and scenes on DEP.
 - FUNC+TRACK+YES one-shot while playing and while stopped.
-- Beside Play Modes (expected compose) and without Trig Prob (declared
-  conflict).
+- Beside Play Modes (expected compose). With Trig Prob only after a
+  base-owned LFO-destination table (PMTR 30=PROB, 31=RST).
 - Part switch / pattern change while an LFO targets RST.
 - USB install → self-test → Undo (no Keep unless explicitly requested).
 

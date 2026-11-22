@@ -22,7 +22,7 @@ BASE = 0x40000400
 SITES = (
     ("sr_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → sr_dest_audio"),
     ("sr_lfo_store", 0x4000D07A, 6, "audio LFO store + next insn → sr_lfo_store (confirm span)"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 31"),
+    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 32 (31=RST; 30 sunk for PROB)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 

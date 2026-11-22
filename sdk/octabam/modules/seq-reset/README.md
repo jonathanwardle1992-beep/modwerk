@@ -19,7 +19,7 @@ configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
 Stock Octatrack restarts the playhead from transport (PLAY) or pattern
 change. Seq Reset adds a continuous, LFO-addressable path:
 
-- On LFO SETUP, **PMTR** gains **RST** (index 30).
+- On LFO SETUP, **PMTR** gains **RST** (index **31**; Trig Prob keeps 30).
 - Point an LFO at it; when the modulated high byte rises through 64, that
   track’s step-in-pattern counter clears and the playhead returns to the
   start on the next tick.
@@ -58,24 +58,26 @@ is the destination halfword for that track (`sr_rst_w`).
 
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
-- **Conflicts with Trig Prob** (`trig-prob`) while both would claim the
-  same PMTR lea / count extension (PROB vs RST at index 30). A future
-  base-owned LFO-destination table should replace that conflict.
+- **PMTR allocation:** 30=PROB (Trig Prob), **31=RST (this)**, 32+=Swing
+  and later. Alone, count becomes 32 and index 30 sinks. Every extender
+  still shares the lea/count sites — a **base-owned LFO-destination table**
+  is required before co-listing; do not force-list without evidence.
 - Play Modes is expected to compose (it remaps after the stock counter);
   not verified on a unit.
-- Opening a project that somehow stored PMTR=30 without the module is
+- Opening a project that somehow stored PMTR=31 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
 - Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
 
 ### What changes in a stock flow
 
-- **What changes and for whom.** LFO SETUP’s PMTR list gains RST. Everyone
-  with the module in the build can target it; omit the module to restore
-  the stock list.
+- **What changes and for whom.** LFO SETUP’s PMTR list grows through index
+  31 (RST), with 30 reserved/sunk when PROB is absent. Everyone with the
+  module in the build can target RST; omit the module to restore the stock
+  list.
 - **Why.** Sequencer reset needs an LFO-addressable path; a dedicated page
   would cost more presses than extending PMTR.
-- **What you see and do differently.** One extra PMTR name. Playhead jumps
+- **What you see and do differently.** Extra PMTR names. Playhead jumps
   only when an LFO targets RST (or the one-shot is used).
 - **Turning it off.** Set PMTR away from RST, or omit the module.
 - **Neighbouring flows.** FUNC+TRACK+LEVEL stays free for Trig Prob;

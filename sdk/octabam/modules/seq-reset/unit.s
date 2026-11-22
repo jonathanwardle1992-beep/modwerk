@@ -12,9 +12,13 @@
 | nothing until an LFO targets PMTR=RST or FUNC+TRACK+YES fires a one-shot.
 |
 | Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
-|   sr_dest_audio  PMTR==30 -> a1 = &sr_rst_w[track]; else stock lea
+|   sr_dest_audio  PMTR==31 -> a1 = &sr_rst_w[track]; PMTR==30 -> sink
 |   sr_lfo_store   after LFO store: rising-edge -> sr_reset_track
 |   sr_oneshot     FUNC+TRACK+YES clears the track step and toasts
+|
+| PMTR allocation (sibling drafts): 30=PROB (trig-prob), 31=RST (this),
+| 32+=Swing and later. Alone, count poke is 30->32; index 30 sinks so a
+| missing PROB sibling cannot index past the stock voice record.
 |
 | Site plan: INVESTIGATION.md. Addresses from octabam LFO.md and
 | playmodes/INVESTIGATION.md (OS 1.40C).
@@ -22,12 +26,13 @@
         .text
         .global sr_dest_audio, sr_lfo_store, sr_oneshot, sr_init
         .global sr_reset_track, sr_check_edge
-        .global sr_rst_w, sr_prev
+        .global sr_rst_w, sr_prev, sr_sink
 
         .equ    VOICE_BASE,  0x80000110
         .equ    STEP_BASE,   0x800064d0
         .equ    SUB_BASE,    0x800064f0
-        .equ    RST_PMTR,    30
+        .equ    PROB_PMTR,   30
+        .equ    RST_PMTR,    31
         .equ    THRESH,      64
         .equ    NOTIFY,      0x4005a2b8
 
@@ -82,7 +87,12 @@ sr_check_edge:
 | d4 = PMTR, a5 = voice record, a0 = page-record base for d<12.
 sr_dest_audio:
         cmpi.l  #RST_PMTR,%d4
+        beq.s   .rst_lea
+        cmpi.l  #PROB_PMTR,%d4
         bne.s   .stock_lea
+        lea     sr_sink,%a1             | reserved for sibling PROB
+        jmp     (0x4000d046).l
+.rst_lea:
         move.l  %a5,%d0
         subi.l  #VOICE_BASE,%d0
         asr.l   #6,%d0
@@ -148,5 +158,7 @@ sr_rst_w:
         .space  16
 sr_prev:
         .space  8
+sr_sink:
+        .space  2
 sr_toast:
         .space  16
