@@ -6,11 +6,12 @@ Per-track sequencer phase offset (−64..+63) that any audio-track LFO can
 modulate through a new PMTR destination, **PHAS**. ColdFire only (no DSP,
 no effect slot). Original OS 1.40C.
 
-**Draft.** Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence are not done yet. The
-module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+**Draft.** Lives under `sdk/drafts/track-phase-offset/` (outside the
+publication tree). Source and documentation are in the tree; stock-guard
+hashes, native packages, emulator and hardware evidence are not done yet.
+The module is **not** listed in `sdk/catalog.json` and does not appear in
+the configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md)
+and [TESTING.md](TESTING.md).
 
 ![Track Phase Offset thumbnail: track clocks feeding LFO PMTR PHAS](presentation/thumbnail.svg)
 

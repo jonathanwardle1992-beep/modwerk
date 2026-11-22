@@ -10,7 +10,7 @@ the unit being reported on elsewhere.
 
 ```sh
 # When a local 1.40C MAIN OS is available:
-python3 sdk/octabam/modules/track-phase-offset/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+python3 sdk/drafts/track-phase-offset/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
 # paste guards into manifest.py, then:
 npm run module:doctor -- track-phase-offset
 npm run module:verify -- track-phase-offset --os <your 1.40C update>

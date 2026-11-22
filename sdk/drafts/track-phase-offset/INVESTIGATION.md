@@ -5,7 +5,7 @@ and Modwerk `playmodes/INVESTIGATION.md`. Spans that need a local OS
 extraction are marked **fill**. Run:
 
 ```sh
-python3 sdk/octabam/modules/track-phase-offset/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
+python3 sdk/drafts/track-phase-offset/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
 ```
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.
