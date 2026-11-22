@@ -1,7 +1,7 @@
 """TRACK LEN -- track/pattern length as LFO PMTR destination TLEN.
 
 Adds a per-audio-track length word that stock LFOs can write through
-PMTR = TLEN (index 31). When apply is armed for a track, the live high
+PMTR = TLEN (index 35). When apply is armed for a track, the live high
 byte maps to length 1..64 and is written into the playing pattern:
 PER TRACK scale mode uses the track record +0x50; NORMAL mode writes the
 shared pattern length at +0x8e53. Default off: installing the module
@@ -14,11 +14,15 @@ saved length and disable (toast Tn TLEN OFF).
 PMTR index assignment (draft family):
 
   stock destinations .......... 0..29
-  Trig Prob (#3) PROB ......... 30  (also claimed by Seq Reset #4 / Seq Pos #5 drafts)
-  Track Len (this) TLEN ....... 31
+  PROB ........................ 30
+  RST ......................... 31
+  SLIC ........................ 32
+  SWING ....................... 33
+  TSPD ........................ 34
+  Track Len (this) TLEN ....... 35  (>=35)
 
-Alone, this module pokes the audio PMTR count 30 → 32 so index 31 is
-reachable (index 30 stays vacant unless another module fills it). Two or
+Alone, this module pokes the audio PMTR count 30 → 36 so index 35 is
+reachable (30..34 stay vacant unless sibling modules fill them). Two or
 more custom PMTR destinations cannot each own the count poke and the
 destination lea at 0x4000d042: a base-owned PMTR-extension table is the
 required follow-up before catalogue coexistence.
@@ -27,8 +31,8 @@ Stock sites (OS 1.40C; see INVESTIGATION.md):
 
   0x4000d042  audio LFO engine destination lea (LFO.md §5)
   0x4000d07a  LFO store halfword (provisional; confirm with fill_guards)
-  0x400d38a8  audio LFO page PMTR value count (30 → 32)
-  PMTR label / formatter path for index 31 (measured with fill_guards.py)
+  0x400d38a8  audio LFO page PMTR value count (30 → 36)
+  PMTR label / formatter path for index 35 (measured with fill_guards.py)
   FUNC+TRACK+LEVEL and FUNC+TRACK+NO key paths (measured with fill_guards.py)
 
 Detours and pokes stay empty until fill_guards.py has been run against a
@@ -49,7 +53,7 @@ MODULE = Module(
     name="track-len",
     key="TRACK LEN",
     kind=Kind.CF_PATCH,
-    doc="Track/pattern length as LFO PMTR destination TLEN (index 31).",
+    doc="Track/pattern length as LFO PMTR destination TLEN (index 35).",
     category=Category.MACHINES,
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",

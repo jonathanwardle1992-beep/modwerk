@@ -13,13 +13,13 @@
 | length is written into the playing pattern: PER TRACK uses track+0x50;
 | NORMAL scale mode writes the shared pattern length at +0x8e53.
 |
-| PMTR index 31 = TLEN (not 30). Trig Prob (#3), Seq Reset (#4) and Seq Pos
-| (#5) drafts all claimed index 30; this module takes the next free index
-| and documents the shared base-table need for multi-module PMTR growth
-| and destination-lea multiplexing.
+| PMTR index 35 = TLEN. Draft family map: 30 PROB, 31 RST, 32 SLIC,
+| 33 SWING, 34 TSPD, then TLEN at >=35 (this module uses 35). Documents
+| the shared base-table need for multi-module PMTR growth and
+| destination-lea multiplexing.
 |
 | Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
-|   tl_dest_audio  PMTR==31 -> a1 = &tl_len_w[track]; else stock lea
+|   tl_dest_audio  PMTR==35 -> a1 = &tl_len_w[track]; else stock lea
 |   tl_lfo_store   after LFO store: if a1 in tl_len_w[], apply length
 |   tl_level       FUNC+TRACK+LEVEL edits length / enables / toasts
 |   tl_off         FUNC+TRACK+NO restores saved length and disables
@@ -42,7 +42,7 @@
         .equ    TRK_LENGTH,     0x50
         .equ    PAT_LENGTH,     0x8e53
         .equ    PAT_SCALE_MODE, 0x8e55
-        .equ    TLEN_PMTR,      31
+        .equ    TLEN_PMTR,      35
         .equ    MAX_LEN,        64
         .equ    NOTIFY,         0x4005a2b8
 

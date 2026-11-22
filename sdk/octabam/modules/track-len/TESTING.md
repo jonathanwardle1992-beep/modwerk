@@ -34,9 +34,9 @@ USB/RAM-trial path is available:
 Not run. Flows to compare with/without the module: SCALE edit, LFO SETUP
 PMTR list length, pattern change, SAVE/LOAD project.
 
-Deliberate stock-flow change: LFO SETUP PMTR gains one destination (TLEN)
-and the count is poked 30 → 32 when this module alone is installed.
-Documented; opt out by omitting the module.
+Deliberate stock-flow change: LFO SETUP PMTR gains one destination (TLEN
+at index 35) and the count is poked 30 → 36 when this module alone is
+installed. Documented; opt out by omitting the module.
 
 ## Performance
 

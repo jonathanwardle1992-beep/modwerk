@@ -46,6 +46,6 @@
   <rect class="signal-main" x="208" y="48" width="84" height="18" rx="3"/>
   <text x="218" y="61" style="opacity:.95;font-size:10px">PMTR TLEN</text>
   <text x="24" y="172">FUNC+TRACK+LEVEL</text>
-  <text x="210" y="172">INDEX 31</text>
+  <text x="210" y="172">INDEX 35</text>
 </g>
 </svg>

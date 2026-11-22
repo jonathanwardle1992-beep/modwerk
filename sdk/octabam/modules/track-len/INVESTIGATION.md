@@ -19,7 +19,7 @@ and paste the printed `stock_guard(...)` lines into `manifest.py`.
 | Saved length | `tl_saved[t]` captured on first arm; restored by FUNC+TRACK+NO |
 | Map | high byte `v` → length `1 + (v >> 1)` clamped to 1..64 |
 | Write | PER TRACK: `pattern + t·0x91a + 0x50`; NORMAL: `pattern + 0x8e53` |
-| LFO mapping | PMTR index **31** = TLEN |
+| LFO mapping | PMTR index **35** = TLEN |
 | Defaults | enable off → stock-identical until edited or an LFO targets TLEN |
 | Manual edit | FUNC+TRACK+LEVEL → set / enable; FUNC+TRACK+NO → restore / disable |
 
@@ -28,15 +28,21 @@ form stock LFO stores into destination words (`docs/firmware/LFO.md`).
 
 ## PMTR index coordination
 
-| Index | Intended label | Claimant (draft PRs) |
+Agreed draft-family map (TLEN must be **≥35**):
+
+| Index | Label | Module / draft |
 | --- | --- | --- |
 | 0..29 | stock destinations | stock |
-| 30 | PROB / also RST / SPOS | Trig Prob #3; Seq Reset #4 and Seq Pos #5 also claimed 30 |
-| **31** | **TLEN** | **this module** |
+| 30 | PROB | Trig Prob |
+| 31 | RST | Seq Reset |
+| 32 | SLIC | (slice sibling) |
+| 33 | SWING | (swing sibling) |
+| 34 | TSPD | (track-speed sibling) |
+| **35** | **TLEN** | **this module** |
 
-This module does **not** use index 30. Alone it still needs the audio PMTR
-count at `0x400d38a8` poked from 30 → **32** so index 31 is selectable
-(leaving 30 vacant unless another module fills it).
+Alone, this module still needs the audio PMTR count at `0x400d38a8` poked
+from 30 → **36** so index 35 is selectable (30..34 stay vacant unless
+siblings fill them).
 
 **Shared base-table need.** Every custom PMTR module also wants the
 destination `lea` at `0x4000d042`. Two modules cannot each own that site
@@ -53,11 +59,11 @@ owner-reviewed PR; modules then contribute rows instead of patching stock.
 | continue | `0x4000d046` | after the lea |
 | LFO store | `0x4000d07a` | provisional; → **tl_lfo_store** (**fill**) |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 32 (**fill** expect) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → 36 (**fill** expect) |
 | PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label TLEN (**fill**) |
 
 Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
-record halfword `d − 12`. Index 31 is past the stock 0..29 list, so the
+record halfword `d − 12`. Index 35 is past the stock 0..29 list, so the
 lea must be redirected before stock indexes off the end of a record.
 
 ## Pattern length sites (from Play Modes / ot_bank)
@@ -100,7 +106,7 @@ conflicts once those modules are in-tree. Play Modes takes TRACK+UP/DOWN
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `TLEN`.
-- Whether index 31 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
+- Whether index 35 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
 - Whether writing pattern length mid-play needs an extra sequencer re-home call (stock SCALE edit path).
 - MIDI-track lengths / MIDI LFOs (v0.1 is audio tracks only).
-- Coordination PR to reassign Seq Reset / Seq Pos off index 30 and introduce the shared PMTR table.
+- Land the shared PMTR-extension table so siblings stop each owning the count poke / lea.

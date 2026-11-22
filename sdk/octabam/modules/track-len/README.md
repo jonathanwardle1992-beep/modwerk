@@ -5,14 +5,15 @@ Version: 0.1.0-experimental · author: [@jonathanwardle1992-beep](https://github
 ## Overview
 
 Track Len exposes track (or pattern) length as an LFO **PMTR** destination,
-**TLEN** (index **31**), so stock LFOs can address length with DEP, WAVE,
+**TLEN** (index **35**), so stock LFOs can address length with DEP, WAVE,
 MULT, TRIG, p-locks and scenes. When apply is on, the live high byte maps to
 **1–64** steps and is written into the playing pattern. Default off: installing
 the module alone leaves stock lengths unchanged.
 
-PMTR index **31** deliberately avoids index **30**, which Trig Prob (#3), Seq
-Reset (#4) and Seq Pos (#5) drafts all claimed. See [Compatibility](#compatibility-and-limitations)
-for the shared base-table need before several custom PMTR modules can coexist.
+PMTR draft-family map: **30 PROB**, **31 RST**, **32 SLIC**, **33 SWING**,
+**34 TSPD**, then **TLEN ≥ 35** (this module uses **35**). See
+[Compatibility](#compatibility-and-limitations) for the shared base-table need
+before several custom PMTR modules can coexist.
 
 ## Controls
 

@@ -22,7 +22,7 @@ BASE = 0x40000400
 SITES = (
     ("tl_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → tl_dest_audio"),
     ("tl_lfo_store", 0x4000D07A, 2, "LFO store halfword → tl_lfo_store (confirm length/opcode)"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 32 (index 31 = TLEN)"),
+    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 36 (index 35 = TLEN)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 
@@ -53,7 +53,8 @@ def main() -> int:
         print()
     print("# Also locate: PMTR formatter/label table (descriptor A[6] @ 0x400d38d8)")
     print("# and FUNC+TRACK+LEVEL / FUNC+TRACK+NO handlers; add their spans the same way.")
-    print("# PMTR index for this module is 31 (TLEN), not 30.")
+    print("# PMTR index for this module is 35 (TLEN).")
+    print("# Family map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD, 35 TLEN.")
     return 0
 
 
