@@ -2,9 +2,9 @@
 
 Adds a bipolar phase offset per audio track (−64..+63 from a centred
 default). The live value is the LFO destination word for PMTR = PHAS
-(index 30), so any audio-track LFO can modulate when the track's trigs
+(index 34), so any audio-track LFO can modulate when the track's trigs
 fire relative to the master, using stock DEP, WAVE, MULT, TRIG, p-locks
-and scenes.
+and scenes. Draft family map: PROB 30, RST 31, SLIC 32, SWING 33, PHAS 34.
 
 Panel edit: hold FUNC + TRACK n and turn encoder A. Default 64 (0 offset)
 so installing the module changes nothing until PHAS is moved or an LFO
@@ -17,9 +17,9 @@ and tick scale are confirmed with fill_guards.py / hardware.
 Stock sites (OS 1.40C; see INVESTIGATION.md):
 
   0x4000d042  audio LFO engine destination lea (LFO.md §5)
-  0x400d38a8  audio LFO page PMTR value count (30)
+  0x400d38a8  audio LFO page PMTR value count (stock 30; alone poke → ≥35)
   fire-time / step-handler path near 0x4009d1e8 (playmodes)
-  PMTR label / formatter path for index 30 (measured with fill_guards.py)
+  PMTR label / formatter path for index 34 (measured with fill_guards.py)
   FUNC+TRACK+A key path (measured with fill_guards.py)
 
 Detours and pokes stay empty until fill_guards.py has been run against a
@@ -27,10 +27,10 @@ local original 1.40C extraction: Modwerk refuses stock spans that are not
 SHA-256 guarded, and this cloud checkout has no OS file. The linked unit
 is complete and position-independent.
 
-Conflicts with trig-prob while both would claim the audio LFO destination
-lea and the PMTR count poke; a base-owned PMTR-extend event would let both
-subscribe. Not listed in sdk/catalog.json until native packages and
-evidence exist.
+Conflicts with trig-prob (and other PMTR extenders) on the audio LFO
+destination lea and the PMTR count poke; a base-owned PMTR-extend event
+would let siblings subscribe. Not listed in sdk/catalog.json until native
+packages and evidence exist.
 """
 
 import os

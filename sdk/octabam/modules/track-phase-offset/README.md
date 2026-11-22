@@ -25,9 +25,10 @@ Offset adds one:
   when trigs fire.
 - Move the value (or modulate it) to advance (negative) or delay
   (positive) that track’s scheduled fire times relative to the master.
-- On LFO SETUP, **PMTR** gains **PHAS** (index 30). Point an LFO at it and
+- On LFO SETUP, **PMTR** gains **PHAS** (index 34). Point an LFO at it and
   use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move DEP
-  or the destination path apply through stock.
+  or the destination path apply through stock. Indices 30–33 are reserved
+  for sibling drafts (PROB, RST, SLIC, SWING).
 
 Tempo, track speed, swing and per-step micro-timing stay stock. The
 offset is applied after stock has scheduled a fire time for the track

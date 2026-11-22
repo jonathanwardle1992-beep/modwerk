@@ -10,12 +10,27 @@ python3 sdk/octabam/modules/track-phase-offset/fill_guards.py --os ~/path/to/sec
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.
 
+## Draft PMTR map (do not collide)
+
+| Index | Label | Module | Notes |
+| --- | --- | --- | --- |
+| 30 | PROB | trig-prob | MOP-3 / PR #3 |
+| 31 | RST | seq-reset | MOP-6 |
+| 32 | SLIC | slice-num | MOP-12 |
+| 33 | SWING | swing-lfo | MOP-5 / PR #6 |
+| **34** | **PHAS** | **track-phase-offset** | **this module** |
+| ≥ 35 | — | next free | — |
+
+Alone: poke audio PMTR count `0x400d38a8` from 30 → **≥ 35**. Co-install
+still collides on that poke and the destination lea until a base-owned
+LFO-destination table owns growth.
+
 ## Behaviour
 
 | Piece | Mechanism |
 | --- | --- |
 | Per-track PHAS | `po_base[t]` (panel) and `poff_w[t]` (LFO destination halfword) |
-| LFO mapping | PMTR index 30 = PHAS; engine store writes `poff_w[t]` |
+| LFO mapping | PMTR index **34** = PHAS; engine store writes `poff_w[t]` |
 | Apply | After stock schedules fire time `0x80001904[t]`, add signed offset |
 | Encoding | High byte 0..127; signed = value − 64 (−64..+63); default 64 = 0 |
 | Units | Provisional sub-step ticks (scale table `0x400aba50`); confirm on unit |
@@ -38,19 +53,19 @@ From octabam `LFO.md`:
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **po_dest_audio** |
 | continue | `0x4000d046` | after the lea |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 31 (**fill** expect) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → **≥35** (**fill** expect) |
 | PMTR count (MIDI) | `0x400d4214` (inferred beside WAVE `0x400d4218`) | optional; v0.1 audio-only |
-| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label PHAS (**fill**) |
+| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label PHAS at **34** (**fill**) |
 
 Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
-record halfword `d − 12`. Index 30 is past the stock 0..29 list, so the
-lea must be redirected before stock indexes off the documented list into
-voice halfword 18.
+record halfword `d − 12`. Index ≥ 30 is past the stock 0..29 list, so the
+lea must be redirected for PHAS=34 before stock indexes off the documented
+list.
 
-**Conflict:** Trig Prob (MOP-3) also claims this lea and count for PROB at
-the same index. Declare `compatibility.conflicts: ["trig-prob"]`. A
-base-owned PMTR-extend event is the intended shared fix; do not stack both
-patches.
+**Conflict:** Every sibling that extends PMTR also claims this lea and the
+count poke. Declare `compatibility.conflicts: ["trig-prob"]` (and treat
+seq-reset / slice-num / swing-lfo the same once listed). A base-owned
+PMTR-extend event is the intended shared fix; do not stack patches.
 
 ## Fire-time apply
 
@@ -84,23 +99,23 @@ FUNC+TRACK+A is believed free on the main screen (not measured).
 1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
 2. Print `stock_guard` for:
    - `0x4000d042` length 4 (the lea) or 6 if padded
-   - `0x400d38a8` length 4 (count word `30`)
+   - `0x400d38a8` length 4 (count word `30` → poke ≥35)
    - fire-time / step-handler displace once the exact instruction is named
-   - PMTR formatter entry / label table span once located
+   - PMTR formatter entry / label table span for index **34** once located
    - FUNC+TRACK+A handler once located
 3. Confirm MIDI engine lea offset if audio-only is lifted.
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
 
 ## Open questions
 
-- Exact PMTR name table and formatter for appending `PHAS`.
+- Exact PMTR name table and formatter for appending `PHAS` at index 34.
 - Fire-time word width (word vs long) and the precise instruction after
   stock writes `0x80001904[t]`.
 - Musical scale: ±63 sub-step ticks vs ±23 micro-timing units vs a
   fraction of one track step at the current scale.
-- Whether index 30 needs the scene-lock map extended (PARAM_PAGES:
+- Whether indices ≥ 30 need the scene-lock map extended (PARAM_PAGES:
   destinations 0..29 use scene bytes).
 - PLAY / STOP / pattern-change re-base policy for a live non-zero offset.
 - MIDI-track LFOs (v0.1 is audio tracks only).
-- Coexistence plan with trig-prob / seq-reset / swing LFO siblings via a
-  base PMTR-extend event (index allocation beyond a single module).
+- Coexistence plan with trig-prob / seq-reset / slice-num / swing-lfo via a
+  base PMTR-extend event.
