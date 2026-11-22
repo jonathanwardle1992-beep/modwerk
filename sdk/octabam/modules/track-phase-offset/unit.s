@@ -12,7 +12,7 @@
 | final musical scale is confirmed with fill_guards / hardware.
 |
 | Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
-|   po_dest_audio  PMTR==34 -> a1 = &poff_w[track]; else stock lea
+|   po_dest_audio  PMTR==36 -> a1 = &poff_w[track]; else stock lea
 |   po_fire        after stock schedules a fire time, add the signed offset
 |   po_level       FUNC+TRACK+A edits po_base / poff_w and toasts
 |
@@ -26,7 +26,7 @@
         .global poff_w, po_base
 
         .equ    VOICE_BASE,  0x80000110
-        .equ    PHAS_PMTR,   34
+        .equ    PHAS_PMTR,   36
         .equ    NOTIFY,      0x4005a2b8
         .equ    FIRE_TIME,   0x80001904
 

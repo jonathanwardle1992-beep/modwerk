@@ -3,8 +3,8 @@
     "version": "0.1.0-experimental",
     "date": "2026-11-22",
     "changes": [
-      "Draft: per-track sequencer phase offset (−64..+63, centre default 0) with LFO PMTR destination PHAS (index 34), FUNC+TRACK+A panel edit, and a provisional fire-time bias apply path.",
-      "PMTR index reassigned off 30 to 34 to clear PROB/RST/SLIC/SWING (30–33). Alone: grow audio PMTR count to ≥35.",
+      "Draft: per-track sequencer phase offset (−64..+63, centre default 0) with LFO PMTR destination PHAS (index 36), FUNC+TRACK+A panel edit, and a provisional fire-time bias apply path.",
+      "PMTR index set to 36 after the draft map PROB/RST/SLIC/SWING/TSPD/TLEN/PHAS/SPOS (30–37). Alone: grow audio PMTR count to ≥37.",
       "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Bases are DRAM-only in this draft (do not survive reboot).",
       "Declared conflict with trig-prob (and other PMTR extenders share the lea/count) until a base-owned PMTR-extend event exists."
     ]

@@ -21,7 +21,7 @@ BASE = 0x40000400
 # (name, address, length, note)
 SITES = (
     ("po_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → po_dest_audio"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke ≥35 (PHAS at 34)"),
+    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke ≥37 (PHAS at 36)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
     ("step handler landmark", 0x4009D1E8, 6, "step handler entry; locate fire-time write for po_fire"),
 )

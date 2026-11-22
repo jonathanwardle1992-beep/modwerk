@@ -19,7 +19,7 @@
     "overview": "Track Phase Offset gives each audio track a bipolar timing offset relative to the master pattern. PMTR gains PHAS so any audio-track LFO can advance or delay when that track’s trigs fire, with stock depth, waves, locks and scenes. Default centre (0) leaves stock timing unchanged until you edit or modulate it.",
     "highlights": [
       "Per-track phase offset −64..+63 (centred default 0)",
-      "LFO SETUP: PMTR = PHAS (index 34)",
+      "LFO SETUP: PMTR = PHAS (index 36)",
       "FUNC + TRACK + A edits the track’s base offset",
       "Default 0: installing the module alone changes nothing"
     ],
@@ -59,7 +59,7 @@
     "limitations": [
       "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "Conflicts with Trig Prob (and other PMTR extenders: seq-reset, slice-num, swing-lfo) on the audio LFO destination lea and PMTR count poke until a shared PMTR-extend event exists. PHAS is index 34.",
+      "Conflicts with Trig Prob (and other PMTR extenders: seq-reset, slice-num, swing-lfo, track-speed, …) on the audio LFO destination lea and PMTR count poke until a shared PMTR-extend event exists. PHAS is index 36.",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
       "Fire-time apply site, tick scale and USB Keep/Undo are untested. Hardware and ot_emu not run."
     ]
