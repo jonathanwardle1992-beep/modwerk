@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "id": "swing-lfo",
+  "key": "SWING LFO",
+  "name": "Swing LFO",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: per-track swing as LFO PMTR SWING destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "SWING LFO",
+    "family": "Sequencer",
+    "summary": "Maps each audio track’s swing amount to a new LFO PMTR destination, SWING, so LFOs can modulate groove.",
+    "overview": "Swing LFO exposes the stock per-track swing amount as LFO SETUP PMTR = SWING. Any audio-track LFO can then modulate timing with stock depth, waves, locks and scenes. The stock TRACK TRIG EDIT → SWING menu remains the base editor; when an LFO writes SWING, the module publishes the clamped amount into the pattern track byte the sequencer already follows.",
+    "highlights": [
+      "LFO SETUP: PMTR = SWING (index 30)",
+      "Publishes into the stock track swing amount (0–30 / 50–80%)",
+      "Base edit stays TRACK TRIG EDIT → SWING / SWING ALL",
+      "Swing step masks unchanged"
+    ],
+    "usage": [
+      "Set track swing in TRACK TRIG EDIT so the groove is audible.",
+      "In LFO SETUP set PMTR to SWING and raise DEP to modulate the amount."
+    ]
+  },
+  "access": {
+    "location": "TRACK TRIG EDIT → SWING for the base; LFO SETUP → PMTR = SWING for modulation",
+    "steps": [
+      "Select an audio track with a clear rhythm.",
+      "Press REC, then FUNC+BANK for TRACK TRIG EDIT; select SWING and turn LEVEL (50% is straight).",
+      "Hold FUNC and press LFO; set PMTR to SWING and adjust DEP / WAVE / TRIG."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "SWING",
+      "default": 0,
+      "count": 31,
+      "doc": "Per-track swing amount published for LFO PMTR SWING. Internal 0–30 (UI 50–80%). Base edited in TRACK TRIG EDIT; LFO writes the live shadow word.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks",
+    "conflicts": [],
+    "uiClaims": [],
+    "limitations": [
+      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
+      "PMTR index 30 / list growth will clash with Trig Prob (PROB) when both are listed; declare compatibility.conflicts: [\"trig-prob\"] once that module folder is present, or agree separate indices.",
+      "Swing step masks are not LFO destinations in this version.",
+      "Hardware, ot_emu and USB Keep/Undo are untested."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords and 8 dirty bytes. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per LFO frame when PMTR=SWING",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "Destination lea redirect when PMTR is SWING; short publish after the dest store.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks; up to three LFOs per track on SWING.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A compare on the LFO destination lea when PMTR is SWING and a short publish of one byte per driven track. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
+    "gates": [
+      "modules/swing-lfo/verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}

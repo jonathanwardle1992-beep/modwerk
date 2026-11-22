@@ -1,0 +1,66 @@
+# Swing LFO testing
+
+## Commands and exact revision
+
+Draft source on branch `cursor/swing-lfo-module-9185`. No native OS file in
+this environment, so stock guards, Docker compile, `ot_emu` and USB packages
+have **not** been run.
+
+```sh
+# once a local 1.40C MAIN OS extraction exists:
+python3 sdk/octabam/modules/swing-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then:
+npm run module:doctor -- swing-lfo
+npm run module:verify -- swing-lfo --os <your 1.40C update>
+npm run modules:compat -- swing-lfo
+```
+
+`verify.py` only prints readiness notes; it is not a behavioural gate.
+
+## Hardware and audio quality
+
+Not run. Planned on one MKII (or MKI), **RAM trial with Undo**, no Keep
+unless separately authorized:
+
+- Eight tracks with different swing bases; LFO → SWING on one track at a
+  time; isolation when editing another track’s SWING menu.
+- LFO → SWING with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
+- Confirm Euclid (if installed) still follows the published track swing
+  amount and masks; Play Modes remapped steps **not tested**.
+- Part save/reload of PMTR=SWING assignments; power-cycle survival of swing
+  amounts (stock pattern data) vs module dirty flags (DRAM-only).
+- USB: `device_review` → `device_trial` → observe → `device_undo` (never Keep
+  for this draft).
+
+Cloud agent blocker: no original OS 1.40C in the checkout, so no guarded
+detours, no browser/runtime package, no safe module trial image to load.
+Device connectivity was probed separately; see evidence notes in the PR.
+
+## Stock flows
+
+Not run. Flows to compare with/without the module: TRACK TRIG EDIT → SWING /
+SWING ALL, LFO SETUP PMTR list length, pattern change, SAVE/LOAD project,
+Euclid pulse timing with swing.
+
+Deliberate stock-flow change: LFO SETUP PMTR gains one destination (SWING).
+Documented in the README; opt out by omitting the module.
+
+## Performance
+
+Not run. ColdFire template started at `evidence/performance.json`. Worst
+case should be the redirected lea when PMTR=SWING plus a short publish of
+one track after the dest store. Compare against stock under `cfmeter` /
+`ot_emu`.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8 dirty
+bytes), a few stock pokes/detours, no DSP memory.
+
+## Hardware
+
+Untested on this draft revision.
+
+## OT UI capture evidence
+
+Pending: TRACK TRIG EDIT → SWING and LFO SETUP with PMTR=SWING.
