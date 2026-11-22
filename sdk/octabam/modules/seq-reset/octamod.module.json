@@ -29,7 +29,7 @@
     ]
   },
   "access": {
-    "location": "LFO SETUP → PMTR = RST; FUNC + TRACK + YES for one-shot",
+    "location": "LFO SETUP \u2192 PMTR = RST; FUNC + TRACK + YES for one-shot",
     "steps": [
       "Select an audio track with a playing pattern.",
       "Hold FUNC and press LFO; set PMTR to RST and adjust DEP / WAVE / TRIG.",
@@ -101,7 +101,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
@@ -110,7 +110,7 @@
     "report": "TESTING.md",
     "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "pending-first-commit",
+    "evidenceRevision": "8404ef8c845568fc81d8e8e8b5cda1eec666bf70",
     "gates": [
       "modules/seq-reset/verify.py"
     ]
