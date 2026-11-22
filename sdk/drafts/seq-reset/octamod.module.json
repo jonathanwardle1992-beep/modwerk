@@ -50,16 +50,19 @@
     "firmware": "1.40C",
     "effectId": null,
     "location": "Audio tracks",
-    "conflicts": [],
+    "conflicts": [
+      "synth"
+    ],
     "uiClaims": [
       "key:FUNC+TRACK+YES"
     ],
     "limitations": [
       "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 31 = RST (Trig Prob keeps 30; Swing and later take 32+). Alone, count poke is 30→32 with index 30 sunk. Shared lea/count still needs a base-owned LFO-destination table before co-listing with other extenders; do not force-list without evidence.",
+      "PMTR index 31 = RST (Trig Prob keeps 30; Swing and later take 32+). Alone, count poke is 30\u219232 with index 30 sunk. Shared lea/count still needs a base-owned LFO-destination table before co-listing with other extenders; do not force-list without evidence.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "Hardware, ot_emu and USB Keep/Undo are untested.",
+      "USB RAM trial+Undo observed after clearing FM Synth lea overlap; store detour and panel not tested on non-dev base."
     ]
   },
   "resources": {

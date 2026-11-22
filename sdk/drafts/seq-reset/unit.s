@@ -11,17 +11,12 @@
 | step-in-pattern counter at 0x800064d0[t] (audio). Installing alone does
 | nothing until an LFO targets PMTR=RST or FUNC+TRACK+YES fires a one-shot.
 |
-| Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
+| Symbols the manifest detours (fill_guards.py stock SHA-256s):
 |   sr_dest_audio  PMTR==31 -> a1 = &sr_rst_w[track]; PMTR==30 -> sink
 |   sr_lfo_store   after LFO store: rising-edge -> sr_reset_track
 |   sr_oneshot     FUNC+TRACK+YES clears the track step and toasts
 |
-| PMTR allocation (sibling drafts): 30=PROB (trig-prob), 31=RST (this),
-| 32+=Swing and later. Alone, count poke is 30->32; index 30 sinks so a
-| missing PROB sibling cannot index past the stock voice record.
-|
-| Site plan: INVESTIGATION.md. Addresses from octabam LFO.md and
-| playmodes/INVESTIGATION.md (OS 1.40C).
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
         .global sr_dest_audio, sr_lfo_store, sr_oneshot, sr_init
@@ -35,6 +30,8 @@
         .equ    RST_PMTR,    31
         .equ    THRESH,      64
         .equ    NOTIFY,      0x4005a2b8
+        .equ    DEST_BACK,   0x4000d046
+        .equ    STORE_BACK,  0x4000d080
 
 | ---- defaults ----------------------------------------------------------
 sr_init:
@@ -43,7 +40,8 @@ sr_init:
         moveq   #7,%d0
 1:      clr.w   (%a0)+
         clr.b   (%a1)+
-        dbra    %d0,1b
+        subq.l  #1,%d0
+        bpl.s   1b
         rts
 
 | ---- d0=track: clear step + sub-step (audio) ---------------------------
@@ -57,12 +55,13 @@ sr_reset_track:
 
 | ---- d0=track: rising edge on sr_rst_w high byte? Z clear = fired -----
 sr_check_edge:
-        movem.l %d1-%d2/%a0-%a1,-(%sp)
+        lea     -16(%sp),%sp
+        movem.l %d1-%d2/%a0-%a1,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d2
         lea     sr_rst_w,%a0
         move.w  (%a0,%d0.l*2),%d1
-        lsr.w   #8,%d1
+        lsr.l   #8,%d1
         andi.l  #0x7f,%d1
         lea     sr_prev,%a1
         move.b  (%a1,%d2.l),%d0
@@ -75,42 +74,44 @@ sr_check_edge:
         move.l  %d2,%d0
         bsr.w   sr_reset_track
         moveq   #1,%d0
-        movem.l (%sp)+,%d1-%d2/%a0-%a1
+        movem.l (%sp),%d1-%d2/%a0-%a1
+        lea     16(%sp),%sp
         rts
 .noedge:
         moveq   #0,%d0
-        movem.l (%sp)+,%d1-%d2/%a0-%a1
+        movem.l (%sp),%d1-%d2/%a0-%a1
+        lea     16(%sp),%sp
         rts
 
 | ---- LFO dest lea replacement (audio engine) ---------------------------
 | Stock at 0x4000d042: lea (0,a0,d4.l*2),a1 then continues at 0x4000d046.
-| d4 = PMTR, a5 = voice record, a0 = page-record base for d<12.
 sr_dest_audio:
         cmpi.l  #RST_PMTR,%d4
         beq.s   .rst_lea
         cmpi.l  #PROB_PMTR,%d4
         bne.s   .stock_lea
-        lea     sr_sink,%a1             | reserved for sibling PROB
-        jmp     (0x4000d046).l
+        lea     sr_sink,%a1
+        jmp     (DEST_BACK).l
 .rst_lea:
+        move.l  %d0,-(%sp)
         move.l  %a5,%d0
         subi.l  #VOICE_BASE,%d0
         asr.l   #6,%d0
         andi.l  #7,%d0
         lea     sr_rst_w,%a1
         lea     (%a1,%d0.l*2),%a1
-        jmp     (0x4000d046).l
+        move.l  (%sp)+,%d0
+        jmp     (DEST_BACK).l
 .stock_lea:
         lea     (0,%a0,%d4.l*2),%a1
-        jmp     (0x4000d046).l
+        jmp     (DEST_BACK).l
 
-| ---- after LFO store (provisional: displace movew at 0x4000d07a) -------
-| Stock writes the modulated halfword to a1@. When a1 points into
-| sr_rst_w[], run the rising-edge check for that track.
-| Exact displace length / rejoin from fill_guards.py.
+| ---- after LFO store (displace 6 bytes at 0x4000d07a) ------------------
+| Stock: move.w d0,(a1) + following 4 bytes. Rejoin at 0x4000d080.
 sr_lfo_store:
         move.w  %d0,(%a1)
-        movem.l %d0-%d1/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d0-%d1/%a0,(%sp)
         lea     sr_rst_w,%a0
         cmpa.l  %a0,%a1
         blo.s   .done
@@ -122,23 +123,24 @@ sr_lfo_store:
         sub.l   %a0,%d0
         asr.l   #1,%d0
         bsr.w   sr_check_edge
-.done:  movem.l (%sp)+,%d0-%d1/%a0
-        jmp     (0x4000d07c).l          | provisional; confirm with OS
+.done:  movem.l (%sp),%d0-%d1/%a0
+        lea     12(%sp),%sp
+        jmp     (STORE_BACK).l
 
-| ---- FUNC+TRACK+YES one-shot -------------------------------------------
-| d0 = track 0..7
+| ---- FUNC+TRACK+YES one-shot (callable; key path still unwired) --------
 sr_oneshot:
-        movem.l %d1-%d2/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d1-%d2/%a0,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d2
         bsr.w   sr_reset_track
-        | force prev high so a simultaneous LFO mid-edge does not double
         lea     sr_prev,%a0
-        move.b  #127,(%a0,%d2.l)
+        moveq   #127,%d1
+        move.b  %d1,(%a0,%d2.l)
         lea     sr_toast,%a0
         move.b  #'T',(%a0)+
-        move.b  %d2,%d1
-        addi.b  #'1',%d1
+        move.l  %d2,%d1
+        addi.l  #'1',%d1
         move.b  %d1,(%a0)+
         move.b  #' ',(%a0)+
         move.b  #'R',(%a0)+
@@ -149,7 +151,8 @@ sr_oneshot:
         pea     sr_toast
         jsr     (NOTIFY).l
         addq.l  #8,%sp
-        movem.l (%sp)+,%d1-%d2/%a0
+        movem.l (%sp),%d1-%d2/%a0
+        lea     12(%sp),%sp
         rts
 
         .bss

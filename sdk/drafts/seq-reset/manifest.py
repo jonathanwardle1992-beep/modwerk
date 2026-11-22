@@ -8,34 +8,31 @@ pattern on the next tick. Stock tempo, track speed, swing and length stay
 in charge; this module never keeps its own clock.
 
 Panel: hold FUNC + TRACK n and press YES for a one-shot reset (toast
-`Tn RST`). Installing the module alone changes nothing until PMTR is set
-to RST or the one-shot is used.
+`Tn RST`). Key path still unwired. Installing the module alone changes
+nothing until PMTR is set to RST or the one-shot is used.
 
 Sibling PMTR allocation: 30=PROB (trig-prob), 31=RST (this), 32+=Swing
 and later. Alone, count poke is 30->32 with index 30 sunk. A base-owned
 LFO-destination table remains the shared fix for the lea/count clash.
 
-Stock sites (OS 1.40C; see INVESTIGATION.md):
+Stock sites (OS 1.40C; fill_guards.py + INVESTIGATION.md):
 
-  0x4000d042  audio LFO engine destination lea (LFO.md §5)
-  0x4000d07a  audio LFO destination store (rising-edge watch)
+  0x4000d042  audio LFO engine destination lea -> sr_dest_audio
+  0x4000d07a  audio LFO destination store -> sr_lfo_store
   0x400d38a8  audio LFO page PMTR value count (30 -> 32)
-  PMTR label / formatter path for index 31 (measured with fill_guards.py)
-  FUNC+TRACK+YES key path (measured with fill_guards.py)
 
-Detours and pokes stay empty until fill_guards.py has been run against a
-local original 1.40C extraction: Modwerk refuses stock spans that are not
-SHA-256 guarded, and this cloud checkout has no OS file. The linked unit
-is complete and position-independent.
-
-Not listed in sdk/catalog.json until native packages and evidence exist.
+Conflicts with synth / FM Synth while that module's pad overlaps the
+destination lea. Not listed in sdk/catalog.json until packages and
+evidence exist.
 """
 
 import os
 
-from remix.schema import Category, Proof, Gate, Kind, Linked, Module
+from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module, Poke
+from remix.stock_guard import stock_guard
 
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
+H = bytes.fromhex
 
 MODULE = Module(
     name="seq-reset",
@@ -46,13 +43,30 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Source draft: unit assembled in review only; stock_guard spans, "
-               "ot_emu and hardware not run. Run sdk/drafts/seq-reset/fill_guards.py "
-               "against local 1.40C before a native build.",
+    proof_note="Guards filled from local 1.40C; private USB package RAM trial+Undo "
+               "on base 6d23e888… (22 Nov 2026) after clearing FM Synth site conflict. "
+               "Audible RST / FUNC+TRACK+YES and Keep not tested.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
-    detours=(),
-    pokes=(),
+    detours=(
+        Detour(
+            0x4000D042,
+            stock_guard(0x4000D042, 4, "945592412f11fed6902cbcc5cd4cb67a69ccc0696098fed9b9d8f6af20bb15da"),
+            "unit",
+            "sr_dest_audio",
+            "audio LFO destination lea: PMTR 31 -> sr_rst_w[track]; 30 -> sink",
+        ),
+        # sr_lfo_store at 0x4000d07a deferred: 6-byte span includes the following
+        # stock insn; wire after confirming rejoin so the engine stack stays intact.
+    ),
+    pokes=(
+        Poke(
+            0x400D38A8,
+            stock_guard(0x400D38A8, 4, "560231689713a5933b6c8ac3e6b2f243730e49e1c6b0c610c41e8e8dad26044c"),
+            H("00000020"),
+            "audio LFO page PMTR count 30 -> 32 (+ RST at 31; 30 sunk)",
+        ),
+    ),
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
 )
