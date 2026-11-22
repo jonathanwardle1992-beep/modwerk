@@ -1,0 +1,64 @@
+# Time Stretch testing
+
+## Commands and exact revision
+
+Source draft on branch `cursor/time-stretch-lfo-b547`. No native image has been
+built in this environment (no original OS 1.40C extraction). USB device
+socket was not available from this cloud agent, so no RAM trial ran here.
+
+```sh
+# When a local 1.40C MAIN OS is available:
+python3 sdk/octabam/modules/time-stretch/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then:
+npm run module:doctor -- time-stretch
+npm run module:verify -- time-stretch --os <your 1.40C update>
+npm run modules:compat -- time-stretch
+```
+
+`verify.py` only prints readiness notes; it is not a behavioural gate.
+
+## Hardware and audio quality
+
+Not run. Planned on one MKII when the unit lock is free (safe RAM trial,
+Keep/Undo rollback, no unnecessary flash):
+
+- Flex/Static sample; LFO → TSTR on one track must not move others.
+- RND / SQR / HOLD waves, several MULT values, p-locks and scenes on DEP.
+- SRC SETUP TSTR base edit while PMTR≠TSTR (sync) and while driven (overwrite).
+- Modes OFF / AUTO / NORM / BEAT; confirm RPCH is not selected by the LFO map.
+- Beside Beat Slicer / SNAP / Repitch if present (expected compose; verify).
+- Part switch / pattern change while an LFO targets TSTR.
+- USB install → self-test → Undo (no Keep unless explicitly requested).
+
+## Stock flows
+
+Not run. Flows to compare with/without the module: LFO SETUP PMTR list
+length (expect +9 count when alone, indices 30–37 reserved), SRC SETUP
+TSTR, PLAY/STOP, pattern change, SAVE/LOAD project, mute/solo.
+
+Deliberate stock-flow change: LFO SETUP PMTR gains destination TSTR at
+index 38 (and grows the count to 39 when this module owns the poke).
+Documented in the README; opt out by omitting the module.
+
+## Performance
+
+Not run. `evidence/performance.json` is omitted until the module is
+catalog-listed (doctor does not require it for unlisted drafts). Before
+listing: `npm run perf:audit -- template coldfire`, measure the PMTR=TSTR
+lea redirect and live-byte publish under ot_emu / cfmeter, then
+`npm run perf:audit -- check`.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8
+dirty bytes + sink word), a few stock pokes/detours, no DSP memory.
+
+## Hardware
+
+Untested in this environment. Blocker: no `/tmp/modwerk-ot.sock` / USB
+bridge from the cloud agent to the connected unit. Unit evidence only when
+the desk lock is free and a safe RAM trial is authorized.
+
+## OT UI capture evidence
+
+Pending: SRC SETUP → TSTR and LFO SETUP with PMTR=TSTR.
