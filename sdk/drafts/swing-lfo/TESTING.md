@@ -64,3 +64,7 @@ Untested on this draft revision.
 ## OT UI capture evidence
 
 Pending: TRACK TRIG EDIT â†’ SWING and LFO SETUP with PMTR=SWING.
+
+## MOP-16 (22 Nov 2026)
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
