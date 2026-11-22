@@ -21,7 +21,7 @@ BASE = 0x40000400
 # (name, address, length, note)
 SITES = (
     ("ts_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → ts_dest_audio"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 32 (index 31 = TSPD)"),
+    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 35 (index 34 = TSPD)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 
@@ -51,8 +51,8 @@ def main() -> int:
         print(f'stock_guard({addr:#x}, {length}, "{sha}")')
         print()
     print("# Also locate: halfword store after 0x4000d046 → ts_after_store")
-    print("# and PMTR formatter/label table (descriptor A[6] @ 0x400d38d8) for TSPD at index 31.")
-    print("# Count poke alone is 30→32; beside an index-30 owner use 31→32 and drop the sink.")
+    print("# and PMTR formatter/label table (descriptor A[6] @ 0x400d38d8) for TSPD at index 34.")
+    print("# Count poke alone is 30→35; sink 30..33 (PROB/RST/SLIC/SWING). Prefer base PMTR table.")
     return 0
 
 

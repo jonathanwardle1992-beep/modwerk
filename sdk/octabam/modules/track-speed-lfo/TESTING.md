@@ -34,7 +34,7 @@ free and a RAM trial is safe (self-test / Undo; no Keep unless requested):
 ## Stock flows
 
 Not run. Flows to compare with/without the module: SCALE page, LFO SETUP
-PMTR list length (expects +2 slots when alone: hole at 30, TSPD at 31),
+PMTR list length (expects +5 slots when alone: holes 30..33, TSPD at 34),
 pattern change, SAVE/LOAD project.
 
 Deliberate stock-flow change: LFO SETUP PMTR gains destinations through

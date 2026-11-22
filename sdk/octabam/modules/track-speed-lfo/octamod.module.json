@@ -16,12 +16,12 @@
     "label": "TRACK SPEED",
     "family": "Sequencer",
     "summary": "Maps each audio track’s scale (speed) to a new LFO PMTR destination, TSPD, so LFOs can address track speed.",
-    "overview": "Track Speed LFO exposes the stock per-track scale index (SCALE page: 2X through 1/8X) as LFO SETUP PMTR = TSPD (index 31). Any audio-track LFO can then modulate timing rate with stock depth, waves, locks and scenes. The stock SCALE page remains the base editor; when an LFO writes TSPD, the module publishes the mapped index into the pattern track byte the sequencer already follows. Index 31 deliberately avoids the index-30 slot claimed by sibling drafts (Trig Prob, Seq Reset, Seq Pos, Swing LFO).",
+    "overview": "Track Speed LFO exposes the stock per-track scale index (SCALE page: 2X through 1/8X) as LFO SETUP PMTR = TSPD (index 34). Any audio-track LFO can then modulate timing rate with stock depth, waves, locks and scenes. The stock SCALE page remains the base editor; when an LFO writes TSPD, the module publishes the mapped index into the pattern track byte the sequencer already follows. Index 34 follows the coordinated map 30 PROB / 31 RST / 32 SLIC / 33 SWING / 34 TSPD.",
     "highlights": [
-      "LFO SETUP: PMTR = TSPD (index 31)",
+      "LFO SETUP: PMTR = TSPD (index 34)",
       "Publishes into the stock track scale index (0–6 / 2X–1/8X)",
       "Base edit stays the SCALE page",
-      "Non-colliding PMTR index; documents shared base-table need for multi-module growth"
+      "Coordinated PMTR index ≥34; documents shared base-table need for multi-module growth"
     ],
     "usage": [
       "Set SCALE to PER TRACK and pick a track speed so rate differences are audible.",
@@ -55,7 +55,7 @@
     "limitations": [
       "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 31; sibling drafts claimed index 30. Growing the PMTR count and sharing the destination lea need a base-owned extension table before several of these modules can ship together; until then prefer one extension module per remix or declare conflicts when folders land on main.",
+      "PMTR index 34 (map: 30 PROB, 31 RST, 32 SLIC, 33 SWING). Growing the PMTR count and sharing the destination lea need a base-owned extension table before several of these modules can ship together; until then prefer one extension module per remix or declare conflicts when folders land on main.",
       "Per-track publish is effective in PER TRACK scale mode; under NORMAL mode the pattern scale still wins (0.1.0 does not auto-switch).",
       "Hardware, ot_emu and USB Keep/Undo are untested."
     ]

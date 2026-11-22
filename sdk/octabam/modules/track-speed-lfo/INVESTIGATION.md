@@ -15,7 +15,7 @@ and paste the printed `stock_guard(...)` lines into `manifest.py`.
 | Piece | Mechanism |
 | --- | --- |
 | Per-track scale | Stock pattern track byte at `tr+0x51` (0..6; UI 2X..1/8X) |
-| LFO mapping | PMTR index **31** = **TSPD**; engine store writes `ts_spd_w[t]` |
+| LFO mapping | PMTR index **34** = **TSPD**; engine store writes `ts_spd_w[t]` |
 | Publish | After store: high byte → `(hi * 7) >> 7` → clamp 0..6 → track byte |
 | Sync | When `ts_dirty[t]` is clear, shadow ← `(index * 127) / 6` |
 | Defaults | Follow the project’s existing track scale; no new DRAM base editor |
@@ -24,22 +24,20 @@ and paste the printed `stock_guard(...)` lines into `manifest.py`.
 Live amount is the high byte of `ts_spd_w[t]` (bits 8–15), the same form
 stock LFO stores into destination words.
 
-## PMTR index assignment (non-collision)
+## PMTR index assignment (coordinated map)
 
-| Module (draft) | Claimed index | Label |
+| Index | Label | Module |
 | --- | --- | --- |
-| Trig Prob (#3) | 30 | PROB |
-| Seq Reset (#4) | 30 | RST |
-| Seq Pos (#5) | 30 | SPOS |
-| Swing LFO (#6) | 30 | SWING |
-| **Track Speed LFO (this)** | **31** | **TSPD** |
+| 30 | PROB | Trig Prob |
+| 31 | RST | Seq Reset |
+| 32 | SLIC | Slice (sibling) |
+| 33 | SWING | Swing LFO |
+| **34** | **TSPD** | **Track Speed LFO (this)** |
 
-Index 30 is already over-subscribed across sibling drafts. This module
-takes **31** so its label does not collide. That forces the count word at
-`0x400d38a8` from stock **30** to at least **32** when this module is
-installed alone, which leaves a hole at index 30. The unit sinks PMTR=30
-into `ts_sink` so dialing through the hole does not index off a stock
-record.
+This module takes **34** (≥34 per coordinator map). Alone, the count word at
+`0x400d38a8` must grow from stock **30** to at least **35**, which leaves
+holes at 30..33. The unit sinks PMTR 30..33 into `ts_sink` so dialing those
+holes does not index off a stock record.
 
 **Shared base-table need.** Several modules cannot each poke the same
 count word and detour the same lea without a last-writer-wins clash. The
@@ -58,9 +56,9 @@ sites must declare `compatibility.conflicts`. Do not silently stack pokes.
 | continue | `0x4000d046` | after the lea |
 | dest store | **fill** after `0x4000d046` | halfword store via `a1` → **ts_after_store** |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → **32** when alone (**fill**) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → **35** when alone (**fill**) |
 | PMTR count (MIDI) | `0x400d4214` (inferred) | optional; v0.1 audio-only |
-| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label **TSPD** at 31 (**fill**) |
+| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label **TSPD** at 34 (**fill**) |
 
 ## Track scale record
 
@@ -98,7 +96,7 @@ PMTR=TSPD. A future base `ev_after_lfo` remains the right shared fix.
 ## Still to measure (**fill**)
 
 - Exact halfword store after `0x4000d046` (opcode, length, rejoin).
-- PMTR name table / formatter for appending `TSPD` at index 31.
+- PMTR name table / formatter for appending `TSPD` at index 34.
 - Whether indices past 29 need the scene-lock map extended.
 - MIDI-track LFOs / MIDI scale byte at +0x29 (v0.1 audio only).
 - Whether publishing should auto-switch SCALE mode to PER TRACK (deliberate stock-flow change; not done in 0.1.0).

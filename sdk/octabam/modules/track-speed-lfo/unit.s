@@ -6,12 +6,12 @@
 | Live state in DRAM (.bss):
 |   ts_spd_w[8]   halfwords LFO writes (knob in bits 8-15, 0..127)
 |   ts_dirty[8]   non-zero after an LFO store to that track's TSPD word
-|   ts_sink       halfword sink for index 30 when this module alone grows
-|                 the PMTR count past stock (safe dial-through hole)
+|   ts_sink       halfword sink for reserved indices 30..33 when this
+|                 module alone grows the PMTR count past stock
 |
 | Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
-|   ts_dest_audio  PMTR==31 -> a1 = &ts_spd_w[track]; PMTR==30 -> ts_sink;
-|                  else stock lea
+|   ts_dest_audio  PMTR==34 -> a1 = &ts_spd_w[track];
+|                  30..33 -> ts_sink; else stock lea
 |   ts_after_store after the LFO dest store: if a1 in ts_spd_w[], publish
 |   ts_publish     shadow high-byte -> scale index 0..6 -> track scale byte
 |   ts_sync        track scale byte -> shadow (when not dirty)
@@ -22,8 +22,8 @@
 |   2X, 3/2X, 1X, 3/4X, 1/2X, 1/4X, 1/8X). PER TRACK scale mode uses it;
 |   NORMAL mode follows pattern scale at pattern+0x8e54 instead.
 |
-| PMTR index: 31 (TSPD). Sibling drafts (Trig Prob, Seq Reset, Seq Pos,
-| Swing LFO) claimed index 30; this module deliberately avoids that slot.
+| Coordinated PMTR extension map (draft):
+|   30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD (this module).
 | Growing the count and multiplexing the lea need a base-owned PMTR table
 | before several extension modules can ship together — see INVESTIGATION.md.
 |
@@ -35,8 +35,8 @@
         .global ts_spd_w, ts_dirty, ts_sink
 
         .equ    VOICE_BASE,     0x80000110
-        .equ    TSPD_PMTR,      31
-        .equ    HOLE_PMTR,      30
+        .equ    TSPD_PMTR,      34
+        .equ    EXT_FIRST,      30
         .equ    BANK_BLOB,      0x400e21e0
         .equ    BANK_STRIDE,    635712
         .equ    PATTERN_STRIDE, 36568
@@ -145,15 +145,14 @@ ts_publish:
 ts_dest_audio:
         cmpi.l  #TSPD_PMTR,%d4
         beq.s   .ours
-        cmpi.l  #HOLE_PMTR,%d4
-        beq.s   .hole
+        cmpi.l  #EXT_FIRST,%d4
+        blo.s   .stock_lea
+        | 30..33 reserved (PROB/RST/SLIC/SWING). Alone we grow count to 35;
+        | sink those dials so stock does not index off a record.
+        lea     ts_sink,%a1
+        jmp     (0x4000d046).l
 .stock_lea:
         lea     (0,%a0,%d4.l*2),%a1
-        jmp     (0x4000d046).l
-.hole:
-        | Index 30 is reserved for sibling drafts / a future base table.
-        | While this module alone grows the count to 32, sink writes here.
-        lea     ts_sink,%a1
         jmp     (0x4000d046).l
 .ours:
         move.l  %a5,%d0

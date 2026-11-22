@@ -21,7 +21,7 @@ is not an LFO destination. Track Speed LFO adds that link:
 
 - Each audio track’s scale index (0–6) stays the stock sequencer value
   Euclid and playmodes already follow (`tr+0x51`).
-- On LFO SETUP, **PMTR** gains **TSPD** (**index 31**). Point an LFO at it
+- On LFO SETUP, **PMTR** gains **TSPD** (**index 34**). Point an LFO at it
   and use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move
   DEP apply through stock.
 - After the LFO stores the destination word, the module maps the high byte
@@ -33,13 +33,13 @@ is not an LFO destination. Track Speed LFO adds that link:
 Tempo, swing and trig conditions stay stock. This module only addresses
 **track scale/speed**.
 
-### Why index 31
+### Why index 34
 
-Sibling drafts Trig Prob, Seq Reset, Seq Pos and Swing LFO all claimed
-extension index **30**. This module takes **31** so the TSPD label does not
-collide. Growing the PMTR count and sharing the destination `lea` still need
-a **base-owned extension table** before several of those modules can ship in
-one remix; see [INVESTIGATION.md](INVESTIGATION.md).
+Coordinated draft map: **30 PROB**, **31 RST**, **32 SLIC**, **33 SWING**,
+**34 TSPD**. This module takes **34** so it does not collide. Growing the
+PMTR count and sharing the destination `lea` still need a **base-owned
+extension table** before several of those modules can ship in one remix;
+see [INVESTIGATION.md](INVESTIGATION.md).
 
 ## Controls
 
@@ -70,9 +70,9 @@ No effect slot and no new Part knob page. No FUNC+TRACK+LEVEL gesture
 
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
-- **PMTR index 31** by design. Index 30 remains for sibling drafts / a
-  future base table. Alone, this draft would grow the count to 32 and sink
-  dials of index 30 into a harmless halfword.
+- **PMTR index 34** by design (map: 30 PROB, 31 RST, 32 SLIC, 33 SWING).
+  Alone, this draft would grow the count to 35 and sink dials of 30..33
+  into a harmless halfword until those modules / a base table fill them.
 - Under **NORMAL** scale mode the pattern scale still wins; switch to
   **PER TRACK** for per-track LFO effect. 0.1.0 does not auto-switch.
 - While an LFO is writing TSPD for a track, SCALE edits to that track are
