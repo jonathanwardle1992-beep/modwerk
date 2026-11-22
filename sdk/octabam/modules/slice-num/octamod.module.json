@@ -15,21 +15,21 @@
   "presentation": {
     "label": "SLICE NUM",
     "family": "Playback",
-    "summary": "Exposes each audio track’s SRC SETUP SLIC value as LFO PMTR destination SLIC so LFOs can address slice number.",
-    "overview": "Slice Num maps the stock per-track slice index (SRC SETUP → SLIC) to a new LFO SETUP PMTR destination, SLIC, at index 32. Any audio-track LFO can then address which slice plays with stock depth, waves, locks and scenes. The stock SRC SETUP SLIC encoder remains the base editor; when an LFO writes SLIC, the module publishes the clamped index into the live SRC SETUP byte playback already follows. Index 32 avoids the index-30 collision among Trig Prob / Seq Reset / Seq Pos / Swing LFO drafts; a base-owned LFO-destination table is the intended shared grow path.",
+    "summary": "Exposes each audio track\u2019s SRC SETUP SLIC value as LFO PMTR destination SLIC so LFOs can address slice number.",
+    "overview": "Slice Num maps the stock per-track slice index (SRC SETUP \u2192 SLIC) to a new LFO SETUP PMTR destination, SLIC, at index 32. Any audio-track LFO can then address which slice plays with stock depth, waves, locks and scenes. The stock SRC SETUP SLIC encoder remains the base editor; when an LFO writes SLIC, the module publishes the clamped index into the live SRC SETUP byte playback already follows. Index 32 avoids the index-30 collision among Trig Prob / Seq Reset / Seq Pos / Swing LFO drafts; a base-owned LFO-destination table is the intended shared grow path.",
     "highlights": [
       "LFO SETUP: PMTR = SLIC (index 32)",
-      "Publishes into stock live SRC SETUP SLIC (0x80000830 + 72·t + 1)",
-      "Base edit stays SRC SETUP → SLIC",
+      "Publishes into stock live SRC SETUP SLIC (0x80000830 + 72\u00b7t + 1)",
+      "Base edit stays SRC SETUP \u2192 SLIC",
       "Non-colliding PMTR index; shared base table still needed for list growth"
     ],
     "usage": [
-      "Load a sliced Flex/Static sample and set SRC SETUP → SLIC so a slice is audible.",
+      "Load a sliced Flex/Static sample and set SRC SETUP \u2192 SLIC so a slice is audible.",
       "In LFO SETUP set PMTR to SLIC and raise DEP to address slice number from the LFO."
     ]
   },
   "access": {
-    "location": "SRC SETUP → SLIC for the base; LFO SETUP → PMTR = SLIC for modulation",
+    "location": "SRC SETUP \u2192 SLIC for the base; LFO SETUP \u2192 PMTR = SLIC for modulation",
     "steps": [
       "Select an audio track with a sliced Flex or Static sample.",
       "Open SRC SETUP and set SLIC so the chosen slice is audible.",
@@ -42,7 +42,7 @@
       "name": "SLIC",
       "default": 0,
       "count": 64,
-      "doc": "Per-track slice index published for LFO PMTR SLIC. Provisional clamp 0–63. Base edited in SRC SETUP; LFO writes the live shadow word.",
+      "doc": "Per-track slice index published for LFO PMTR SLIC. Provisional clamp 0\u201363. Base edited in SRC SETUP; LFO writes the live shadow word.",
       "labels": null
     }
   ],
@@ -55,9 +55,9 @@
     "limitations": [
       "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 32; count poke plan 30→33 when this module alone owns 0x400d38a8. Indices 30–31 reserved for sibling PMTR drafts / a base-owned LFO-destination table. Pairwise conflicts with other PMTR-extend modules that share the lea/count sites should be declared once those folders share a tree, or migrate to the shared table.",
+      "PMTR index 32; count poke plan 30\u219233 when this module alone owns 0x400d38a8. Indices 30\u201331 reserved for sibling PMTR drafts / a base-owned LFO-destination table. Pairwise conflicts with other PMTR-extend modules that share the lea/count sites should be declared once those folders share a tree, or migrate to the shared table.",
       "Live SLIC only in 0.1.0; Part/battery SRC SETUP copies are not rewritten.",
-      "Clamp 0–63 is provisional; stock OFF/range encoding unmeasured.",
+      "Clamp 0\u201363 is provisional; stock OFF/range encoding unmeasured.",
       "Hardware, ot_emu and USB Keep/Undo are untested."
     ]
   },
@@ -98,7 +98,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
@@ -107,7 +107,7 @@
     "report": "TESTING.md",
     "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
+    "evidenceRevision": "6edb40cf301e63d1b9582b94e09ebae11be7a406",
     "gates": [
       "modules/slice-num/verify.py"
     ]
