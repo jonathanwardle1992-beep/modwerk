@@ -60,7 +60,7 @@
       "key:FUNC+TRACK+NO"
     ],
     "limitations": [
-      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft: parked under sdk/drafts/seq-pos/ until stock_guard hashes, packages and evidence exist; not in the configurator.",
       "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
       "SPOS uses PMTR index 37 (PROB=30, RST=31, SLIC=32, SWING=33, TSPD=34, TLEN=35, PHAS=36). Intended conflict with Trig Prob (separate draft PR) on FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A base-owned LFO-destination table is the intended follow-up.",

@@ -59,6 +59,8 @@ that word and sets enable.
 
 ## Compatibility and limitations
 
+- Parked under `sdk/drafts/seq-pos/` (not `sdk/octabam/modules/`) until
+  stock_guard spans, packages and evidence exist. **Not** catalog-listed.
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
 - **Conflicts with Play Modes** while both would claim the tick audio

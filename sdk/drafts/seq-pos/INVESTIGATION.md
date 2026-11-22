@@ -5,7 +5,7 @@ modules (especially Play Modes and the Trig Prob draft). Spans that need a
 local OS extraction are marked **fill**. Run:
 
 ```sh
-python3 sdk/octabam/modules/seq-pos/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
+python3 sdk/drafts/seq-pos/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
 ```
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.

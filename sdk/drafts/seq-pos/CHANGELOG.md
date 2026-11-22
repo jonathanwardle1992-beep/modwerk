@@ -1,0 +1,12 @@
+# Seq Pos changelog
+
+Draft notes only. Community `src/community/module-changelogs/` entries are
+added when the module is catalog-listed.
+
+## 0.1.0-experimental — 2026-11-22
+
+- Draft: per-track sequencer position as LFO PMTR destination SPOS (index 37), FUNC+TRACK+LEVEL enable/edit, FUNC+TRACK+NO to follow stock playhead, and tick audio step address remap.
+- PMTR index coordination (coordinator lock): SPOS=37 after PROB=30, RST=31, SLIC=32, SWING=33, TSPD=34, TLEN=35, PHAS=36. Count poke when alone: 30→38. Prefer a base-owned LFO-destination table for count/labels.
+- Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Enable/SPOS state is DRAM-only in this draft (does not survive reboot).
+- Declared conflict with playmodes (tick audio step remap site). Intended conflict with Trig Prob on FUNC+TRACK+LEVEL once that module is in-tree.
+- Parked under `sdk/drafts/seq-pos/` (not `sdk/octabam/modules/`) until stock_guard spans, packages and evidence exist. Not catalog-listed.

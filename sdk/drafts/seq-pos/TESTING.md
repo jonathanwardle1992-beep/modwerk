@@ -9,7 +9,7 @@ evidence remains pending on a host that can run the USB bridge.
 
 ```sh
 # When a local 1.40C MAIN OS is available:
-python3 sdk/octabam/modules/seq-pos/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+python3 sdk/drafts/seq-pos/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
 # paste guards into manifest.py, then:
 npm run module:doctor -- seq-pos
 npm run module:verify -- seq-pos --os <your 1.40C update>
