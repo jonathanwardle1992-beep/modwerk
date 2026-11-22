@@ -113,7 +113,7 @@
     "report": "TESTING.md",
     "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
+    "evidenceRevision": "4b78d8cc0c993fb8611b82d7f7da24c5c7c111a9",
     "gates": [
       "modules/track-len/verify.py"
     ]
