@@ -2,14 +2,16 @@
 
 ## Commands and exact revision
 
-Source draft on branch `cursor/seq-reset-lfo-e298`. No native image has been
-built in this environment (no original OS 1.40C extraction). USB device
-socket was not available from this cloud agent, so no RAM trial ran here.
+Source draft under `sdk/drafts/seq-reset/` on branch `cursor/seq-reset-lfo-e298`
+(not scanned by `modules:check` / doctor until promoted back to
+`sdk/octabam/modules/`). No native image has been built in this environment
+(no original OS 1.40C extraction). USB device socket was not available from
+this cloud agent, so no RAM trial ran here.
 
 ```sh
 # When a local 1.40C MAIN OS is available:
-python3 sdk/octabam/modules/seq-reset/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
-# paste guards into manifest.py, then:
+python3 sdk/drafts/seq-reset/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then promote to sdk/octabam/modules/ and:
 npm run module:doctor -- seq-reset
 npm run module:verify -- seq-reset --os <your 1.40C update>
 npm run modules:compat -- seq-reset
