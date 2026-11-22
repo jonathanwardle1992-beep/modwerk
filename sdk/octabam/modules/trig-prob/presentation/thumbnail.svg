@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="576" viewBox="0 0 320 192" class="signal-art" fill="none" role="img" aria-labelledby="title description">
+<title id="title">Trig Prob — per-track probability as LFO destination</title>
+<desc id="description">Eight track probability bars feeding an LFO destination labelled PROB. Conceptual signal art, not a measured screen.</desc>
+<style>
+.signal-art{width:100%;height:calc(100% - 46px);overflow:visible;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.signal-grid{stroke:#ffffff;opacity:.035;stroke-width:.7}
+.signal-main{stroke:#c4a35a;stroke-width:2.3}
+.signal-secondary{stroke:#c4a35a;opacity:.45;stroke-width:1.7}
+.signal-ghost{stroke:#c4a35a;opacity:.2;stroke-width:1.3}
+.signal-dot{fill:#c4a35a}
+.signal-art text{fill:#c4a35a;opacity:.52;font:8px monospace;letter-spacing:.7px;stroke:none}
+</style>
+<rect width="320" height="192" fill="#1c1c22"/>
+<g class="signal-grid">
+  <path d="M20 52H300"/><path d="M20 97H300"/><path d="M20 142H300"/>
+  <path d="M64 33V163"/><path d="M128 33V163"/><path d="M192 33V163"/><path d="M256 33V163"/>
+</g>
+<g>
+  <text x="24" y="28">T1-T8 PROB %</text>
+  <text x="210" y="28">LFO PMTR</text>
+  <!-- probability bars -->
+  <rect class="signal-ghost" x="28" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="44" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="60" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="76" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="92" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="108" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="124" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-ghost" x="140" y="48" width="10" height="88" rx="1"/>
+  <rect class="signal-main" x="28" y="70" width="10" height="66" rx="1"/>
+  <rect class="signal-main" x="44" y="100" width="10" height="36" rx="1"/>
+  <rect class="signal-main" x="60" y="55" width="10" height="81" rx="1"/>
+  <rect class="signal-main" x="76" y="88" width="10" height="48" rx="1"/>
+  <rect class="signal-main" x="92" y="64" width="10" height="72" rx="1"/>
+  <rect class="signal-main" x="108" y="110" width="10" height="26" rx="1"/>
+  <rect class="signal-main" x="124" y="78" width="10" height="58" rx="1"/>
+  <rect class="signal-main" x="140" y="52" width="10" height="84" rx="1"/>
+  <!-- arrow to LFO dest -->
+  <path class="signal-secondary" d="M160 97H200"/>
+  <path class="signal-main" d="M194 92L200 97L194 102"/>
+  <rect class="signal-main" x="208" y="78" width="84" height="38" rx="3"/>
+  <text x="220" y="94" style="opacity:.9;font-size:11px">PMTR</text>
+  <text x="220" y="108" style="opacity:.95;font-size:12px">PROB</text>
+  <text x="24" y="172">FUNC+TRACK+LEVEL</text>
+  <text x="200" y="172">MODULATE %</text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.1.0-experimental",
+    "date": "2026-11-22",
+    "changes": [
+      "Draft: per-track trig probability (0–100%) with LFO PMTR destination PROB (index 30), FUNC+TRACK+LEVEL panel edit, and a new-trig fire gate.",
+      "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Bases are DRAM-only in this draft (do not survive reboot).",
+      "Declared conflict with mute-modes while both would claim the new-trig voice starter; a base-owned trig-gate event is the intended follow-up."
+    ]
+  }
+]
