@@ -54,7 +54,7 @@
     "conflicts": [],
     "uiClaims": [],
     "limitations": [
-      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator until stock_guard hashes, packages and evidence exist.",
       "PMTR index 38 (TSTR). Coordinator map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD, 35 TLEN, 36 PHAS, 37 SPOS, 38 TSTR. Multi-module coexistence needs a base-owned PMTR-extension table (count poke at 0x400d38a8 and destination lea at 0x4000d042).",
       "Audio tracks only; MIDI LFOs unwired in 0.1.0.",
       "Maps to stock modes 0..3 only; Repitch’s RPCH (4) is not selected by the LFO map in 0.1.0.",
@@ -112,7 +112,7 @@
     "hardwareStatus": "untested",
     "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
     "gates": [
-      "modules/time-stretch/verify.py"
+      "verify.py"
     ]
   },
   "license": {

@@ -8,11 +8,11 @@ socket was not available from this cloud agent, so no RAM trial ran here.
 
 ```sh
 # When a local 1.40C MAIN OS is available:
-python3 sdk/octabam/modules/time-stretch/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
-# paste guards into manifest.py, then:
-npm run module:doctor -- time-stretch
-npm run module:verify -- time-stretch --os <your 1.40C update>
-npm run modules:compat -- time-stretch
+python3 sdk/drafts/time-stretch/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then promote out of sdk/drafts/ with
+# stock_guard hashes, packages and evidence before catalog listing:
+# npm run module:doctor -- time-stretch
+# npm run module:verify -- time-stretch --os <your 1.40C update>
 ```
 
 `verify.py` only prints readiness notes; it is not a behavioural gate.

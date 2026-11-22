@@ -6,11 +6,11 @@ Exposes each audio track’s **SRC SETUP → TSTR** value as LFO **PMTR**
 destination **TSTR**, so stock LFOs can address timestretch mode. ColdFire
 only (no DSP, no effect slot). Original OS 1.40C.
 
-**Draft.** Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence are not done yet. The
-module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+**Draft.** Parked under `sdk/drafts/time-stretch/` (not `sdk/octabam/modules/`)
+until stock-guard hashes, native packages, emulator and hardware evidence
+exist. The module is **not** listed in `sdk/catalog.json` and does not appear
+in the configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md)
+and [TESTING.md](TESTING.md).
 
 ![Time Stretch thumbnail: stretch modes feeding LFO PMTR TSTR](presentation/thumbnail.svg)
 

@@ -58,8 +58,10 @@ MODULE = Module(
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
     proof_note="Source draft: unit assembled in review only; stock_guard spans, "
-               "ot_emu and hardware not run. Run modules/time-stretch/fill_guards.py "
-               "against local 1.40C before a native build.",
+               "ot_emu and hardware not run. Run sdk/drafts/time-stretch/fill_guards.py "
+               "against local 1.40C before a native build. Parked under sdk/drafts/ until "
+               "publication evidence exists (unqualified folders must not live in "
+               "sdk/octabam/modules/).",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
