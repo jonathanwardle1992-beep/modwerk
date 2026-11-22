@@ -20,17 +20,17 @@
     "highlights": [
       "LFO SETUP: PMTR = SPOS (index 30) addresses the played step",
       "Per-track address mode; default off = stock playhead",
-      "FUNC + TRACK + LEVEL sets SPOS 0–127 and enables; FUNC + TRACK + NO restores stock",
+      "FUNC + TRACK + LEVEL sets SPOS 0\u2013127 and enables; FUNC + TRACK + NO restores stock",
       "ColdFire only: no DSP, no effect slot"
     ],
     "usage": [
-      "Hold FUNC + TRACK n and turn LEVEL to set that track’s addressed position (toast Tn SPOS nn).",
+      "Hold FUNC + TRACK n and turn LEVEL to set that track\u2019s addressed position (toast Tn SPOS nn).",
       "In LFO SETUP set PMTR to SPOS and raise DEP so the LFO sweeps which step plays.",
       "Hold FUNC + TRACK n and press NO to follow the stock playhead again."
     ]
   },
   "access": {
-    "location": "FUNC + TRACK + LEVEL for SPOS; LFO SETUP → PMTR = SPOS for modulation",
+    "location": "FUNC + TRACK + LEVEL for SPOS; LFO SETUP \u2192 PMTR = SPOS for modulation",
     "steps": [
       "Select an audio track with a pattern of distinct steps.",
       "Hold FUNC and the TRACK key, turn LEVEL to set SPOS and enable address mode.",
@@ -44,7 +44,7 @@
       "name": "SPOS",
       "default": 0,
       "count": 128,
-      "doc": "Per-track sequencer position address 0–127, scaled across the track length when address mode is on. Edited with FUNC+TRACK+LEVEL; LFO PMTR SPOS writes the live word.",
+      "doc": "Per-track sequencer position address 0\u2013127, scaled across the track length when address mode is on. Edited with FUNC+TRACK+LEVEL; LFO PMTR SPOS writes the live word.",
       "labels": null
     }
   ],
@@ -65,7 +65,7 @@
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
       "Intended conflict with Trig Prob (separate draft PR) on PMTR index 30 and FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A shared PMTR-extension path is the intended follow-up.",
       "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
-      "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes §4 are not remapped in 0.1.0.",
+      "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
       "Enable / SPOS words are DRAM-only in this draft and do not survive reboot.",
       "Hardware, ot_emu and USB Keep/Undo are untested."
     ]
@@ -107,7 +107,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
@@ -116,7 +116,7 @@
     "report": "TESTING.md",
     "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
+    "evidenceRevision": "76f1bbb526e9e2148754ca5e041a5d3daa1d6a53",
     "gates": [
       "modules/seq-pos/verify.py"
     ]
