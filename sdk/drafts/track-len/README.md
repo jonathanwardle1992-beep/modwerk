@@ -2,6 +2,8 @@
 
 Version: 0.1.0-experimental · author: [@jonathanwardle1992-beep](https://github.com/jonathanwardle1992-beep)
 
+**Draft.** Parked under `sdk/drafts/track-len/` (not `sdk/octabam/modules/`) until stock-guard hashes, native packages, emulator and hardware evidence exist. **Not** listed in `sdk/catalog.json`.
+
 ## Overview
 
 Track Len exposes track (or pattern) length as an LFO **PMTR** destination,

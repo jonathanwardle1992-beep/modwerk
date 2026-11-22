@@ -5,7 +5,7 @@ modules (Play Modes length readers, Trig Prob / Seq Reset / Seq Pos PMTR
 drafts). Spans that need a local OS extraction are marked **fill**. Run:
 
 ```sh
-python3 sdk/octabam/modules/track-len/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
+python3 sdk/drafts/track-len/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
 ```
 
 and paste the printed `stock_guard(...)` lines into `manifest.py`.

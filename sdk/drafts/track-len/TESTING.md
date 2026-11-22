@@ -7,11 +7,11 @@ built in this environment (no original OS 1.40C extraction).
 
 ```sh
 # When a local 1.40C MAIN OS is available:
-python3 sdk/octabam/modules/track-len/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
-# paste guards into manifest.py, then:
-npm run module:doctor -- track-len
-npm run module:verify -- track-len --os <your 1.40C update>
-npm run modules:compat -- track-len
+python3 sdk/drafts/track-len/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then promote out of sdk/drafts/ with
+# stock_guard hashes, packages and evidence before catalog listing:
+# npm run module:doctor -- track-len
+# npm run module:verify -- track-len --os <your 1.40C update>
 ```
 
 `verify.py` only prints readiness notes; it is not a behavioural gate.

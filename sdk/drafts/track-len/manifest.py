@@ -59,7 +59,7 @@ MODULE = Module(
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
     proof_note="Source draft: unit assembled in review only; stock_guard spans, "
-               "ot_emu and hardware not run. Run modules/track-len/fill_guards.py "
+               "ot_emu and hardware not run. Run sdk/drafts/track-len/fill_guards.py "
                "against local 1.40C before a native build.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
