@@ -1,7 +1,7 @@
 """SEQ POS -- sequencer position as LFO PMTR destination SPOS.
 
 Adds a per-audio-track sequencer position word that stock LFOs can write
-through PMTR = SPOS (index 33). When address mode is on for a track, the
+through PMTR = SPOS (index 37). When address mode is on for a track, the
 tick plays the step selected by that word (scaled across the track length)
 instead of the stock playhead step. Default off: installing the module
 alone leaves stock sequencing unchanged.
@@ -14,8 +14,8 @@ Stock sites (OS 1.40C; see INVESTIGATION.md):
 
   0x4000d042  audio LFO engine destination lea (LFO.md §5)
   0x400a2d6a  tick audio step load (playmodes pm_audio_step class)
-  0x400d38a8  audio LFO page PMTR value count (30; alone poke → 34)
-  PMTR label / formatter path for index 33 (measured with fill_guards.py)
+  0x400d38a8  audio LFO page PMTR value count (30; alone poke → 38)
+  PMTR label / formatter path for index 37 (measured with fill_guards.py)
   FUNC+TRACK+LEVEL and FUNC+TRACK+NO key paths (measured with fill_guards.py)
 
 Detours and pokes stay empty until fill_guards.py has been run against a
@@ -24,7 +24,7 @@ SHA-256 guarded, and this cloud checkout has no OS file. The linked unit
 is complete and position-independent.
 
 Conflicts with playmodes (same audio step remap site). Trig Prob (separate
-draft) claims PROB at 30 and FUNC+TRACK+LEVEL; this module uses SPOS at 33
+draft) claims PROB at 30 and FUNC+TRACK+LEVEL; this module uses SPOS at 37
 and still shares FUNC+TRACK+LEVEL — flag that gesture conflict once both are
 in-tree, or land a base-owned step-map / LFO-PMTR extension table.
 Not listed in sdk/catalog.json until native packages and evidence exist.

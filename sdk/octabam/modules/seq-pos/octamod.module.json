@@ -18,7 +18,7 @@
     "summary": "Exposes sequencer position as an LFO PMTR destination (SPOS) so LFOs can address which step plays.",
     "overview": "Seq Pos adds a per-audio-track sequencer position word that stock LFOs can write through PMTR = SPOS. When address mode is on, the tick plays the step selected by that word (scaled across the track length) instead of the stock playhead. Default off leaves stock sequencing unchanged until you set SPOS or point an LFO at it.",
     "highlights": [
-      "LFO SETUP: PMTR = SPOS (index 33) addresses the played step",
+      "LFO SETUP: PMTR = SPOS (index 37) addresses the played step",
       "Per-track address mode; default off = stock playhead",
       "FUNC + TRACK + LEVEL sets SPOS 0\u2013127 and enables; FUNC + TRACK + NO restores stock",
       "ColdFire only: no DSP, no effect slot"
@@ -63,7 +63,7 @@
       "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
       "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
-      "SPOS uses PMTR index 33 (PROB=30, PHAS reserved=31, SLIC=32). Intended conflict with Trig Prob (separate draft PR) on FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A base-owned LFO-destination table is the intended follow-up.",
+      "SPOS uses PMTR index 37 (PROB=30, RST=31, SLIC=32, SWING=33, TSPD=34, TLEN=35, PHAS=36). Intended conflict with Trig Prob (separate draft PR) on FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A base-owned LFO-destination table is the intended follow-up.",
       "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
       "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
       "Enable / SPOS words are DRAM-only in this draft and do not survive reboot.",
