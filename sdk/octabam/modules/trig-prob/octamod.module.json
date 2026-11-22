@@ -15,21 +15,21 @@
   "presentation": {
     "label": "TRIG PROB",
     "family": "Sequencer",
-    "summary": "Per-track trig probability (0–100%) that LFOs can modulate through a new PMTR destination, PROB.",
+    "summary": "Per-track trig probability (0\u2013100%) that LFOs can modulate through a new PMTR destination, PROB.",
     "overview": "Trig Prob gives each audio track a probability percentile. Trigs that would fire are kept or dropped by a roll against that value. PMTR gains PROB so any audio-track LFO can modulate the percentile with stock depth, waves, locks and scenes. Default 100% leaves stock firing unchanged until you edit or modulate it.",
     "highlights": [
-      "Per-track probability 0–100% (internal 0–127)",
+      "Per-track probability 0\u2013100% (internal 0\u2013127)",
       "LFO SETUP: PMTR = PROB (index 30)",
-      "FUNC + TRACK + LEVEL edits the track’s base probability",
+      "FUNC + TRACK + LEVEL edits the track\u2019s base probability",
       "Default 100%: installing the module alone changes nothing"
     ],
     "usage": [
-      "Hold FUNC + TRACK n and turn LEVEL to set that track’s probability.",
+      "Hold FUNC + TRACK n and turn LEVEL to set that track\u2019s probability.",
       "In LFO SETUP set PMTR to PROB and raise DEP to modulate the percentile."
     ]
   },
   "access": {
-    "location": "FUNC + TRACK + LEVEL for the base; LFO SETUP → PMTR = PROB for modulation",
+    "location": "FUNC + TRACK + LEVEL for the base; LFO SETUP \u2192 PMTR = PROB for modulation",
     "steps": [
       "Select an audio track with trigs.",
       "Hold FUNC and the TRACK key, turn LEVEL to set PROB (toast Tn PROB xx%).",
@@ -101,7 +101,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
@@ -110,7 +110,7 @@
     "report": "TESTING.md",
     "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "b8deefc88b2c3e5f3c6158e364eb741df1924e1d",
+    "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
     "gates": [
       "modules/trig-prob/verify.py"
     ]
