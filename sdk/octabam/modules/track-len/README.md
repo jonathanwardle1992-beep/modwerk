@@ -1,0 +1,65 @@
+# Track Len
+
+Version: 0.1.0-experimental · author: [@jonathanwardle1992-beep](https://github.com/jonathanwardle1992-beep)
+
+## Overview
+
+Track Len exposes track (or pattern) length as an LFO **PMTR** destination,
+**TLEN** (index **31**), so stock LFOs can address length with DEP, WAVE,
+MULT, TRIG, p-locks and scenes. When apply is on, the live high byte maps to
+**1–64** steps and is written into the playing pattern. Default off: installing
+the module alone leaves stock lengths unchanged.
+
+PMTR index **31** deliberately avoids index **30**, which Trig Prob (#3), Seq
+Reset (#4) and Seq Pos (#5) drafts all claimed. See [Compatibility](#compatibility-and-limitations)
+for the shared base-table need before several custom PMTR modules can coexist.
+
+## Controls
+
+| Control | Default | Range | Notes |
+| --- | --- | --- | --- |
+| TLEN | off / 0 | 0–127 → length 1–64 | LFO PMTR destination; FUNC+TRACK+LEVEL edits and enables |
+
+## Usage
+
+1. Select an audio track. Prefer **SCALE MODE = PER TRACK** so each track has
+   its own length byte.
+2. Hold **FUNC + TRACK n** and turn **LEVEL** to set TLEN (toast `Tn TLEN nn`)
+   and enable apply for that track.
+3. Hold **FUNC** and press **LFO**; set **PMTR = TLEN** and raise **DEP** so
+   the LFO sweeps length. Hold **FUNC + TRACK** and press **NO** to restore
+   the saved length and disable apply (`Tn TLEN OFF`).
+
+## Compatibility and limitations
+
+- Firmware **1.40C**. ColdFire-only; no DSP, no effect slot.
+- **Not** listed in `sdk/catalog.json` until stock_guard hashes, packages and
+  evidence exist (no force-list).
+- Audio tracks only; MIDI lengths / MIDI LFOs unwired in 0.1.0.
+- In **NORMAL** scale mode, TLEN writes the shared pattern length (`+0x8e53`),
+  so every track shares that write.
+- Enable / length words are **DRAM-only** in this draft (do not survive reboot).
+- Intended UI-claim overlap with Trig Prob / Seq Pos drafts on
+  `FUNC+TRACK+LEVEL` (and Seq Pos on `FUNC+TRACK+NO`); list those conflicts
+  once the modules are in-tree.
+- **Shared base-table need:** the audio PMTR count poke (`0x400d38a8`) and
+  destination lea (`0x4000d042`) cannot be owned by each custom-PMTR module.
+  A base-owned PMTR-extension table is required before catalogue coexistence
+  with Trig Prob / Seq Reset / Seq Pos.
+- Hardware, ot_emu and USB Keep/Undo are untested.
+
+## Tests and measurements
+
+See [TESTING.md](TESTING.md). Draft only: fill_guards, native verify, emulator
+and hardware have not been run in this environment.
+
+## Authorship and licences
+
+Original work by jonathanwardle1992-beep, MIT ([LICENSE](LICENSE)). Site plan
+uses published addresses and SHA-256 guards only. No Elektron firmware,
+extracted routines or tables.
+
+## Screens and audio
+
+No LCD captures or audio preview yet. Planned: FUNC+TRACK+LEVEL toast and
+LFO SETUP with PMTR=TLEN.

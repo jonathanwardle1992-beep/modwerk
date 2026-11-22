@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.1.0-experimental",
+    "date": "2026-11-22",
+    "changes": [
+      "Draft: track/pattern length as LFO PMTR destination TLEN (index 31), FUNC+TRACK+LEVEL panel edit, FUNC+TRACK+NO restore.",
+      "PMTR index 31 avoids the contested index 30 claimed by Trig Prob / Seq Reset / Seq Pos drafts; documents shared base-table need for multi-module PMTR growth and destination-lea multiplexing.",
+      "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Enable/length words are DRAM-only in this draft (do not survive reboot)."
+    ]
+  }
+]

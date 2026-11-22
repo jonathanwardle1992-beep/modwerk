@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 2,
+  "id": "track-len",
+  "key": "TRACK LEN",
+  "name": "Track Len",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: track/pattern length as LFO PMTR TLEN destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "TRACK LEN",
+    "family": "Sequencer",
+    "summary": "Exposes track (or pattern) length as an LFO PMTR destination (TLEN, index 31) so LFOs can address length.",
+    "overview": "Track Len adds a per-audio-track length word that stock LFOs can write through PMTR = TLEN. When apply is on, the live value maps to 1–64 steps and is written into the playing pattern (PER TRACK: that track’s length; NORMAL: the shared pattern length). Default off leaves stock lengths unchanged until you edit TLEN or point an LFO at it. Index 31 avoids the contested PMTR index 30 used by sibling sequencer drafts.",
+    "highlights": [
+      "LFO SETUP: PMTR = TLEN (index 31) addresses track/pattern length",
+      "Maps LFO high byte 0–127 → length 1–64 steps",
+      "FUNC + TRACK + LEVEL sets length and enables; FUNC + TRACK + NO restores saved length",
+      "ColdFire only: no DSP, no effect slot; not catalog-listed until evidence"
+    ],
+    "usage": [
+      "Hold FUNC + TRACK n and turn LEVEL to set that track’s length (toast Tn TLEN nn).",
+      "In LFO SETUP set PMTR to TLEN and raise DEP so the LFO sweeps length.",
+      "Hold FUNC + TRACK n and press NO to restore the saved length and disable apply."
+    ]
+  },
+  "access": {
+    "location": "FUNC + TRACK + LEVEL for TLEN; LFO SETUP → PMTR = TLEN for modulation",
+    "steps": [
+      "Select an audio track. Prefer SCALE MODE = PER TRACK for per-track lengths.",
+      "Hold FUNC and the TRACK key, turn LEVEL to set TLEN and enable apply.",
+      "Hold FUNC and press LFO; set PMTR to TLEN and adjust DEP / WAVE / TRIG.",
+      "Hold FUNC + TRACK and press NO to restore the saved length."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "TLEN",
+      "default": 0,
+      "count": 128,
+      "doc": "Per-track length address 0–127, mapped to 1–64 steps when apply is on. Edited with FUNC+TRACK+LEVEL; LFO PMTR TLEN writes the live word.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks",
+    "conflicts": [],
+    "uiClaims": [
+      "key:FUNC+TRACK+LEVEL",
+      "key:FUNC+TRACK+NO"
+    ],
+    "limitations": [
+      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "PMTR index 31 (TLEN). Sibling drafts Trig Prob (#3), Seq Reset (#4) and Seq Pos (#5) claimed index 30; this module deliberately avoids that collision. Multi-module coexistence still needs a base-owned PMTR-extension table (count poke at 0x400d38a8 and destination lea at 0x4000d042 cannot be owned by each module).",
+      "Intended UI-claim conflict with Trig Prob / Seq Pos drafts on FUNC+TRACK+LEVEL (and Seq Pos on FUNC+TRACK+NO); list them in conflicts once those modules are in-tree.",
+      "Audio tracks only; MIDI lengths / MIDI LFOs unwired in 0.1.0.",
+      "In NORMAL scale mode, TLEN writes the shared pattern length (+0x8e53), so every track shares that write.",
+      "Enable / length words are DRAM-only in this draft and do not survive reboot.",
+      "Hardware, ot_emu and USB Keep/Undo are untested."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 enable bytes, 8 saved lengths and toast buffer. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per LFO store when PMTR=TLEN and per panel edit",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "Destination lea redirect when PMTR is TLEN; pattern length write on store/edit.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks with LFOs on TLEN; PER TRACK scale mode.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A compare on the LFO destination lea when PMTR is TLEN, plus a short pattern write on store/edit. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8×(2+1+1) bytes of per-track state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
+    "gates": [
+      "modules/track-len/verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}

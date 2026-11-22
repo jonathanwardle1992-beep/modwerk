@@ -1,0 +1,61 @@
+# Track Len testing
+
+## Commands and exact revision
+
+Source draft on branch `cursor/track-len-lfo-b547`. No native image has been
+built in this environment (no original OS 1.40C extraction).
+
+```sh
+# When a local 1.40C MAIN OS is available:
+python3 sdk/octabam/modules/track-len/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then:
+npm run module:doctor -- track-len
+npm run module:verify -- track-len --os <your 1.40C update>
+npm run modules:compat -- track-len
+```
+
+`verify.py` only prints readiness notes; it is not a behavioural gate.
+
+## Hardware and audio quality
+
+Not run. Planned on one MKII (or MKI), only when the unit lock is free and a
+USB/RAM-trial path is available:
+
+- PER TRACK: eight tracks with different TLEN bases; isolation when editing one.
+- NORMAL: confirm TLEN writes shared pattern length.
+- LFO → TLEN with RND/SQR/HOLD, p-locks on DEP, scene A/B on DEP.
+- FUNC+TRACK+NO restores the saved length.
+- Part save/reload and power-cycle (DRAM-only enable/words in 0.1.0 —
+  **expected gap**: do not survive reboot until a project store is designed).
+- Undo after USB trial; no Keep unless requested.
+
+## Stock flows
+
+Not run. Flows to compare with/without the module: SCALE edit, LFO SETUP
+PMTR list length, pattern change, SAVE/LOAD project.
+
+Deliberate stock-flow change: LFO SETUP PMTR gains one destination (TLEN)
+and the count is poked 30 → 32 when this module alone is installed.
+Documented; opt out by omitting the module.
+
+## Performance
+
+Not run. `evidence/performance.json` is omitted until the module is
+catalog-listed (doctor does not require it for unlisted drafts). Before
+listing: `npm run perf:audit -- template coldfire`, measure the PMTR=TLEN
+lea redirect and pattern write under ot_emu / cfmeter, then
+`npm run perf:audit -- check`.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8 enable
+bytes + 8 saved lengths + toast), a few stock pokes/detours, no DSP memory.
+
+## Hardware
+
+Untested. Cloud worker has no USB/OS; unit lock held by Trig Prob self-hosted
+trial at last check (`artifacts/octatrack-unit-lock.json`).
+
+## OT UI capture evidence
+
+Pending: FUNC+TRACK+LEVEL toast and LFO SETUP with PMTR=TLEN.
