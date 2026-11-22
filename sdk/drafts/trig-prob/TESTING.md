@@ -54,18 +54,28 @@ ABI 7, 4 stock-code sites, 0 hooks. No `sdk/catalog.json` entry.
 3. **Self-test after Undo:** passed; modules 22/22 intact (Mute Modes still
    absent; FM Synth later re-accepted). Peaks CPU 83.4% T1–4 51.9% T5–8 83.5%.
 4. **FM Synth restore:** `try public/.../synth/0.1.2-experimental.mwrm --accept` OK.
-5. **Mute Modes restore:** published `0.2.1-experimental.mwrm` → refusal **1 (MALFORMED)**.
-   Not restored in this session. Owner should put Mute Modes back from the card
-   set / known-good package if needed.
+5. **Mute Modes restore (first session):** published `0.2.1-experimental.mwrm` → refusal **1 (MALFORMED)**.
+
+### Follow-up (MOP-15/16, same host, 22 Nov 2026 evening)
+
+6. **Mute Modes restored** with known-good `dist/.../mute-modes/0.2.2-experimental.mwrm`
+   (`d8b871e3…`) via `try --accept`. Inventory shows `73bab3b1`; survived a later
+   unit reboot from the card set. Published **0.2.1** blob remains MALFORMED.
+7. Additional **50 s** private-package Undo trial after clearing Mute Modes + FM Synth;
+   DIAG slot running throughout; rolled back.
+8. Temporary `--accept` of Trig Prob to attempt LFO SETUP capture: inventory listed
+   `TRIG PROB`; self-test **23/23 intact**. **Panel keys/screen refused** — flashed
+   base `6d23e888…` is not `--dev`. Module then removed; Mute Modes 0.2.2 + FM Synth
+   restored again.
 
 ### Not observed
 
-- FUNC+TRACK+LEVEL panel edit (key path still unwired).
-- Audible probability / LFO→PROB behaviour (trial only proved load + Undo).
+- FUNC+TRACK+LEVEL panel edit (key path still unwired; base also non-`--dev`).
+- Audible probability / LFO→PROB behaviour (no USB audio `rec` tool; non-`--dev` base).
 - Frontend MCP `device_review` / `device_trial` (module not in catalog /
   prepared-ports allowlist; used `device.mjs try` instead).
 - Keep / card persistence of Trig Prob (Undo only, by design).
-- OT UI captures of toast / LFO SETUP PMTR=PROB.
+- OT UI captures of toast / LFO SETUP PMTR=PROB (USB screen path unavailable).
 
 ## Stock flows
 
