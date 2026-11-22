@@ -24,7 +24,7 @@ sequencer playhead itself. Seq Pos adds that destination:
   which steps play.
 - When address mode is on, the tick plays
   `step = (SPOS × length) ÷ 128` instead of the stock playhead step.
-- On LFO SETUP, **PMTR** gains **SPOS** (index 30). Point an LFO at it and
+- On LFO SETUP, **PMTR** gains **SPOS** (index 33). Point an LFO at it and
   use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move DEP
   apply through stock. Targeting SPOS also arms address mode for that track.
 
@@ -64,14 +64,17 @@ that word and sets enable.
 - **Conflicts with Play Modes** while both would claim the tick audio
   step remap site (`0x400a2d6a`). A future base-owned step-map event
   should replace that conflict.
-- **Conflicts with Trig Prob** (draft) on PMTR index 30 and
-  FUNC+TRACK+LEVEL until a shared PMTR-extension path exists.
+- **PMTR index 33** (SPOS). Trig Prob keeps PROB at 30; Track Phase Offset
+  reserved 31; Slice Num uses SLIC at 32. Seq Reset / Swing drafts still need
+  unique indices (they previously collided on 30).
+- **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared
+  panel path exists. Prefer a base-owned LFO-destination table for count/labels.
 - Length defaults to 16 and may grow from the observed playhead; reading
   the exact pattern-blob length is not wired yet.
 - Look-ahead, rebuild, LED playhead and MIDI sites described in Play
   Modes’ investigation are **not** remapped in 0.1.0 (possible LED /
   micro-timing mismatch while address mode is on).
-- Opening a project that somehow stored PMTR=30 without the module is
+- Opening a project that somehow stored PMTR=33 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
 - Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.

@@ -9,7 +9,7 @@
 |   sp_len[8]    last known pattern length per track (1..64; default 16)
 |
 | Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
-|   sp_dest_audio  PMTR==30 -> a1 = &sp_pos_w[track]; else stock lea
+|   sp_dest_audio  PMTR==33 -> a1 = &sp_pos_w[track]; else stock lea
 |   sp_audio_step  tick audio pass: when enabled, replace raw step with
 |                  addressed step from SPOS scaled across sp_len[track]
 |   sp_level       FUNC+TRACK+LEVEL edits sp_pos_w / enables address mode
@@ -24,7 +24,7 @@
 
         .equ    VOICE_BASE,  0x80000110
         .equ    PLAYHEAD,    0x800064d0
-        .equ    SPOS_PMTR,   30
+        .equ    SPOS_PMTR,   33
         .equ    NOTIFY,      0x4005a2b8
         .equ    MAX_LEN,     64
 

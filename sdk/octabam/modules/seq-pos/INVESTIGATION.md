@@ -17,7 +17,7 @@ and paste the printed `stock_guard(...)` lines into `manifest.py`.
 | Per-track SPOS | `sp_pos_w[t]` halfword (LFO destination; knob in bits 8–15) |
 | Address enable | `sp_en[t]`; 0 = follow stock playhead |
 | Length | `sp_len[t]` (default 16; grows from observed playhead) |
-| LFO mapping | PMTR index 30 = SPOS; engine store writes `sp_pos_w[t]` and arms enable |
+| LFO mapping | PMTR index 33 = SPOS; engine store writes `sp_pos_w[t]` and arms enable |
 | Step remap | On the tick audio pass, when enabled: `step = (value * len) >> 7` |
 | Defaults | enable off → stock-identical until edited or an LFO targets SPOS |
 | Manual edit | FUNC + TRACK n + LEVEL → set SPOS, enable; FUNC + TRACK n + NO → off |
@@ -35,16 +35,31 @@ From octabam `docs/firmware/LFO.md` (cited by Trig Prob / Play Modes notes):
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sp_dest_audio** |
 | continue | `0x4000d046` | after the lea |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 31 (**fill** expect) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → 34 when this module alone (**fill** expect; indices 30–32 reserved) |
 | PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label SPOS (**fill**) |
 
 Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
-record halfword `d − 12`. Index 30 is past the stock 0..29 list, so the
+record halfword `d − 12`. Index 33 is past the stock 0..29 list, so the
 lea must be redirected before stock indexes off the end of a record.
 
-Trig Prob drafts the same index for PROB. Both modules cannot grow the
-count and claim index 30 together: declare a conflict until a shared
-PMTR-extension table exists (or assign distinct indices in a reviewed
+### Draft LFO PMTR index allocation (coordinate before merge)
+
+| Index | Label | Module (draft) | Notes |
+| --- | --- | --- | --- |
+| 30 | PROB | Trig Prob (#3) | First claim |
+| 31 | PHAS | Track Phase Offset | Reserved in Slice Num handoff; no PR yet |
+| 32 | SLIC | Slice Num (#7) | Live SRC SETUP SLIC |
+| **33** | **SPOS** | **Seq Pos (#5)** | This module |
+| TBD | RST | Seq Reset (#4) | Was colliding on 30 — needs reassignment |
+| TBD | SWING | Swing LFO (#6) | Was colliding on 30 — needs reassignment |
+
+Prefer a base-owned LFO-destination table over pairwise lea/count conflicts.
+Count poke when Seq Pos alone: `0x400d38a8` 30 → 34. When several of these
+ship together, one owner must grow the count once and register all labels.
+
+Trig Prob keeps PROB at 30. Seq Pos uses 33. They still share FUNC+TRACK+LEVEL
+(gesture conflict) until a shared
+PMTR-extension table exists (or assign distinct panel gestures in a reviewed
 base change).
 
 ## Step remap
@@ -79,7 +94,7 @@ Play Modes already takes TRACK + UP / DOWN (no FUNC).
 2. Print `stock_guard` for:
    - `0x4000d042` length 4 (the lea) or 6 if padded
    - `0x400a2d6a` length 6 (confirm playmodes' known displace)
-   - `0x400d38a8` length 4 (count word `30`)
+   - `0x400d38a8` length 4 (count word `30`; alone poke → 34)
    - PMTR formatter entry / label table span once located
    - LEVEL and NO handlers once located
 3. Confirm MIDI engine lea / step sites if audio-only is lifted.
@@ -87,8 +102,8 @@ Play Modes already takes TRACK + UP / DOWN (no FUNC).
 
 ## Open questions
 
-- Exact PMTR name table and formatter for appending `SPOS`.
-- Whether index 30 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
+- Exact PMTR name table and formatter for appending `SPOS` at 33.
+- Whether index 33 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
 - Reading exact track length from the pattern blob (`+0x50`) vs learning from the playhead.
 - MIDI-track LFOs and MIDI step remap (v0.1 is audio tracks only).
 - Coexistence with Play Modes once a shared step-map event exists.
