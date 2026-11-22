@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.1.0-experimental",
+    "date": "2026-11-22",
+    "changes": [
+      "Draft: per-track sequencer phase offset (−64..+63, centre default 0) with LFO PMTR destination PHAS (index 30), FUNC+TRACK+A panel edit, and a provisional fire-time bias apply path.",
+      "Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Bases are DRAM-only in this draft (do not survive reboot).",
+      "Declared conflict with trig-prob while both would claim the audio LFO destination lea and PMTR count poke; a base-owned PMTR-extend event is the intended follow-up."
+    ]
+  }
+]

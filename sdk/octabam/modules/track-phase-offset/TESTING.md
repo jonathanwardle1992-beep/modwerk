@@ -1,0 +1,65 @@
+# Track Phase Offset testing
+
+## Commands and exact revision
+
+Source draft on branch `cursor/track-phase-offset-lfo-720d`. No native
+image has been built in this environment (no original OS 1.40C
+extraction). This cloud agent also saw **no USB Octatrack** (`lsusb`
+empty), so RAM trial / Undo evidence could not be collected here despite
+the unit being reported on elsewhere.
+
+```sh
+# When a local 1.40C MAIN OS is available:
+python3 sdk/octabam/modules/track-phase-offset/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then:
+npm run module:doctor -- track-phase-offset
+npm run module:verify -- track-phase-offset --os <your 1.40C update>
+npm run modules:compat -- track-phase-offset
+```
+
+`verify.py` only prints readiness notes; it is not a behavioural gate.
+
+## Hardware and audio quality
+
+Not run. Planned on one MKII (or MKI), RAM trial with Undo (no Keep
+unless separately authorized):
+
+- Eight tracks with different PHAS bases; isolation when editing one track.
+- LFO → PHAS with TRI/SQR/HOLD, p-locks on DEP, scene A/B on DEP.
+- Positive offset delays vs a reference track; negative advances.
+- Interaction with swing, per-step micro-timing and Play Modes (without
+  Trig Prob — declared conflict).
+- Part save/reload and power-cycle survival of bases (panel bases are
+  DRAM-only in 0.1.0 — **expected gap**).
+- Confirm tick scale: ±1 audible step vs ±23 micro-timing-like units.
+
+## Stock flows
+
+Not run. Flows to compare with/without the module: LFO SETUP PMTR list
+length, TRACK TRIG EDIT (micro-timing / swing), mute/solo, pattern
+change, SAVE/LOAD project, PLAY/STOP restart alignment.
+
+Deliberate stock-flow change: LFO SETUP PMTR gains one destination
+(PHAS); FUNC+TRACK+A edits the base. Documented in the README; opt out by
+omitting the module.
+
+## Performance
+
+Not run. ColdFire template started at `evidence/performance.json`. Worst
+case should be one signed add per scheduled fire plus the redirected lea
+per LFO frame when PMTR=PHAS. Compare against stock under `cfmeter` /
+`ot_emu`.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8
+base bytes + toast), a few stock pokes/detours, no DSP memory.
+
+## Hardware
+
+Untested in this environment (no device visible to the agent; no OS file
+for a private package build).
+
+## OT UI capture evidence
+
+Pending: FUNC+TRACK+A toast and LFO SETUP with PMTR=PHAS.

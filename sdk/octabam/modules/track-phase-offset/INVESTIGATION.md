@@ -1,0 +1,106 @@
+# Track Phase Offset — site plan (OS 1.40C)
+
+Measured facts below come from published octabam `docs/firmware/LFO.md`
+and Modwerk `playmodes/INVESTIGATION.md`. Spans that need a local OS
+extraction are marked **fill**. Run:
+
+```sh
+python3 sdk/octabam/modules/track-phase-offset/fill_guards.py --os ~/path/to/section_3_MAIN_OS.bin
+```
+
+and paste the printed `stock_guard(...)` lines into `manifest.py`.
+
+## Behaviour
+
+| Piece | Mechanism |
+| --- | --- |
+| Per-track PHAS | `po_base[t]` (panel) and `poff_w[t]` (LFO destination halfword) |
+| LFO mapping | PMTR index 30 = PHAS; engine store writes `poff_w[t]` |
+| Apply | After stock schedules fire time `0x80001904[t]`, add signed offset |
+| Encoding | High byte 0..127; signed = value − 64 (−64..+63); default 64 = 0 |
+| Units | Provisional sub-step ticks (scale table `0x400aba50`); confirm on unit |
+| Manual edit | FUNC + TRACK n + encoder A → clamp base, toast `Tn PHAS ±nn` |
+
+Live value is the high byte of `poff_w[t]` (bits 8–15), the same form
+stock LFO stores into destination words (`LFO.md`).
+
+OS 1.40C has no stock UI “track phase offset” knob. This module adds one
+as DRAM state and an LFO destination; it does not remap sample STRT,
+per-step micro-timing alone, or LFO waveform phase.
+
+## LFO destination (audio)
+
+From octabam `LFO.md`:
+
+| what | address | note |
+| --- | --- | --- |
+| PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
+| destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **po_dest_audio** |
+| continue | `0x4000d046` | after the lea |
+| voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → 31 (**fill** expect) |
+| PMTR count (MIDI) | `0x400d4214` (inferred beside WAVE `0x400d4218`) | optional; v0.1 audio-only |
+| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label PHAS (**fill**) |
+
+Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
+record halfword `d − 12`. Index 30 is past the stock 0..29 list, so the
+lea must be redirected before stock indexes off the documented list into
+voice halfword 18.
+
+**Conflict:** Trig Prob (MOP-3) also claims this lea and count for PROB at
+the same index. Declare `compatibility.conflicts: ["trig-prob"]`. A
+base-owned PMTR-extend event is the intended shared fix; do not stack both
+patches.
+
+## Fire-time apply
+
+| what | address | note |
+| --- | --- | --- |
+| step handler | `0x4009d1e8` | schedules fire time; playmodes |
+| fire time per track | `0x80001904[t]` | **po_fire** adds signed offset (**fill** width/rejoin) |
+| sub-step divider | `0x800064f0[t]` | alternative bias site if fire-time width disagrees |
+| step-in-pattern | `0x800064d0[t]` | do not steal for MOP-6 seq-reset coexistence without review |
+| trig-timing dispatcher | `0x400a3ca4..0x400a3ecc` | alternate apply window |
+
+v0.1 prefers biasing the scheduled fire time so micro-timing, swing and
+Play Modes’ remapped step still run, then the offset delays or advances
+when that step sounds. Confirm register ABI and displace length with
+`fill_guards.py` / `ot_emu --pcwatch`.
+
+## Panel gesture
+
+| what | plan |
+| --- | --- |
+| Gesture | FUNC + TRACK n + encoder A |
+| uiClaims | `key:FUNC+TRACK+A` |
+| Toast | stock notifier `0x4005a2b8` (apply-scene / mute-modes) |
+| Key path | **fill**: TRACK held flag + A encoder handler |
+
+Trig Prob claims `key:FUNC+TRACK+LEVEL`. Play Modes claims TRACK+UP/DOWN.
+FUNC+TRACK+A is believed free on the main screen (not measured).
+
+## fill_guards.py checklist
+
+1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
+2. Print `stock_guard` for:
+   - `0x4000d042` length 4 (the lea) or 6 if padded
+   - `0x400d38a8` length 4 (count word `30`)
+   - fire-time / step-handler displace once the exact instruction is named
+   - PMTR formatter entry / label table span once located
+   - FUNC+TRACK+A handler once located
+3. Confirm MIDI engine lea offset if audio-only is lifted.
+4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
+
+## Open questions
+
+- Exact PMTR name table and formatter for appending `PHAS`.
+- Fire-time word width (word vs long) and the precise instruction after
+  stock writes `0x80001904[t]`.
+- Musical scale: ±63 sub-step ticks vs ±23 micro-timing units vs a
+  fraction of one track step at the current scale.
+- Whether index 30 needs the scene-lock map extended (PARAM_PAGES:
+  destinations 0..29 use scene bytes).
+- PLAY / STOP / pattern-change re-base policy for a live non-zero offset.
+- MIDI-track LFOs (v0.1 is audio tracks only).
+- Coexistence plan with trig-prob / seq-reset / swing LFO siblings via a
+  base PMTR-extend event (index allocation beyond a single module).
