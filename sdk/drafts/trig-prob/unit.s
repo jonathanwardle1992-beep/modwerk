@@ -9,25 +9,23 @@
 |   tp_rng        xorshift32 for the fire roll
 |
 | Detour symbols (OS 1.40C, fill_guards.py + mute-modes / slow-lfo patterns):
-|   tp_dest_audio  PMTR==30 -> a1 = &tp_prob_w[track]; else stock lea+cmpi
-|                  (private until MOP-39 base claims 0x4000d042; synth pad overlap)
 |   tp_trig        new-trig starter: drop the voice when the roll fails
 |   tp_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |   tp_level       FUNC+TRACK+LEVEL (callable; key path not wired yet)
 |
-| USB runtime.json contributes tp_lfo_pmtr. Count / formatter / SETUP beq are
-| base-owned after #21/#23 — do not poke them from this package.
+| USB runtime.json contributes tp_lfo_pmtr. Count / formatter / SETUP beq /
+| dest lea are base-owned after #21/#23/#25 — do not poke them from this
+| package. Base mw_lfo_pmtr_dest resolves contributed tp_prob_w words.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
-        .global tp_dest_audio, tp_trig, tp_level, tp_init, tp_roll
+        .global tp_trig, tp_level, tp_init, tp_roll
         .global tp_prob_w, tp_base, tp_lfo_pmtr
 
         .equ    VOICE_BASE,  0x80000110
         .equ    PROB_PMTR,   30
         .equ    NOTIFY,      0x4005a2b8
-        .equ    DEST_BACK,   0x4000d04a
         .equ    TRIG_BACK,   0x4000684a
 
 | ---- defaults ----------------------------------------------------------
@@ -82,27 +80,9 @@ tp_roll:
         lea     12(%sp),%sp
         rts
 
-| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
-tp_dest_audio:
-        cmpi.l  #PROB_PMTR,%d4
-        bne.s   .stock_lea
-        move.l  %d0,-(%sp)
-        move.l  %a5,%d0
-        subi.l  #VOICE_BASE,%d0
-        asr.l   #6,%d0
-        andi.l  #7,%d0
-        lea     tp_prob_w,%a1
-        lea     (%a1,%d0.l*2),%a1
-        move.l  (%sp)+,%d0
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.stock_lea:
-        lea     (0,%a0,%d4.l*2),%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-
 | ---- new-trig gate @ 0x40006844 (mute-modes mt_trig class) -------------
 | Track is d1. Displaced: movew sr,d2; movew #0x2700,sr.
+| Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
 tp_trig:
         move.l  %d3,-(%sp)
         move.l  %d1,%d0

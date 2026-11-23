@@ -7,10 +7,10 @@ through a new PMTR destination, **PROB**. ColdFire only (no DSP, no effect
 slot). Original OS 1.40C.
 
 **Experimental / not catalog-listed.** USB packages contribute
-`ot_lfo_pmtr_dest` (PROB) and drop base-owned count/formatter/beq alone-sink
-sites. Dest lea stays private until the base claims it (MOP-39). Still
-conflicts with Mute Modes and FM Synth; panel LEVEL path unwired; not in
-`sdk/catalog.json`. See [TESTING.md](TESTING.md) and [INVESTIGATION.md](INVESTIGATION.md).
+`ot_lfo_pmtr_dest` (PROB) and drop base-owned count/formatter/beq/lea
+alone-sink sites (#21/#23/#25). Still conflicts with Mute Modes on the
+trig gate; panel LEVEL path unwired; not in `sdk/catalog.json`. See
+[TESTING.md](TESTING.md) and [INVESTIGATION.md](INVESTIGATION.md).
 
 ![Trig Prob thumbnail: probability bars feeding LFO PMTR PROB](presentation/thumbnail.svg)
 
@@ -68,12 +68,13 @@ the base byte and refreshes that word.
 - Opening a project that somehow stored PMTR=30 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
-- Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
+- `--dev` twin Undo (MOP-43 / MOP-49): SETUP PMTR scrolls to **PROB**.
+  Audible fire-gate, Keep, and measured cycles: **not done**.
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). No performance record or hardware report
-yet; `evidence/performance.json` is a coldfire template placeholder.
+See [TESTING.md](TESTING.md). `evidence/performance.json` stays an
+unmeasured ColdFire template until cfmeter / ot_emu yields real numbers.
 
 ## Authorship and licences
 
@@ -84,6 +85,7 @@ bytes). No Elektron firmware or extracted tables are included.
 
 ## Screens and audio
 
-UI captures of FUNC+TRACK+LEVEL and LFO SETUP with PMTR=PROB are not made
-yet. They must be real black-and-white LCD pixels (emulator framebuffer
-or hardware). The module makes no sound of its own.
+Hardware SETUP PMTR=PROB panel PNGs live under `evidence/media/` (and the
+Project store `media/mop49-prob-hw/`). Catalogue `otUi` + `media/capture.json`
+provenance still needs an honest emulator or declared hardware capture
+record before publication. The module makes no sound of its own.

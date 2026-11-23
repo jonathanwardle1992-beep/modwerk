@@ -1,0 +1,87 @@
+{
+  "sourceRev": "13fe826d772536e7efff9bdec4817ec3501cb31c",
+  "base": "b20f20f14e72a195d6206017188d573f4136572ef997cbfdc17d7fcb72e99cd8",
+  "sha": "649fc8192b158894282dab340d9c8b8308e77ef066307a9a0c152150e3d96546",
+  "bytes": 764,
+  "count": "0000001f",
+  "beq": "4e71",
+  "fmt": "4ef940ac7c8c4e71",
+  "lea": "4ef940ac7cb64e71",
+  "synthPad": "6d02204d71722a12",
+  "hit30": true,
+  "log": [
+    {
+      "tag": "start",
+      "pmtr": 0
+    },
+    {
+      "tag": "j0",
+      "pmtr": 2
+    },
+    {
+      "tag": "j1",
+      "pmtr": 4
+    },
+    {
+      "tag": "j2",
+      "pmtr": 7
+    },
+    {
+      "tag": "j3",
+      "pmtr": 9
+    },
+    {
+      "tag": "j4",
+      "pmtr": 12
+    },
+    {
+      "tag": "j5",
+      "pmtr": 14
+    },
+    {
+      "tag": "j6",
+      "pmtr": 16
+    },
+    {
+      "tag": "j7",
+      "pmtr": 19
+    },
+    {
+      "tag": "j8",
+      "pmtr": 21
+    },
+    {
+      "tag": "j9",
+      "pmtr": 24
+    },
+    {
+      "tag": "j10",
+      "pmtr": 26
+    },
+    {
+      "tag": "j11",
+      "pmtr": 28
+    },
+    {
+      "tag": "e0",
+      "pmtr": 29
+    },
+    {
+      "tag": "e5",
+      "pmtr": 30
+    },
+    {
+      "tag": "after30",
+      "pmtr": 30
+    }
+  ],
+  "inventoryDuring": [
+    {
+      "handle": 255,
+      "layout": 1,
+      "module": "9f1abc2a",
+      "name": "TRIG PROB"
+    }
+  ],
+  "inventoryAfter": []
+}

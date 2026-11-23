@@ -35,7 +35,9 @@
       "Hold FUNC and the TRACK key, turn LEVEL to set PROB (toast Tn PROB xx%).",
       "Hold FUNC and press LFO; set PMTR to PROB and adjust DEP / WAVE / TRIG."
     ],
-    "screenshots": []
+    "screenshots": [
+      "media/ot-setup-pmtr-prob.png"
+    ]
   },
   "controls": [
     {
@@ -65,14 +67,14 @@
       "key:FUNC+TRACK+LEVEL"
     ],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (PROB index 30) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until they migrate the same way and modules:compat proves coexistence; dest lea is still package-private pending MOP-39. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (PROB index 30) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25). Peer LFO drafts stay listed in conflicts until they migrate the same way and modules:compat proves coexistence. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Also UI-claim conflict with seq-pos / track-len on FUNC+TRACK+LEVEL; listed in conflicts.",
       "Not in the configurator (no sdk/catalog.json entry) until a reviewed release.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
-      "FM Synth no longer overlaps the dest lea (po_lfo3b at 0x4000d03a; base claims 0x4000d042). Draft still privately claims the lea until contribute migration.",
+      "FM Synth po_lfo3b sits at 0x4000d03a pad 8; base owns dest lea 0x4000d042 (mw_lfo_pmtr_dest).",
       "Panel bases are DRAM-only in this draft and do not survive reboot; FUNC+TRACK+LEVEL key path still unwired.",
-      "MOP-37 contribute Undo on twin 2d1ac323\u2026 showed SETUP PMTR=PROB; audible probability and Keep not tested."
+      "MOP-43/MOP-49 lea-free contribute Undo on --dev twins showed SETUP PMTR=PROB; audible probability and Keep not tested."
     ]
   },
   "resources": {
@@ -119,7 +121,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Guards filled from local 1.40C. MOP-40: USB runtime contributes ot_lfo_pmtr_dest. MOP-37 twin 2d1ac323\u2026 contribute Undo showed SETUP PMTR=PROB after alone-sink verify rejected. Audible PROB and Keep not tested.",
+    "summary": "Guards filled from local 1.40C. MOP-40/49: USB runtime contributes ot_lfo_pmtr_dest; lea-free after #25. MOP-43/MOP-49 --dev twin Undo showed SETUP PMTR=PROB. Audible PROB and Keep not tested.",
     "hardwareStatus": "partial",
     "evidenceRevision": "cf45e132dee651205962ed9e660b6caf59ca50a3",
     "gates": [
@@ -131,5 +133,23 @@
     "file": "LICENSE",
     "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
   },
-  "media": []
+  "media": [
+    {
+      "path": "media/ot-setup-pmtr-prob.png",
+      "captureType": "hardware",
+      "caption": "LFO SETUP PMTR = PROB on a --dev twin mid-trial (Undo-only). Hardware USB LCD.",
+      "alt": "Octatrack LFO SETUP page with PMTR set to PROB.",
+      "credit": "Modwerk contributors; Elektron Octatrack UI",
+      "license": "LicenseRef-OT-UI-Documentation",
+      "source": "original",
+      "otUi": {
+        "page": "LFO SETUP",
+        "shows": "controls",
+        "firmware": "1.40C",
+        "moduleVersion": "0.1.0-experimental",
+        "imageSha256": "164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e",
+        "setup": "Hardware USB --dev twin (configHash b20f20f14e72a195\u2026) of fork main 13fe826d7; private lea-free contribute 649fc819\u2026 under Undo; transport stopped; 128\u00d764 LCD over development screen request, scale 2, monochrome. FUNC+TRACK+LEVEL page not captured (key path unwired)."
+      }
+    }
+  ]
 }

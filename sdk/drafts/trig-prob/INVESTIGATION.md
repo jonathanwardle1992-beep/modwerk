@@ -143,8 +143,8 @@ Landed in #21; #23 fixed double-link of the reader.
 
 USB `runtime.json` contributes `tp_lfo_pmtr` → `ot_lfo_pmtr_dest` (index 30,
 order 10). Alone-sink `tp_format` / count poke / beq nop are removed from the
-manifest (base owns those sites). Package keeps dest lea `0x4000d042` + trig
-`0x40006844` until MOP-39 claims the lea in the base (synth pad overlap).
-MOP-37 twin `2d1ac323…` already proved SETUP PMTR=PROB under Undo with that
-contribute shape; alone-sink verify-rejects on the rebuilt base. No catalog
-pin; no octabam promote. Left shared lea/base files to MOP-39.
+manifest (base owns those sites). After #25 the package is lea-free: only trig
+`0x40006844` plus `ot_lfo_pmtr_dest` contribute (base owns `0x4000d042`).
+MOP-37/MOP-43/MOP-49 `--dev` twins proved SETUP PMTR=PROB under Undo.
+MOP-49 (23 Nov 2026): main-tip twin `b20f20f1…` hardware `otUi` capture filed;
+audible/cycles still open. No catalog pin; no octabam promote.

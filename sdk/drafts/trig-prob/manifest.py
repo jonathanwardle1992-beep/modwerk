@@ -10,17 +10,16 @@ Panel edit: hold FUNC + TRACK n and turn LEVEL (callable; key path not
 wired yet). Default 127 (100%) so installing the module changes nothing
 until PROB is lowered or an LFO targets it.
 
-USB (MOP-40): runtime.json contributes tp_lfo_pmtr to ot_lfo_pmtr_dest
-(order 10). Alone-sink count poke, formatter detour and SETUP beq nop are
-gone — the base owns those after #21/#23; packages that still poke them
-verify-reject (MOP-37 twin 2d1ac323…).
+USB (MOP-40 / MOP-49): runtime.json contributes tp_lfo_pmtr to
+ot_lfo_pmtr_dest (order 10). Alone-sink count poke, formatter detour,
+SETUP beq nop and dest lea are base-owned after #21/#23/#25; packages that
+still poke them verify-reject (MOP-37 / MOP-43 twins).
 
-Kept in the package (base does not own these yet):
+Kept in the package:
 
-  0x4000d042  audio LFO engine destination lea+cmpi -> tp_dest_audio
-              (MOP-39 claims this in the base; leave lea work to that PR)
   0x40006844  new-trig voice starter -> tp_trig (mute-modes mt_trig)
 
+Base owns 0x4000d042 (mw_lfo_pmtr_dest) and resolves contributed words.
 Conflicts with mute-modes while both claim the new-trig starter; a
 base-owned trig-gate event would let both subscribe. Not listed in
 sdk/catalog.json until packages and evidence exist.
@@ -42,22 +41,14 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C. MOP-37 twin 2d1ac323…: alone-sink "
-               "verify rejected (base owns count/formatter/beq); private contribute "
-               "package (dest lea + trig + ot_lfo_pmtr_dest) showed SETUP PMTR=PROB "
-               "under Undo. Audible PROB and Keep not tested. Conflicts: mute-modes, synth.",
+    proof_note="Guards filled from local 1.40C. After #25 the package is lea-free "
+               "(trig + ot_lfo_pmtr_dest contribute). MOP-43/MOP-49 --dev twins showed "
+               "SETUP PMTR=PROB under Undo. Audible PROB and Keep not tested. "
+               "Conflicts: mute-modes (trig site).",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
     detours=(
-        Detour(
-            0x4000D042,
-            stock_guard(0x4000D042, 8, "412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e"),
-            "unit",
-            "tp_dest_audio",
-            "audio LFO destination lea: PMTR 30 -> tp_prob_w[track]",
-            pad_to=8,
-        ),
         Detour(
             0x40006844,
             stock_guard(0x40006844, 6, "27f17790db914b0847a6bd64cfef8523d1910193c6c550577e389ea506a68b94"),
