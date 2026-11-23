@@ -114,9 +114,14 @@ Not compared in detail. Deliberate change when installed: LFO SETUP PMTR count
 (40 authored × 16 V4 envelope; not chip timing). MOP-55: ot_emu `--mkii`
 PC-watch on a private TRIG PROB remix image; mid-PROB `tp_roll` = 32 authored
 (64/64 events), +8 `tp_trig` wrapper = 40. Upstream `make bus REMIX=test/cfmeter`
-composes after `git submodule update --init`. cfmeter `load` and 60 s `stress`
-stay **null**. See `evidence/usb-audible-mop52-2026-11-23.md` and
-`evidence/otemu-cycles-mop55-2026-11-23.md`.
+composes after `git submodule update --init`.
+
+**MOP-57 load/stress (ot_emu, not hardware):** stock `test/cfmeter-port` vs
+module + TRIG PROB under the same ~12 s MIDI flood; `cfmeter.py --dump`
+longest ISR **154.3 → 155.4 µs** (idle meter 0.00 both; no CF METER IDLE).
+62 s denser flood (~3,000 three-byte msg/s, 240 BPM): frames REACHED, dropped 0,
+hangs 0, stuck notes 0. See `evidence/cfmeter-load-stress-mop57-2026-11-23.md`,
+`evidence/usb-audible-mop52-2026-11-23.md` and `evidence/otemu-cycles-mop55-2026-11-23.md`.
 
 ## Resources
 
