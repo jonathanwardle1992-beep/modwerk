@@ -2,9 +2,9 @@
  * Reader of the ot_lfo_pmtr_dest table (events.json): audio LFO SETUP labels past
  * stock 0–29, the page PMTR count poke, the PMTR beq nop so SETUP uses WAVE's
  * descriptor-count clamp, and destination resolve for the lea stub in
- * lfo_pmtr_dest.s. Owned sites: formatter 0x4003bf64, count 0x400d38a8, encoder
- * beq 0x4003923c (MOP-34 twin: 6734→4e71). Dest lea at 0x4000d042 is coded but
- * not yet claimed: FM Synth’s LFO-depth pad at 0x4000d03e length 8 overlaps it. */
+ * lfo_pmtr_dest.s. Owned sites: dest lea 0x4000d042 (pad_to=8), formatter
+ * 0x4003bf64, count 0x400d38a8, encoder beq 0x4003923c (MOP-34 twin: 6734→4e71).
+ * FM Synth po_lfo3b migrated to 0x4000d03a pad 8 (MOP-39) so the lea claim fits. */
 #include <stdint.h>
 #include "loader.h"
 #include "modwerk_events.h"

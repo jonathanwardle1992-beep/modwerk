@@ -181,7 +181,9 @@
       "module": "e8c3e4fa",
       "bytes": 29810,
       "sha256": "6e5716540d78b652b272c364ddf398f688eb9dff7e2b926b2895e250341aaca7",
-      "path": "octatrack-modules/synth/0.1.2-experimental.mwrm"
+      "path": "octatrack-modules/synth/0.1.2-experimental.mwrm",
+      "lagsBehind": "0.1.3-experimental",
+      "lagReason": "0.1.3 moves po_lfo3b to 0x4000d03a for base ot_lfo_pmtr_dest lea ownership (MOP-39); USB package rebuild needs m68k-elf toolchain + machine-recipe recapture from OS 1.40C on the twin (cloud Ubuntu binutils lacks .base64; no OS image here)"
     },
     {
       "id": "quantizer",

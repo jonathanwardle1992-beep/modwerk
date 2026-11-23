@@ -1,12 +1,12 @@
 | SPDX-License-Identifier: MIT
 | ot_lfo_pmtr_dest stock seams (events.json; lfo_pmtr_dest.c). Formatter is owned
-| at 0x4003bf64. Dest lea stub at 0x4000d042 is assembled for when the base can
-| claim that site (blocked today by FM Synth's overlapping LFO-depth pad at
-| 0x4000d03e). SETUP encoder clamp is an own/poke at 0x4003923c (MOP-34 twin:
-| stock beq 6734 → nop 4e71; fall-through 0x4003923e) — no detour at 0x40038e04
-| and no jmp into 0x40039240 (that skips move.l d5,-(sp)). Displaced stock bytes
-| are zero placeholders the base build fills from the user's own OS: no stock
-| byte is carried.
+| at 0x4003bf64. Dest lea at 0x4000d042 (lea + cmpi; pad_to=8; rejoin 0x4000d04a)
+| jumps here. FM Synth po_lfo3b sits at 0x4000d03a pad 8 and rejoins at this lea.
+| SETUP encoder clamp is an own/poke at 0x4003923c (MOP-34 twin: stock beq 6734
+| → nop 4e71; fall-through 0x4003923e) — no detour at 0x40038e04 and no jmp into
+| 0x40039240 (that skips move.l d5,-(sp)). Displaced stock bytes are zero
+| placeholders the base build fills from the user's own OS: no stock byte is
+| carried.
         .text
         .global mw_lfo_pmtr_format, mw_lfo_pmtr_dest
         .equ    SPRINTF, 0x40013a08
@@ -31,8 +31,8 @@ modwerk_stock_4003bf64_8:
         jmp     0x4003bf6c
 
 | ---- destination lea @ 0x4000d042 (lea + cmpi; pad_to=8) -------------------
-| Not yet an events.json owned site (synth overlap). When claimed, build_core
-| patches a jmp here. d4 = PMTR index, a5 = voice base, a0 = stock staging.
+| Owned site: build_core patches a jmp here. d4 = PMTR index, a5 = voice base,
+| a0 = stock staging (synth po_lfo3b preserves a0 across its mute).
 mw_lfo_pmtr_dest:
         lea     -20(%sp),%sp
         movem.l %d0-%d1/%a0,4(%sp)

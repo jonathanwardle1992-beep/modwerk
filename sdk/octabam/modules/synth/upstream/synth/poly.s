@@ -116,7 +116,7 @@
 | track, five times the sample tracks' 0.2. Sample tracks: untouched.
 |
 | ALSO HERE: po_lfo3 / po_lfo3b (detours at the depth read of the LFO engine's
-| two copies, 0x40003ca4 and 0x4000d03e: LFO 3's depth is read as 0 on a track
+| two copies, 0x40003ca4 and 0x4000d03a: LFO 3's depth is read as 0 on a track
 | whose playing voice is a synth, whatever VOIC -- its slots are VOIC and CHRD
 | there, and LFO 3's default PMTR is PTCH, so a chord byte read as its depth
 | was a pitch LFO: the same key gave a different pitch each press) and
@@ -2562,20 +2562,22 @@ po_fi_satp:
         move.l  #0x7fff0000,%d1
         bra     po_fi_put
 
-| ==== po_lfo3: the LFO engine's depth read (jmp, 8 bytes), twice ==================
-| The engine exists twice in the OS, the same code: a routine at 0x40003b90
-| and a copy inlined in the frame builder at 0x4000cf40 (the one that runs
-| for the audio tracks' frames). At the depth read of both -- `mvsw
-| %a2@(0x12,%d2:l:2),%d0; lea %a0@(0,%d4:l:2),%a1` at 0x40003ca4 and at
-| 0x4000d03e -- d2 = the LFO (2 = LFO 3), a4 = the track's LFO state
-| (LFO_STATE + 8 * track), a2 = its fp record, a0 = its staging record. On a
-| track playing a synth voice LFO 3's depth reads as 0, whatever VOIC: the
-| chord byte modulates nothing. d1/d3/d4/d7 are dead here (reloaded by the
-| code that follows); a0 is done with. The stubs share po_lfo3_depth.
+| ==== po_lfo3 / po_lfo3b: LFO engine depth read ==================================
+| The engine exists twice: routine 0x40003b90 (site 0x40003ca4 pad 8 → po_lfo3)
+| and the frame-builder copy at 0x4000cf40. The frame-builder site was
+| 0x4000d03e pad 8 (depth+lea); that overlapped Modwerk's ot_lfo_pmtr_dest lea
+| at 0x4000d042. Migrated to 0x4000d03a pad 8: stock
+| `blt.s 0x4000d03e; movea.l a5,a0; mvs.w ...` (cmp.l at 0x4000d038 sets CCR).
+| Rejoin 0x4000d042 — base owns lea+cmpi (pad_to=8). Do not plant at 0x4000d03c
+| alone: stock blt.s would land mid-jmp. d2 = LFO index (2 = LFO 3), a4 = track
+| LFO state, a2 = fp record. On a synth track LFO 3's depth reads as 0.
 po_lfo3:
         bsr     po_lfo3_depth
         jmp     0x40003cac
 po_lfo3b:
+        blt.s   po_l3b_a0                | displaced: stock blt.s -> depth
+        movea.l %a5,%a0                  | displaced
+po_l3b_a0:
         move.l  %a4,%d1
         subi.l  #LFO_STATE,%d1
         bne     po_l3b_depth
@@ -2583,11 +2585,25 @@ po_lfo3b:
         bne     po_l3b_depth
         bsr     po_tick                  | track 0, LFO 3: the clock, once a frame
 po_l3b_depth:
-        bsr     po_lfo3_depth
-        jmp     0x4000d046
+        mvs.w   0x12(%a2,%d2.l*2),%d0    | displaced: the depth (lea is base-owned)
+        cmpi.l  #2,%d2
+        bne     po_l3b_done
+        move.l  %a0,-(%sp)               | stock lea at 0x4000d042 still needs a0
+        move.l  %a4,%d1
+        subi.l  #LFO_STATE,%d1
+        lsr.l   #3,%d1
+        lsl.l   #7,%d1
+        lea     sy_state(%pc),%a0
+        tst.b   S_ON(%a0,%d1.l)
+        beq     po_l3b_rest
+        moveq   #0,%d0                   | muted
+po_l3b_rest:
+        movea.l (%sp)+,%a0
+po_l3b_done:
+        jmp     0x4000d042
 po_lfo3_depth:
         mvs.w   0x12(%a2,%d2.l*2),%d0    | displaced: the depth
-        lea     (%a0,%d4.l*2),%a1        | displaced
+        lea     (%a0,%d4.l*2),%a1        | displaced (routine copy only)
         cmpi.l  #2,%d2
         bne     po_l3_back
         move.l  %a4,%d1                  | (whatever VOIC: slot 5 is the chord byte on a synth track,
