@@ -71,3 +71,14 @@ Unmeasured. Authored ROM is one ColdFire unit (PERSONALIZE checkbox, getter/sett
 ## OT UI capture evidence
 
 Pending: PERSONALIZE with PLAY START selected, empty and ticked. Never commit firmware, dumps or cards.
+
+## Catalogue blockers (honest)
+
+| Gate | Status |
+| --- | --- |
+| Parked under `sdk/drafts/` only | Required |
+| USB Keep/Undo of this tip | **Open** (MOP-28 did not re-try) |
+| PERSONALIZE LCD + provenance | **Open** |
+| Measured `evidence/performance.json` | Stub only (nulls) |
+| Coexistence with Mute Modes | **Blocked** on base-owned PERSONALIZE table — see `docs/OCTATRACK_PERSONALIZE_TABLE.md` |
+| Catalog / `sdk/octabam/modules/` | Forbidden until the above |

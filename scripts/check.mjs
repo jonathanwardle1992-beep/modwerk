@@ -55,7 +55,7 @@ const documentationOnly = !buildOnly && !!base && readChangeScope({ root, base }
 // The combined module list and changelog are generated, never committed; write them as npm ci does before anything reads them.
 let passed = await run('prepare')
 // Reject stale notices/catalog before generation can overwrite the evidence of staleness.
-if (!buildOnly && passed) passed = await run('licenses:check') && await run('machines:check') && await run('modules:check', base ? ['--base', base] : [])
+if (!buildOnly && passed) passed = await run('licenses:check') && await run('machines:check') && await run('modules:check', base ? ['--base', base] : []) && await run('drafts:park-check')
 // Every active Octatrack module must still install beside every other (declarations only, no firmware), and the card
 // builder's native pair checks must be current, proved and flagged.
 if (!buildOnly && !documentationOnly && passed) passed = await run('elekloader:check') && await run('modules:compat') && await run('modules:pairs')

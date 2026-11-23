@@ -61,7 +61,7 @@
     ],
     "limitations": [
       "OS 1.40C. 0.1.9 card (ELEK PS 0.1.9, SHA-256 6e94a54bfe082ae0e11919d14f33fc4d5f00dc720a672160d53bea7a256ca316): with X, every [PLAY] starts from step 1. 0.1.0–0.1.8 failed as in TESTING.md. USB Keep/Undo and ot_emu untested.",
-      "Conflicts with Mute Modes: both relocate the PERSONALIZE tables and poke the ANDY restore length.",
+      "Conflicts with Mute Modes: both relocate the PERSONALIZE tables, poke ANDY pea 0x64→0x70, and claim free word 0x800000dc. Coexistence needs a base-owned PERSONALIZE row table (docs/OCTATRACK_PERSONALIZE_TABLE.md).",
       "MIDI START / CONTINUE / STOP do not follow this setting.",
       "An OS upgrade resets PERSONALIZE."
     ]

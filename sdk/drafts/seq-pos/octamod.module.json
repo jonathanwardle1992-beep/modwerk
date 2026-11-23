@@ -53,17 +53,26 @@
     "effectId": null,
     "location": "Audio tracks",
     "conflicts": [
-      "playmodes"
+      "playmodes",
+      "seq-reset",
+      "slice-num",
+      "swing-lfo",
+      "time-stretch",
+      "track-len",
+      "track-phase-offset",
+      "track-speed-lfo",
+      "trig-prob"
     ],
     "uiClaims": [
       "key:FUNC+TRACK+LEVEL",
       "key:FUNC+TRACK+NO"
     ],
     "limitations": [
+      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "Also UI-claim conflict with trig-prob / track-len on FUNC+TRACK+LEVEL (and track-len on FUNC+TRACK+NO); listed in conflicts.",
       "Draft: parked under sdk/drafts/seq-pos/ with production SPOS=37 (pad_to=8); not in the configurator until packages and fuller evidence exist.",
       "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
-      "SPOS uses PMTR index 37 (PROB=30, RST=31, SLIC=32, SWING=33, TSPD=34, TLEN=35, PHAS=36). Intended conflict with Trig Prob (separate draft PR) on FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A base-owned LFO-destination table is the intended follow-up.",
       "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
       "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
       "Enable / SPOS words are DRAM-only in this draft and do not survive reboot.",

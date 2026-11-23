@@ -22,7 +22,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. No USB package has been built.
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25 (see Hardware / evidence); Keep and LEVEL audio/MIDI separation on that package remain open.
 
 ## What was reported
 
@@ -36,7 +36,7 @@ Reported for that card:
 4. MIDI button off writes the audio field only. MIDI button on writes the MIDI field only. The other side stays as it was.
 5. The footer shows the stock fraction (`MTn:+1/384` or `MTn:ON GRID`). The lane is dashes, a centre 0, and a cursor that sits on that 0 when the value is on grid.
 
-Earlier private cards failed as the author reported them: a crash from a stub in the trailing pad, no visible row, both list counts at five so REC.TRG sat outside the border, LEVEL dead on audio, the cursor one step off grid, and a pot turn that wrote both audio and MIDI. Do not treat those cards as a pass. MICRO T9 is the reported pass. This module package has not been flashed.
+Earlier private cards failed as the author reported them: a crash from a stub in the trailing pad, no visible row, both list counts at five so REC.TRG sat outside the border, LEVEL dead on audio, the cursor one step off grid, and a pot turn that wrote both audio and MIDI. Do not treat those cards as a pass. MICRO T9 is the reported behaviour pass for that different card image. This tip's private package `53a3e55d…` was USB Undo'd (MOP-25) with mid-trial LCD showing MICRO T; LEVEL offset / MIDI-side writes and Keep were not closed.
 
 ## Stock flows
 
@@ -58,7 +58,7 @@ Unmeasured. One ColdFire unit, thirteen detours, one LEVEL pointer and the row-i
 
 ## Hardware
 
-Reported on the private MICRO T9 card only, as above. USB Keep/Undo of this package is untested. The LCD captures below are emulator frames, not a hardware result. Drop USB trial notes under `evidence/` (see `evidence/README.md`); do not invent Keep or audible claims.
+Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); Keep still open. Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent Keep, LEVEL-offset proof, or catalogue pins.
 
 ## OT UI capture evidence
 
