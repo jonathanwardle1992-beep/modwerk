@@ -16,6 +16,10 @@ Stock sites (OS 1.40C; fill_guards.py + INVESTIGATION.md):
   0x40006844  new-trig voice starter -> tp_trig (mute-modes mt_trig)
   0x4003bf64  audio LFO PMTR formatter -> tp_format (PROB label)
   0x400d38a8  audio LFO page PMTR value count 30 -> 31
+  0x4003923c  LFO page-2 encoder: NOP the beq that skips PMTR (d4==0)
+             past the descriptor-count clamp WAVE already uses
+             (stock `beq.s` 6734 -> nop 4e71). Without this, SETUP
+             sticks at index 29 and wraps to 0 even when count is 31.
 
 Conflicts with mute-modes while both claim the new-trig starter; a
 base-owned trig-gate event would let both subscribe. Not listed in
@@ -39,9 +43,9 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C; USB RAM trial+Undo on base 6d23e888… "
-               "(22 Nov 2026) after clearing Mute Modes and FM Synth site conflicts. "
-               "Audible PROB and Keep not tested. Conflicts: mute-modes, synth.",
+    proof_note="Guards filled from local 1.40C. USB Undo on twin a7227df2… (23 Nov 2026): "
+               "beq-nop @0x4003923c + count 31 → SETUP PMTR selects index 30, LCD shows PROB "
+               "(package f1463b5d…). Audible PROB and Keep not tested. Conflicts: mute-modes, synth.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
@@ -76,6 +80,17 @@ MODULE = Module(
             stock_guard(0x400D38A8, 4, "560231689713a5933b6c8ac3e6b2f243730e49e1c6b0c610c41e8e8dad26044c"),
             H("0000001f"),
             "audio LFO page PMTR count 30 -> 31 (+ PROB)",
+        ),
+        # LFO page-2 encoder at 0x40038e04: after picking audio/MIDI P,
+        # `tst.l d4; beq.s` at 0x4003923c skips the descriptor-count
+        # clamp when encoder A is PMTR (d4==0). WAVE (d4==1) keeps the
+        # clamp and respects a count poke; PMTR does not. NOP the beq
+        # so PMTR uses count[6]-1 as max (MOP-34).
+        Poke(
+            0x4003923C,
+            stock_guard(0x4003923C, 2, "c874bc29e99f2e67290d6cdb1caa2a67a4d8ec079434fef4eaa0715e902f4ac1"),
+            H("4e71"),
+            "LFO SETUP PMTR encoder: nop beq that skipped descriptor-count clamp",
         ),
     ),
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
