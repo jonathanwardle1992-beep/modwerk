@@ -1,0 +1,113 @@
+# Trig Prob testing
+
+## Publish ceiling (2026-11-22 / 23)
+
+Parked under `sdk/drafts/trig-prob/` (same pattern as #12 / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into
+`sdk/catalog.json`, build public packages, or forge
+`sdk/trig-prob-build-approval.json`.
+
+| Gate | Status |
+| --- | --- |
+| Source draft (`unit.s`, docs, thumbnail) | In PR #3 under `sdk/drafts/trig-prob/` |
+| `fill_guards.py` against original 1.40C + wired `manifest.py` | Done (self-hosted) |
+| Private ABI7 USB package | Done (872 B, sha `934ed0cee55dc6cc…`) — not published |
+| USB RAM trial + Undo | Done on base `6d23e888…` (10 s + 50 s; see Hardware) |
+| Publication-tree CI / PR mergeability | Green on `7ea91317f` (rebased onto main `#12` / `356762794`); mergeable `CLEAN` |
+| Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
+| Audible PROB / LFO→PROB / panel key path | **Blocked** — needs `--dev` Modwerk base + USB panel/`rec` (or equivalent) |
+| Catalog list / public packages / forge approvals | **Forbidden** until audible/panel evidence + owner review |
+
+### Promotion checklist (after drafts land)
+
+1. Flash / boot a `--dev` Modwerk base; rebuild private package if source moves.
+2. Observe audible fire-gate at low PROB and LFO→PROB modulation; note Keep vs Undo.
+3. Wire + measure FUNC+TRACK+LEVEL (or document intentional omission) with toast/`key` evidence.
+4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, qualification evidence, owner review — never force-list ahead of that.
+
+## Commands and exact revision
+
+Branch `cursor/trig-prob-lfo-f056`. Guards filled from local original OS 1.40C
+(`sha256 164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`).
+
+```sh
+python3 sdk/drafts/trig-prob/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# wired into manifest.py (detours + PMTR count poke), then private:
+python3 -B sdk/runtime/loader/build.py --octabam trig-prob --name "TRIG PROB" \
+  --upstream ~/.cache/modwerk-upstream/elekloader -o trig-prob.mwrm
+```
+
+Private package (not catalog-listed): **872 bytes**, module `9f1abc2a`,
+sha256 `934ed0cee55dc6cc2f8a0f592bf4730154a37432c1228d7d4e56a2c90ba78cd0`,
+ABI 7, 4 stock-code sites, 0 hooks. No `sdk/catalog.json` entry.
+
+## Hardware (DESKTOP-JH92J0W, 22 Nov 2026)
+
+| Field | Value |
+| --- | --- |
+| Unit | Octatrack MKII over USB (Modwerk vendor interface) |
+| OS | 1.40C |
+| Base SHA-256 | `6d23e888c47ab959762044c4facaa0b2b55fed85527284f38f3cea4d80beb58a` |
+| Package digest | `934ed0cee55dc6cc2f8a0f592bf4730154a37432c1228d7d4e56a2c90ba78cd0` |
+| Path | `npm run device -- try …/trig-prob.mwrm --seconds 10` (no `--accept`) |
+| Agent | `bc-f962ad21-b411-58cf-9fd4-e569bd794592` (MOP-8) |
+
+### Observed
+
+1. **First try** with Mute Modes + FM Synth live: loader **refusal 3 (CONFLICT)**.
+   - Mute Modes claims `0x40006844` (declared).
+   - FM Synth (`synth`) claims `0x4000d03e` pad 8, which **overlaps** Trig Prob’s
+     destination lea at `0x4000d042` (new finding; in `compatibility.conflicts`).
+2. After temporary USB removal of Mute Modes and FM Synth (accepted removals so
+   sites were free): **trial ran 10 s**, DIAG `slot running`, ticks advancing,
+   then **rolled back** (Undo). Active digest restored to the pre-trial set.
+3. **Self-test after Undo:** passed; modules 22/22 intact (Mute Modes still
+   absent; FM Synth later re-accepted). Peaks CPU 83.4% T1–4 51.9% T5–8 83.5%.
+4. **FM Synth restore:** `try public/.../synth/0.1.2-experimental.mwrm --accept` OK.
+5. **Mute Modes restore (first session):** published `0.2.1-experimental.mwrm` → refusal **1 (MALFORMED)**.
+
+### Follow-up (MOP-15/16, same host, 22 Nov 2026 evening)
+
+6. **Mute Modes restored** with known-good `dist/.../mute-modes/0.2.2-experimental.mwrm`
+   (`d8b871e3…`) via `try --accept`. Inventory shows `73bab3b1`; survived a later
+   unit reboot from the card set. Published **0.2.1** blob remains MALFORMED.
+7. Additional **50 s** private-package Undo trial after clearing Mute Modes + FM Synth;
+   DIAG slot running throughout; rolled back.
+8. Temporary `--accept` of Trig Prob to attempt LFO SETUP capture: inventory listed
+   `TRIG PROB`; self-test **23/23 intact**. **Panel keys/screen refused** — flashed
+   base `6d23e888…` is not `--dev`. Module then removed; Mute Modes 0.2.2 + FM Synth
+   restored again.
+
+### Not observed
+
+- FUNC+TRACK+LEVEL panel edit (key path still unwired; base also non-`--dev`).
+- Audible probability / LFO→PROB behaviour (no USB audio `rec` tool; non-`--dev` base).
+- Frontend MCP `device_review` / `device_trial` (module not in catalog /
+  prepared-ports allowlist; used `device.mjs try` instead).
+- Keep / card persistence of Trig Prob (Undo only, by design).
+- OT UI captures of toast / LFO SETUP PMTR=PROB (USB screen path unavailable).
+
+## Stock flows
+
+Not compared in detail. Deliberate change when installed: LFO SETUP PMTR count
+30→31 and label PROB for index 30.
+
+## Performance
+
+Unmeasured beyond DIAG during the 10 s trial (slot running, no new refusal
+spike attributed to the module). `evidence/performance.json` remains a template.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8
+base bytes + RNG + toast), a few stock pokes/detours, no DSP memory.
+
+## Draft release notes (not a catalog changelog)
+
+Parked in `sdk/drafts/` until publication evidence is complete. Community changelogs are for catalog modules only.
+
+### 0.1.0-experimental (2026-11-22)
+
+- Per-track trig probability (0–100%) with LFO PMTR destination PROB (index 30) and a new-trig fire gate.
+- Stock sites guarded from local OS 1.40C; private USB package RAM-trialled with Undo (audible PROB and Keep not tested).
+- Conflicts with Mute Modes (trig site) and FM Synth (LFO destination overlap). FUNC+TRACK+LEVEL key path still unwired; not in the configurator yet.
+

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "id": "trig-prob",
+  "key": "TRIG PROB",
+  "name": "Trig Prob",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: per-track trig probability, LFO PMTR PROB destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "TRIG PROB",
+    "family": "Sequencer",
+    "summary": "Per-track trig probability (0\u2013100%) that LFOs can modulate through a new PMTR destination, PROB.",
+    "overview": "Trig Prob gives each audio track a probability percentile. Trigs that would fire are kept or dropped by a roll against that value. PMTR gains PROB so any audio-track LFO can modulate the percentile with stock depth, waves, locks and scenes. Default 100% leaves stock firing unchanged until you edit or modulate it.",
+    "highlights": [
+      "Per-track probability 0\u2013100% (internal 0\u2013127)",
+      "LFO SETUP: PMTR = PROB (index 30)",
+      "FUNC + TRACK + LEVEL edits the track\u2019s base probability",
+      "Default 100%: installing the module alone changes nothing"
+    ],
+    "usage": [
+      "Hold FUNC + TRACK n and turn LEVEL to set that track\u2019s probability.",
+      "In LFO SETUP set PMTR to PROB and raise DEP to modulate the percentile."
+    ]
+  },
+  "access": {
+    "location": "FUNC + TRACK + LEVEL for the base; LFO SETUP \u2192 PMTR = PROB for modulation",
+    "steps": [
+      "Select an audio track with trigs.",
+      "Hold FUNC and the TRACK key, turn LEVEL to set PROB (toast Tn PROB xx%).",
+      "Hold FUNC and press LFO; set PMTR to PROB and adjust DEP / WAVE / TRIG."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "PROB",
+      "default": 127,
+      "count": 128,
+      "doc": "Per-track trig probability. 127 = 100% (always fire), 0 = never. Edited with FUNC+TRACK+LEVEL; LFO PMTR PROB writes the live word.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks",
+    "conflicts": [
+      "mute-modes",
+      "synth"
+    ],
+    "uiClaims": [
+      "key:FUNC+TRACK+LEVEL"
+    ],
+    "limitations": [
+      "Not in the configurator (no sdk/catalog.json entry) until a reviewed release.",
+      "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
+      "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
+      "Conflicts with FM Synth (synth): its LFO depth detour at 0x4000d03e pad 8 overlaps the PMTR destination lea at 0x4000d042.",
+      "Panel bases are DRAM-only in this draft and do not survive reboot; FUNC+TRACK+LEVEL key path still unwired.",
+      "USB RAM trial+Undo observed; audible probability and Keep not tested."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 base bytes, RNG and toast buffer. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per new trig and per LFO frame when PMTR=PROB",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "One probability roll per new trig; destination lea redirect when PMTR is PROB.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks rolling every step; up to three LFOs per track on PROB.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A short roll on each new trig and a compare on the LFO destination lea when PMTR is PROB. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Guards filled from local 1.40C; private ABI7 package built; USB RAM trial 10s then Undo on base 6d23e888… after temporarily clearing Mute Modes and FM Synth conflicts. Audible PROB and Keep not tested.",
+    "hardwareStatus": "partial",
+    "evidenceRevision": "cf45e132dee651205962ed9e660b6caf59ca50a3",
+    "gates": [
+      "modules/trig-prob/verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}

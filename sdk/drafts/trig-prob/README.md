@@ -1,0 +1,89 @@
+# Trig Prob
+
+Version: `0.1.0-experimental` · author: [@jonathanwardle1992-beep](https://github.com/jonathanwardle1992-beep)
+
+Per-track trig probability (0–100%) that any audio-track LFO can modulate
+through a new PMTR destination, **PROB**. ColdFire only (no DSP, no effect
+slot). Original OS 1.40C.
+
+**Experimental / not catalog-listed.** Stock guards are filled from local
+1.40C; a private ABI7 USB package was built and RAM-trialled with Undo on
+a Modwerk base (see [TESTING.md](TESTING.md)). Still conflicts with Mute
+Modes and FM Synth; panel LEVEL path unwired; not in `sdk/catalog.json`.
+See [INVESTIGATION.md](INVESTIGATION.md).
+
+![Trig Prob thumbnail: probability bars feeding LFO PMTR PROB](presentation/thumbnail.svg)
+
+## Overview
+
+Stock Octatrack has trig conditions (A:B, FILL, …) but no continuous
+per-track probability percentile that LFOs can address. Trig Prob adds
+one:
+
+- Each audio track has a probability 0–127 (shown as 0–100%).
+- Default **127 (100%)**: installing the module alone does not change
+  which trigs fire.
+- Lower the value (or modulate it) and each would-be trig is kept or
+  dropped by a roll against that percentile.
+- On LFO SETUP, **PMTR** gains **PROB** (index 30). Point an LFO at it and
+  use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move DEP
+  or the destination path apply through stock.
+
+Tempo, track speed, swing and trig conditions stay stock. Probability runs
+after stock has decided a trig would fire.
+
+## Controls
+
+| Control | Access | Values | Default |
+| --- | --- | --- | --- |
+| PROB (per track) | Hold **FUNC** + **TRACK n**, turn **LEVEL** | 0–100% (internal 0–127) | 100% |
+| LFO → PROB | LFO SETUP → **PMTR = PROB** | stock LFO page | — |
+
+No effect slot and no Part knob page of its own. The live value LFOs write
+is the destination halfword for that track (`tp_prob_w`); the panel edits
+the base byte and refreshes that word.
+
+## Usage
+
+### Quick tutorial
+
+1. Include Trig Prob in a private/native build once guards are filled (not
+   yet offered in the public configurator). Select an audio track with a
+   steady pattern of trigs.
+2. Hold FUNC and the track’s TRACK key, turn LEVEL down to about 50%. You
+   should hear roughly half the trigs; the toast reads `Tn PROB 50%`.
+3. Hold FUNC and press LFO. Set PMTR to PROB, WAVE to RND or SQR, DEP up,
+   TRIG to HOLD or FREE. Probability now moves with the LFO. Stop or set
+   PROB back to 100% to restore every trig.
+
+## Compatibility and limitations
+
+- OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
+  are not wired.
+- **Conflicts with Mute Modes** while both would claim the new-trig voice
+  starter (`0x40006844`). A future base-owned trig-gate event should
+  replace that conflict.
+- Stock trig conditions still run; probability is an extra gate after
+  them (intended). Not verified beside Play Modes’ remapped steps.
+- Opening a project that somehow stored PMTR=30 without the module is
+  undefined until the label/count behaviour without the module is
+  measured (expected: stock clamps or draws an empty label).
+- Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
+
+## Tests and measurements
+
+See [TESTING.md](TESTING.md). No performance record or hardware report
+yet; `evidence/performance.json` is a coldfire template placeholder.
+
+## Authorship and licences
+
+jonathanwardle1992-beep: design, ColdFire unit, documentation and
+thumbnail. MIT, [LICENSE](LICENSE). Site plan cites published octabam
+LFO and playmodes notes (addresses and SHA-256 guards only; no stock
+bytes). No Elektron firmware or extracted tables are included.
+
+## Screens and audio
+
+UI captures of FUNC+TRACK+LEVEL and LFO SETUP with PMTR=PROB are not made
+yet. They must be real black-and-white LCD pixels (emulator framebuffer
+or hardware). The module makes no sound of its own.
