@@ -1,0 +1,54 @@
+# Track Speed LFO testing
+
+## Commands and exact revision
+
+Draft on branch `cursor/track-speed-lfo-fc33`. Linked `unit.s` is the
+**production TSPD=34** ColdFire unit (`pad_to=8` dest + formatter).
+`unit.stub.s` is the MOP-16 USB Undo evidence stub (temporary index 31).
+
+```sh
+python3 sdk/drafts/track-speed-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste any missing guards (especially 0x4000d07a for ts_lfo_store), then:
+npm run module:doctor -- track-speed-lfo
+npm run module:verify -- track-speed-lfo --os <your 1.40C update>
+npm run modules:compat -- track-speed-lfo
+```
+
+`verify.py` only prints readiness notes; it is not a behavioural gate.
+
+## Hardware and audio quality
+
+### Reported — MOP-16 stub (22 Nov 2026)
+
+Self-hosted USB RAM trial of the **index-31** pad_to=8 stub on base
+`6d23e888…` (not `--dev`). Private package 282 B `3a83ba0a…`. 10 s trial;
+**Undo/rollback**. No Keep. Audible / panel not observed. Details:
+[evidence/usb-ram-trial-2026-11-22.md](evidence/usb-ram-trial-2026-11-22.md).
+
+### Pending — production TSPD=34
+
+- Wire `ts_lfo_store` after confirming `0x4000d07a` stock_guard; private package.
+- Eight tracks with different SCALE bases in PER TRACK mode; isolation when
+  modulating one track via PMTR=TSPD.
+- LFO → TSPD with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
+- NORMAL vs PER TRACK; Part save/reload.
+- Beside Euclid (dest-store publish, not Euclid’s frame site).
+
+## Stock flows
+
+Pending on store publish. Compare with/without: SCALE page, LFO SETUP PMTR
+list (+5 slots alone: holes 30..33, **TSPD** at 34), pattern change,
+SAVE/LOAD project.
+
+## Performance
+
+Not run. ColdFire template at `evidence/performance.json`.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8 dirty
+bytes + 2-byte sink), a few stock pokes/detours, no DSP memory.
+
+## OT UI capture evidence
+
+Pending: SCALE page (PER TRACK) and LFO SETUP with PMTR=TSPD.

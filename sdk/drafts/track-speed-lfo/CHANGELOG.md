@@ -1,0 +1,22 @@
+# Track Speed LFO — draft release notes
+
+Catalog `src/community/module-changelogs/` entries are for listed modules
+only. Keep this file until the module is promoted out of `sdk/drafts/` and
+listed in `sdk/catalog.json`.
+
+## 0.1.0-experimental — 2026-11-22
+
+- Draft: maps per-track scale/speed (SCALE page, indices 0–6 / 2X–1/8X) to
+  LFO PMTR destination TSPD at index **34**, with shadow halfwords, dirty
+  publish into the pattern track scale byte, and sync from the stock SCALE
+  menu when not driven.
+- PMTR index 34 follows the coordinated map 30 PROB / 31 RST / 32 SLIC /
+  33 SWING / 34 TSPD. Alone, count poke grows 30→35 and sinks 30..33.
+  Documents the shared base-owned PMTR extension table need.
+- Linked `unit.s` is the **production** ColdFire unit: pad_to=8 dest lea
+  (rejoin `0x4000d04a`), TSPD formatter, count 35. `ts_lfo_store` is coded
+  (Seq Reset site `0x4000d07a`) but deferred in the manifest until its
+  stock_guard is pasted. MOP-16 USB Undo stub retained as `unit.stub.s`
+  (temporary index 31).
+- Staged in `sdk/drafts/track-speed-lfo/` — **not** force-listed. Audible
+  TSPD=34 / Keep / measured cycles still open.
