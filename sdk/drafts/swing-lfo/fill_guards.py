@@ -20,7 +20,8 @@ BASE = 0x40000400
 
 # (name, address, length, note)
 SITES = (
-    ("sw_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → sw_dest_audio"),
+    ("sw_dest_audio lea+cmpi", 0x4000D042, 8, "audio LFO destination lea+cmpi → sw_dest_audio (pad_to=8)"),
+    ("sw_after_store", 0x4000D07A, 6, "audio LFO store + next insn → sw_after_store (confirm span)"),
     ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke ≥ 34 for SWING index 33"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
     ("euclid frame (avoid)", 0x4000D562, 6, "post-LFO frame site Euclid owns; prefer store hook"),
@@ -51,8 +52,7 @@ def main() -> int:
         print(f"# bytes {span.hex()} " + (f"u32={value} " if value is not None else "") + f"@ {addr:#x}")
         print(f'stock_guard({addr:#x}, {length}, "{sha}")')
         print()
-    print("# Locate the halfword store that follows lea at 0x4000d046 (a1 = dest).")
-    print("# Wire that site to sw_after_store so publish does not need Euclid's frame hook.")
+    print("# Wire sw_after_store only after confirming the 0x4000d07a span / 0x4000d080 rejoin.")
     print("# Also locate: PMTR formatter/label table (descriptor A[6] @ 0x400d38d8)")
     print("# and append the SWING label for index 33.")
     print("# Draft PMTR map: 30=PROB, 31=RST, 32=SLIC, 33=SWING; next free ≥ 34.")

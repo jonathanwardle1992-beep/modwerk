@@ -53,11 +53,12 @@
     "conflicts": [],
     "uiClaims": [],
     "limitations": [
-      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft under sdk/drafts/; not in the configurator (no force-list).",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 33 = SWING (siblings: 30=PROB, 31=RST, 32=SLIC). Alone poke count ≥ 34; co-install still collides on the count poke until a base-owned LFO-destination table owns growth.",
+      "PMTR index 33 = SWING (siblings: 30=PROB, 31=RST, 32=SLIC). Alone poke count ≥ 34 and sink 30..32; co-install still collides on the count poke until a base-owned LFO-destination table owns growth.",
+      "Store-site publish detour (0x4000d07a) deferred until span/rejoin confirmed; dest lea pad_to=8 is wired.",
       "Swing step masks are not LFO destinations in this version.",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "USB RAM Undo observed only on a temporary index-31 stub; production SWING=33 not re-trialed. Audible swing, ot_emu and Keep untested."
     ]
   },
   "resources": {

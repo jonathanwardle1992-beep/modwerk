@@ -30,4 +30,8 @@ Agent: bc-e8a5b0c4-9a46-51bd-9b97-38e6437c5652
 ## Note
 
 4-byte lea-only rejoins at `0x4000d046` reboot this unit; use trig-prob's pad_to=8 / `0x4000d04a` pattern.
-Production PMTR index remains the draft's allocated slot once a base-owned destination table exists.
+
+This trial covers the **temporary** evidence stub only (`unit.evidence-stub.s`).
+Production `unit.s` now targets **SWING = 33** with count poke ≥ 34; that path
+has **not** been re-trialed here. Do not treat this note as production-index
+hardware evidence.

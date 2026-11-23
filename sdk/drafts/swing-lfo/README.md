@@ -7,10 +7,12 @@ Maps each audio track’s **swing amount** to a new LFO **PMTR** destination,
 effect slot). Original OS 1.40C.
 
 **Draft** under `sdk/drafts/swing-lfo/` (outside the publication tree).
-Stock-guard hashes, native packages, emulator and hardware evidence are
-not done yet. The module is **not** listed in `sdk/catalog.json` and does
-not appear in the configurator until those land. See
-[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
+Production target is PMTR **SWING = 33** with count poke ≥ 34 and
+ColdFire **pad_to=8** dest. Store-site publish is deferred; USB Undo was
+only observed on a temporary index-31 stub (see
+`evidence/usb-ram-trial-2026-11-22.md`). **Not** listed in
+`sdk/catalog.json` (no force-list). See [INVESTIGATION.md](INVESTIGATION.md)
+and [TESTING.md](TESTING.md).
 
 ![Swing LFO thumbnail: track swing grid feeding LFO PMTR SWING](presentation/thumbnail.svg)
 
@@ -102,4 +104,5 @@ Catalog notes are added only when the module is listed. Until then:
   publish into the pattern track byte, and sync from the stock menu when
   not driven.
 - PMTR assignment: 30=PROB, 31=RST, 32=SLIC, 33=SWING (next free ≥ 34).
+  Alone sinks 30..32; count poke ≥ 34. Dest uses pad_to=8; store hook deferred.
 - Prefer LFO dest-store publish over Euclid’s post-LFO frame site.

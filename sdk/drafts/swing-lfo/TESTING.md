@@ -59,12 +59,17 @@ bytes), a few stock pokes/detours, no DSP memory.
 
 ## Hardware
 
-Untested on this draft revision.
+Production SWING=33 path: **not re-trialed**. See
+`evidence/usb-ram-trial-2026-11-22.md` for the temporary stub only.
 
 ## OT UI capture evidence
 
 Pending: TRACK TRIG EDIT → SWING and LFO SETUP with PMTR=SWING.
 
 ## MOP-16 (22 Nov 2026)
-- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888�` (pad_to=8 dest stub).
+
+- fill_guards OK; private USB package; RAM Undo ~10 s on base `6d23e888…`
+  for a temporary pad_to=8 dest stub (count 32 / index 31).
+- Production unit now uses SWING=33 / count ≥ 34; that tip needs a fresh
+  USB trial before claiming production-index hardware evidence.
 

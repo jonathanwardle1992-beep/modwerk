@@ -47,9 +47,9 @@ stock LFO stores into destination words. Values above 30 clamp on publish.
 | what | address | note |
 | --- | --- | --- |
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
-| destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sw_dest_audio** |
-| continue | `0x4000d046` | after the lea |
-| dest store | **fill** after `0x4000d046` (seq-reset notes `0x4000d07a`) | halfword store via `a1` → **sw_after_store** |
+| destination lea+cmpi | `0x4000d042` | 8 bytes; pad_to=8 → **sw_dest_audio** |
+| continue | `0x4000d04a` | after displaced `cmpi.w #0x7f00,d0` (4-byte lea-only rejoin at `0x4000d046` **reboots**) |
+| dest store | `0x4000d07a` (6 bytes; rejoin `0x4000d080`) | halfword store via `a1` → **sw_after_store** (**deferred** until span confirmed) |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → **≥ 34** for index 33 (**fill**) |
 | PMTR count (MIDI) | `0x400d4214` (inferred) | optional; v0.1 audio-only |
