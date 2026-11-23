@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "module": "swing-lfo",
+  "version": "0.1.0-experimental",
+  "kind": "coldfire",
+  "cycles": {
+    "unit": "cycles/event",
+    "static": null,
+    "measured": null,
+    "budget": null,
+    "method": "unmeasured: fill after ot_emu / cfmeter on the PMTR=SWING lea redirect and post-store publish"
+  },
+  "load": {
+    "frameUs": 362.8,
+    "stockLongestUs": null,
+    "moduleLongestUs": null,
+    "stockIdlePercent": null,
+    "moduleIdlePercent": null,
+    "method": "unmeasured: cfmeter.py on stock vs module image under the same flood"
+  },
+  "stress": {
+    "floodMessagesPerSecond": null,
+    "clockBpm": null,
+    "seconds": null,
+    "stuckNotes": null,
+    "hangs": null,
+    "dropped": null,
+    "droppedExplanation": "not-run: eight tracks, three LFOs on SWING, dense trigs, 60 s under ot_emu once guards are filled"
+  }
+}
