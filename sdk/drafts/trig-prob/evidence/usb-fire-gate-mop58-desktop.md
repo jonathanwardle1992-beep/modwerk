@@ -45,3 +45,11 @@ Panel path is proven on hardware. Audible drop through `tp_trig` is still open:
 identical MAIN rates under a 06% toast mean the capture did not show gating, or
 the audible energy is not dominated by gated new-trig voices on T1. Do not treat
 toast alone as behavioural proof.
+
+## MOP-60 follow-up (DESKTOP, tip `f3151d642`)
+
+Reconfirmed Keep, then Undo twin with the same package family. Toast reached
+**`T1 PROB 00%`** on SRC•STATIC A04. MAIN peak stayed **0.022069** for PLAY with
+no module, PROB 00%, and high/floor attempts. Voice trig counter at
+`0x800001a0` did not advance during PLAY. See
+`usb-audible-mop60-2026-11-23.md`. Still not claimed as fire-gate audible proof.
