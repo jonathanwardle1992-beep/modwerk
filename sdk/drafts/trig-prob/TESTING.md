@@ -22,14 +22,25 @@ catalog pin.
 | USB RAM trial + Undo | Done on base `6d23e888…` (10 s + 50 s; see Hardware) |
 | Publication-tree CI / PR mergeability | Green on `7ea91317f` (rebased onto main `#12` / `356762794`); mergeable `CLEAN` |
 | Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
-| Audible PROB / LFO→PROB / panel key path | **Blocked** — needs `--dev` Modwerk base + USB panel/`rec` (or equivalent) |
+| Audible PROB / LFO→PROB / panel key path | **Blocked** — MOP-58 wires FUNC+TRACK+LEVEL in source; audible drop still needs DESKTOP Undo twin (see evidence note) |
 | Catalog list / public packages / forge approvals | **Forbidden** until audible/panel evidence + owner review |
+
+### MOP-58 fire-gate wire (source)
+
+| Site | Symbol | Guard |
+| --- | --- | --- |
+| `0x40006844` | `tp_trig` | mute-modes known |
+| `0x40040250` | `tp_track_key` | playmodes known |
+| `0x4004eb24` pad_to=8 | `tp_level_enc` | DESKTOP OS 1.40C `4c0570fc…` |
+
+Conflicts: mute-modes (trig), playmodes (TRACK). No Accept / catalog / elemod
+from cloud. Audible proof remains a DESKTOP Keep-safe Undo twin duty.
 
 ### Promotion checklist (after drafts land)
 
 1. Flash / boot a `--dev` Modwerk base; rebuild private package if source moves.
-2. Observe audible fire-gate at low PROB and LFO→PROB modulation; note Keep vs Undo.
-3. Wire + measure FUNC+TRACK+LEVEL (or document intentional omission) with toast/`key` evidence.
+2. Observe audible fire-gate at low PROB (FUNC+TRACK+LEVEL toast) and optional LFO→PROB; note Keep vs Undo.
+3. Capture toast / LCD / WDM-KS hit-rate delta under Undo-only.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, qualification evidence, owner review — never force-list ahead of that.
 
 ## Commands and exact revision
@@ -87,12 +98,10 @@ ABI 7, 4 stock-code sites, 0 hooks. No `sdk/catalog.json` entry.
 
 ### Not observed
 
-- FUNC+TRACK+LEVEL panel edit (key path still unwired; base also non-`--dev`).
-- Audible probability / LFO→PROB behaviour (no USB audio `rec` tool; non-`--dev` base).
-- Frontend MCP `device_review` / `device_trial` (module not in catalog /
-  prepared-ports allowlist; used `device.mjs try` instead).
+- FUNC+TRACK+LEVEL toast / audible low-PROB drop on a post-MOP-58 package (source wired; DESKTOP Undo twin pending — see `evidence/usb-fire-gate-mop58-desktop.md`).
+- Audible LFO DEP→PROB delta (MOP-52: DEP0≡DEP127 while panel base stayed 127%).
 - Keep / card persistence of Trig Prob (Undo only, by design).
-- OT UI captures of toast / LFO SETUP PMTR=PROB (USB screen path unavailable).
+- Frontend MCP `device_review` / `device_trial` for this draft (not catalog-listed).
 
 ## Stock flows
 
