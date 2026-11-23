@@ -3,13 +3,12 @@
 ## Commands and exact revision
 
 Draft on branch `cursor/track-speed-lfo-fc33`. Linked `unit.s` is the
-USB-load evidence stub (`pad_to=8`, temporary PMTR 31). Full production
-draft (TSPD 34) is `unit.full.s`.
+**production TSPD=34** ColdFire unit (`pad_to=8` dest + formatter).
+`unit.stub.s` is the MOP-16 USB Undo evidence stub (temporary index 31).
 
 ```sh
-# When a local 1.40C MAIN OS is available:
 python3 sdk/drafts/track-speed-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
-# paste guards into manifest.py, then (after promoting unit.full.s):
+# paste any missing guards (especially 0x4000d07a for ts_lfo_store), then:
 npm run module:doctor -- track-speed-lfo
 npm run module:verify -- track-speed-lfo --os <your 1.40C update>
 npm run modules:compat -- track-speed-lfo
@@ -19,39 +18,31 @@ npm run modules:compat -- track-speed-lfo
 
 ## Hardware and audio quality
 
-### Reported — MOP-16 (22 Nov 2026)
+### Reported — MOP-16 stub (22 Nov 2026)
 
-Self-hosted USB RAM trial of the pad_to=8 dest stub on base `6d23e888…`
-(not `--dev`). Private package 282 B `3a83ba0a…`. 10 s trial; DIAG running;
-**Undo/rollback**. No Keep. Audible / panel / Keep not observed. Details:
+Self-hosted USB RAM trial of the **index-31** pad_to=8 stub on base
+`6d23e888…` (not `--dev`). Private package 282 B `3a83ba0a…`. 10 s trial;
+**Undo/rollback**. No Keep. Audible / panel not observed. Details:
 [evidence/usb-ram-trial-2026-11-22.md](evidence/usb-ram-trial-2026-11-22.md).
 
-### Still pending (production TSPD=34)
+### Pending — production TSPD=34
 
+- Wire `ts_lfo_store` after confirming `0x4000d07a` stock_guard; private package.
 - Eight tracks with different SCALE bases in PER TRACK mode; isolation when
-  modulating one track.
+  modulating one track via PMTR=TSPD.
 - LFO → TSPD with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
-- NORMAL vs PER TRACK: confirm NORMAL still follows pattern scale until
-  switched (documented 0.1.0 limit).
-- Part save/reload: published scale bytes are pattern bytes (stock
-  persistence); shadow words are DRAM-only.
-- Beside Euclid (shared post-LFO site preference: dest-store hook, not
-  Euclid’s frame site).
+- NORMAL vs PER TRACK; Part save/reload.
+- Beside Euclid (dest-store publish, not Euclid’s frame site).
 
 ## Stock flows
 
-Pending on the production index. Flows to compare with/without the module:
-SCALE page, LFO SETUP PMTR list length (expects +5 slots when alone: holes
-30..33, TSPD at 34), pattern change, SAVE/LOAD project.
-
-Deliberate stock-flow change: LFO SETUP PMTR gains destinations through
-count growth. Documented above; opt out by omitting the module.
+Pending on store publish. Compare with/without: SCALE page, LFO SETUP PMTR
+list (+5 slots alone: holes 30..33, **TSPD** at 34), pattern change,
+SAVE/LOAD project.
 
 ## Performance
 
-Not run. ColdFire template started at `evidence/performance.json`. Worst
-case should be the redirected lea per LFO frame when PMTR=TSPD plus a short
-map/publish. Compare against stock under `cfmeter` / `ot_emu`.
+Not run. ColdFire template at `evidence/performance.json`.
 
 ## Resources
 

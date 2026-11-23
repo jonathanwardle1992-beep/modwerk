@@ -7,18 +7,16 @@ listed in `sdk/catalog.json`.
 ## 0.1.0-experimental — 2026-11-22
 
 - Draft: maps per-track scale/speed (SCALE page, indices 0–6 / 2X–1/8X) to
-  LFO PMTR destination TSPD at index 34, with shadow halfwords, dirty
+  LFO PMTR destination TSPD at index **34**, with shadow halfwords, dirty
   publish into the pattern track scale byte, and sync from the stock SCALE
   menu when not driven.
 - PMTR index 34 follows the coordinated map 30 PROB / 31 RST / 32 SLIC /
-  33 SWING / 34 TSPD (reassigned from an earlier 31 draft claim). Documents
-  the shared base-owned PMTR extension table needed before several of these
-  modules can ship together; alone this draft would grow the count to 35
-  and sink 30..33.
-- Staged in `sdk/drafts/track-speed-lfo/` so the publication check does not
-  require qualification evidence before listing. **Not** force-listed.
-- Documentation (same version): private USB RAM Undo of a ColdFire
-  `pad_to=8` dest stub is recorded under `evidence/` (MOP-16; package
-  `3a83ba0a…`, base `6d23e888…`). Linked `unit.s` is that stub (temporary
-  index 31 / count 32); production TSPD=34 remains in `unit.full.s`. No
-  Keep, no audible TSPD=34 claim, no catalog list.
+  33 SWING / 34 TSPD. Alone, count poke grows 30→35 and sinks 30..33.
+  Documents the shared base-owned PMTR extension table need.
+- Linked `unit.s` is the **production** ColdFire unit: pad_to=8 dest lea
+  (rejoin `0x4000d04a`), TSPD formatter, count 35. `ts_lfo_store` is coded
+  (Seq Reset site `0x4000d07a`) but deferred in the manifest until its
+  stock_guard is pasted. MOP-16 USB Undo stub retained as `unit.stub.s`
+  (temporary index 31).
+- Staged in `sdk/drafts/track-speed-lfo/` — **not** force-listed. Audible
+  TSPD=34 / Keep / measured cycles still open.

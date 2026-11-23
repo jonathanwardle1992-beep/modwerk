@@ -53,11 +53,11 @@
     "conflicts": [],
     "uiClaims": [],
     "limitations": [
-      "Draft under sdk/drafts/: not in the configurator (no force-list) until the production TSPD=34 package, audible checks and measured performance exist.",
+      "Draft under sdk/drafts/: not in the configurator (no force-list) until audible TSPD=34 checks, store publish wiring and measured performance exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "PMTR index 34 (map: 30 PROB, 31 RST, 32 SLIC, 33 SWING). Growing the PMTR count and sharing the destination lea need a base-owned extension table before several of these modules can ship together; until then prefer one extension module per remix or declare conflicts when folders land on main.",
       "Per-track publish is effective in PER TRACK scale mode; under NORMAL mode the pattern scale still wins (0.1.0 does not auto-switch).",
-      "USB RAM Undo reported for a pad_to=8 dest stub only (temporary index 31); Keep, audible TSPD=34 behaviour and ot_emu remain untested."
+      "Production unit is TSPD=34 (pad_to=8 dest + formatter); ts_lfo_store deferred pending store-site guard. Prior USB Undo was an index-31 stub only. Keep / audible TSPD=34 / ot_emu untested."
     ]
   },
   "resources": {
@@ -104,7 +104,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Private USB RAM Undo of pad_to=8 dest stub reported (MOP-16). Production TSPD=34, audible checks, ot_emu and Keep not run. Still drafts-only.",
+    "summary": "Production TSPD=34 unit linked (pad_to=8). Prior stub Undo reported (MOP-16). Store publish deferred; audible TSPD=34 / Keep / ot_emu not run. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "86daa1b5d3ba7215a1e60bd09eb5375b9022df5f",
     "gates": [

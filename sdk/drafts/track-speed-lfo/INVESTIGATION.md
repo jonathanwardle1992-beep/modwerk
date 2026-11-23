@@ -52,13 +52,12 @@ sites must declare `compatibility.conflicts`. Do not silently stack pokes.
 | what | address | note |
 | --- | --- | --- |
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
-| destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **ts_dest_audio** |
-| continue | `0x4000d046` | after the lea |
-| dest store | **fill** after `0x4000d046` | halfword store via `a1` → **ts_after_store** |
+| destination lea+cmpi | `0x4000d042` (pad_to=8) | → **ts_dest_audio**; rejoin `0x4000d04a` (not `0x4000d046`) |
+| dest store | `0x4000d07a` (6 B) | `move.w d0,(a1)` + next → **ts_lfo_store**; rejoin `0x4000d080` (**fill** guard) |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → **35** when alone (**fill**) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → **35** when alone (guard filled) |
 | PMTR count (MIDI) | `0x400d4214` (inferred) | optional; v0.1 audio-only |
-| PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label **TSPD** at 34 (**fill**) |
+| PMTR formatter | `0x4003bf64` (pad_to=8) | → **ts_format** prints **TSPD** at 34 (guard filled) |
 
 ## Track scale record
 
@@ -95,9 +94,9 @@ PMTR=TSPD. A future base `ev_after_lfo` remains the right shared fix.
 
 ## Still to measure (**fill**)
 
-- Exact halfword store after `0x4000d046` (opcode, length, rejoin).
-- PMTR name table / formatter for appending `TSPD` at index 34.
+- Confirm `0x4000d07a` 6-byte store span stock_guard and wire **ts_lfo_store** (code ready; Seq Reset defers the same site until confirmed).
 - Whether indices past 29 need the scene-lock map extended.
 - MIDI-track LFOs / MIDI scale byte at +0x29 (v0.1 audio only).
 - Whether publishing should auto-switch SCALE mode to PER TRACK (deliberate stock-flow change; not done in 0.1.0).
 - Interaction with Play Modes remapped steps and Euclid while both are installed.
+- Audible TSPD=34 USB trial (prior Undo was index-31 stub only).

@@ -20,7 +20,9 @@ BASE = 0x40000400
 
 # (name, address, length, note)
 SITES = (
-    ("ts_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → ts_dest_audio"),
+    ("ts_dest_audio lea+cmpi", 0x4000D042, 8, "audio LFO destination lea+cmpi → ts_dest_audio (pad_to=8)"),
+    ("ts_lfo_store", 0x4000D07A, 6, "audio LFO store + next insn → ts_lfo_store (confirm span)"),
+    ("ts_format", 0x4003BF64, 8, "audio LFO PMTR formatter → ts_format (pad_to=8)"),
     ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 35 (index 34 = TSPD)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
@@ -50,9 +52,8 @@ def main() -> int:
         print(f"# bytes {span.hex()} " + (f"u32={value} " if value is not None else "") + f"@ {addr:#x}")
         print(f'stock_guard({addr:#x}, {length}, "{sha}")')
         print()
-    print("# Also locate: halfword store after 0x4000d046 → ts_after_store")
-    print("# and PMTR formatter/label table (descriptor A[6] @ 0x400d38d8) for TSPD at index 34.")
     print("# Count poke alone is 30→35; sink 30..33 (PROB/RST/SLIC/SWING). Prefer base PMTR table.")
+    print("# Wire ts_lfo_store only after confirming the 6-byte store span rejoin at 0x4000d080.")
     return 0
 
 
