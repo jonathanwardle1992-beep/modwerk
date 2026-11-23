@@ -102,8 +102,13 @@ contributes one `ot_lfo_pmtr_dest` record, and keeps destination-specific
 behaviour. Dest lea stays private until the base claims `0x4000d042`.
 Manifests remove peer LFO entries from `compatibility.conflicts` only once
 `modules:compat` proves the shared sites are base-owned. Until then the mutual
-conflicts stay. Drafts remain under `sdk/drafts/` (no catalog force-list);
-alone-sink for the draft poke lives on PR #22 while this base claim is on #21.
+conflicts stay. Drafts remain under `sdk/drafts/` (no catalog force-list).
+
+**trig-prob (MOP-40):** `runtime.json` contributes `tp_lfo_pmtr` (index 30,
+order 10). Manifest no longer carries count/formatter/beq alone-sink sites.
+USB package keeps dest lea `0x4000d042` and trig gate `0x40006844`. MOP-37
+twin `2d1ac323…` proved SETUP PMTR=PROB under Undo with that contribute shape;
+alone-sink packages verify-reject on a base that owns the three sites.
 
 ### What this does **not** claim
 
@@ -115,8 +120,9 @@ alone-sink for the draft poke lives on PR #22 while this base claim is on #21.
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
-2. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.
+2. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042` (MOP-39).
 3. Port each draft to contribute; drop private count/formatter/beq; USB Undo twin.
+   (`trig-prob` source port is MOP-40; remaining peers still alone-sink.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.

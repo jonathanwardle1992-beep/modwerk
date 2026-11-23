@@ -137,5 +137,14 @@ saturates at 30. LCD **LFO SETUP / PMTR = PROB**. Inventory rolled back empty.
 Claim **`0x4003923c` length 2** (Own/Poke), not a Detour at function entry
 `0x40038e04`. A stub that `jmp 0x40039240` skips the `move.l d5,-(sp)` at
 `0x4003923e` — enter the clamp at **`0x4003923e`**, or keep the 2-byte nop.
-Draft keeps this poke under `sdk/drafts/trig-prob` and does **not** touch
-`events.json` (avoid conflicting with #21’s claim).
+Landed in #21; #23 fixed double-link of the reader.
+
+## MOP-40 contribute port (23 Nov 2026)
+
+USB `runtime.json` contributes `tp_lfo_pmtr` → `ot_lfo_pmtr_dest` (index 30,
+order 10). Alone-sink `tp_format` / count poke / beq nop are removed from the
+manifest (base owns those sites). Package keeps dest lea `0x4000d042` + trig
+`0x40006844` until MOP-39 claims the lea in the base (synth pad overlap).
+MOP-37 twin `2d1ac323…` already proved SETUP PMTR=PROB under Undo with that
+contribute shape; alone-sink verify-rejects on the rebuilt base. No catalog
+pin; no octabam promote. Left shared lea/base files to MOP-39.
