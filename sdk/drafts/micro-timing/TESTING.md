@@ -1,0 +1,71 @@
+# Micro Timing per track testing
+
+## Publish ceiling (2026-11-23)
+
+Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.com/jonathanwardle1992-beep/modwerk/pull/12) / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into `sdk/catalog.json`, move into `sdk/octabam/modules/`, build public packages, or forge Keep / qualification / cycle records.
+
+| Gate | Status |
+| --- | --- |
+| Source draft (`microtiming.s`, docs, thumbnail, emu LCD) | This folder |
+| Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
+| Private USB / card package of **this** tip | **Open** — MICRO T9 was a different private card |
+| USB RAM trial + Undo / Keep of this package | **Open** — leave notes under `evidence/` |
+| Hardware LCD (USB screenshot bridge) of this tip | **Open** — `media/` holds headless `ot_emu` only |
+| Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
+
+### Promotion checklist (after drafts land)
+
+1. Self-hosted: fill guards if needed, build private ABI package from this tip; USB Undo trial (no Keep forge).
+2. Capture TRACK TRIG EDIT on the unit (MICRO T + scrolled REC.TRG; LEVEL offset; MIDI side) into `evidence/media/` or refresh `media/` with unit provenance.
+3. Measure ColdFire cost into `evidence/performance.json`; fill `tests.qualification` from the example only with real numbers.
+4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
+
+## Commands and exact revision
+
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. No USB package has been built.
+
+## What was reported
+
+The behaviour in `microtiming.s` is the private card image MICRO T9 (ELEK `MICRO T9`, SHA-256 `be88f1993be56e07af1f6528e85cff831a998f26cd7ed2bad4bd7a8f3b662f12`), reported by the author on a unit. That image is not this module package, and it is not in the repository.
+
+Reported for that card:
+
+1. FUNC+BANK TRACK TRIG EDIT shows MICRO T under TRIGS and above SLIDE.
+2. The window stays four rows. Scrolling past SWING reveals REC.TRG and moves TRIGS off the top.
+3. LEVEL sets every step of the selected track to the row's value as the pot turns. There is no YES to apply.
+4. MIDI button off writes the audio field only. MIDI button on writes the MIDI field only. The other side stays as it was.
+5. The footer shows the stock fraction (`MTn:+1/384` or `MTn:ON GRID`). The lane is dashes, a centre 0, and a cursor that sits on that 0 when the value is on grid.
+
+Earlier private cards failed as the author reported them: a crash from a stub in the trailing pad, no visible row, both list counts at five so REC.TRG sat outside the border, LEVEL dead on audio, the cursor one step off grid, and a pot turn that wrote both audio and MIDI. Do not treat those cards as a pass. MICRO T9 is the reported pass. This module package has not been flashed.
+
+## Stock flows
+
+Not tested on a module build. Intended checks once a package or card of this source exists:
+
+1. With the row at 0, existing trig micro timing is unchanged until LEVEL moves.
+2. Turn LEVEL on an audio track: the MICRO TIMING page for that track's steps shows the same fraction. MIDI tracks are unchanged.
+3. Turn the MIDI button on and turn LEVEL: the MIDI track's micro timing follows. The audio track is unchanged.
+4. Individual trig edits do not change the row. The next LEVEL turn sets all 64 steps to the new absolute value.
+5. Power off: the remembered row number is gone. Trig values already written stay in the pattern.
+
+## Performance
+
+Not run. `evidence/performance.json` is an honest unmeasured stub (see that file). New-module performance evidence remains open.
+
+## Resources
+
+Unmeasured. One ColdFire unit, thirteen detours, one LEVEL pointer and the row-index pokes. No DSP memory.
+
+## Hardware
+
+Reported on the private MICRO T9 card only, as above. USB Keep/Undo of this package is untested. The LCD captures below are emulator frames, not a hardware result. Drop USB trial notes under `evidence/` (see `evidence/README.md`); do not invent Keep or audible claims.
+
+## OT UI capture evidence
+
+Headless `ot_emu` (SHA-256 `54cc5664b893b68dd12fc52678d8cd8b0c11dea7ca907b804b606b89842e46f0`), MKII panel, `--dsp --frame`, empty scratch card, stopped transport, 3 November 2026. Private MAIN OS SHA-256 `2388ec30162fa38aae071704c6f65f6312b96c879e3175003a1ba17276b884cf`, file written `2026-11-03T00:21:03Z`, before commit `13d33940` (the signed lower clamp). That image is not in this folder.
+
+Plan, recorded in `media/capture.json`: dismiss the date prompt, press REC, FUNC+BANK, DOWN onto MICRO T, capture `media/ot-micro-t.png`, then three DOWN presses and capture `media/ot-rec-trg.png`. Key interval 150 ms. Palette on 240, off 24, scaled by 6.
+
+Observed on those frames: MICRO T is highlighted under TRIGS, the lane cursor sits on the centre mark, and the footer reads `MT1:ON GRID`. After the scroll, TRIGS is off the top and REC.TRG is the bottom row.
+
+Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI trig pages, and any frame of the source at `13d33940`. Unit USB/LCD evidence belongs under `evidence/media/` with its own provenance. Never commit firmware, dumps or cards.

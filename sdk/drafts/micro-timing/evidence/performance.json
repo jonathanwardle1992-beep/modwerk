@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "micro-timing",
+  "kind": "coldfire",
+  "status": "unmeasured",
+  "cycles": {
+    "worstCase": null,
+    "maxConfiguration": null,
+    "budget": null,
+    "unit": "instructions/event",
+    "method": "unmeasured",
+    "methodNote": "Placeholder. Measure LEVEL on MICRO T (64-step stock writer walk) under ot_emu / cfmeter; fill before publication."
+  },
+  "stock": {
+    "comparator": "stock TRACK TRIG EDIT LEVEL on TRIGS / SWING",
+    "ratio": null,
+    "justification": "Unmeasured. One pot turn walks 64 steps through the stock micro-timing writer; no per-sample work."
+  },
+  "stress": {
+    "harness": "ot_emu",
+    "result": "not-run",
+    "method": "LEVEL sweeps on audio then MIDI for one track; confirm the other side is unchanged; no hang."
+  }
+}

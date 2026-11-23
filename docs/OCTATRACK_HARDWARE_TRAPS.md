@@ -407,6 +407,16 @@ OS 1.40C. Match trig-prob: displace eight bytes, emit the `cmpi` in the
 replacement, and rejoin at `0x4000d04a`. Observed 22 November 2026 on base
 `6d23e888…` while USB-trying LFO PMTR draft stubs (MOP-16).
 
+**TRACK TRIG EDIT extra rows must keep a four-row window and one MIDI
+side.** Adding a row (Micro Timing's MICRO T under TRIGS) needs matching
+label and grid limits so REC.TRG still scrolls inside the border; listing
+both counts at five left REC.TRG outside it on early private cards. LEVEL
+must write only the side the MIDI button selects (audio or MIDI), and the
+lane cursor must sit on the centre mark when the value is on grid. Reported
+from private MICRO T card iterations (pass on MICRO T9,
+`be88f199…`), not yet as a USB trial of the `sdk/drafts/micro-timing`
+package.
+
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
 with an empty twin inventory, production later showed inventory `[]` (Kept
