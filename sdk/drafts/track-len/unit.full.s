@@ -182,11 +182,15 @@ tl_apply:
         rts
 
 | ---- LFO dest lea replacement (audio engine) ---------------------------
-| Stock at 0x4000d042: lea (0,a0,d4.l*2),a1 then continues at 0x4000d046.
+| Stock at 0x4000d042: lea (0,a0,d4.l*2),a1 then cmpi.w #0x7f00,d0 at
+| 0x4000d046. A 4-byte lea-only detour that rejoins at 0x4000d046 reboots
+| MKII (MOP-16); use pad_to=8 and rejoin at 0x4000d04a (trig-prob pattern).
 | d4 = PMTR, a5 = voice record, a0 = page-record base for d<12.
+        .equ    DEST_BACK,      0x4000d04a
 tl_dest_audio:
         cmpi.l  #TLEN_PMTR,%d4
         bne.s   .stock_lea
+        move.l  %d0,-(%sp)
         move.l  %a5,%d0
         subi.l  #VOICE_BASE,%d0
         asr.l   #6,%d0
@@ -194,10 +198,13 @@ tl_dest_audio:
         bsr.w   tl_arm
         lea     tl_len_w,%a1
         lea     (%a1,%d0.l*2),%a1
-        jmp     (0x4000d046).l
+        move.l  (%sp)+,%d0
+        cmpi.w  #0x7f00,%d0
+        jmp     (DEST_BACK).l
 .stock_lea:
         lea     (0,%a0,%d4.l*2),%a1
-        jmp     (0x4000d046).l
+        cmpi.w  #0x7f00,%d0
+        jmp     (DEST_BACK).l
 
 | ---- after LFO store (provisional: displace movew at 0x4000d07a) -------
 | Stock writes the modulated halfword to a1@. When a1 points into

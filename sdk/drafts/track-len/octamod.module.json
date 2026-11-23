@@ -58,13 +58,13 @@
       "key:FUNC+TRACK+NO"
     ],
     "limitations": [
-      "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft under sdk/drafts/: not catalog-listed (no force-list). Active unit.s is a ColdFire pad_to=8 load-safety stub; production TLEN=35 path is unit.full.s.",
       "PMTR index 35 (TLEN). Draft-family map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD, then TLEN \u226535. Multi-module coexistence still needs a base-owned PMTR-extension table (count poke at 0x400d38a8 and destination lea at 0x4000d042 cannot be owned by each module).",
       "Intended UI-claim conflict with Trig Prob / Seq Pos drafts on FUNC+TRACK+LEVEL (and Seq Pos on FUNC+TRACK+NO); list them in conflicts once those modules are in-tree.",
       "Audio tracks only; MIDI lengths / MIDI LFOs unwired in 0.1.0.",
       "In NORMAL scale mode, TLEN writes the shared pattern length (+0x8e53), so every track shares that write.",
       "Enable / length words are DRAM-only in this draft and do not survive reboot.",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "MOP-16 (22 Nov 2026): private USB package SHA-256 5bb5352f\u2026 RAM-tried 10 s with Undo on base 6d23e888\u2026 (pad_to=8 dest stub, evidence index 31). Audible TLEN behaviour, panel toasts, Keep, ot_emu and catalog packages are not observed / not forged."
     ]
   },
   "resources": {

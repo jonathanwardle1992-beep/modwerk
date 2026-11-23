@@ -49,12 +49,13 @@ before several custom PMTR modules can coexist.
   destination lea (`0x4000d042`) cannot be owned by each custom-PMTR module.
   A base-owned PMTR-extension table is required before catalogue coexistence
   with Trig Prob / Seq Reset / Seq Pos.
-- Hardware, ot_emu and USB Keep/Undo are untested.
+- MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Audible TLEN / panel / Keep / ot_emu not observed; no force-list.
+- Active `unit.s` is the load-safety stub (evidence index 31); production TLEN=35 path is `unit.full.s` (pad_to=8-safe, not the verified USB image).
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). Draft only: fill_guards, native verify, emulator
-and hardware have not been run in this environment.
+See [TESTING.md](TESTING.md). fill_guards + USB Undo stub done (MOP-16); native
+verify of the production path, emulator, audible/panel and Keep remain open.
 
 ## Authorship and licences
 

@@ -53,13 +53,15 @@ bytes + 8 saved lengths + toast), a few stock pokes/detours, no DSP memory.
 
 ## Hardware
 
-Untested. Cloud worker has no USB/OS; unit lock held by Trig Prob self-hosted
-trial at last check (`artifacts/octatrack-unit-lock.json`).
+Cloud runner has no OS/USB. MOP-16 self-hosted (22 Nov 2026): pad_to=8 stub
+package `5bb5352f…` RAM-tried 10 s with **Undo** on base `6d23e888…` (not
+`--dev`). Audible / panel / Keep not observed; no force-list. See
+`evidence/usb-ram-trial-2026-11-22.md`.
 
 ## OT UI capture evidence
 
 Pending: FUNC+TRACK+LEVEL toast and LFO SETUP with PMTR=TLEN.
 
 ## MOP-16 (22 Nov 2026)
-- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888�` (pad_to=8 dest stub).
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
 

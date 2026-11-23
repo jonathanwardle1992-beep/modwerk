@@ -56,11 +56,18 @@ owner-reviewed PR; modules then contribute rows instead of patching stock.
 | --- | --- | --- |
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **tl_dest_audio** |
-| continue | `0x4000d046` | after the lea |
+| stock next | `0x4000d046` | stock `cmpi.w #0x7f00,d0` (do **not** rejoin here alone) |
+| ColdFire rejoin | `0x4000d04a` | after lea+cmpi; **pad_to=8** detour required |
 | LFO store | `0x4000d07a` | provisional; → **tl_lfo_store** (**fill**) |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 36 (**fill** expect) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → 36 alone; evidence stub used 32 |
 | PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label TLEN (**fill**) |
+
+**Hardware (MOP-16, MKII OS 1.40C):** a 4-byte lea-only detour that rejoins at
+`0x4000d046` reboots the unit. Use trig-prob’s **pad_to=8** pattern
+(lea + `cmpi.w #0x7f00,d0`, jump to `0x4000d04a`). Wired evidence stub is
+`unit.s` (index 31 / count 32 for load safety); production path with TLEN=35
+lives in `unit.full.s` (now pad_to=8-safe) and is not the USB-verified image.
 
 Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice
 record halfword `d − 12`. Index 35 is past the stock 0..29 list, so the
