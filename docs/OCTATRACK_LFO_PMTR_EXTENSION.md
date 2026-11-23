@@ -134,6 +134,11 @@ unwired. Peer `compatibility.conflicts` stay until `modules:compat` proves
 coexistence on a rebuilt flashed base. Source-only; no private package rebuild
 or twin re-trial in this park.
 
+MOP-65: `swing-lfo` and `track-speed-lfo` store handlers used illegal
+ColdFire `move.b #1,(%a0,%d0.l)` (assembler `operands mismatch`). Both now
+`moveq` then register-to-indexed, matching peers that already assembled.
+Still lea-free / contribute-compatible for indexes 33–34; no catalog pin.
+
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base

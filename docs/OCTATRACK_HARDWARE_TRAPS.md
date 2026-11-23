@@ -484,6 +484,14 @@ predecrement `movem`, so reserve first: `lea -N(%sp),%sp`, `movem.l
 GCC's own output always reserves; hand-written saves are the risk. Reported
 from a USB module's control-transfer handler, 19 October 2026.
 
+**Immediate-to-indexed memory is not a ColdFire form.**
+`move.b #1,(%a0,%d0.l)` assembles on classic 68k but
+`m68k-*-as -mcpu=54455` rejects it (`operands mismatch`). Load the
+immediate into a data register first (`moveq #1,%d1` then
+`move.b %d1,(%a0,%d0.l)`). Register-to-indexed and post-increment
+immediate stores remain fine. Caught on tip `swing-lfo` /
+`track-speed-lfo` `unit.s` (MOP-65), 23 November 2026.
+
 **A non-zero popup pointer does not mean FX SETUP is open.** `0x460d175c`
 points at a popup object shared by MIXER, TEMPO and other dialogs. Check its
 open flag and SETUP's geometry before calling the FX window's draw. A
