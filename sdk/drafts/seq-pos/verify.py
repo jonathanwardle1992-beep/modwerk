@@ -4,3 +4,4 @@ print(
     "USB contributes ot_lfo_pmtr_dest (order 80); no alone-sink count; "
     "full draft in unit.full.s; not catalog-listed"
 )
+print("seq-pos: lea-free after MOP-61; base owns 0x4000d042")

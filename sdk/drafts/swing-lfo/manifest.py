@@ -4,14 +4,11 @@ Exposes each audio track's swing amount (TRACK TRIG EDIT → SWING, internal
 0..30, UI 50..80) as LFO SETUP PMTR = SWING (index 33). Stock LFOs can then
 modulate track swing with DEP, WAVE, MULT, TRIG, p-locks and scenes.
 
-USB (MOP-48): runtime.json contributes sw_lfo_pmtr to ot_lfo_pmtr_dest
-(order 40). Alone-sink count poke is gone — the base owns count/formatter/
-beq after #21/#23.
+USB (MOP-48 / MOP-61): runtime.json contributes sw_lfo_pmtr to ot_lfo_pmtr_dest
+(order 40). Alone-sink count/formatter/beq/lea are base-owned after #21/#23/#25.
 
-Kept in the package:
-
-  0x4000d042  audio LFO engine destination lea+cmpi (pad_to=8) → sw_dest_audio
-  0x4000d07a  audio LFO destination store → sw_after_store (deferred)
+Base owns 0x4000d042 (mw_lfo_pmtr_dest) and resolves contributed words.
+Deferred store/fire symbols stay in unit.s until guarded; not wired.
 
 Panel edit stays stock: TRACK TRIG EDIT → SWING. Not listed in
 sdk/catalog.json until packages and production-index evidence exist.
@@ -19,8 +16,7 @@ sdk/catalog.json until packages and production-index evidence exist.
 
 import os
 
-from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module
-from remix.stock_guard import stock_guard
+from remix.schema import Category, Proof, Gate, Kind, Linked, Module
 
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
 
@@ -33,24 +29,14 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C. MOP-48: USB contributes ot_lfo_pmtr_dest "
+    proof_note="Guards filled from local 1.40C. MOP-61: lea-free contribute (base owns dest lea after #25). MOP-48: USB contributes ot_lfo_pmtr_dest "
                "(SWING 33); count alone-sink dropped. Prior USB RAM trial+Undo (22 Nov 2026) "
                "was on a temporary pad_to=8 stub (count 32 / index 31). Store hook deferred. "
                "Audible swing / Keep not observed. No force-list.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
-    detours=(
-        Detour(
-            0x4000D042,
-            stock_guard(0x4000D042, 8, "412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e"),
-            "unit",
-            "sw_dest_audio",
-            "audio LFO destination lea+cmpi (pad_to=8); PMTR 33 -> sw_swing_w[track]; 30..32 sunk",
-            pad_to=8,
-        ),
-        # sw_after_store at 0x4000d07a deferred: confirm 6-byte span / rejoin
-        # 0x4000d080 on hardware before wiring (same caution as seq-reset).
-    ),
+    detours=(),
+
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
 )

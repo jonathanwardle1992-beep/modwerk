@@ -86,3 +86,7 @@ Pending: FUNC+TRACK+A toast and LFO SETUP with PMTR=PHAS.
 ## MOP-28 USB Undo (23 November 2026)
 
 Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `694f53e10902142a…` (282 B). Slot running, rolled back, twin inventory `[]`. No Accept. Audible destination not observed. SETUP extended PMTR label not confirmed. Still draft-only.
+
+## MOP-61 park (lea-free)
+
+Package no longer detours `0x4000d042`; base `mw_lfo_pmtr_dest` owns it after #25. Source-only park — rebuild private `.mwrm` and `--dev` twin Undo on a tip-matched base that includes the lea claim **before** claiming SETUP labels or audible destination. No catalog pin; no Accept from cloud.

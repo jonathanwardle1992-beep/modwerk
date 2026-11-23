@@ -32,11 +32,10 @@ add one extended destination:
 
 After MOP-40/48 source ports, each parked draft **contributes** one
 `ot_lfo_pmtr_dest` record and no longer pokes count / formatter / beq. They
-still privately detour the destination **lea** (stock `0x4000d042`, pad_to=8)
-so two packages in one remix still collide there until lea is dropped from
-the packages (base already claims it in source). Catalogue coexistence of
-PROB…TSTR still needs a flashed base that owns the extension sites plus that
-lea drop.
+are lea-free after MOP-49/61 (base claims the destination **lea** in source).
+Catalogue coexistence of PROB…TSTR still needs a **flashed** base that owns
+the extension sites, tip-matched private packages, and `modules:compat`
+proof before conflict-list cleanup.
 
 FM Synth’s frame-builder depth mute (`po_lfo3b`) used to sit at `0x4000d03e`
 pad 8 and overlapped the lea. It now starts at `0x4000d03a` pad 8 (stock
@@ -129,10 +128,11 @@ drop alone-sink count/formatter/beq:
 | `seq-pos` | 37 | SPOS | `sp_lfo_pmtr` | 80 |
 | `time-stretch` | 38 | TSTR | `xs_lfo_pmtr` | 90 |
 
-Each keeps its private dest lea (and any deferred store/fire symbols). Peer
-`compatibility.conflicts` stay until lea is dropped and `modules:compat`
-proves coexistence. Source-only; no private package rebuild or twin re-trial
-in this port.
+MOP-61 drops private dest lea from peers (lea-free contribute, same shape as
+trig-prob after #25/#28). Deferred store/fire symbols may remain in `unit.s`
+unwired. Peer `compatibility.conflicts` stay until `modules:compat` proves
+coexistence on a rebuilt flashed base. Source-only; no private package rebuild
+or twin re-trial in this park.
 
 ### What this does **not** claim
 
@@ -146,8 +146,9 @@ in this port.
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
 2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Done (MOP-39 source + MOP-43 twin).**
 3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
-   (`trig-prob` is MOP-40; peers 31–38 are MOP-48 source ports that still keep
-   package dest lea like MOP-40 — drop lea next, then twin.)
+   (`trig-prob` is MOP-40/49 lea-free; peers 31–38 are MOP-48 contribute +
+   MOP-61 lea-free — next: tip-matched packages + `--dev` twin after Jon
+   updates the Modwerk base on the unit.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.

@@ -64,7 +64,7 @@
       "key:FUNC+TRACK+A"
     ],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (PHAS index 36) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (PHAS index 36) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not force-listed in the catalog. Production PHAS=36 / count 37 wired (pad_to=8); fire/panel still in unit.full.s.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
@@ -115,7 +115,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (PHAS 36). Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (PHAS 36). Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
     "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
     "gates": [

@@ -11,22 +11,19 @@ Panel: hold FUNC + TRACK n and press YES for a one-shot reset (toast
 `Tn RST`). Key path still unwired. Installing the module alone changes
 nothing until PMTR is set to RST or the one-shot is used.
 
-USB (MOP-48): runtime.json contributes sr_lfo_pmtr to ot_lfo_pmtr_dest
-(order 20). Alone-sink count poke is gone — the base owns count/formatter/
-beq after #21/#23; packages that still poke them verify-reject.
+USB (MOP-48 / MOP-61): runtime.json contributes sr_lfo_pmtr to ot_lfo_pmtr_dest
+(order 20). Alone-sink count/formatter/beq/lea are base-owned after #21/#23/#25;
+packages that still poke them verify-reject (MOP-37 / MOP-43 twins).
 
-Kept in the package (module-specific dest / fire logic):
-
-  0x4000d042  audio LFO engine destination lea+cmpi (pad_to=8) -> sr_dest_audio
-  0x4000d07a  audio LFO destination store -> sr_lfo_store (deferred)
+Base owns 0x4000d042 (mw_lfo_pmtr_dest) and resolves contributed words.
+Deferred store/fire symbols stay in unit.s until guarded; not wired.
 
 Not listed in sdk/catalog.json until packages and evidence exist.
 """
 
 import os
 
-from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module
-from remix.stock_guard import stock_guard
+from remix.schema import Category, Proof, Gate, Kind, Linked, Module
 
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
 
@@ -40,24 +37,14 @@ MODULE = Module(
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
     proof_note="Guards filled from local 1.40C. Dest pad_to=8 → 0x4000d04a "
-               "(Trig Prob pattern). MOP-48: USB contributes ot_lfo_pmtr_dest (RST 31); "
+               "(Trig Prob pattern). MOP-61: lea-free contribute (base owns dest lea after #25). MOP-48: USB contributes ot_lfo_pmtr_dest (RST 31); "
                "count alone-sink dropped. Prior private package 0667c69f… USB Undo OK on "
                "base 6d23e888… (23 Nov 2026). Retired 25d68eb5… reboots — do not "
                "retry. sr_lfo_store deferred; audible RST / Keep / catalog not done.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
-    detours=(
-        Detour(
-            0x4000D042,
-            stock_guard(0x4000D042, 8, "412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e"),
-            "unit",
-            "sr_dest_audio",
-            "audio LFO destination lea+cmpi: PMTR 31 -> sr_rst_w[track]; 30 -> sink",
-            pad_to=8,
-        ),
-        # sr_lfo_store at 0x4000d07a deferred: 6-byte span includes the following
-        # stock insn; wire after confirming rejoin so the engine stack stays intact.
-    ),
+    detours=(),
+
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
 )

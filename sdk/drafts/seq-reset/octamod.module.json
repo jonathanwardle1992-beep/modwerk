@@ -64,7 +64,7 @@
       "key:FUNC+TRACK+YES"
     ],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (RST index 31) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (RST index 31) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft in sdk/drafts/: do not force-list without audible RST and store-detour evidence.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
@@ -115,7 +115,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (RST 31). Draft: pad_to=8 package 0667c69f USB Undo OK; audible RST and sr_lfo_store still open. Not catalog-listed.",
+    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (RST 31). Draft: pad_to=8 package 0667c69f USB Undo OK; audible RST and sr_lfo_store still open. Not catalog-listed.",
     "hardwareStatus": "untested",
     "evidenceRevision": "973b8734e200316a2ca96de9da1dc76020ed67e7",
     "gates": [

@@ -62,7 +62,7 @@
     ],
     "uiClaims": [],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (SLIC index 32) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (SLIC index 32) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator. No force-list until audible LFO→SLIC is proven.",
       "Linked unit.s is a pad_to=8 dest stub at production SLIC=32 (count→33, sinks 30–31). Index-31 evidence stub archived as unit.evidence-stub.s; full publish logic remains in unit.full.s.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
@@ -116,7 +116,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (SLIC 32). Production SLIC=32 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible LFO→SLIC, Keep and ot_emu not observed; hardwareStatus remains untested.",
+    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (SLIC 32). Production SLIC=32 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible LFO→SLIC, Keep and ot_emu not observed; hardwareStatus remains untested.",
     "hardwareStatus": "untested",
     "evidenceRevision": "3a0efa8ba90c8cb428a3eb200e4b2d8d82a50040",
     "gates": [
