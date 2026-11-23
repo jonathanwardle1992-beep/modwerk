@@ -70,13 +70,14 @@ the base byte and refreshes that word.
   measured (expected: stock clamps or draws an empty label).
 - `--dev` twin Undo (MOP-43 / MOP-49 / MOP-52): SETUP PMTR scrolls to **PROB**.
   USB MAIN capture works (WDM-KS); audible fire-gate effect still **unproven**.
-  `cycles.static` 640; measured/cfmeter load still **null**.
+  `cycles.static` / `cycles.measured` **640** (MOP-55 ot_emu); cfmeter load
+  still **null**.
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md) and `evidence/usb-audible-mop52-2026-11-23.md`.
-`evidence/performance.json` has static 640; measured/load/stress null until
-ot_emu/cfmeter composition is available.
+See [TESTING.md](TESTING.md), `evidence/usb-audible-mop52-2026-11-23.md`, and
+`evidence/otemu-cycles-mop55-2026-11-23.md`.
+`evidence/performance.json` has static=measured 640; load/stress null.
 
 ## Authorship and licences
 

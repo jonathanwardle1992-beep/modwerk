@@ -121,7 +121,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Guards filled from local 1.40C. MOP-40/49: USB runtime contributes ot_lfo_pmtr_dest; lea-free after #25. MOP-52: WDM-KS MAIN capture + cycles.static 640; measured/cfmeter null; audible fire-gate unproven. Keep not tested.",
+    "summary": "Guards filled from local 1.40C. MOP-40/49: USB runtime contributes ot_lfo_pmtr_dest; lea-free after #25. MOP-52 audible capture; MOP-55 cycles.static=measured 640 (ot_emu); cfmeter load null; audible fire-gate unproven. Keep not tested.",
     "hardwareStatus": "partial",
     "evidenceRevision": "cf45e132dee651205962ed9e660b6caf59ca50a3",
     "gates": [
