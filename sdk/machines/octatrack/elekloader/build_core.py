@@ -1940,7 +1940,8 @@ modwerk_retained_end:
         recipe['cflags'].append('-DMODWERK_RESIDENT_ON_DEMAND')
     if args.site_events:  # the base owns these stock sites; packages subscribe (sdk/machines/octatrack/EVENTS.md)
         recipe['cflags'].append('-DMODWERK_RUNTIME_EVENTS')
-        recipe['sources'] += ['runtime_events.s', 'machine_registry.s', 'lfo_pmtr_dest.s', 'lfo_pmtr_dest.c']
+        # .c files (machine_registry.c, lfo_pmtr_dest.c) are already pulled in by the *.c glob above.
+        recipe['sources'] += ['runtime_events.s', 'machine_registry.s', 'lfo_pmtr_dest.s']
         for addr, n, guard, label in EVENTS.base_sites():
             stock = image[addr - device.main_load:addr - device.main_load + n]
             if sha(stock) != guard:
