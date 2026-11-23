@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "contribute": [
+    {
+      "to": "ot_lfo_pmtr_dest",
+      "data": "sw_lfo_pmtr",
+      "order": 40
+    }
+  ]
+}

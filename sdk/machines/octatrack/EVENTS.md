@@ -145,7 +145,7 @@ A raised event has no stock site: these modules call the base's entry and act on
 - `ot_machines`: sdk/octabam/modules/poly8/shared-machine.c (MIT, Sam Banks / repeat98) dispatched POLY, AB, VECTOR, FM in this order; the base registry (elekloader/machine_registry.c) is that controller reading this table.
 - `ot_sequencer_rows`: Both quantizers name the same rows and keep them in the same bytes, so the keyed table shows one set: FM's with FM installed, Scale Quantizer's otherwise.
 - `ev_tail_kill`: Every handler acts only on a track whose FX2 runs its own effect id, so no order is needed between them.
-- `ot_lfo_pmtr_dest`: Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts still alone-sink until they migrate after a flashed base that owns these sites. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d…). MOP-37 twin: contribute-only package reached PROB on a private base; dest lea was still package-private until MOP-39.
+- `ot_lfo_pmtr_dest`: Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts under sdk/drafts/ contribute over USB (MOP-40/48) and still keep package dest lea pending a follow-up drop. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d…). MOP-37/43 twins: contribute packages reached PROB on a private base.
 
 ## The sites
 

@@ -1,9 +1,11 @@
 """TIME STRETCH -- production LFO PMTR destination (index 38).
 
-Production PMTR index restored after the MOP-16 USB evidence stub (which
-used a temporary index 31). Destination detour uses the measured
-pad_to=8 lea+cmpi pattern rejoining at 0x4000d04a. Alone, the audio PMTR
-count grows 30 -> 39 and indices 30..37 sink.
+Production PMTR index restored after the MOP-16 USB evidence stub.
+Destination detour uses pad_to=8 lea+cmpi rejoining at 0x4000d04a.
+
+USB (MOP-48): runtime.json contributes xs_lfo_pmtr to ot_lfo_pmtr_dest
+(order 90). Alone-sink count poke is gone — the base owns count/formatter/
+beq after #21/#23.
 
 Full draft remains in unit.full.s until store/panel sites are guarded.
 Parked under sdk/drafts/; not catalog-listed (no force-list).
@@ -11,11 +13,10 @@ Parked under sdk/drafts/; not catalog-listed (no force-list).
 
 import os
 
-from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module, Poke
+from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module
 from remix.stock_guard import stock_guard
 
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
-H = bytes.fromhex
 
 MODULE = Module(
     name="time-stretch",
@@ -27,10 +28,10 @@ MODULE = Module(
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
     proof_note=(
-        "Guards filled from local 1.40C. MOP-16 USB Undo used temporary "
-        "index-31 stub; production index 38 private package Undo OK on "
-        "--dev twin a7227df2… (MOP-16/18/22). Package e8d00ee0479fd276… (282 B). Audible "
-        "destination / Keep untested. Not catalog-listed."
+        "Guards filled from local 1.40C. MOP-48: USB contributes ot_lfo_pmtr_dest "
+        "(TSTR 38); count alone-sink dropped. Production index 38 private package "
+        "Undo OK on --dev twin a7227df2… (MOP-16/18/22). Package e8d00ee0479fd276… "
+        "(282 B). Audible destination / Keep untested. Not catalog-listed."
     ),
     linked=(Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),),
     detours=(
@@ -41,14 +42,6 @@ MODULE = Module(
             "xs_dest_audio",
             "audio LFO destination lea+cmpi (pad_to=8); PMTR 38 -> linked halfwords; 30..37 sunk",
             pad_to=8,
-        ),
-    ),
-    pokes=(
-        Poke(
-            0x400D38A8,
-            stock_guard(0x400D38A8, 4, "560231689713a5933b6c8ac3e6b2f243730e49e1c6b0c610c41e8e8dad26044c"),
-            H("00000027"),
-            "audio LFO page PMTR count poke (alone 30 -> 39; owns 38)",
         ),
     ),
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),

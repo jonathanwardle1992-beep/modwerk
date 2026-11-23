@@ -1,5 +1,7 @@
 # Seq Reset
 
+USB packages contribute `ot_lfo_pmtr_dest` (MOP-48) and drop base-owned count/formatter/beq alone-sink sites. Dest lea stays private for now.
+
 Version: `0.1.0-experimental` · author: [@jonathanwardle1992-beep](https://github.com/jonathanwardle1992-beep)
 
 Per-track sequencer playhead reset that any audio-track LFO can drive

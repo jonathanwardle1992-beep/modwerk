@@ -19,10 +19,10 @@ OS_SHA256 = "164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e"
 BASE = 0x40000400
 
 # (name, address, length, note)
+# Count / formatter / beq are base-owned after #21/#23 — not in this package.
 SITES = (
-    ("sn_dest_audio lea", 0x4000D042, 4, "audio LFO destination lea → sn_dest_audio"),
+    ("sn_dest_audio lea (USB keeps; base owns after MOP-39)", 0x4000D042, 4, "audio LFO destination lea → sn_dest_audio"),
     ("sn_after_store", 0x4000D07A, 6, "audio LFO store + next insn → sn_after_store (confirm span)"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 33 (index 32 = SLIC)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 

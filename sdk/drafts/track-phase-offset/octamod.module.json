@@ -15,24 +15,24 @@
   "presentation": {
     "label": "PHASE OFF",
     "family": "Sequencer",
-    "summary": "Per-track sequencer phase offset (\u221264..+63) that LFOs can modulate through a new PMTR destination, PHAS.",
-    "overview": "Track Phase Offset gives each audio track a bipolar timing offset relative to the master pattern. PMTR gains PHAS so any audio-track LFO can advance or delay when that track\u2019s trigs fire, with stock depth, waves, locks and scenes. Default centre (0) leaves stock timing unchanged until you edit or modulate it.",
+    "summary": "Per-track sequencer phase offset (−64..+63) that LFOs can modulate through a new PMTR destination, PHAS.",
+    "overview": "Track Phase Offset gives each audio track a bipolar timing offset relative to the master pattern. PMTR gains PHAS so any audio-track LFO can advance or delay when that track’s trigs fire, with stock depth, waves, locks and scenes. Default centre (0) leaves stock timing unchanged until you edit or modulate it.",
     "highlights": [
-      "Per-track phase offset \u221264..+63 (centred default 0)",
+      "Per-track phase offset −64..+63 (centred default 0)",
       "LFO SETUP: PMTR = PHAS (index 36)",
-      "FUNC + TRACK + A edits the track\u2019s base offset",
+      "FUNC + TRACK + A edits the track’s base offset",
       "Default 0: installing the module alone changes nothing"
     ],
     "usage": [
-      "Hold FUNC + TRACK n and turn encoder A to set that track\u2019s phase offset.",
+      "Hold FUNC + TRACK n and turn encoder A to set that track’s phase offset.",
       "In LFO SETUP set PMTR to PHAS and raise DEP to modulate the offset."
     ]
   },
   "access": {
-    "location": "FUNC + TRACK + A for the base; LFO SETUP \u2192 PMTR = PHAS for modulation",
+    "location": "FUNC + TRACK + A for the base; LFO SETUP → PMTR = PHAS for modulation",
     "steps": [
       "Select an audio track with a clear rhythmic pattern beside an unshifted track.",
-      "Hold FUNC and the TRACK key, turn encoder A (toast Tn PHAS \u00b1nn).",
+      "Hold FUNC and the TRACK key, turn encoder A (toast Tn PHAS ±nn).",
       "Hold FUNC and press LFO; set PMTR to PHAS and adjust DEP / WAVE / TRIG."
     ],
     "screenshots": []
@@ -42,7 +42,7 @@
       "name": "PHAS",
       "default": 64,
       "count": 128,
-      "doc": "Per-track sequencer phase offset. 64 = 0 (stock timing), 0 = \u221264, 127 = +63. Edited with FUNC+TRACK+A; LFO PMTR PHAS writes the live word. Units are provisional sub-step ticks until hardware confirms the scale.",
+      "doc": "Per-track sequencer phase offset. 64 = 0 (stock timing), 0 = −64, 127 = +63. Edited with FUNC+TRACK+A; LFO PMTR PHAS writes the live word. Units are provisional sub-step ticks until hardware confirms the scale.",
       "labels": null
     }
   ],
@@ -64,10 +64,9 @@
       "key:FUNC+TRACK+A"
     ],
     "limitations": [
-      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (PHAS index 36) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not force-listed in the catalog. Production PHAS=36 / count 37 wired (pad_to=8); fire/panel still in unit.full.s.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "Conflicts with Trig Prob (and other PMTR extenders: seq-reset, slice-num, swing-lfo, track-speed, \u2026) on the audio LFO destination lea and PMTR count poke until a shared PMTR-extend event exists. Alone sinks 30..35.",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
       "MOP-16 USB Undo covered a pad_to=8 load stub at index 31 only. Index-36 private package / audible / Keep not run here. ot_emu not run."
     ]
@@ -109,14 +108,14 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (PHAS 36). Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
     "hardwareStatus": "untested",
     "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
     "gates": [
