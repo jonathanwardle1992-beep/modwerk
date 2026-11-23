@@ -10,23 +10,25 @@
 |
 | Detour symbols (OS 1.40C, fill_guards.py + mute-modes / slow-lfo patterns):
 |   tp_dest_audio  PMTR==30 -> a1 = &tp_prob_w[track]; else stock lea+cmpi
+|                  (private until MOP-39 base claims 0x4000d042; synth pad overlap)
 |   tp_trig        new-trig starter: drop the voice when the roll fails
-|   tp_format      PMTR formatter: value 30 prints PROB
+|   tp_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |   tp_level       FUNC+TRACK+LEVEL (callable; key path not wired yet)
+|
+| USB runtime.json contributes tp_lfo_pmtr. Count / formatter / SETUP beq are
+| base-owned after #21/#23 — do not poke them from this package.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
-        .global tp_dest_audio, tp_trig, tp_format, tp_level, tp_init, tp_roll
-        .global tp_prob_w, tp_base
+        .global tp_dest_audio, tp_trig, tp_level, tp_init, tp_roll
+        .global tp_prob_w, tp_base, tp_lfo_pmtr
 
         .equ    VOICE_BASE,  0x80000110
         .equ    PROB_PMTR,   30
         .equ    NOTIFY,      0x4005a2b8
-        .equ    SPRINTF,     0x40013a08
         .equ    DEST_BACK,   0x4000d04a
         .equ    TRIG_BACK,   0x4000684a
-        .equ    FMT_BACK,    0x4003bf6c
 
 | ---- defaults ----------------------------------------------------------
 tp_init:
@@ -116,26 +118,6 @@ tp_trig:
         movea.l (%sp)+,%a2
         rts
 
-| ---- PMTR formatter @ 0x4003bf64 (pad_to=8) ----------------------------
-| Stock A[6] is a page-classifier (MIDI flag, range split, jump table into
-| SRC/AMP/FX/DEL name tables) — not a flat 30-pointer label array like WAVE.
-| Growing labels therefore cannot be a TableGrow of one pointer table; the
-| honest single-module stopgap is to intercept value 30 here. ABI matches
-| repitch's tstr_fmt: fmt(buf, value) with buf already at 4(sp); replace
-| value at 8(sp) with a literal label and jmp sprintf (0x40013a08).
-| The previous pea+push form could leave sprintf's args wrong on this path.
-tp_format:
-        move.l  8(%sp),%d0
-        cmpi.l  #PROB_PMTR,%d0
-        bne.s   .stock_fmt
-        lea     tp_lbl_prob,%a0
-        move.l  %a0,8(%sp)
-        jmp     (SPRINTF).l
-.stock_fmt:
-        lea     -20(%sp),%sp
-        movem.l %d2-%d3/%a2-%a4,(%sp)
-        jmp     (FMT_BACK).l
-
 | ---- FUNC+TRACK+LEVEL (callable; key path still unwired) ---------------
 tp_level:
         lea     -24(%sp),%sp
@@ -210,5 +192,11 @@ tp_rng:
 tp_lbl_prob:
         .asciz  "PROB"
         .align 2
+| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+tp_lfo_pmtr:
+        .word   PROB_PMTR
+        .word   1                       | MODWERK_LFO_PMTR_AUDIO
+        .long   tp_lbl_prob
+        .long   tp_prob_w
 tp_toast:
         .space  16

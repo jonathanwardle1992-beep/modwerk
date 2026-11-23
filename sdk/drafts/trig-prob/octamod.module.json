@@ -66,14 +66,14 @@
       "key:FUNC+TRACK+LEVEL"
     ],
     "limitations": [
-      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (PROB index 30) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until they migrate the same way and modules:compat proves coexistence; dest lea is still package-private pending MOP-39. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Also UI-claim conflict with seq-pos / track-len on FUNC+TRACK+LEVEL; listed in conflicts.",
       "Not in the configurator (no sdk/catalog.json entry) until a reviewed release.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
       "Conflicts with FM Synth (synth): its LFO depth detour at 0x4000d03e pad 8 overlaps the PMTR destination lea at 0x4000d042.",
       "Panel bases are DRAM-only in this draft and do not survive reboot; FUNC+TRACK+LEVEL key path still unwired.",
-      "USB RAM trial+Undo observed; audible probability and Keep not tested."
+      "MOP-37 contribute Undo on twin 2d1ac323\u2026 showed SETUP PMTR=PROB; audible probability and Keep not tested."
     ]
   },
   "resources": {
@@ -120,7 +120,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Guards filled from local 1.40C; private ABI7 package built; USB RAM trial 10s then Undo on base 6d23e888\u2026 after temporarily clearing Mute Modes and FM Synth conflicts. Audible PROB and Keep not tested.",
+    "summary": "Guards filled from local 1.40C. MOP-40: USB runtime contributes ot_lfo_pmtr_dest. MOP-37 twin 2d1ac323\u2026 contribute Undo showed SETUP PMTR=PROB after alone-sink verify rejected. Audible PROB and Keep not tested.",
     "hardwareStatus": "partial",
     "evidenceRevision": "cf45e132dee651205962ed9e660b6caf59ca50a3",
     "gates": [
