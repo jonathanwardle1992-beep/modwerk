@@ -1,0 +1,80 @@
+{
+  "id": "swing-lfo",
+  "label": "SWING",
+  "plannedIndex": 33,
+  "aloneIndex": 30,
+  "sha": "daf3bfbdac840df6cc6ad9eacbb845cbe57a942f78d80af7368f57159fb2cb2d",
+  "bytes": 696,
+  "hit30": true,
+  "inventoryDuring": [
+    {
+      "handle": 255,
+      "layout": 1,
+      "module": "1169ea94",
+      "name": "SWING LFO"
+    }
+  ],
+  "count": "0000001f",
+  "lea": "4ef940ac7cb64e71",
+  "beq": "4e71",
+  "after30": 30,
+  "log": [
+    {
+      "tag": "start",
+      "pmtr": 0
+    },
+    {
+      "tag": "j0",
+      "pmtr": 2
+    },
+    {
+      "tag": "j1",
+      "pmtr": 4
+    },
+    {
+      "tag": "j2",
+      "pmtr": 7
+    },
+    {
+      "tag": "j3",
+      "pmtr": 9
+    },
+    {
+      "tag": "j4",
+      "pmtr": 12
+    },
+    {
+      "tag": "j5",
+      "pmtr": 14
+    },
+    {
+      "tag": "j6",
+      "pmtr": 17
+    },
+    {
+      "tag": "j7",
+      "pmtr": 19
+    },
+    {
+      "tag": "j8",
+      "pmtr": 21
+    },
+    {
+      "tag": "j9",
+      "pmtr": 24
+    },
+    {
+      "tag": "j10",
+      "pmtr": 26
+    },
+    {
+      "tag": "j11",
+      "pmtr": 29
+    },
+    {
+      "tag": "e4",
+      "pmtr": 30
+    }
+  ],
+  "inventoryAfter": []
+}

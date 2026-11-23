@@ -139,6 +139,13 @@ ColdFire `move.b #1,(%a0,%d0.l)` (assembler `operands mismatch`). Both now
 `moveq` then register-to-indexed, matching peers that already assembled.
 Still lea-free / contribute-compatible for indexes 33–34; no catalog pin.
 
+MOP-67 (DESKTOP-JH92J0W): tip-matched private packages after #38/#39 on RAM
+`--dev` twin `b20f20f1…` (default WinUSB chunk). Alone Undo SETUP contribute
+for `swing-lfo` (`daf3bfbd…` / 696 B) and `track-speed-lfo` (`d0999f63…` /
+696 B) → PMTR index **30** (planned 33/34); count `1f`, beq nop, lea base;
+Undo → `[]`. No Accept / catalog pin / elemod flash. LCD at 30 matches mop63
+peer glyph pattern (not clear SWING/TSPD words like PROB).
+
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base
@@ -151,9 +158,9 @@ Still lea-free / contribute-compatible for indexes 33–34; no catalog pin.
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
 2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Done (MOP-39 source + MOP-43 twin).**
 3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
-   (`trig-prob` is MOP-40/49 lea-free; peers 31–38 are MOP-48 contribute +
-   MOP-61 lea-free — next: tip-matched packages + `--dev` twin after Jon
-   updates the Modwerk base on the unit.)
+   (`trig-prob` is MOP-40/49 lea-free; peers 31–32 + 35–38 Undo alone→30 on
+   MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after
+   #38/#39 assemble. Clear LCD words beyond PROB still open.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.

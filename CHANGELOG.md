@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Draft `swing-lfo` / `track-speed-lfo` (MOP-67): tip-matched private `.mwrm` Undo-only SETUP contribute on RAM `--dev` twin `b20f20f1…` after #38/#39 — alone → PMTR index 30 (planned 33/34); count `1f`, beq nop, lea stays base; Undo → `[]`. No Accept / catalog pin / elemod flash. LCD glyph at 30 matches mop63 peer pattern (not clear SWING/TSPD words).
 - Draft `swing-lfo`: archive `unit.full.s` ColdFire assemble — same illegal immediate-to-indexed dirty marks as MOP-65; linked `unit.s` unchanged. No catalog pin.
 - Draft `swing-lfo` / `track-speed-lfo`: ColdFire assemble fix — replace illegal `move.b #1,(%a0,%d0.l)` with `moveq` + register store so lea-free peers assemble with `-mcpu=54455`/`5475`. No catalog pin; no forged twin evidence.
 - Draft LFO peers (RST…TSTR): MOP-61 lea-free contribute — drop private dest lea `0x4000d042` now that the base owns it (#25); park toward catalog without force-list. Tip packages + `--dev` twin wait on Jon’s base update.

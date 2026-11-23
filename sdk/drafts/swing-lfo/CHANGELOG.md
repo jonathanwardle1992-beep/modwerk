@@ -1,0 +1,26 @@
+# Swing LFO — draft release notes
+
+Catalog `src/community/module-changelogs/` entries are for listed modules
+only. Keep this file until the module is promoted out of `sdk/drafts/` and
+listed in `sdk/catalog.json`.
+
+## 0.1.0-experimental — docs note 2026-11-23 (MOP-67)
+
+- Tip-matched private `.mwrm` Undo-only SETUP contribute on RAM `--dev`
+  twin `b20f20f1…` (after #38/#39): alone → PMTR index **30** (planned
+  catalog **33**); count `1f`, beq nop, lea stays base; Undo → `[]`.
+  No Accept / catalog pin / elemod flash. LCD glyph at 30 matches mop63
+  peer pattern (not a clear `SWING` word). See
+  `evidence/usb-undo-mop67-2026-11-23.md`.
+
+## 0.1.0-experimental — docs note 2026-11-23 (MOP-66)
+
+- Archive `unit.full.s` ColdFire assemble: same illegal immediate-to-indexed
+  dirty marks as MOP-65; `.swing_lea` saves `%d1` around `moveq` + store.
+  Linked production `unit.s` unchanged. No catalog pin.
+
+## 0.1.0-experimental — docs note 2026-11-23 (MOP-65)
+
+- ColdFire assemble: `sw_after_store` dirty mark uses `moveq #1,%d1` /
+  `move.b %d1,(%a0,%d0.l)` instead of illegal immediate-to-indexed
+  `move.b #1,(%a0,%d0.l)`. Lea-free contribute shape unchanged.
