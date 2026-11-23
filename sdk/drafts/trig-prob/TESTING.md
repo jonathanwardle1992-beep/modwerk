@@ -6,12 +6,13 @@ Parked under `sdk/drafts/trig-prob/` (same pattern as #12 / Play Start) so `modu
 `sdk/catalog.json`, build public packages, or forge
 `sdk/trig-prob-build-approval.json`.
 
-### MOP-40 contribute port (docs note on 0.1.0-experimental)
+### MOP-40 / MOP-49 contribute shape (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink
-formatter / count / beq are removed from the manifest (base-owned). Dest lea
-and trig gate stay in the package. Source-only port; rebuild private package
-on a host with Elekloader + OS before another twin trial. No catalog pin.
+formatter / count / beq / dest lea are removed from the manifest (base-owned
+after #21/#23/#25). Trig gate stays in the package. Rebuild the private
+lea-free package on a host with Elekloader + OS before each twin trial. No
+catalog pin.
 
 | Gate | Status |
 | --- | --- |

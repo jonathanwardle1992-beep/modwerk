@@ -8,4 +8,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
-Catalogue still needs measured cycles, audible PROB destination, SETUP PMTR=PROB label proof, a filled `tests.qualification`, monochrome `media/` OT UI with provenance, and a **base-owned LFO PMTR extension table** before multi-module coexistence. MOP-31: count poke + formatter detour live under Undo, but SETUP encoder still stock-capped (see `usb-undo-mop31-2026-11-23.md`). No catalog force-list.
+Catalogue still needs measured cycles, audible PROB destination, a filled
+`tests.qualification`, and monochrome module `media/` OT UI with `otUi`
+provenance before publication. SETUP PMTR=PROB is proven on `--dev` twins
+(MOP-37 / MOP-43 / MOP-49). Base owns the LFO PMTR extension table + dest
+lea after #21/#23/#25. No catalog force-list.

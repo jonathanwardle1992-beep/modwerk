@@ -8,7 +8,7 @@
     "static": null,
     "measured": null,
     "budget": 95778,
-    "method": "Unmeasured. Measure the new-trig roll path and the PMTR=PROB lea redirect under ot_emu / cfmeter before publication."
+    "method": "Unmeasured (MOP-49). No cfmeter / ot_emu composition run for this draft; nulls retained rather than estimated."
   },
   "load": {
     "frameUs": 362.8,
@@ -16,7 +16,7 @@
     "moduleLongestUs": null,
     "stockIdlePercent": null,
     "moduleIdlePercent": null,
-    "method": "Unmeasured. cfmeter.py capture, same flood on the stock image and on the image with the module."
+    "method": "Unmeasured (MOP-49). cfmeter.py / ot_emu not exercised this pass."
   },
   "stress": {
     "floodMessagesPerSecond": null,
@@ -25,6 +25,6 @@
     "stuckNotes": null,
     "hangs": null,
     "dropped": null,
-    "droppedExplanation": "Not run. Planned: eight tracks, three LFOs on PROB, dense trigs, \u226560 s under ot_emu; count dropped trigs; no hang."
+    "droppedExplanation": "Not run (MOP-49). Planned: eight tracks, three LFOs on PROB, dense trigs, \u226560 s under ot_emu; count dropped trigs; no hang."
   }
 }

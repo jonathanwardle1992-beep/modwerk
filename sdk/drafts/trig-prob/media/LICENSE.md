@@ -1,5 +1,7 @@
 # Media
 
-No LCD captures yet. When added, documentary OT UI screenshots use
-`LicenseRef-OT-UI-Documentation` and stay black-and-white. The thumbnail in
+`ot-setup-pmtr-prob.png` is a documentary black-and-white Octatrack LCD
+capture (hardware USB screen read). Underlying Elektron UI rights remain
+with Music Machines MAV AB; the capture is filed under
+`LicenseRef-OT-UI-Documentation` for documentation only. The thumbnail in
 `presentation/thumbnail.svg` is original signal art, MIT with the module.
