@@ -31,7 +31,8 @@ class BridgeTests(unittest.TestCase):
         self.device = Mock()
         self.device.get_active_configuration.return_value = [SimpleNamespace(bInterfaceNumber=1,
             bInterfaceClass=0xff, bInterfaceSubClass=0x4d, bInterfaceProtocol=1)]
-        self.core.find.return_value = self.device
+        # open_unit walks find_all=True: return an iterable of candidates.
+        self.core.find.return_value = [self.device]
 
     def setup(self, request=21, direction=0xc1, length=32):
         return 'setup ' + struct.pack('<BBHHH', direction, request, 0, 1, length).hex()
@@ -43,14 +44,18 @@ class BridgeTests(unittest.TestCase):
                 self.util.claim_interface.side_effect = None; self.util.dispose_resources.reset_mock()
                 target = self.device.get_active_configuration if stage == 'descriptor' else self.util.claim_interface
                 target.side_effect = USBError('transient during re-enumeration')
-                with self.assertRaises(USBError): self.bridge.open_unit()
+                if stage == 'descriptor':
+                    # A bad candidate is skipped so a sibling Elektron device can still match.
+                    self.assertIsNone(self.bridge.open_unit())
+                else:
+                    with self.assertRaises(USBError): self.bridge.open_unit()
                 self.util.dispose_resources.assert_called_once_with(self.device)
         self.device.reset.assert_not_called(); self.device.set_configuration.assert_not_called()
 
     def test_reacquisition_error_is_reported_and_next_explicit_request_reopens(self):
         self.device.get_active_configuration.side_effect = [USBError('transient'), self.device.get_active_configuration.return_value]
         unit, held, reply = self.bridge.serve_request(None, [('stale',), True], self.setup())
-        self.assertIsNone(unit); self.assertIsNone(held); self.assertIn('err the unit went away', reply)
+        self.assertIsNone(unit); self.assertIsNone(held); self.assertIn('err the unit is away', reply)
         self.device.ctrl_transfer.assert_not_called(); self.assertEqual(self.core.find.call_count, 1)
         unit, held, reply = self.bridge.serve_request(unit, held, self.setup())
         self.assertEqual(unit, (self.device, 1)); self.assertEqual(reply, 'ok'); self.assertIsNotNone(held)
@@ -90,6 +95,17 @@ class BridgeTests(unittest.TestCase):
         unit, held, reply = self.bridge.serve_request(None, [('stale',), False], self.setup())
         self.assertIsNone(unit); self.assertIsNone(held); self.assertEqual(reply, 'err the unit is away')
         self.util.dispose_resources.assert_called_once_with(self.device); self.util.claim_interface.assert_not_called()
+
+    def test_skips_elektron_without_modwerk_vendor_iface(self):
+        heat = Mock(name='analog-heat')
+        heat.get_active_configuration.return_value = [SimpleNamespace(bInterfaceNumber=0,
+            bInterfaceClass=0xff, bInterfaceSubClass=0, bInterfaceProtocol=0)]
+        self.core.find.return_value = [heat, self.device]
+        unit = self.bridge.open_unit()
+        self.assertEqual(unit, (self.device, 1))
+        self.util.dispose_resources.assert_called_once_with(heat)
+        self.util.claim_interface.assert_called_once_with(self.device, 1)
+        self.core.find.assert_called_once_with(find_all=True, idVendor=0x1935)
 
     def test_prohibited_setup_and_stall_do_not_reset_or_reconfigure_usb(self):
         for request in (5, 9):

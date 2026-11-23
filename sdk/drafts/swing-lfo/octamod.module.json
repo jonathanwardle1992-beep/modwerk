@@ -15,12 +15,12 @@
   "presentation": {
     "label": "SWING LFO",
     "family": "Sequencer",
-    "summary": "Maps each audio track’s swing amount to a new LFO PMTR destination, SWING, so LFOs can modulate groove.",
-    "overview": "Swing LFO exposes the stock per-track swing amount as LFO SETUP PMTR = SWING. Any audio-track LFO can then modulate timing with stock depth, waves, locks and scenes. The stock TRACK TRIG EDIT → SWING menu remains the base editor; when an LFO writes SWING, the module publishes the clamped amount into the pattern track byte the sequencer already follows.",
+    "summary": "Maps each audio track\u2019s swing amount to a new LFO PMTR destination, SWING, so LFOs can modulate groove.",
+    "overview": "Swing LFO exposes the stock per-track swing amount as LFO SETUP PMTR = SWING. Any audio-track LFO can then modulate timing with stock depth, waves, locks and scenes. The stock TRACK TRIG EDIT \u2192 SWING menu remains the base editor; when an LFO writes SWING, the module publishes the clamped amount into the pattern track byte the sequencer already follows.",
     "highlights": [
       "LFO SETUP: PMTR = SWING (index 33)",
-      "Publishes into the stock track swing amount (0–30 / 50–80%)",
-      "Base edit stays TRACK TRIG EDIT → SWING / SWING ALL",
+      "Publishes into the stock track swing amount (0\u201330 / 50\u201380%)",
+      "Base edit stays TRACK TRIG EDIT \u2192 SWING / SWING ALL",
       "Swing step masks unchanged"
     ],
     "usage": [
@@ -29,7 +29,7 @@
     ]
   },
   "access": {
-    "location": "TRACK TRIG EDIT → SWING for the base; LFO SETUP → PMTR = SWING for modulation",
+    "location": "TRACK TRIG EDIT \u2192 SWING for the base; LFO SETUP \u2192 PMTR = SWING for modulation",
     "steps": [
       "Select an audio track with a clear rhythm.",
       "Press REC, then FUNC+BANK for TRACK TRIG EDIT; select SWING and turn LEVEL (50% is straight).",
@@ -42,7 +42,7 @@
       "name": "SWING",
       "default": 0,
       "count": 31,
-      "doc": "Per-track swing amount published for LFO PMTR SWING. Internal 0–30 (UI 50–80%). Base edited in TRACK TRIG EDIT; LFO writes the live shadow word.",
+      "doc": "Per-track swing amount published for LFO PMTR SWING. Internal 0\u201330 (UI 50\u201380%). Base edited in TRACK TRIG EDIT; LFO writes the live shadow word.",
       "labels": null
     }
   ],
@@ -50,12 +50,22 @@
     "firmware": "1.40C",
     "effectId": null,
     "location": "Audio tracks",
-    "conflicts": [],
+    "conflicts": [
+      "seq-pos",
+      "seq-reset",
+      "slice-num",
+      "time-stretch",
+      "track-len",
+      "track-phase-offset",
+      "track-speed-lfo",
+      "trig-prob"
+    ],
     "uiClaims": [],
     "limitations": [
+      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/; not in the configurator (no force-list).",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 33 = SWING (siblings: 30=PROB, 31=RST, 32=SLIC). Alone poke count ≥ 34 and sink 30..32; co-install still collides on the count poke until a base-owned LFO-destination table owns growth.",
+      "PMTR index 33 = SWING (siblings: 30=PROB, 31=RST, 32=SLIC). Alone poke count \u2265 34 and sink 30..32; co-install still collides on the count poke until a base-owned LFO-destination table owns growth.",
       "Store-site publish detour (0x4000d07a) deferred until span/rejoin confirmed; dest lea pad_to=8 is wired.",
       "Swing step masks are not LFO destinations in this version.",
       "USB RAM Undo observed only on a temporary index-31 stub; production SWING=33 not re-trialed. Audible swing, ot_emu and Keep untested."
@@ -98,7 +108,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }

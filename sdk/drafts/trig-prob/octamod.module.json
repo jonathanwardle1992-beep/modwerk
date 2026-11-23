@@ -52,12 +52,22 @@
     "location": "Audio tracks",
     "conflicts": [
       "mute-modes",
-      "synth"
+      "seq-pos",
+      "seq-reset",
+      "slice-num",
+      "swing-lfo",
+      "synth",
+      "time-stretch",
+      "track-len",
+      "track-phase-offset",
+      "track-speed-lfo"
     ],
     "uiClaims": [
       "key:FUNC+TRACK+LEVEL"
     ],
     "limitations": [
+      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "Also UI-claim conflict with seq-pos / track-len on FUNC+TRACK+LEVEL; listed in conflicts.",
       "Not in the configurator (no sdk/catalog.json entry) until a reviewed release.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
@@ -110,7 +120,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Guards filled from local 1.40C; private ABI7 package built; USB RAM trial 10s then Undo on base 6d23e888… after temporarily clearing Mute Modes and FM Synth conflicts. Audible PROB and Keep not tested.",
+    "summary": "Guards filled from local 1.40C; private ABI7 package built; USB RAM trial 10s then Undo on base 6d23e888\u2026 after temporarily clearing Mute Modes and FM Synth conflicts. Audible PROB and Keep not tested.",
     "hardwareStatus": "partial",
     "evidenceRevision": "cf45e132dee651205962ed9e660b6caf59ca50a3",
     "gates": [

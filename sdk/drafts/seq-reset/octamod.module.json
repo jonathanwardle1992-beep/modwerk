@@ -51,17 +51,26 @@
     "effectId": null,
     "location": "Audio tracks",
     "conflicts": [
-      "synth"
+      "seq-pos",
+      "slice-num",
+      "swing-lfo",
+      "synth",
+      "time-stretch",
+      "track-len",
+      "track-phase-offset",
+      "track-speed-lfo",
+      "trig-prob"
     ],
     "uiClaims": [
       "key:FUNC+TRACK+YES"
     ],
     "limitations": [
+      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft in sdk/drafts/: do not force-list without audible RST and store-detour evidence.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "PMTR index 31 = RST (Trig Prob keeps 30; Swing and later take 32+). Alone, count poke is 30\u219232 with index 30 sunk. Shared lea/count still needs a base-owned LFO-destination table before co-listing with other extenders.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
-      "Load-safe USB Undo observed for pad_to=8 package 0667c69f; audible rising-edge RST and FUNC+TRACK+YES not observed. sr_lfo_store still deferred. Retired package 25d68eb5 reboots — do not load."
+      "Load-safe USB Undo observed for pad_to=8 package 0667c69f; audible rising-edge RST and FUNC+TRACK+YES not observed. sr_lfo_store still deferred. Retired package 25d68eb5 reboots \u2014 do not load."
     ]
   },
   "resources": {

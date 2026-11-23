@@ -423,6 +423,9 @@ Treat the stopgap as single-extender only; a maintainer/upstream base change
 must own the extension table (labels, count, destination dispatch) as an
 event/table before multi-module catalogue listing. Drafts stay under
 `sdk/drafts/` until that lands and the other publication gates are met.
+Design sketch (not an implementation): [OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
+PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
+Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
 
 **TRACK TRIG EDIT extra rows must keep a four-row window and one MIDI
 side.** Adding a row (Micro Timing's MICRO T under TRIGS) needs matching

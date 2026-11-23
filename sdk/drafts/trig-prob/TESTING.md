@@ -120,4 +120,8 @@ Parked in `sdk/drafts/` until publication evidence is complete. Community change
 
 ## MOP-28 USB Undo (23 November 2026)
 
-Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `934ed0cee55dc6cc…` (872 B). Slot running, rolled back, twin inventory `[]`. No Accept. Audible destination not observed. SETUP extended PMTR label not confirmed. Still draft-only.
+Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `934ed0cee55dc6cc…` (872 B). Slot running, rolled back, twin inventory `[]`. No Accept. Audible destination not observed. Still draft-only.
+
+### Catalogue blocker — SETUP PMTR=PROB label (Keep-safe)
+
+Mid-trial path (no Accept): TRIG PROB Undo trial → STOP T1 LFO → FUNC+LFO → LFO SETUP, then fine/coarse PMTR scroll (~48 fine + ~500 coarse). Observed **stock** destinations only (SRC PTCH → AMP… → LFO SPD… → DEL BASE). Extended label **PROB was not observed** on the twin LCD. Private package bytes contain ASCII `PROB`; display proof remains open. Media: `evidence/media/mop28-midtrial-*`. Do not treat MOP-28 as SETUP label evidence. Promotion still needs Keep-safe label proof (or a base-owned PMTR table that owns labels — see `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`).

@@ -37,27 +37,28 @@ it('writes the uncommitted module list and changelog before anything reads them'
 it('rejects a stale catalog before generation or any dependent check can run', () => {
   const result = check('modules:check')
   expect(result.status).toBe(1)
+  // modules:check fails first in the && chain, so drafts:park-check does not start.
   expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check'])
 })
 
 it('refuses a cross-compatibility clash before generation or any dependent check can run', () => {
   const result = check('modules:compat')
   expect(result.status).toBe(1)
-  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'elekloader:check', 'modules:compat'])
+  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check', 'elekloader:check', 'modules:compat'])
 })
 
 it.each(['sdk:check', 'lint', 'test', 'build:bundle', ''])('keeps every independent check mandatory and waits for all results (failure: %s)', failure => {
   const result = check(failure)
   expect(result.status).toBe(failure ? 1 : 0)
-  expect(result.scripts.slice(0, 10)).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'elekloader:check', 'modules:compat', 'modules:pairs', 'licenses:generate', 'machines:generate', 'modules:generate'])
-  expect(result.scripts.slice(10).sort()).toEqual(['build:bundle', 'lint', 'sdk:check', 'test', 'typecheck'])
+  expect(result.scripts.slice(0, 11)).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check', 'elekloader:check', 'modules:compat', 'modules:pairs', 'licenses:generate', 'machines:generate', 'modules:generate'])
+  expect(result.scripts.slice(11).sort()).toEqual(['build:bundle', 'lint', 'sdk:check', 'test', 'typecheck'])
   expect(result.scripts.indexOf('build:bundle')).toBeGreaterThan(result.scripts.indexOf('typecheck'))
 })
 
 it('refuses stale or unflagged native pairs before generation or any dependent check can run', () => {
   const result = check('modules:pairs')
   expect(result.status).toBe(1)
-  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'elekloader:check', 'modules:compat', 'modules:pairs'])
+  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check', 'elekloader:check', 'modules:compat', 'modules:pairs'])
 })
 
 it('prevents bundling on a type error while finishing the other checks', () => {
@@ -122,26 +123,26 @@ it('checks documentation without starting the full application suite, build or g
   expect(result.status, result.stderr).toBe(0)
   expect(result.stdout).toContain('Documentation check passed')
   expect(result.stdout).toContain('Module changelogs: 1 modules, 1 releases')
-  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'sdk:imports:check', 'test'])
+  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check', 'sdk:imports:check', 'test'])
 })
 
 it('catches imported-source drift before a documentation PR can reach publication', () => {
   const result = documentationCheck(false, 'sdk:imports:check')
   expect(result.status).toBe(1)
   expect(result.stdout).toContain('Documentation check FAILED')
-  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'sdk:imports:check'])
+  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check', 'sdk:imports:check'])
 })
 
 it('runs the catalogue tests that read Markdown, so a prose-only change cannot break main unseen', () => {
   const result = documentationCheck(false, 'test')
   expect(result.status).toBe(1)
   expect(result.stdout).toContain('Documentation check FAILED')
-  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'sdk:imports:check', 'test'])
+  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check', 'sdk:imports:check', 'test'])
 })
 
 it('requires current-version release notes even on the documentation-only validation path', () => {
   const result = documentationCheck(true)
   expect(result.status).toBe(1)
   expect(result.stderr).toContain('Missing release notes for euclid v1.0.0')
-  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check'])
+  expect(result.scripts).toEqual(['prepare', 'licenses:check', 'machines:check', 'modules:check', 'drafts:park-check'])
 })
