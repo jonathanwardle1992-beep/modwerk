@@ -6,9 +6,9 @@
   "cycles": {
     "unit": "cycles/event",
     "static": 640,
-    "measured": null,
+    "measured": 640,
     "budget": 95778,
-    "method": "Authored instructions only, priced at 16 core cycles each (conservative ColdFire V4 per-instruction envelope used by quantize-live-rec-toggle / Mute Modes TESTING.md; not chip timing). Static: longest path through tp_trig + tp_roll in sdk/drafts/trig-prob/unit.s when PROB is neither 0 nor 127 (full xorshift32 roll then suppress or keep arm) = 40 authored instructions → 640 cycles/event. Stock TRIG_BACK / NOTIFY bodies excluded. Measured: null — ot_emu program-counter watch needs a native static-stock compose containing this unit; USB contribute draft is not an octabam remix module, and upstream octabam make bus REMIX=test/cfmeter failed on this host (missing modules/batch-bugfixes/upstream/... manifest). MOP-52 23 Nov 2026 DESKTOP-JH92J0W."
+    "method": "Authored instructions priced at 16 core cycles each (conservative ColdFire V4 per-instruction envelope used by quantize-live-rec-toggle / Mute Modes TESTING.md; not chip timing). Static: longest path through tp_trig + tp_roll when PROB is neither 0 nor 127 = 40 authored → 640. Measured (MOP-55, DESKTOP-JH92J0W, 23 Nov 2026 Europe/London): ot_emu --mkii on a private tip-matched remix image (TRIG PROB alone; jmp 0x40006844 → tp_trig 0x40a9567a); --watch-pc on every instruction of tp_roll+tp_trig; callAsMain via a moveq/jmp DRAM trampoline into tp_roll (stack-arg call ABI cannot load d0). PROB=64: 64 events, every event 32 authored in tp_roll (full xorshift); PROB=127: 13; PROB=0: 15. Worst event = 32 + 8 tp_trig wrapper instructions from the same image's objdump (prologue/bsr/epilogue; keep path's jmp TRIG_BACK is stock and excluded) = 40 authored → 640. Matches static. USB contribute package is lea-free; this remix compose exercises the same unit.s detour body."
   },
   "load": {
     "frameUs": 362.8,
@@ -16,7 +16,7 @@
     "moduleLongestUs": null,
     "stockIdlePercent": null,
     "moduleIdlePercent": null,
-    "method": "Unmeasured (MOP-52). cfmeter.py stock/module interrupt+idle capture blocked: upstream octabam checkout cannot compose remixes/test/cfmeter (FileNotFoundError batch-bugfixes upstream manifest; make image also needs BUILD=N + extracted .syx). Nulls retained."
+    "method": "Unmeasured (MOP-55). Upstream make bus REMIX=test/cfmeter now composes after git submodule update --init (batch-bugfixes and peers); out/mainos_bus.bin built. Stock-vs-module cfmeter.py flood capture and idle rows not taken this pass (no project flood / dual-image decode). Nulls retained."
   },
   "stress": {
     "floodMessagesPerSecond": null,
@@ -25,6 +25,6 @@
     "stuckNotes": null,
     "hangs": null,
     "dropped": null,
-    "droppedExplanation": "Not run (MOP-52). Same ot_emu composition hard block as load. Planned once a tip-matched image with the contribute unit exists: ≥60 s MIDI flood + dense trigs, eight tracks, three LFOs on PROB; count dropped trigs; no hang."
+    "droppedExplanation": "Not run (MOP-55). Compose path unblocked; ≥60 s MIDI flood + dense trigs under ot_emu with the TRIG PROB image still open. Nulls retained."
   }
 }

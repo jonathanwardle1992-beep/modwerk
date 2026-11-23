@@ -45,11 +45,21 @@ function checkPerformance(folder, id, rows) {
     fail(rows, id + '/performance.json', 'module field ' + JSON.stringify(record.module) + ' != ' + id)
     return
   }
-  // Honest park: null measurements are required until cfmeter / ot_emu numbers exist.
+  // Honest park: nulls until real numbers exist. Non-null static/measured must
+  // name their source in method (authored count, ot_emu, or cfmeter) — refuse forge.
   const measured = record.cycles?.measured
   const staticC = record.cycles?.static
+  const method = String(record.cycles?.method || '')
   if (measured != null || staticC != null) {
-    fail(rows, id + '/performance.json', 'parked draft must keep cycles.static/measured null until real measurement (refuse forge)')
+    if (measured != null && !/ot_emu|cfmeter|program-counter|PC-watch|pc-watch/i.test(method)) {
+      fail(rows, id + '/performance.json', 'cycles.measured needs an ot_emu/cfmeter method (refuse forge)')
+      return
+    }
+    if (staticC != null && !/authored|static|instruction/i.test(method)) {
+      fail(rows, id + '/performance.json', 'cycles.static needs an authored/instruction method (refuse forge)')
+      return
+    }
+    ok(rows, id + '/performance.json', 'schema 1, measured with method')
     return
   }
   ok(rows, id + '/performance.json', 'schema 1, unmeasured nulls')
