@@ -58,7 +58,7 @@ Intended card checks after this image:
 
 ## Performance
 
-Not run. `evidence/performance.json` is not filled with measurements. New-module `perf:audit` remains open.
+Not run. `evidence/performance.json` is a ColdFire `schema: 1` stub with null measurements so `perf:audit -- check` still fails honestly until cfmeter / ot_emu numbers exist.
 
 ## Resources
 
