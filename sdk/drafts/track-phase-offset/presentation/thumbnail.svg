@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="576" viewBox="0 0 320 192" class="signal-art" fill="none" role="img" aria-labelledby="title description">
+<title id="title">Track Phase Offset — per-track phase as LFO destination</title>
+<desc id="description">Eight track phase ticks feeding an LFO destination labelled PHAS. Conceptual signal art, not a measured screen.</desc>
+<style>
+.signal-art{width:100%;height:calc(100% - 46px);overflow:visible;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.signal-grid{stroke:#ffffff;opacity:.035;stroke-width:.7}
+.signal-main{stroke:#6aa6c4;stroke-width:2.3}
+.signal-secondary{stroke:#6aa6c4;opacity:.45;stroke-width:1.7}
+.signal-ghost{stroke:#6aa6c4;opacity:.2;stroke-width:1.3}
+.signal-dot{fill:#6aa6c4}
+.signal-art text{fill:#6aa6c4;opacity:.52;font:8px monospace;letter-spacing:.7px;stroke:none}
+</style>
+<rect width="320" height="192" fill="#1c1c22"/>
+<g class="signal-grid">
+  <path d="M20 52H300"/><path d="M20 97H300"/><path d="M20 142H300"/>
+  <path d="M64 33V163"/><path d="M128 33V163"/><path d="M192 33V163"/><path d="M256 33V163"/>
+</g>
+<g>
+  <text x="24" y="28">T1-T8 PHASE</text>
+  <text x="210" y="28">LFO PMTR</text>
+  <!-- master grid -->
+  <path class="signal-ghost" d="M28 60H168M28 84H168M28 108H168M28 132H168"/>
+  <!-- delayed track marks -->
+  <circle class="signal-dot" cx="40" cy="60" r="2.4"/>
+  <circle class="signal-dot" cx="52" cy="84" r="2.4"/>
+  <circle class="signal-dot" cx="34" cy="108" r="2.4"/>
+  <circle class="signal-dot" cx="58" cy="132" r="2.4"/>
+  <circle class="signal-main" cx="70" cy="60" r="2.8" style="fill:none;stroke:#6aa6c4;stroke-width:1.7"/>
+  <circle class="signal-main" cx="88" cy="84" r="2.8" style="fill:none;stroke:#6aa6c4;stroke-width:1.7"/>
+  <circle class="signal-main" cx="64" cy="108" r="2.8" style="fill:none;stroke:#6aa6c4;stroke-width:1.7"/>
+  <circle class="signal-main" cx="96" cy="132" r="2.8" style="fill:none;stroke:#6aa6c4;stroke-width:1.7"/>
+  <path class="signal-secondary" d="M40 60H70M52 84H88M34 108H64M58 132H96"/>
+  <path class="signal-main" d="M112 96H200"/>
+  <path class="signal-main" d="M194 91L200 96L194 101"/>
+  <rect class="signal-main" x="208" y="78" width="84" height="38" rx="3"/>
+  <text x="220" y="94" style="opacity:.9;font-size:11px">PMTR</text>
+  <text x="220" y="108" style="opacity:.95;font-size:12px">PHAS</text>
+  <text x="24" y="172">FUNC+TRACK+A</text>
+  <text x="200" y="172">MODULATE ±</text>
+</g>
+</svg>

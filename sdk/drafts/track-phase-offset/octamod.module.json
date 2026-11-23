@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "id": "track-phase-offset",
+  "key": "PHASE OFF",
+  "name": "Track Phase Offset",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: per-track phase offset, LFO PMTR PHAS destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "PHASE OFF",
+    "family": "Sequencer",
+    "summary": "Per-track sequencer phase offset (−64..+63) that LFOs can modulate through a new PMTR destination, PHAS.",
+    "overview": "Track Phase Offset gives each audio track a bipolar timing offset relative to the master pattern. PMTR gains PHAS so any audio-track LFO can advance or delay when that track’s trigs fire, with stock depth, waves, locks and scenes. Default centre (0) leaves stock timing unchanged until you edit or modulate it.",
+    "highlights": [
+      "Per-track phase offset −64..+63 (centred default 0)",
+      "LFO SETUP: PMTR = PHAS (index 36)",
+      "FUNC + TRACK + A edits the track’s base offset",
+      "Default 0: installing the module alone changes nothing"
+    ],
+    "usage": [
+      "Hold FUNC + TRACK n and turn encoder A to set that track’s phase offset.",
+      "In LFO SETUP set PMTR to PHAS and raise DEP to modulate the offset."
+    ]
+  },
+  "access": {
+    "location": "FUNC + TRACK + A for the base; LFO SETUP → PMTR = PHAS for modulation",
+    "steps": [
+      "Select an audio track with a clear rhythmic pattern beside an unshifted track.",
+      "Hold FUNC and the TRACK key, turn encoder A (toast Tn PHAS ±nn).",
+      "Hold FUNC and press LFO; set PMTR to PHAS and adjust DEP / WAVE / TRIG."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "PHAS",
+      "default": 64,
+      "count": 128,
+      "doc": "Per-track sequencer phase offset. 64 = 0 (stock timing), 0 = −64, 127 = +63. Edited with FUNC+TRACK+A; LFO PMTR PHAS writes the live word. Units are provisional sub-step ticks until hardware confirms the scale.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks",
+    "conflicts": [
+      "trig-prob"
+    ],
+    "uiClaims": [
+      "key:FUNC+TRACK+A"
+    ],
+    "limitations": [
+      "Draft under sdk/drafts/: not force-listed in the catalog. Production PHAS=36 / count 37 wired (pad_to=8); fire/panel still in unit.full.s.",
+      "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
+      "Conflicts with Trig Prob (and other PMTR extenders: seq-reset, slice-num, swing-lfo, track-speed, …) on the audio LFO destination lea and PMTR count poke until a shared PMTR-extend event exists. Alone sinks 30..35.",
+      "Panel bases are DRAM-only in this draft and do not survive reboot.",
+      "MOP-16 USB Undo covered a pad_to=8 load stub at index 31 only. Index-36 private package / audible / Keep not run here. ot_emu not run."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 base bytes and toast buffer. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per scheduled fire and per LFO frame when PMTR=PHAS",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "One signed add onto the fire-time long when a trig is scheduled; destination lea redirect when PMTR is PHAS.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks with fire-time bias; up to three LFOs per track on PHAS.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A short signed add when a fire is scheduled and a compare on the LFO destination lea when PMTR is PHAS. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
+    "gates": [
+      "modules/track-phase-offset/verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}
