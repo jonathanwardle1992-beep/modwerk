@@ -80,3 +80,7 @@ Private package rebuild (self-hosted, with local 1.40C OS) is required before
 claiming a new package digest matches this tip; twin Undo evidence for the
 production-index digests is already recorded under `evidence/` (MOP-16/18/22).
 Do not force-list.
+
+## MOP-28 USB Undo (23 November 2026)
+
+Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `0b625b535ec50884…` (282 B). Slot running, rolled back, twin inventory `[]`. No Accept. Audible destination not observed. SETUP extended PMTR label not confirmed. Still draft-only.
