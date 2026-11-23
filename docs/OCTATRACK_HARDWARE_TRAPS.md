@@ -407,6 +407,16 @@ OS 1.40C. Match trig-prob: displace eight bytes, emit the `cmpi` in the
 replacement, and rejoin at `0x4000d04a`. Observed 22 November 2026 on base
 `6d23e888…` while USB-trying LFO PMTR draft stubs (MOP-16).
 
+**Growing LFO PMTR past stock needs a base-owned destination table before
+several extension modules can share a catalogue build.** Alone, each draft
+that adds a PMTR index (PROB 30 … TSTR 38) pokes the audio PMTR count and
+sinks the indexes it does not own so the lea redirect stays safe. Two such
+modules in one remix collide on that count poke and on the shared lea site.
+Treat the stopgap as single-extender only; a maintainer/upstream base change
+must own the extension table (labels, count, destination dispatch) as an
+event/table before multi-module catalogue listing. Drafts stay under
+`sdk/drafts/` until that lands and the other publication gates are met.
+
 **TRACK TRIG EDIT extra rows must keep a four-row window and one MIDI
 side.** Adding a row (Micro Timing's MICRO T under TRIGS) needs matching
 label and grid limits so REC.TRG still scrolls inside the border; listing
