@@ -123,7 +123,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Guards filled from local 1.40C. MOP-40/49: USB runtime contributes ot_lfo_pmtr_dest; lea-free after #25. MOP-58: FUNC+TRACK+LEVEL wired (TRACK + LEVEL pad_to=8). MOP-52/55: cycles 640; audible fire-gate and Keep not proven.",
+    "summary": "Guards filled from local 1.40C. MOP-40/49: USB runtime contributes ot_lfo_pmtr_dest; lea-free after #25. MOP-58: FUNC+TRACK+LEVEL wired (TRACK + LEVEL pad_to=8). MOP-52/55: cycles 640; MOP-57: cfmeter load/stress (ot_emu); audible fire-gate and Keep not proven.",
     "hardwareStatus": "partial",
     "evidenceRevision": "cf45e132dee651205962ed9e660b6caf59ca50a3",
     "gates": [

@@ -72,13 +72,14 @@ the base byte and refreshes that word.
 - `--dev` twin Undo (MOP-43 / MOP-49 / MOP-52): SETUP PMTR scrolls to **PROB**.
   USB MAIN capture works (WDM-KS); audible fire-gate effect still **unproven**.
   `cycles.static` / `cycles.measured` **640** (MOP-55 ot_emu); cfmeter load
-  still **null**.
+  ISR **154.3→155.4 µs** and 62 s stress OK (MOP-57 ot_emu).
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md), `evidence/usb-audible-mop52-2026-11-23.md`, and
-`evidence/otemu-cycles-mop55-2026-11-23.md`.
-`evidence/performance.json` has static=measured 640; load/stress null.
+See [TESTING.md](TESTING.md), `evidence/usb-audible-mop52-2026-11-23.md`,
+`evidence/otemu-cycles-mop55-2026-11-23.md`, and
+`evidence/cfmeter-load-stress-mop57-2026-11-23.md`.
+`evidence/performance.json` has static=measured 640; load/stress filled (emulator).
 
 ## Authorship and licences
 
