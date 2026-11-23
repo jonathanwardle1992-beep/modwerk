@@ -40,9 +40,8 @@ installed. Documented; opt out by omitting the module.
 
 ## Performance
 
-Not run. `evidence/performance.json` is omitted until the module is
-catalog-listed (doctor does not require it for unlisted drafts). Before
-listing: `npm run perf:audit -- template coldfire`, measure the PMTR=TLEN
+Not run. Honest unmeasured ColdFire template is at `evidence/performance.json`.
+Before listing: `npm run perf:audit -- template coldfire`, measure the PMTR=TLEN
 lea redirect and pattern write under ot_emu / cfmeter, then
 `npm run perf:audit -- check`.
 
@@ -65,9 +64,19 @@ Pending: FUNC+TRACK+LEVEL toast and LFO SETUP with PMTR=TLEN.
 ## MOP-16 (22 Nov 2026)
 - fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
 
-
 ## MOP-22 / MOP-23 evidence (23 Nov 2026)
 
 - Twin Undo of package `0b625b535ec50884…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
 - Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
 - Catalog / `sdk/octabam/modules/`: **not yet**.
+
+## Production-index restore (MOP-23 code)
+
+Linked `unit.s` / `manifest.py` now use the coordinator production PMTR index
+(pad_to=8 dest stub). The temporary index-31 stub is `unit.evidence-stub.s`.
+Full behaviour remains in `unit.full.s`.
+
+Private package rebuild (self-hosted, with local 1.40C OS) is required before
+claiming a new package digest matches this tip; twin Undo evidence for the
+production-index digests is already recorded under `evidence/` (MOP-16/18/22).
+Do not force-list.

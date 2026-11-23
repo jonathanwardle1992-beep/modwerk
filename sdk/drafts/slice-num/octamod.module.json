@@ -54,12 +54,12 @@
     "uiClaims": [],
     "limitations": [
       "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator. No force-list until audible LFO→SLIC is proven.",
-      "Shipped unit.s is a MOP-16 ColdFire-safe pad_to=8 dest stub (count→32, own index 31, sink 30). Full index-32 publish logic is retained in unit.full.s and is not yet hardware-proven.",
+      "Linked unit.s is a pad_to=8 dest stub at production SLIC=32 (count→33, sinks 30–31). Index-31 evidence stub archived as unit.evidence-stub.s; full publish logic remains in unit.full.s.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "Production PMTR index 32 (coordinator lock); alone would poke count 30→33 and sink 30–31. A base-owned LFO-destination table is required before several custom destinations coexist.",
+      "Production PMTR index 32 (coordinator lock). A base-owned LFO-destination table is required before several custom destinations coexist.",
       "Live SLIC only in the full draft; Part/battery SRC SETUP copies are not rewritten.",
       "Clamp 0–63 is provisional; stock OFF/range encoding unmeasured.",
-      "USB RAM Undo of the stub package is recorded (base 6d23e888…, 22 Nov 2026). Audible SLIC, Keep, panel/--dev and ot_emu are not observed."
+      "Private USB Undo of production-index package 4aba505cdf7a47f8… observed on --dev twin a7227df2… (MOP-16/18/22). Audible SLIC, Keep, SETUP PMTR label and ot_emu are not observed."
     ]
   },
   "resources": {
@@ -106,7 +106,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "fill_guards + private USB package + RAM Undo of pad_to=8 dest stub (MOP-16). Audible LFO→SLIC, Keep and ot_emu not observed; hardwareStatus remains untested.",
+    "summary": "Production SLIC=32 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible LFO→SLIC, Keep and ot_emu not observed; hardwareStatus remains untested.",
     "hardwareStatus": "untested",
     "evidenceRevision": "3a0efa8ba90c8cb428a3eb200e4b2d8d82a50040",
     "gates": [

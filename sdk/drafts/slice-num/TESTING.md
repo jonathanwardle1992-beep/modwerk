@@ -3,9 +3,9 @@
 ## Commands and exact revision
 
 Source draft on branch `cursor/slice-num-lfo-7721`, parked under
-`sdk/drafts/slice-num/`. Production logic is in `unit.full.s`; the shipped
-`unit.s` is the MOP-16 ColdFire-safe pad_to=8 dest stub used for USB load
-evidence. Evidence tip: `3a0efa8ba` (USB RAM trial note below).
+`sdk/drafts/slice-num/`. Linked `unit.s` is the production SLIC=32 pad_to=8 dest stub; full
+publish logic remains in `unit.full.s` (index-31 stub archived as
+`unit.evidence-stub.s`). Evidence tip: `3a0efa8ba` (USB RAM trial note below).
 
 ```sh
 # When a local 1.40C MAIN OS is available (already run on MOP-16 host):
@@ -47,9 +47,8 @@ Not run for the full draft. Stub trial only exercised USB load + Undo.
 
 Deliberate stock-flow change (production draft): LFO SETUP PMTR gains
 destination SLIC at index 32 (and grows the count to 33 when this module
-owns the poke). Evidence stub instead uses count → 32 / own index 31 with
-30 sunk (shared MOP-16 ColdFire-safe pattern). Documented in the README;
-opt out by omitting the module.
+owns the poke). The archived evidence stub used count → 32 / own index 31 with 30 sunk.
+Documented in the README; opt out by omitting the module.
 
 ## Performance
 
@@ -73,3 +72,14 @@ Pending: SRC SETUP → SLIC and LFO SETUP with PMTR=SLIC.
 - Twin Undo of package `4aba505cdf7a47f8…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
 - Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
 - Catalog / `sdk/octabam/modules/`: **not yet**.
+
+## Production-index restore (MOP-23 code)
+
+Linked `unit.s` / `manifest.py` now use the coordinator production PMTR index
+(pad_to=8 dest stub). The temporary index-31 stub is `unit.evidence-stub.s`.
+Full behaviour remains in `unit.full.s`.
+
+Private package rebuild (self-hosted, with local 1.40C OS) is required before
+claiming a new package digest matches this tip; twin Undo evidence for the
+production-index digests is already recorded under `evidence/` (MOP-16/18/22).
+Do not force-list.

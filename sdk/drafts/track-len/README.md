@@ -50,7 +50,7 @@ before several custom PMTR modules can coexist.
   A base-owned PMTR-extension table is required before catalogue coexistence
   with Trig Prob / Seq Reset / Seq Pos.
 - MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Audible TLEN / panel / Keep / ot_emu not observed; no force-list.
-- Active `unit.s` is the load-safety stub (evidence index 31); production TLEN=35 path is `unit.full.s` (pad_to=8-safe, not the verified USB image).
+- Linked `unit.s` is the production TLEN=35 pad_to=8 dest stub; full length/apply draft is `unit.full.s`. Index-31 stub archived as `unit.evidence-stub.s`. Twin Undo of production-index package `0b625b535ec50884…` recorded (MOP-16/18/22); audible/Keep not observed.
 
 ## Tests and measurements
 

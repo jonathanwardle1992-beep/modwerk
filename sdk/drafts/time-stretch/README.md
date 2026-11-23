@@ -78,7 +78,7 @@ No effect slot, no new Part knob page, and no FUNC+TRACK gesture.
   LFO map in 0.1.0.
 - Shadow words are DRAM-only and do not survive reboot.
 - MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Audible TSTR / panel / Keep / ot_emu not observed; no force-list.
-- Active `unit.s` is the load-safety stub (evidence index 31); production TSTR=38 path is `unit.full.s` (pad_to=8-safe, not the verified USB image).
+- Linked `unit.s` is the production TSTR=38 pad_to=8 dest stub; full publish draft is `unit.full.s`. Index-31 stub archived as `unit.evidence-stub.s`. Twin Undo of production-index package `e8d00ee0479fd276…` recorded (MOP-16/18/22); audible/Keep not observed.
 - **Not** listed in `sdk/catalog.json` until stock_guard hashes, packages and
   evidence exist (no force-list).
 
