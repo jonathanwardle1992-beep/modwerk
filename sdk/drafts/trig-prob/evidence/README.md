@@ -10,10 +10,13 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `otemu-cycles-mop55-2026-11-23.md` | ot_emu PC-watch measured cycles; cfmeter compose unblock |
 | `cfmeter-load-stress-mop57-2026-11-23.md` | cfmeter.py stock/module flood + 62 s stress |
 | `usb-fire-gate-mop58-desktop.md` | DESKTOP Undo-only steps to prove panel fire-gate (no forged audio) |
+| `usb-audible-mop60-2026-11-23.md` | MOP-60: toast 00% proven; MAIN drop blocked (STATIC fixture / no trig-counter advance) |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
-Catalogue still needs **audible fire-gate** (low PROB vs 100% after MOP-58 LEVEL wire),
-a filled `tests.qualification`, and publication OT UI. Measured cycles (MOP-55) and
-cfmeter load/stress (MOP-57, emulator) filled. SETUP PMTR=PROB is proven on `--dev`
-twins. USB MAIN capture works (WDM-KS); gating effect unproven until DESKTOP runs the
-MOP-58 Undo twin. No catalog force-list.
+Catalogue still needs **audible fire-gate** (a fixture where `0x40006844` new trigs
+actually run, then low PROB vs 100% MAIN hit-rate under Undo), a filled
+`tests.qualification`, and publication OT UI. Measured cycles (MOP-55) and
+cfmeter load/stress (MOP-57, emulator) filled. SETUP PMTR=PROB and panel toast
+(including 00%) are proven on `--dev` twins. USB MAIN capture works (WDM-KS);
+gating effect still unproven on the STATIC A04 card used in MOP-59/60. No catalog
+force-list.

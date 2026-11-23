@@ -45,9 +45,10 @@ MODULE = Module(
     proof=Proof.UNTESTED,
     proof_note="Guards filled from local 1.40C. Lea-free contribute after #25. "
                "MOP-58 wires FUNC+TRACK+LEVEL (TRACK 0x40040250 + LEVEL 0x4004eb24 "
-               "pad_to=8; DESKTOP stock_guard). MOP-59 Undo twin: toast T1 PROB xx% "
-               "(USB: TRACK then FUNC); MAIN hit-rate delta not proven. Keep not proven. "
-               "Conflicts: mute-modes, playmodes.",
+               "pad_to=8; DESKTOP stock_guard). MOP-59/60 Undo twin: toast T1 PROB "
+               "xx% incl. 00% (USB: TRACK then FUNC); MAIN drop not proven on STATIC "
+               "A04 (trig counter frozen). Keep not proven. Conflicts: mute-modes, "
+               "playmodes.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
