@@ -2,32 +2,28 @@
 
 ## Publish ceiling (2026-11-23)
 
-Honest stop line for this draft. **Do not** force-list into
-`sdk/catalog.json`, build public packages, or forge approvals.
+Honest stop. **Do not** force-list into `sdk/catalog.json`, build public
+packages, forge audible RST, or Keep without behavioural evidence.
 
 | Gate | Status |
 | --- | --- |
-| Source draft (`unit.s`, docs) | In PR #4 |
-| Dest lea `pad_to=8` → `0x4000d04a` (Trig Prob pattern) | **Source fixed** (supersedes 4-byte rejoin) |
-| `fill_guards.py` against original 1.40C + wired lea/count | Done (self-hosted); expect length now 8 |
-| Private ABI USB package | Old `25d68eb5…` **unsafe to retry** (reboots); rebuild required |
-| USB RAM trial + Undo | First Undo on `6d23e888…` was with the unsafe 4-byte package |
-| Store detour / audible RST / panel | Deferred / not observed |
-| Catalog list | **Not allowed** without safer package evidence + review |
+| Source draft (`unit.s`, docs) in `sdk/drafts/` | Done — PR #4 |
+| Dest lea `pad_to=8` → `0x4000d04a` | Done (`9d8f37ea5`) |
+| Private package + USB Undo (load-safe) | Done — `0667c69f…` 606 B Undo OK (`973b8734e`) |
+| Retired package `25d68eb5…` (4-byte lea) | **Do not load** (reboots) |
+| `sr_lfo_store` detour | Deferred (needs OS span confirm + re-trial) |
+| Audible rising-edge RST / panel one-shot | **Not observed** |
+| Catalog list / public packages / Keep | **Blocked** until audible RST (+ store) |
 
-## Critical hardware finding (MOP-16 follow-up)
+Cloud cannot advance past this line: no local 1.40C OS, no USB sock.
 
-Retrying the prior Undo evidence package (`25d68eb5…`, 4-byte lea rejoin at
-`0x4000d046`) **reboots** the unit. Sibling drafts #5–#11 that load safely use
-Trig Prob’s **`pad_to=8`** (lea + `cmpi.w #0x7f00,d0` → rejoin `0x4000d04a`).
-Seq Reset source now matches that pattern. Do not load `25d68eb5…` again.
-Self-hosted must rebuild the private package from this commit and re-trial.
+## Hardware
 
-## Hardware (DESKTOP-JH92J0W, 22 Nov 2026)
+- First Undo (unsafe): `evidence/usb-ram-trial-2026-11-22.md`
+- pad_to=8 re-verify: `evidence/usb-ram-trial-pad8-2026-11-23.md`
 
-See `evidence/usb-ram-trial-2026-11-22.md` (first Undo — superseded for
-load-safety) and the pad_to=8 note below it.
+## Next (self-hosted)
 
-## MOP-16 pad_to=8 re-verify (23 Nov 2026)
-- Rebuilt from `9d8f37ea5`; private pkg `0667c69f…` (606 B); RAM Undo 12 s OK. Old `25d68eb5…` retired.
-
+1. Confirm store insn span at `0x4000d07a`; wire `sr_lfo_store`; rebuild.
+2. Observe audible RST (and panel if `--dev` base available).
+3. Only then: promote to `sdk/octabam/modules/`, restore changelog, catalog list.

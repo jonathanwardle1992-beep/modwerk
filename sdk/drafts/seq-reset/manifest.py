@@ -43,10 +43,10 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C. Early private package 25d68eb5… "
-               "(4-byte lea rejoin at 0x4000d046) must not be retried — MOP-16 "
-               "observed unit reboot. Dest now pad_to=8 → 0x4000d04a like Trig Prob; "
-               "rebuild + USB re-trial required. Audible RST / Keep not tested.",
+    proof_note="Guards filled from local 1.40C. Dest pad_to=8 → 0x4000d04a "
+               "(Trig Prob pattern). Private package 0667c69f… USB Undo OK on "
+               "base 6d23e888… (23 Nov 2026). Retired 25d68eb5… reboots — do not "
+               "retry. sr_lfo_store deferred; audible RST / Keep / catalog not done.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
