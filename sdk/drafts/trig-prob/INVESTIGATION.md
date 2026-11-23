@@ -69,7 +69,7 @@ overlaps.
 | LEVEL enc | `0x4004eb24` → **tp_level_enc** (pad_to=8; rejoin `0x4004eb2c`) |
 | FUNC flag | stock `0x46c7dd26` (nonzero while FUNCTION held) |
 | USB order | Hold **TRACK first**, then FUNC, then LEVEL (MOP-59: FUNC-first often skips TRACK into the site) |
-| Audible proof | Needs a pattern whose PLAY advances the mute-modes voice trig counter (`VOICE_BASE+t·0xA8+0x90`). MOP-60 STATIC A04 and MOP-63 A–H / live TRIG1 did not; PLAY can move DSP active bytes while the counter stays frozen (see `evidence/usb-audible-mop63-2026-11-23.md`) |
+| Audible proof | Needs a pattern whose PLAY advances the mute-modes voice trig counter (`VOICE_BASE+t·0xA8+0x90`). MOP-60/63/64 (STATIC, FLEX, LOOP OFF, A–D subsample, live TRIG) did not; PLAY can move other voice bytes while the counter stays frozen (see `evidence/usb-audible-mop64-2026-11-23.md`) |
 
 ### MOP-58 LEVEL site (DESKTOP stock_guard, OS 1.40C)
 

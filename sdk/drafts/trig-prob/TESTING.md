@@ -22,7 +22,7 @@ catalog pin.
 | USB RAM trial + Undo | Done on base `6d23e888…` (10 s + 50 s; see Hardware) |
 | Publication-tree CI / PR mergeability | Green on `7ea91317f` (rebased onto main `#12` / `356762794`); mergeable `CLEAN` |
 | Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
-| Audible PROB / LFO→PROB / panel key path | Panel toast **proven** (MOP-59/60/63, incl. `T1 PROB 00%`). **Audible drop blocked**: MOP-63 pattern scan (A–D full, A–H subsample, live TRIG1) still shows frozen voice trig counter; MAIN peak identical with/without module on A01 (see `evidence/usb-audible-mop63-2026-11-23.md`) |
+| Audible PROB / LFO→PROB / panel key path | Panel toast **proven** (MOP-59/60/63, incl. `T1 PROB 00%`). **Audible drop blocked**: MOP-63/64 probes (STATIC/FLEX, LOOP OFF, A–D subsample, live TRIG) still show frozen voice trig counter; no honest `tp_trig` MAIN compare (see `evidence/usb-audible-mop64-2026-11-23.md`) |
 | Catalog list / public packages / forge approvals | **Forbidden** until audible/panel evidence + owner review |
 
 ### MOP-58 fire-gate wire (source)
