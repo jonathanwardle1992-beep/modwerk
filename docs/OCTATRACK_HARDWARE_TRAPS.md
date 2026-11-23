@@ -422,9 +422,13 @@ modules in one remix collide on that count poke and on the shared lea site.
 Treat the stopgap as single-extender only. The base now declares table
 `ot_lfo_pmtr_dest` (formatter `0x4003bf64`, count `0x400d38a8`); dest lea
 `0x4000d042` is coded but not claimed yet because FM Synth’s LFO-depth pad
-at `0x4000d03e` overlaps it. MOP-31: count + formatter alone still leave the
-SETUP encoder wrapping at stock max — the dial clamp site is unlocated.
-Drafts stay under `sdk/drafts/` until a flashed base, encoder clamp, lea
+at `0x4000d03e` overlaps it. **SETUP encoder (MOP-34 RE):** LFO page-2
+encoder at `0x40038e04` — when d4==0 (PMTR) stock beq-skips the
+descriptor-count clamp WAVE uses at `0x40039240` (both rejoin later). Live:
+count already 31 while PMTR sticks at 29 then wraps to 0. Base stub
+`mw_lfo_pmtr_enc` sends PMTR into `0x40039240`; claim `0x40038e04` only after
+twin live-patch confirms length + OS guard. Do not invent other addresses.
+Drafts stay under `sdk/drafts/` until a flashed base, encoder claim, lea
 claim and the other publication gates are met.
 See [OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play

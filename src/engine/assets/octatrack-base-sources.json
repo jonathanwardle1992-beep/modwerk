@@ -50,7 +50,7 @@
   "sdk/machines/octatrack/elekloader/fxpage.s": "81695211846406f68b11c503a1d65391bbeb9eb6723a7aa75ace6c2d87d50183",
   "sdk/machines/octatrack/elekloader/journal_board.c": "d024888cdea0c89877e8256a49f2abba94a871e88b3528622ac76cb3c459f4b3",
   "sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c": "855014bbda052479e1ff6a9317de49b19e7dcc8fa39e78cd0436ee7a469b7c02",
-  "sdk/machines/octatrack/elekloader/lfo_pmtr_dest.s": "9e6daadfdd401323760eddb6f3faad28177c577ac017ffee344f224f3b61bfbc",
+  "sdk/machines/octatrack/elekloader/lfo_pmtr_dest.s": "5d8a0d672c6612f87d091b7f0e44722baa4ceb5736516525fc82ccfa61fb9210",
   "sdk/machines/octatrack/elekloader/load_wire.h": "6004843dadf23baf5ba710f4bd328630859d165a7fbcab35f6f9f1226728b82f",
   "sdk/machines/octatrack/elekloader/machine_registry.c": "cbe158e833f1f42f463ceb528701342df2ca2e7014ac5c403824054a36063082",
   "sdk/machines/octatrack/elekloader/machine_registry.s": "c218601c9cdad39fe007b60c011704fb0ab8f00d93c433276c826b33232e9176",

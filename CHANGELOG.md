@@ -2,7 +2,7 @@
 
 ## 23 November 2026
 
-- Octatrack base scaffold: table `ot_lfo_pmtr_dest` (events.json index 31, room 16) with reader `lfo_pmtr_dest.c`/`.s`. Owns audio LFO PMTR formatter `0x4003bf64` and count word `0x400d38a8` so modules can contribute SETUP labels (PROB…TSTR) instead of alone-sinking those sites. Destination lea dispatch is coded but not claimed yet (FM Synth LFO-depth pad overlap at `0x4000d03e`). SETUP encoder clamp past stock 29 remains unlocated (MOP-31). Committed `octatrack-base.elemod` unchanged until an owner OS rebuild. No catalog force-list; drafts stay under `sdk/drafts/`. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.
+- Octatrack base scaffold: table `ot_lfo_pmtr_dest` (events.json index 31, room 16) with reader `lfo_pmtr_dest.c`/`.s`. Owns audio LFO PMTR formatter `0x4003bf64` and count word `0x400d38a8` so modules can contribute SETUP labels (PROB…TSTR) instead of alone-sinking those sites. Destination lea dispatch is coded but not claimed yet (FM Synth LFO-depth pad overlap at `0x4000d03e`). SETUP encoder (MOP-34 RE): page-2 site `0x40038e04` beq-skips WAVE’s count clamp at `0x40039240` when d4==0 (PMTR); stub `mw_lfo_pmtr_enc` sends PMTR into that clamp, site not claimed until twin live-patch fills length + OS guard. Committed `octatrack-base.elemod` unchanged until an owner OS rebuild. No catalog force-list; drafts stay under `sdk/drafts/`. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.
 
 ## 21 October 2026
 

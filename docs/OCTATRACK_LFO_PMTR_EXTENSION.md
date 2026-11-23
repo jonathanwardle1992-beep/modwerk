@@ -4,8 +4,8 @@ Status: **scaffold in the Modwerk base registry** (MOP-35). The table,
 formatter site and count ownership are declared in
 `sdk/machines/octatrack/events.json` and read by
 `sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c` / `.s`. Destination lea
-dispatch is implemented in that reader but **not yet claimed** as an owned
-site. The committed `octatrack-base.elemod` still needs an owner OS rebuild
+and SETUP encoder seams are coded as stubs but **not yet claimed** as owned
+sites. The committed `octatrack-base.elemod` still needs an owner OS rebuild
 (`npm run octatrack:base -- --write`) before any unit runs this code.
 Catalogue pins and `sdk/octabam/modules/` promotion remain blocked.
 
@@ -57,7 +57,18 @@ the events.json site list omits the lea until that lands.
 | Count | `own` at `0x400d38a8` | Publishes `30 + unique contributed indexes` on table change | Yes (source; needs base rebuild) |
 | Label formatter | `jmp` at `0x4003bf64` → `mw_lfo_pmtr_format` | On PMTR ≥30 with a record, print contributed label; else stock | Yes (source; needs base rebuild) |
 | Destination dispatch | `mw_lfo_pmtr_dest` (asm) | On PMTR ≥30, `a1 = words[track]`; else stock lea+cmpi | Code ready; **site not claimed** (synth overlap) |
-| SETUP encoder clamp | unknown | Bounds the SETUP dial past stock 29 | **Open** (MOP-31 / HW hunt) |
+| SETUP encoder | `mw_lfo_pmtr_enc` (asm) | PMTR must hit WAVE’s count clamp, not skip it | Stub ready; **site not claimed** (need guard + length) |
+
+### SETUP encoder clamp (MOP-34 RE)
+
+Exact addresses only (do not invent others):
+
+| Address | Role |
+| --- | --- |
+| `0x40038e04` | LFO page-2 encoder decision: when **d4==0** (PMTR), stock **beq-skips** the count clamp |
+| `0x40039240` | Descriptor-count clamp WAVE already uses; both paths rejoin later |
+
+MOP-31/34 live: count word already `31` while SETUP PMTR still sticks at **29** then wraps to **0**. So poking `0x400d38a8` alone never moves the PMTR dial — PMTR never enters `0x40039240`. The base stub `mw_lfo_pmtr_enc` sends PMTR into `0x40039240` instead of taking the skip. Twin live-patch of that skip is in progress; claim `0x40038e04` in `events.json` only after that patch confirms displace length and an OS SHA-256 guard is filled (no invented guards).
 
 ### Record (ABI sketch in `modwerk_events.h`)
 
@@ -77,23 +88,24 @@ wins. Guards for owned sites match the trig-prob draft’s filled 1.40C hashes.
 
 Each draft drops its private count poke and formatter detour, contributes one
 `ot_lfo_pmtr_dest` record, and keeps destination-specific behaviour. Dest lea
-detours stay until the base claims `0x4000d042` after the synth migration.
-Manifests remove peer LFO entries from `compatibility.conflicts` only once
-`modules:compat` proves the shared sites are base-owned. Until then the
-mutual conflicts stay. Drafts remain under `sdk/drafts/` (no catalog force-list).
+and encoder detours stay private (or unused) until the base claims
+`0x4000d042` / `0x40038e04`. Manifests remove peer LFO entries from
+`compatibility.conflicts` only once `modules:compat` proves the shared sites
+are base-owned. Until then the mutual conflicts stay. Drafts remain under
+`sdk/drafts/` (no catalog force-list).
 
 ### What this does **not** claim
 
 - No forged SETUP label proof, audible destination, Keep, or measured cycles.
 - No `sdk/catalog.json` pin and no move into `sdk/octabam/modules/`.
-- No claim that PROB is selectable on LFO SETUP on hardware yet: MOP-31 showed
-  count poke + formatter alone still wrap the encoder at stock max.
+- No claim that PROB is selectable on LFO SETUP on hardware yet: encoder
+  claim + flashed base + twin confirmation still outstanding.
 - Index allocation 30–38 remains the Project lock.
 
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
-2. HW locates and base-owns the SETUP encoder clamp (parallel hunt).
+2. Finish twin live-patch of the `0x40038e04` PMTR skip → fill guard → claim encoder site.
 3. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.
 4. Port each draft to contribute; USB Undo twin of the tip.
 5. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
