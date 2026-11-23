@@ -1554,13 +1554,14 @@ def main():
                 APP / 'sdk/machines/octatrack/module-adapters/usb-audio-profiles/profiles.py')
             usb_profiles = importlib.util.module_from_spec(spec); spec.loader.exec_module(usb_profiles)
     for name in ('ep0.c', 'fxids.h', 'runtime.c', 'runtime.h', 'boot.c', 'boot.h', 'boot.s', 'flash.c', 'flash.h', 'modset.c', 'boot_anim.c', 'boot_anim.s', 'crash.c', 'crash.s', 'run_unpack.s') + (('dev.c',) if args.dev else ()) + (
-            ('runtime_events.h', 'runtime_events.s', 'machine_registry.c', 'machine_registry.s') if args.site_events else ()):
+            ('runtime_events.h', 'runtime_events.s', 'machine_registry.c', 'machine_registry.s',
+             'lfo_pmtr_dest.c', 'lfo_pmtr_dest.s') if args.site_events else ()):
         shutil.copyfile(HERE / name, source / name)
     if args.dev and args.resident_on_demand:  # dev MEM reaches the engines' diagnostics (resident_engines.dev)
         sys.path.insert(0, str(APP / 'sdk/machines/octatrack/module-adapters'))
         import resident_engines as dev_engines
         (source / 'dev.c').write_text(dev_engines.dev((source / 'dev.c').read_text()))
-    if args.site_events:  # the tables' records (struct modwerk_machine, struct modwerk_sequencer_rows)
+    if args.site_events:  # the tables' records (struct modwerk_machine, struct modwerk_sequencer_rows, ot_lfo_pmtr_dest)
         shutil.copyfile(APP / 'sdk/machines/octatrack/include/modwerk_events.h', source / 'modwerk_events.h')
     # The startup (boot_anim.c) draws the art the shared startup sources describe, with this base's version.
     spec = importlib.util.spec_from_file_location('modwerk_base_art', APP / 'sdk/runtime/startup/base_art.py')
@@ -1939,14 +1940,14 @@ modwerk_retained_end:
         recipe['cflags'].append('-DMODWERK_RESIDENT_ON_DEMAND')
     if args.site_events:  # the base owns these stock sites; packages subscribe (sdk/machines/octatrack/EVENTS.md)
         recipe['cflags'].append('-DMODWERK_RUNTIME_EVENTS')
-        recipe['sources'] += ['runtime_events.s', 'machine_registry.s']
+        recipe['sources'] += ['runtime_events.s', 'machine_registry.s', 'lfo_pmtr_dest.s', 'lfo_pmtr_dest.c']
         for addr, n, guard, label in EVENTS.base_sites():
             stock = image[addr - device.main_load:addr - device.main_load + n]
             if sha(stock) != guard:
                 raise ValueError('Stock bytes at %#x are not the ones events.json names.' % addr)
             recipe['sites'].append(dict(addr=hex(addr), stock=stock.hex(), op='jmp', target=label))
-        # The tables' sites: the machine registry's and the SEQUENCER rows' (machine_registry.c/.s). 'own' sites keep
-        # their stock bytes; the registry rewrites their immediates while the table changes.
+        # The tables' sites: machine registry, SEQUENCER rows, LFO PMTR (machine_registry / lfo_pmtr_dest).
+        # 'own' sites keep their stock bytes; readers rewrite them while the table changes.
         for s in EVENTS.owned_sites():
             addr, n = s['site'], s['length']
             stock = image[addr - device.main_load:addr - device.main_load + n]

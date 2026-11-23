@@ -73,6 +73,7 @@ void mw_stock_list_draw(void) {}
 const char mw_seq_none[1] = "";
 void mw_seq_get_none(void) {}
 void mw_seq_set_none(void) {}
+void modwerk_lfo_pmtr_tables_changed(void) {} /* lfo_pmtr_dest covered by test_lfo_pmtr_dest.c */
 #define modwerk_runtime_event_row host_rows
 static uintptr_t volatile *const host_rows[RUNTIME_SITE_EVENTS] = {
     [MODWERK_OT_MACHINES - RUNTIME_EVENTS] = machine_row, [MODWERK_OT_SEQUENCER_ROWS - RUNTIME_EVENTS] = sequencer_row};

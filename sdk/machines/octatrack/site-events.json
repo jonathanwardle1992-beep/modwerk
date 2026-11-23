@@ -159,6 +159,13 @@
    "index": 30,
    "event": "ev_tail_kill",
    "kind": "call"
+  },
+  {
+   "index": 31,
+   "event": "ot_lfo_pmtr_dest",
+   "kind": "table",
+   "room": 16,
+   "record": 12
   }
  ]
 }

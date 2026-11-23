@@ -40,6 +40,11 @@ class MachineEventTests(unittest.TestCase):
         result = host(self, OT / 'elekloader/test_machine_registry.c')
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_lfo_pmtr_dest_on_the_host(self):
+        result = host(self, OT / 'elekloader/test_lfo_pmtr_dest.c')
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+
     def test_registry_knows_every_protect_port_signature(self):
         # The validator keeps a known PROTECT machine's 12 bytes while it is absent (the boot's battery restore runs
         # before the saved set reinstalls it: beta finding 24). The list must be exactly the PROTECT ports.
@@ -64,7 +69,12 @@ class MachineEventTests(unittest.TestCase):
             subprocess.run([gcc, '-mcpu=5475', '-msoft-float', '-O2', '-std=c99', '-ffreestanding', '-fno-builtin', '-Wall', '-Wextra',
                             '-Werror', '-DMODWERK_RUNTIME_EVENTS', '-DRUNTIME_MODULES=128u', *INCLUDES, '-c',
                             OT / 'elekloader/machine_registry.c', '-o', temp + '/r.o'], check=True, capture_output=True)
+            subprocess.run([gcc, '-mcpu=5475', '-msoft-float', '-O2', '-std=c99', '-ffreestanding', '-fno-builtin', '-Wall', '-Wextra',
+                            '-Werror', '-DMODWERK_RUNTIME_EVENTS', '-DRUNTIME_MODULES=128u', *INCLUDES, '-c',
+                            OT / 'elekloader/lfo_pmtr_dest.c', '-o', temp + '/l.o'], check=True, capture_output=True)
             subprocess.run(['m68k-elf-as', '-mcpu=5475', OT / 'elekloader/machine_registry.s', '-o', temp + '/s.o'],
+                           check=True, capture_output=True)
+            subprocess.run(['m68k-elf-as', '-mcpu=5475', OT / 'elekloader/lfo_pmtr_dest.s', '-o', temp + '/ls.o'],
                            check=True, capture_output=True)
 
     def test_ports_are_bound_to_the_sources_they_were_reviewed_against(self):
