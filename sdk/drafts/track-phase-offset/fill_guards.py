@@ -19,9 +19,9 @@ OS_SHA256 = "164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e"
 BASE = 0x40000400
 
 # (name, address, length, note)
+# Count / formatter / beq are base-owned after #21/#23 — not in this package.
 SITES = (
-    ("po_dest_audio lea+cmpi", 0x4000D042, 8, "audio LFO dest lea+cmpi pad_to=8 → po_dest_audio (rejoin 0x4000d04a)"),
-    ("PMTR count audio", 0x400D38A8, 4, "audio LFO PMTR count 30 → poke 37 (PHAS at 36)"),
+    ("po_dest_audio lea+cmpi (USB keeps; base owns after MOP-39)", 0x4000D042, 8, "audio LFO dest lea+cmpi pad_to=8 → po_dest_audio (rejoin 0x4000d04a)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
     ("step handler landmark", 0x4009D1E8, 6, "step handler entry; locate fire-time write for po_fire"),
 )

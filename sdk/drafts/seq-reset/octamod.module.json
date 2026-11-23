@@ -29,7 +29,7 @@
     ]
   },
   "access": {
-    "location": "LFO SETUP \u2192 PMTR = RST; FUNC + TRACK + YES for one-shot",
+    "location": "LFO SETUP → PMTR = RST; FUNC + TRACK + YES for one-shot",
     "steps": [
       "Select an audio track with a playing pattern.",
       "Hold FUNC and press LFO; set PMTR to RST and adjust DEP / WAVE / TRIG.",
@@ -64,12 +64,11 @@
       "key:FUNC+TRACK+YES"
     ],
     "limitations": [
-      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (RST index 31) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft in sdk/drafts/: do not force-list without audible RST and store-detour evidence.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 31 = RST (Trig Prob keeps 30; Swing and later take 32+). Alone, count poke is 30\u219232 with index 30 sunk. Shared lea/count still needs a base-owned LFO-destination table before co-listing with other extenders.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
-      "Load-safe USB Undo observed for pad_to=8 package 0667c69f; audible rising-edge RST and FUNC+TRACK+YES not observed. sr_lfo_store still deferred. Retired package 25d68eb5 reboots \u2014 do not load."
+      "Load-safe USB Undo observed for pad_to=8 package 0667c69f; audible rising-edge RST and FUNC+TRACK+YES not observed. sr_lfo_store still deferred. Retired package 25d68eb5 reboots — do not load."
     ]
   },
   "resources": {
@@ -109,14 +108,14 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Draft: pad_to=8 package 0667c69f USB Undo OK; audible RST and sr_lfo_store still open. Not catalog-listed.",
+    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (RST 31). Draft: pad_to=8 package 0667c69f USB Undo OK; audible RST and sr_lfo_store still open. Not catalog-listed.",
     "hardwareStatus": "untested",
     "evidenceRevision": "973b8734e200316a2ca96de9da1dc76020ed67e7",
     "gates": [

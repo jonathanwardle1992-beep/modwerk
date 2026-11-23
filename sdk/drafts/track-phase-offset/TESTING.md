@@ -1,5 +1,12 @@
 # Track Phase Offset testing
 
+### MOP-48 contribute port (docs note on 0.1.0-experimental)
+
+USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink
+count / formatter / beq are removed from the manifest (base-owned). Dest lea
+stays in the package (MOP-40 style). Source-only port; rebuild private package
+on a host with Elekloader + OS before another twin trial. No catalog pin.
+
 ## Commands and exact revision
 
 Source draft on branch `cursor/track-phase-offset-lfo-720d`. No native

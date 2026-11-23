@@ -5,15 +5,15 @@
 |
 | Leaves the MOP-16 USB evidence stub (temporary index 31). Uses the
 | measured pad_to=8 lea+cmpi rejoin at 0x4000d04a (4-byte lea-only to
-| 0x4000d046 reboots this unit). Alone: count poke 30 -> 39; indices
-| 30..37 sink so stock does not index off a page/voice record.
+| 0x4000d046 reboots this unit). USB runtime.json contributes xs_lfo_pmtr
+| to ot_lfo_pmtr_dest (TSTR 38). Count / formatter / beq are base-owned.
 |
 | Full draft remains in unit.full.s until store/panel sites are guarded.
 | Assembled -mcpu=54455 (ColdFire).
 
         .text
         .global xs_dest_audio, xs_dest_audio_init
-        .global xs_dest_audio_w, xs_dest_audio_sink
+        .global xs_dest_audio_w, xs_dest_audio_sink, xs_lfo_pmtr
 
         .equ    VOICE_BASE,  0x80000110
         .equ    OWN_PMTR,    38
@@ -56,6 +56,18 @@ xs_dest_audio:
         lea     (0,%a0,%d4.l*2),%a1
         cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
+
+        .data
+        .align 2
+xs_lbl_tstr:
+        .asciz  "TSTR"
+        .align 2
+| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+xs_lfo_pmtr:
+        .word   OWN_PMTR
+        .word   1                       | MODWERK_LFO_PMTR_AUDIO
+        .long   xs_lbl_tstr
+        .long   xs_dest_audio_w
 
         .bss
         .align 2

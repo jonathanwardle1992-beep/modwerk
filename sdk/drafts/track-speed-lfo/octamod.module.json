@@ -15,13 +15,13 @@
   "presentation": {
     "label": "TRACK SPEED",
     "family": "Sequencer",
-    "summary": "Maps each audio track\u2019s scale (speed) to a new LFO PMTR destination, TSPD, so LFOs can address track speed.",
+    "summary": "Maps each audio track’s scale (speed) to a new LFO PMTR destination, TSPD, so LFOs can address track speed.",
     "overview": "Track Speed LFO exposes the stock per-track scale index (SCALE page: 2X through 1/8X) as LFO SETUP PMTR = TSPD (index 34). Any audio-track LFO can then modulate timing rate with stock depth, waves, locks and scenes. The stock SCALE page remains the base editor; when an LFO writes TSPD, the module publishes the mapped index into the pattern track byte the sequencer already follows. Index 34 follows the coordinated map 30 PROB / 31 RST / 32 SLIC / 33 SWING / 34 TSPD.",
     "highlights": [
       "LFO SETUP: PMTR = TSPD (index 34)",
-      "Publishes into the stock track scale index (0\u20136 / 2X\u20131/8X)",
+      "Publishes into the stock track scale index (0–6 / 2X–1/8X)",
       "Base edit stays the SCALE page",
-      "Coordinated PMTR index \u226534; documents shared base-table need for multi-module growth"
+      "Coordinated PMTR index ≥34; documents shared base-table need for multi-module growth"
     ],
     "usage": [
       "Set SCALE to PER TRACK and pick a track speed so rate differences are audible.",
@@ -29,10 +29,10 @@
     ]
   },
   "access": {
-    "location": "SCALE page for the base; LFO SETUP \u2192 PMTR = TSPD for modulation",
+    "location": "SCALE page for the base; LFO SETUP → PMTR = TSPD for modulation",
     "steps": [
       "Select an audio track with a clear rhythm.",
-      "Open SCALE, choose PER TRACK, set that track\u2019s speed away from 1X.",
+      "Open SCALE, choose PER TRACK, set that track’s speed away from 1X.",
       "Hold FUNC and press LFO; set PMTR to TSPD and adjust DEP / WAVE / TRIG."
     ],
     "screenshots": []
@@ -42,7 +42,7 @@
       "name": "TSPD",
       "default": 2,
       "count": 7,
-      "doc": "Per-track scale/speed published for LFO PMTR TSPD. Index 0\u20136 maps to 2X, 3/2X, 1X, 3/4X, 1/2X, 1/4X, 1/8X. Base edited on the SCALE page; LFO writes the live shadow word (0\u2013127 mapped onto those seven speeds).",
+      "doc": "Per-track scale/speed published for LFO PMTR TSPD. Index 0–6 maps to 2X, 3/2X, 1X, 3/4X, 1/2X, 1/4X, 1/8X. Base edited on the SCALE page; LFO writes the live shadow word (0–127 mapped onto those seven speeds).",
       "labels": [
         "2X",
         "3/2X",
@@ -70,7 +70,7 @@
     ],
     "uiClaims": [],
     "limitations": [
-      "Until a base-owned LFO PMTR extension table lands, this draft conflicts with every other PMTR-extender draft (PROB 30 \u2026 TSTR 38): they collide on the audio PMTR count poke and destination lea. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (TSPD index 34) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not in the configurator (no force-list) until audible TSPD=34 checks, store publish wiring and measured performance exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Per-track publish is effective in PER TRACK scale mode; under NORMAL mode the pattern scale still wins (0.1.0 does not auto-switch).",
@@ -114,14 +114,14 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state plus a 2-byte sink.",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state plus a 2-byte sink.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Production TSPD=34 unit linked (pad_to=8). Prior stub Undo reported (MOP-16). Store publish deferred; audible TSPD=34 / Keep / ot_emu not run. Drafts-only.",
+    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TSPD 34). Production TSPD=34 unit linked (pad_to=8). Prior stub Undo reported (MOP-16). Store publish deferred; audible TSPD=34 / Keep / ot_emu not run. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "86daa1b5d3ba7215a1e60bd09eb5375b9022df5f",
     "gates": [

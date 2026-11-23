@@ -15,13 +15,17 @@
 |   sr_dest_audio  PMTR==31 -> a1 = &sr_rst_w[track]; PMTR==30 -> sink
 |   sr_lfo_store   after LFO store: rising-edge -> sr_reset_track
 |   sr_oneshot     FUNC+TRACK+YES clears the track step and toasts
+|   sr_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
+|
+| USB runtime.json contributes sr_lfo_pmtr. Count / formatter / SETUP beq are
+| base-owned after #21/#23 — do not poke them from this package.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
         .global sr_dest_audio, sr_lfo_store, sr_oneshot, sr_init
         .global sr_reset_track, sr_check_edge
-        .global sr_rst_w, sr_prev, sr_sink
+        .global sr_rst_w, sr_prev, sr_sink, sr_lfo_pmtr
 
         .equ    VOICE_BASE,  0x80000110
         .equ    STEP_BASE,   0x800064d0
@@ -159,6 +163,18 @@ sr_oneshot:
         movem.l (%sp),%d1-%d2/%a0
         lea     12(%sp),%sp
         rts
+
+        .data
+        .align 2
+sr_lbl_rst:
+        .asciz  "RST"
+        .align 2
+| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+sr_lfo_pmtr:
+        .word   RST_PMTR
+        .word   1                       | MODWERK_LFO_PMTR_AUDIO
+        .long   sr_lbl_rst
+        .long   sr_rst_w
 
         .bss
         .align 2

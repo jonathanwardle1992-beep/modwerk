@@ -12,18 +12,19 @@
 |   ts_dest_audio  PMTR==34 -> a1 = &ts_spd_w[track]; 30..33 -> ts_sink
 |   ts_lfo_store   after LFO store: publish mapped scale into tr+0x51
 |                  (symbol present; manifest wires once stock_guard filled)
-|   ts_format      PMTR formatter: value 34 prints TSPD
+|   ts_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
+|
+| USB runtime.json contributes ts_lfo_pmtr. Count / formatter / SETUP beq are
+| base-owned after #21/#23 — do not poke them from this package.
 |
 | Coordinated map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD.
-| Alone, count poke 30->35; sink 30..33. Base-owned PMTR table still needed
-| before several extension modules share the lea/count sites.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 | Do not rejoin at 0x4000d046 (4-byte lea-only) — reboots; use DEST_BACK.
 
         .text
-        .global ts_dest_audio, ts_lfo_store, ts_format, ts_init
-        .global ts_publish, ts_sync, ts_spd_w, ts_dirty, ts_sink
+        .global ts_dest_audio, ts_lfo_store, ts_init
+        .global ts_publish, ts_sync, ts_spd_w, ts_dirty, ts_sink, ts_lfo_pmtr
 
         .equ    VOICE_BASE,     0x80000110
         .equ    TSPD_PMTR,      34
@@ -38,8 +39,6 @@
         .equ    SCALE_MAX,      6
         .equ    DEST_BACK,      0x4000d04a
         .equ    STORE_BACK,     0x4000d080
-        .equ    FMT_BACK,       0x4003bf6c
-        .equ    SPRINTF,        0x40013a08
 
 | ---- defaults: sync shadows from the live pattern ----------------------
 ts_init:
@@ -203,26 +202,17 @@ ts_lfo_store:
         lea     12(%sp),%sp
         jmp     (STORE_BACK).l
 
-| ---- PMTR formatter @ 0x4003bf64 (pad_to=8) ----------------------------
-ts_format:
-        move.l  8(%sp),%d0
-        cmpi.l  #TSPD_PMTR,%d0
-        bne.s   .stock_fmt
-        pea     ts_lbl_tspd
-        move.l  8(%sp),-(%sp)
-        jsr     (SPRINTF).l
-        addq.l  #8,%sp
-        rts
-.stock_fmt:
-        lea     -20(%sp),%sp
-        movem.l %d2-%d3/%a2-%a4,(%sp)
-        jmp     (FMT_BACK).l
-
         .data
         .align 2
 ts_lbl_tspd:
         .asciz  "TSPD"
         .align 2
+| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+ts_lfo_pmtr:
+        .word   TSPD_PMTR
+        .word   1                       | MODWERK_LFO_PMTR_AUDIO
+        .long   ts_lbl_tspd
+        .long   ts_spd_w
 
         .bss
         .align 2

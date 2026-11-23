@@ -11,28 +11,24 @@ Panel: hold FUNC + TRACK n and press YES for a one-shot reset (toast
 `Tn RST`). Key path still unwired. Installing the module alone changes
 nothing until PMTR is set to RST or the one-shot is used.
 
-Sibling PMTR allocation: 30=PROB (trig-prob), 31=RST (this), 32+=Swing
-and later. Alone, count poke is 30->32 with index 30 sunk. A base-owned
-LFO-destination table remains the shared fix for the lea/count clash.
+USB (MOP-48): runtime.json contributes sr_lfo_pmtr to ot_lfo_pmtr_dest
+(order 20). Alone-sink count poke is gone — the base owns count/formatter/
+beq after #21/#23; packages that still poke them verify-reject.
 
-Stock sites (OS 1.40C; fill_guards.py + INVESTIGATION.md):
+Kept in the package (module-specific dest / fire logic):
 
   0x4000d042  audio LFO engine destination lea+cmpi (pad_to=8) -> sr_dest_audio
-  0x4000d07a  audio LFO destination store -> sr_lfo_store
-  0x400d38a8  audio LFO page PMTR value count (30 -> 32)
+  0x4000d07a  audio LFO destination store -> sr_lfo_store (deferred)
 
-Conflicts with synth / FM Synth while that module's pad overlaps the
-destination lea. Not listed in sdk/catalog.json until packages and
-evidence exist.
+Not listed in sdk/catalog.json until packages and evidence exist.
 """
 
 import os
 
-from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module, Poke
+from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module
 from remix.stock_guard import stock_guard
 
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
-H = bytes.fromhex
 
 MODULE = Module(
     name="seq-reset",
@@ -44,7 +40,8 @@ MODULE = Module(
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
     proof_note="Guards filled from local 1.40C. Dest pad_to=8 → 0x4000d04a "
-               "(Trig Prob pattern). Private package 0667c69f… USB Undo OK on "
+               "(Trig Prob pattern). MOP-48: USB contributes ot_lfo_pmtr_dest (RST 31); "
+               "count alone-sink dropped. Prior private package 0667c69f… USB Undo OK on "
                "base 6d23e888… (23 Nov 2026). Retired 25d68eb5… reboots — do not "
                "retry. sr_lfo_store deferred; audible RST / Keep / catalog not done.",
     linked=(
@@ -61,14 +58,6 @@ MODULE = Module(
         ),
         # sr_lfo_store at 0x4000d07a deferred: 6-byte span includes the following
         # stock insn; wire after confirming rejoin so the engine stack stays intact.
-    ),
-    pokes=(
-        Poke(
-            0x400D38A8,
-            stock_guard(0x400D38A8, 4, "560231689713a5933b6c8ac3e6b2f243730e49e1c6b0c610c41e8e8dad26044c"),
-            H("00000020"),
-            "audio LFO page PMTR count 30 -> 32 (+ RST at 31; 30 sunk)",
-        ),
     ),
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
 )

@@ -30,19 +30,13 @@ add one extended destination:
 | 37 | SPOS | `seq-pos` |
 | 38 | TSTR | `time-stretch` |
 
-Alone, each draft still (until migrated):
-
-1. Pokes the audio LFO page **PMTR count** (stock site around `0x400d38a8`)
-   from 30 up to “stock + this one”.
-2. Detours the destination **lea** (stock `0x4000d042`, pad_to=8 with the
-   following `cmpi`) so its index writes that module’s live word.
-3. Detours the PMTR **formatter** so the SETUP label prints for its index.
-4. Nops the PMTR **beq** that skipped WAVE’s descriptor-count clamp (MOP-34).
-
-Two such modules in one remix collide on the count poke, the shared lea, and
-the beq site. The alone-sink / single-extender stopgap is therefore
-**single-extender only**. Catalogue coexistence of PROB…TSTR needs the base to
-own the extension.
+After MOP-40/48 source ports, each parked draft **contributes** one
+`ot_lfo_pmtr_dest` record and no longer pokes count / formatter / beq. They
+still privately detour the destination **lea** (stock `0x4000d042`, pad_to=8)
+so two packages in one remix still collide there until lea is dropped from
+the packages (base already claims it in source). Catalogue coexistence of
+PROB…TSTR still needs a flashed base that owns the extension sites plus that
+lea drop.
 
 FM Synth’s frame-builder depth mute (`po_lfo3b`) used to sit at `0x4000d03e`
 pad 8 and overlapped the lea. It now starts at `0x4000d03a` pad 8 (stock
@@ -121,6 +115,25 @@ the base owns it; trig gate `0x40006844` stays. MOP-37 twin `2d1ac323…` and
 MOP-43 twin `b20f20f1…` proved SETUP PMTR=PROB under Undo with the contribute
 shape (lea-free package on MOP-43).
 
+**Peers (MOP-48):** the remaining parked drafts contribute the same way and
+drop alone-sink count/formatter/beq:
+
+| Draft | Index | Label | Record | Order |
+| --- | ---: | --- | --- | ---: |
+| `seq-reset` | 31 | RST | `sr_lfo_pmtr` | 20 |
+| `slice-num` | 32 | SLIC | `sn_lfo_pmtr` | 30 |
+| `swing-lfo` | 33 | SWING | `sw_lfo_pmtr` | 40 |
+| `track-speed-lfo` | 34 | TSPD | `ts_lfo_pmtr` | 50 |
+| `track-len` | 35 | TLEN | `tl_lfo_pmtr` | 60 |
+| `track-phase-offset` | 36 | PHAS | `po_lfo_pmtr` | 70 |
+| `seq-pos` | 37 | SPOS | `sp_lfo_pmtr` | 80 |
+| `time-stretch` | 38 | TSTR | `xs_lfo_pmtr` | 90 |
+
+Each keeps its private dest lea (and any deferred store/fire symbols). Peer
+`compatibility.conflicts` stay until lea is dropped and `modules:compat`
+proves coexistence. Source-only; no private package rebuild or twin re-trial
+in this port.
+
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base
@@ -133,7 +146,8 @@ shape (lea-free package on MOP-43).
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
 2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Done (MOP-39 source + MOP-43 twin).**
 3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
-   (`trig-prob` source port is MOP-40; drop package lea now that base owns it; remaining peers still alone-sink.)
+   (`trig-prob` is MOP-40; peers 31–38 are MOP-48 source ports that still keep
+   package dest lea like MOP-40 — drop lea next, then twin.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.

@@ -13,13 +13,17 @@
 |   sw_after_store after LFO store: if a1 in sw_swing_w[], publish (callable;
 |                  store-site detour deferred until 0x4000d07a span confirmed)
 |   sw_publish / sw_sync  pattern track byte tr+0x52 <-> shadow
+|   sw_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
+|
+| USB runtime.json contributes sw_lfo_pmtr. Count / formatter / SETUP beq are
+| base-owned after #21/#23 — do not poke them from this package.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 | Dest rejoin is 0x4000d04a (4-byte lea-only rejoin at 0x4000d046 reboots).
 
         .text
         .global sw_dest_audio, sw_after_store, sw_publish, sw_sync, sw_init
-        .global sw_swing_w, sw_dirty, sw_sink
+        .global sw_swing_w, sw_dirty, sw_sink, sw_lfo_pmtr
 
         .equ    VOICE_BASE,     0x80000110
         .equ    SWING_PMTR,     33
@@ -199,6 +203,18 @@ sw_after_store:
         movem.l (%sp),%d0-%d1/%a0-%a1
         lea     16(%sp),%sp
         jmp     (STORE_BACK).l
+
+        .data
+        .align 2
+sw_lbl_swing:
+        .asciz  "SWING"
+        .align 2
+| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+sw_lfo_pmtr:
+        .word   SWING_PMTR
+        .word   1                       | MODWERK_LFO_PMTR_AUDIO
+        .long   sw_lbl_swing
+        .long   sw_swing_w
 
         .bss
         .align 2
