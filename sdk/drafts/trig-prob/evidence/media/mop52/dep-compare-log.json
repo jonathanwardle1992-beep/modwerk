@@ -1,0 +1,15 @@
+{
+  "hit30": true,
+  "pmtrFinal": 30,
+  "trialSha": "649fc8192b158894282dab340d9c8b8308e77ef066307a9a0c152150e3d96546",
+  "inventoryDuring": [
+    {
+      "handle": 255,
+      "layout": 1,
+      "module": "9f1abc2a",
+      "name": "TRIG PROB"
+    }
+  ],
+  "accept": false,
+  "inventoryAfter": []
+}

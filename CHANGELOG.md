@@ -2,6 +2,8 @@
 
 ## 23 November 2026
 
+- Draft Trig Prob (MOP-52): Keep-safe `--dev` twin Undo with WDM-KS USB MAIN capture (20 ch); SETUP PMTR=PROB reconfirmed; DEP 0 vs 127 hit rates matched so audible fire-gate stays unproven (panel LEVEL path still unwired). `evidence/performance.json` gains `cycles.static` 640 (authored×16); measured/load/stress null — ot_emu/cfmeter compose hard-blocked on incomplete upstream remix checkout. No catalog pin; no Accept; no elemod flash.
+
 - Draft LFO PMTR peers (MOP-48): `seq-reset`, `slice-num`, `swing-lfo`, `track-speed-lfo`, `track-len`, `track-phase-offset`, `seq-pos`, and `time-stretch` each gain USB `runtime.json` contributions to `ot_lfo_pmtr_dest` (indexes 31–38 per the Project allocation lock). Alone-sink count/formatter/beq pokes the base owns after #21/#23 are dropped; module-specific dest lea (and deferred store/fire symbols) stay, matching Trig Prob’s MOP-40 contribute style. No catalog pin; no octabam promote; no forged hardware.
 
 - Draft Trig Prob: USB packages are lea-free after #25 — contribute `tp_lfo_pmtr` → `ot_lfo_pmtr_dest` plus trig gate only; dest lea / count / formatter / beq stay base-owned. MOP-49 `--dev` twin of main tip (`b20f20f1…`) Undo showed SETUP PMTR=PROB with hardware LCD capture + `otUi` provenance under `sdk/drafts/trig-prob/media/`. Audible PROB and measured cycles still open. No catalog pin; no elemod flash.

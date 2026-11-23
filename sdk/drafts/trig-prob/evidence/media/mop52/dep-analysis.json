@@ -1,0 +1,28 @@
+{
+  "dep_compare": [
+    {
+      "file": "C-dep0-play.wav",
+      "seconds": 8.0,
+      "peak": 0.022064,
+      "rms": 0.000639,
+      "raw_onsets": 95,
+      "hits_50ms": 18,
+      "hit_rate_hz": 2.25,
+      "ioi_med_ms": 224.26,
+      "ioi_std_ms": 464.57,
+      "ioi_cv": 2.072
+    },
+    {
+      "file": "E-depmax-play.wav",
+      "seconds": 8.0,
+      "peak": 0.022064,
+      "rms": 0.000637,
+      "raw_onsets": 92,
+      "hits_50ms": 18,
+      "hit_rate_hz": 2.25,
+      "ioi_med_ms": 224.26,
+      "ioi_std_ms": 464.17,
+      "ioi_cv": 2.07
+    }
+  ]
+}

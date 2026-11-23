@@ -5,10 +5,10 @@
   "kind": "coldfire",
   "cycles": {
     "unit": "cycles/event",
-    "static": null,
+    "static": 640,
     "measured": null,
     "budget": 95778,
-    "method": "Unmeasured (MOP-49). No cfmeter / ot_emu composition run for this draft; nulls retained rather than estimated."
+    "method": "Authored instructions only, priced at 16 core cycles each (conservative ColdFire V4 per-instruction envelope used by quantize-live-rec-toggle / Mute Modes TESTING.md; not chip timing). Static: longest path through tp_trig + tp_roll in sdk/drafts/trig-prob/unit.s when PROB is neither 0 nor 127 (full xorshift32 roll then suppress or keep arm) = 40 authored instructions → 640 cycles/event. Stock TRIG_BACK / NOTIFY bodies excluded. Measured: null — ot_emu program-counter watch needs a native static-stock compose containing this unit; USB contribute draft is not an octabam remix module, and upstream octabam make bus REMIX=test/cfmeter failed on this host (missing modules/batch-bugfixes/upstream/... manifest). MOP-52 23 Nov 2026 DESKTOP-JH92J0W."
   },
   "load": {
     "frameUs": 362.8,
@@ -16,7 +16,7 @@
     "moduleLongestUs": null,
     "stockIdlePercent": null,
     "moduleIdlePercent": null,
-    "method": "Unmeasured (MOP-49). cfmeter.py / ot_emu not exercised this pass."
+    "method": "Unmeasured (MOP-52). cfmeter.py stock/module interrupt+idle capture blocked: upstream octabam checkout cannot compose remixes/test/cfmeter (FileNotFoundError batch-bugfixes upstream manifest; make image also needs BUILD=N + extracted .syx). Nulls retained."
   },
   "stress": {
     "floodMessagesPerSecond": null,
@@ -25,6 +25,6 @@
     "stuckNotes": null,
     "hangs": null,
     "dropped": null,
-    "droppedExplanation": "Not run (MOP-49). Planned: eight tracks, three LFOs on PROB, dense trigs, \u226560 s under ot_emu; count dropped trigs; no hang."
+    "droppedExplanation": "Not run (MOP-52). Same ot_emu composition hard block as load. Planned once a tip-matched image with the contribute unit exists: ≥60 s MIDI flood + dense trigs, eight tracks, three LFOs on PROB; count dropped trigs; no hang."
   }
 }
