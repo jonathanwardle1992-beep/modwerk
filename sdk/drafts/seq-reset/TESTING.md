@@ -27,3 +27,7 @@ Self-hosted must rebuild the private package from this commit and re-trial.
 
 See `evidence/usb-ram-trial-2026-11-22.md` (first Undo — superseded for
 load-safety) and the pad_to=8 note below it.
+
+## MOP-16 pad_to=8 re-verify (23 Nov 2026)
+- Rebuilt from `9d8f37ea5`; private pkg `0667c69f…` (606 B); RAM Undo 12 s OK. Old `25d68eb5…` retired.
+
