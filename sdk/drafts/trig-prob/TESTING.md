@@ -111,3 +111,9 @@ Parked in `sdk/drafts/` until publication evidence is complete. Community change
 - Stock sites guarded from local OS 1.40C; private USB package RAM-trialled with Undo (audible PROB and Keep not tested).
 - Conflicts with Mute Modes (trig site) and FM Synth (LFO destination overlap). FUNC+TRACK+LEVEL key path still unwired; not in the configurator yet.
 
+
+## MOP-22 / MOP-23 evidence (23 Nov 2026)
+
+- Twin Undo of package `934ed0cee55dc6cc…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
+- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Catalog / `sdk/octabam/modules/`: **not yet**.

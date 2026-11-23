@@ -52,3 +52,9 @@ bytes + 2-byte sink), a few stock pokes/detours, no DSP memory.
 ## OT UI capture evidence
 
 Pending: SCALE page (PER TRACK) and LFO SETUP with PMTR=TSPD.
+
+## MOP-22 / MOP-23 evidence (23 Nov 2026)
+
+- Twin Undo of package `aa45990bcdda8364…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
+- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Catalog / `sdk/octabam/modules/`: **not yet**.
