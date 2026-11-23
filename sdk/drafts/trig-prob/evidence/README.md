@@ -11,6 +11,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `cfmeter-load-stress-mop57-2026-11-23.md` | cfmeter.py stock/module flood + 62 s stress |
 | `usb-fire-gate-mop58-desktop.md` | DESKTOP Undo-only steps to prove panel fire-gate (no forged audio) |
 | `usb-audible-mop60-2026-11-23.md` | MOP-60: toast 00% proven; MAIN drop blocked (STATIC fixture / no trig-counter advance) |
+| `usb-audible-mop63-2026-11-23.md` | MOP-63: tip-base Keep; pattern scan A–H + live TRIG; toast reconfirmed; audible still blocked |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs **audible fire-gate** (a fixture where `0x40006844` new trigs
