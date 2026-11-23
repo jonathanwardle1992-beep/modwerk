@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "id": "seq-pos",
+  "key": "SEQ POS",
+  "name": "Seq Pos",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: sequencer-position LFO PMTR SPOS destination, address-mode step remap, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "SEQ POS",
+    "family": "Sequencer",
+    "summary": "Exposes sequencer position as an LFO PMTR destination (SPOS) so LFOs can address which step plays.",
+    "overview": "Seq Pos adds a per-audio-track sequencer position word that stock LFOs can write through PMTR = SPOS. When address mode is on, the tick plays the step selected by that word (scaled across the track length) instead of the stock playhead. Default off leaves stock sequencing unchanged until you set SPOS or point an LFO at it.",
+    "highlights": [
+      "LFO SETUP: PMTR = SPOS (index 37) addresses the played step",
+      "Per-track address mode; default off = stock playhead",
+      "FUNC + TRACK + LEVEL sets SPOS 0\u2013127 and enables; FUNC + TRACK + NO restores stock",
+      "ColdFire only: no DSP, no effect slot"
+    ],
+    "usage": [
+      "Hold FUNC + TRACK n and turn LEVEL to set that track\u2019s addressed position (toast Tn SPOS nn).",
+      "In LFO SETUP set PMTR to SPOS and raise DEP so the LFO sweeps which step plays.",
+      "Hold FUNC + TRACK n and press NO to follow the stock playhead again."
+    ]
+  },
+  "access": {
+    "location": "FUNC + TRACK + LEVEL for SPOS; LFO SETUP \u2192 PMTR = SPOS for modulation",
+    "steps": [
+      "Select an audio track with a pattern of distinct steps.",
+      "Hold FUNC and the TRACK key, turn LEVEL to set SPOS and enable address mode.",
+      "Hold FUNC and press LFO; set PMTR to SPOS and adjust DEP / WAVE / TRIG.",
+      "Hold FUNC + TRACK and press NO to return that track to the stock playhead."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "SPOS",
+      "default": 0,
+      "count": 128,
+      "doc": "Per-track sequencer position address 0\u2013127, scaled across the track length when address mode is on. Edited with FUNC+TRACK+LEVEL; LFO PMTR SPOS writes the live word.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks",
+    "conflicts": [
+      "playmodes"
+    ],
+    "uiClaims": [
+      "key:FUNC+TRACK+LEVEL",
+      "key:FUNC+TRACK+NO"
+    ],
+    "limitations": [
+      "Draft: parked under sdk/drafts/seq-pos/ with production SPOS=37 (pad_to=8); not in the configurator until packages and fuller evidence exist.",
+      "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
+      "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
+      "SPOS uses PMTR index 37 (PROB=30, RST=31, SLIC=32, SWING=33, TSPD=34, TLEN=35, PHAS=36). Intended conflict with Trig Prob (separate draft PR) on FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A base-owned LFO-destination table is the intended follow-up.",
+      "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
+      "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
+      "Enable / SPOS words are DRAM-only in this draft and do not survive reboot.",
+      "Private USB RAM Undo load evidence exists for a pad_to=8 dest stub; audible address-mode, ot_emu and Keep are untested."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 enable bytes, 8 length bytes and toast buffer. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per audio step and per LFO frame when PMTR=SPOS",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "One map per enabled audio track step; destination lea redirect when PMTR is SPOS.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks in address mode; up to three LFOs per track on SPOS.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A short scale/clamp on each enabled track step and a compare on the LFO destination lea when PMTR is SPOS. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1+1) bytes of per-track state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Draft under sdk/drafts/: pad_to=8 dest at SPOS=37 wired; private USB Undo load evidence exists for an earlier index-31 stub; address-mode/panel and Keep untested. Not catalog-listed.",
+    "hardwareStatus": "reported",
+    "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
+    "gates": [
+      "verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}

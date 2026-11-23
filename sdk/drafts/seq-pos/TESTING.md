@@ -1,0 +1,77 @@
+# Seq Pos testing
+
+## Commands and exact revision
+
+Source draft on branch `cursor/seq-pos-lfo-5813`. No native image has been
+built in this environment (no original OS 1.40C extraction). This cloud
+agent has no USB path to the connected Octatrack; RAM trial / Undo
+evidence remains pending on a host that can run the USB bridge.
+
+```sh
+# When a local 1.40C MAIN OS is available:
+python3 sdk/drafts/seq-pos/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+# paste guards into manifest.py, then:
+npm run module:doctor -- seq-pos
+npm run module:verify -- seq-pos --os <your 1.40C update>
+npm run modules:compat -- seq-pos
+```
+
+`verify.py` only prints readiness notes; it is not a behavioural gate.
+
+## Hardware and audio quality
+
+Not run. Planned on one MKII (or MKI), **RAM trial with Undo only** (no
+Keep / no flash unless separately authorized):
+
+- Eight tracks with different SPOS values; isolation when editing one track.
+- LFO â†’ SPOS with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
+- Pattern lengths other than 16; confirm length learning / clamp.
+- Part save/reload and power-cycle survival of enable/SPOS (DRAM-only in
+  0.1.0 â€” **expected gap**: state does not survive reboot until a
+  project/PERSONALIZE store is designed).
+- Without Play Modes and without Trig Prob (declared conflicts).
+- After Undo: stock playhead behaviour restored.
+
+## Stock flows
+
+Not run. Flows to compare with/without the module: TRACK TRIG EDIT, LFO
+SETUP PMTR list length, mute/solo, pattern change, SAVE/LOAD project,
+trig LED playhead while address mode is on.
+
+Deliberate stock-flow change: LFO SETUP PMTR gains one destination
+(SPOS), and when address mode is on the tick plays the addressed step
+instead of the stock playhead for that track. Documented above; opt out
+by omitting the module or pressing FUNC+TRACK+NO per track.
+
+## Performance
+
+Not run. When measuring, start from
+`npm run perf:audit -- template coldfire`, write
+`evidence/performance.json` for `seq-pos@0.1.0-experimental`, and
+`npm run perf:audit -- check` it. Worst case should be one map per
+enabled audio track step plus the redirected lea per LFO frame when
+PMTR=SPOS. Compare against stock under `cfmeter` / `ot_emu`.
+
+## Resources
+
+Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8
+enable + 8 length + toast), a few stock pokes/detours, no DSP memory.
+
+## Hardware
+
+Untested in this environment (no USB device node / bridge socket on the
+cloud worker). Owner reports the unit is on and connected on their desk;
+next step is a RAM-only `device_trial` + `device_undo` through the
+frontend MCP once packages exist â€” **do not Keep / do not force-list**.
+
+## OT UI capture evidence
+
+Pending: FUNC+TRACK+LEVEL toast, FUNC+TRACK+NO toast, and LFO SETUP with
+PMTR=SPOS.
+
+## MOP-16 (22 Nov 2026)
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
+## Production SPOS=37 restore
+
+`unit.s` restored coordinator-lock **SPOS index 37** (left the temporary evidence index 31). Dest uses pad_to=8 / rejoin `0x4000d04a`; alone count 30→38; 30..36 sink. Address-mode and panel remain in `unit.full.s` until those sites are guarded. **Do not force-list.**

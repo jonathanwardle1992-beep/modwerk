@@ -1,0 +1,100 @@
+# Seq Pos
+
+Version: `0.1.0-experimental` · author: [@jonathanwardle1992-beep](https://github.com/jonathanwardle1992-beep)
+
+Exposes sequencer position as an LFO **PMTR** destination, **SPOS**, so any
+audio-track LFO can address which step plays. ColdFire only (no DSP, no
+effect slot). Original OS 1.40C.
+
+**Draft.** Source and documentation are in the tree; stock-guard hashes,
+native packages, emulator and hardware evidence are not done yet. The
+module is **not** listed in `sdk/catalog.json` and does not appear in the
+configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
+[TESTING.md](TESTING.md).
+
+![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
+
+## Overview
+
+Stock Octatrack LFOs can modulate page and voice parameters, but not the
+sequencer playhead itself. Seq Pos adds that destination:
+
+- Each audio track has a position word **SPOS** (0–127).
+- Default **address mode off**: installing the module alone does not change
+  which steps play.
+- When address mode is on, the tick plays
+  `step = (SPOS × length) ÷ 128` instead of the stock playhead step.
+- On LFO SETUP, **PMTR** gains **SPOS** (index 37). Point an LFO at it and
+  use DEP / WAVE / MULT / TRIG as usual; p-locks and scenes that move DEP
+  apply through stock. Targeting SPOS also arms address mode for that track.
+
+Tempo, track speed and swing stay stock. The module does not keep a second
+clock; it only remaps which step content the stock tick prepares.
+
+## Controls
+
+| Control | Access | Values | Default |
+| --- | --- | --- | --- |
+| SPOS (per track) | Hold **FUNC** + **TRACK n**, turn **LEVEL** | 0–127 | 0 (with address mode off) |
+| Address off | Hold **FUNC** + **TRACK n**, press **NO** | — | stock playhead |
+| LFO → SPOS | LFO SETUP → **PMTR = SPOS** | stock LFO page | — |
+
+No effect slot and no Part knob page of its own. The live value LFOs write
+is the destination halfword for that track (`sp_pos_w`); the panel edits
+that word and sets enable.
+
+## Usage
+
+### Quick tutorial
+
+1. Include Seq Pos in a private/native build once guards are filled (not
+   yet offered in the public configurator). Put a pattern with distinct
+   steps on an audio track (different locks or samples per step help).
+2. Hold FUNC and the track’s TRACK key, turn LEVEL. The toast reads
+   `Tn SPOS nn` and address mode turns on; you should hear the addressed
+   step instead of the marching playhead.
+3. Hold FUNC and press LFO. Set PMTR to SPOS, raise DEP, pick a WAVE.
+   The LFO now sweeps which step plays. Hold FUNC + TRACK and press NO
+   (`Tn SPOS OFF`) to follow the stock playhead again.
+
+## Compatibility and limitations
+
+- Parked under `sdk/drafts/seq-pos/` (not `sdk/octabam/modules/`) until
+  stock_guard spans, packages and evidence exist. **Not** catalog-listed.
+- OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
+  are not wired.
+- **Conflicts with Play Modes** while both would claim the tick audio
+  step remap site (`0x400a2d6a`). A future base-owned step-map event
+  should replace that conflict.
+- **PMTR index 37** (SPOS). Coordinated lock: PROB=30, RST=31, SLIC=32,
+  SWING=33, TSPD=34, TLEN=35, PHAS=36; next free 38.
+- **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared
+  panel path exists. Prefer a base-owned LFO-destination table for count/labels.
+- Length defaults to 16 and may grow from the observed playhead; reading
+  the exact pattern-blob length is not wired yet.
+- Look-ahead, rebuild, LED playhead and MIDI sites described in Play
+  Modes’ investigation are **not** remapped in 0.1.0 (possible LED /
+  micro-timing mismatch while address mode is on).
+- Opening a project that somehow stored PMTR=37 without the module is
+  undefined until the label/count behaviour without the module is
+  measured (expected: stock clamps or draws an empty label).
+- Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
+
+## Tests and measurements
+
+See [TESTING.md](TESTING.md). No performance record or hardware report
+yet; add `evidence/performance.json` from the coldfire perf:audit
+template when measurements exist.
+
+## Authorship and licences
+
+jonathanwardle1992-beep: design, ColdFire unit, documentation and
+thumbnail. MIT, [LICENSE](LICENSE). Site plan cites published octabam
+LFO and playmodes notes (addresses and SHA-256 guards only; no stock
+bytes). No Elektron firmware or extracted tables are included.
+
+## Screens and audio
+
+UI captures of FUNC+TRACK+LEVEL, FUNC+TRACK+NO and LFO SETUP with
+PMTR=SPOS are not made yet. They must be real black-and-white LCD pixels
+(emulator framebuffer or hardware). The module makes no sound of its own.
