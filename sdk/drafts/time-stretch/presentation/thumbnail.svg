@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="576" viewBox="0 0 320 192" class="signal-art" fill="none" role="img" aria-labelledby="title description">
+<title id="title">Time Stretch — timestretch mode as LFO destination</title>
+<desc id="description">Compressed and stretched time bars feeding an LFO destination labelled TSTR. Conceptual signal art, not a measured screen.</desc>
+<style>
+.signal-art{width:100%;height:calc(100% - 46px);overflow:visible;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.signal-grid{stroke:#ffffff;opacity:.035;stroke-width:.7}
+.signal-main{stroke:#6a9bc4;stroke-width:2.3}
+.signal-secondary{stroke:#6a9bc4;opacity:.45;stroke-width:1.7}
+.signal-ghost{stroke:#6a9bc4;opacity:.2;stroke-width:1.3}
+.signal-dot{fill:#6a9bc4}
+.signal-art text{fill:#6a9bc4;opacity:.52;font:8px monospace;letter-spacing:.7px;stroke:none}
+</style>
+<rect width="320" height="192" fill="#1c1c22"/>
+<g class="signal-grid">
+  <path d="M20 52H300"/><path d="M20 97H300"/><path d="M20 142H300"/>
+  <path d="M64 33V163"/><path d="M128 33V163"/><path d="M192 33V163"/><path d="M256 33V163"/>
+</g>
+<g>
+  <text x="24" y="28">TSTR MODES</text>
+  <text x="210" y="28">LFO PMTR</text>
+  <!-- compressed bar -->
+  <path class="signal-ghost" d="M28 70H148"/>
+  <path class="signal-secondary" d="M32 70H52M60 70H80M88 70H108M116 70H136"/>
+  <text x="28" y="64">OFF</text>
+  <!-- normal -->
+  <path class="signal-main" d="M32 100H148"/>
+  <text x="28" y="94">NORM</text>
+  <!-- stretched -->
+  <path class="signal-secondary" d="M32 130C48 118 72 142 96 124C120 106 136 138 148 130"/>
+  <circle class="signal-dot" cx="48" cy="122" r="2.2"/>
+  <circle class="signal-dot" cx="96" cy="124" r="2.2"/>
+  <circle class="signal-dot" cx="136" cy="132" r="2.2"/>
+  <text x="28" y="154">BEAT</text>
+  <!-- arrow to LFO dest -->
+  <path class="signal-secondary" d="M168 97H200"/>
+  <path class="signal-main" d="M194 92L200 97L194 102"/>
+  <rect class="signal-main" x="208" y="78" width="84" height="38" rx="3"/>
+  <text x="220" y="94" style="opacity:.9;font-size:11px">PMTR</text>
+  <text x="220" y="108" style="opacity:.95;font-size:12px">TSTR</text>
+  <text x="24" y="172">SRC SETUP TSTR</text>
+  <text x="200" y="172">INDEX 38</text>
+</g>
+</svg>

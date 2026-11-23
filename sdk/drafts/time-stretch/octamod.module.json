@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "id": "time-stretch",
+  "key": "TIME STRETCH",
+  "name": "Time Stretch",
+  "version": "0.1.0-experimental",
+  "category": "playback",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: SRC SETUP TSTR as LFO PMTR TSTR destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "TIME STRETCH",
+    "family": "Playback",
+    "summary": "Exposes SRC SETUP timestretch (TSTR) as an LFO PMTR destination (TSTR, index 38) so LFOs can address stretch mode.",
+    "overview": "Time Stretch makes the stock Flex/Static SRC SETUP TSTR row writable as LFO PMTR = TSTR. The live high byte maps to OFF / AUTO / NORM / BEAT and publishes into the live SRC SETUP TSTR byte. Shadows sync from the project\u2019s existing TSTR until an LFO targets it. Index 38 follows the coordinator PMTR map after PROB/RST/SLIC/SWING/TSPD/TLEN/PHAS/SPOS.",
+    "highlights": [
+      "LFO SETUP: PMTR = TSTR (index 38) addresses timestretch mode",
+      "Maps LFO high byte 0\u2013127 \u2192 OFF / AUTO / NORM / BEAT",
+      "Base edit stays on stock SRC SETUP \u2192 TSTR (no new gesture)",
+      "ColdFire only: no DSP, no effect slot; not catalog-listed until evidence"
+    ],
+    "usage": [
+      "On a Flex or Static track open SRC SETUP and note TSTR (OFF / AUTO / NORM / BEAT).",
+      "In LFO SETUP set PMTR to TSTR and raise DEP so the LFO steps stretch mode.",
+      "Edit the base again from SRC SETUP \u2192 TSTR when no LFO is targeting it."
+    ]
+  },
+  "access": {
+    "location": "SRC SETUP \u2192 TSTR for the base; LFO SETUP \u2192 PMTR = TSTR for modulation",
+    "steps": [
+      "Select a Flex or Static audio track.",
+      "Hold FUNC and press SRC; set TSTR with encoder E if you want a starting mode.",
+      "Hold FUNC and press LFO; set PMTR to TSTR and adjust DEP / WAVE / TRIG."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "TSTR",
+      "default": 0,
+      "count": 128,
+      "doc": "LFO-addressable timestretch amount 0\u2013127, mapped to OFF/AUTO/NORM/BEAT (0..3) and published to live SRC SETUP TSTR. Base edit is stock SRC SETUP \u2192 TSTR.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Flex / Static",
+    "conflicts": [],
+    "uiClaims": [],
+    "limitations": [
+      "Draft under sdk/drafts/: not catalog-listed (no force-list). Active unit.s is a ColdFire pad_to=8 load-safety stub; production TSTR=38 path is unit.full.s.",
+      "PMTR index 38 (TSTR). Coordinator map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD, 35 TLEN, 36 PHAS, 37 SPOS, 38 TSTR. Multi-module coexistence needs a base-owned PMTR-extension table (count poke at 0x400d38a8 and destination lea at 0x4000d042).",
+      "Audio tracks only; MIDI LFOs unwired in 0.1.0.",
+      "Maps to stock modes 0..3 only; Repitch\u2019s RPCH (4) is not selected by the LFO map in 0.1.0.",
+      "Pickup and other machines without SRC SETUP TSTR are unwired.",
+      "Live SRC SETUP byte only in 0.1.0; Part/battery copies not rewritten.",
+      "Shadow words are DRAM-only and do not survive reboot.",
+      "MOP-16 (22 Nov 2026): private USB package SHA-256 e9181201\u2026 RAM-tried 10 s with Undo on base 6d23e888\u2026 (pad_to=8 dest stub, evidence index 31). Audible TSTR behaviour, panel, Keep, ot_emu and catalog packages are not observed / not forged."
+    ]
+  },
+  "resources": {
+    "recorded": "22 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 dirty bytes, sink word. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per LFO store when PMTR=TSTR",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "Destination lea redirect when PMTR is TSTR; live TSTR byte write on store.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight Flex/Static tracks with LFOs on TSTR.",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A compare on the LFO destination lea when PMTR is TSTR, plus a short live-byte write on store. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state plus a sink word.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
+    "gates": [
+      "verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}
