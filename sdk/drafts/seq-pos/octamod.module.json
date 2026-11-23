@@ -60,14 +60,14 @@
       "key:FUNC+TRACK+NO"
     ],
     "limitations": [
-      "Draft: parked under sdk/drafts/seq-pos/ until stock_guard hashes, packages and evidence exist; not in the configurator.",
+      "Draft: parked under sdk/drafts/seq-pos/ with production SPOS=37 (pad_to=8); not in the configurator until packages and fuller evidence exist.",
       "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
       "SPOS uses PMTR index 37 (PROB=30, RST=31, SLIC=32, SWING=33, TSPD=34, TLEN=35, PHAS=36). Intended conflict with Trig Prob (separate draft PR) on FUNC+TRACK+LEVEL; list it in conflicts once that module is in-tree. A base-owned LFO-destination table is the intended follow-up.",
       "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
       "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
       "Enable / SPOS words are DRAM-only in this draft and do not survive reboot.",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "Private USB RAM Undo load evidence exists for a pad_to=8 dest stub; audible address-mode, ot_emu and Keep are untested."
     ]
   },
   "resources": {
@@ -114,11 +114,11 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
-    "hardwareStatus": "untested",
-    "evidenceRevision": "76f1bbb526e9e2148754ca5e041a5d3daa1d6a53",
+    "summary": "Draft under sdk/drafts/: pad_to=8 dest at SPOS=37 wired; private USB Undo load evidence exists for an earlier index-31 stub; address-mode/panel and Keep untested. Not catalog-listed.",
+    "hardwareStatus": "reported",
+    "evidenceRevision": "8d846389893edf8ea7b30f06bceab08a5b87a26c",
     "gates": [
-      "modules/seq-pos/verify.py"
+      "verify.py"
     ]
   },
   "license": {

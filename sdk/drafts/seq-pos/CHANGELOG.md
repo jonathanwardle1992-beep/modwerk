@@ -10,3 +10,9 @@ added when the module is catalog-listed.
 - Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Enable/SPOS state is DRAM-only in this draft (does not survive reboot).
 - Declared conflict with playmodes (tick audio step remap site). Intended conflict with Trig Prob on FUNC+TRACK+LEVEL once that module is in-tree.
 - Parked under `sdk/drafts/seq-pos/` (not `sdk/octabam/modules/`) until stock_guard spans, packages and evidence exist. Not catalog-listed.
+
+## 0.1.0-experimental — 2026-11-23 (production index restored)
+
+- Left the MOP-16 USB evidence stub (temporary PMTR 31 / count 32). Production **SPOS = 37** with pad_to=8 dest rejoin at `0x4000d04a`; alone count poke 30→38; indices 30..36 sink.
+- Kept private USB Undo load evidence on record (`evidence/usb-ram-trial-2026-11-22.md`); audible address-mode / Keep still untested. Still under `sdk/drafts/`; **not** catalog-listed.
+

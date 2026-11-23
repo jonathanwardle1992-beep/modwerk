@@ -31,3 +31,8 @@ Agent: bc-e8a5b0c4-9a46-51bd-9b97-38e6437c5652
 
 4-byte lea-only rejoins at `0x4000d046` reboot this unit; use trig-prob's pad_to=8 / `0x4000d04a` pattern.
 Production PMTR index remains the draft's allocated slot once a base-owned destination table exists.
+
+## Production index restore (23 Nov 2026)
+
+`unit.s` / `manifest.py` now use coordinator-lock **SPOS = 37** (count → 38, sink 30..36) with the same pad_to=8 dest pattern. The index-31 stub was evidence-only; this restore was **not** re-trialled on hardware in the cloud checkout.
+

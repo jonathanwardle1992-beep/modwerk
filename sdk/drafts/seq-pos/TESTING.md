@@ -24,10 +24,10 @@ Not run. Planned on one MKII (or MKI), **RAM trial with Undo only** (no
 Keep / no flash unless separately authorized):
 
 - Eight tracks with different SPOS values; isolation when editing one track.
-- LFO → SPOS with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
+- LFO â†’ SPOS with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
 - Pattern lengths other than 16; confirm length learning / clamp.
 - Part save/reload and power-cycle survival of enable/SPOS (DRAM-only in
-  0.1.0 — **expected gap**: state does not survive reboot until a
+  0.1.0 â€” **expected gap**: state does not survive reboot until a
   project/PERSONALIZE store is designed).
 - Without Play Modes and without Trig Prob (declared conflicts).
 - After Undo: stock playhead behaviour restored.
@@ -62,7 +62,7 @@ enable + 8 length + toast), a few stock pokes/detours, no DSP memory.
 Untested in this environment (no USB device node / bridge socket on the
 cloud worker). Owner reports the unit is on and connected on their desk;
 next step is a RAM-only `device_trial` + `device_undo` through the
-frontend MCP once packages exist — **do not Keep / do not force-list**.
+frontend MCP once packages exist â€” **do not Keep / do not force-list**.
 
 ## OT UI capture evidence
 
@@ -70,5 +70,8 @@ Pending: FUNC+TRACK+LEVEL toast, FUNC+TRACK+NO toast, and LFO SETUP with
 PMTR=SPOS.
 
 ## MOP-16 (22 Nov 2026)
-- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888�` (pad_to=8 dest stub).
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
 
+## Production SPOS=37 restore
+
+`unit.s` restored coordinator-lock **SPOS index 37** (left the temporary evidence index 31). Dest uses pad_to=8 / rejoin `0x4000d04a`; alone count 30→38; 30..36 sink. Address-mode and panel remain in `unit.full.s` until those sites are guarded. **Do not force-list.**

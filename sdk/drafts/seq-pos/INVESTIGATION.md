@@ -35,7 +35,7 @@ From octabam `docs/firmware/LFO.md` (cited by Trig Prob / Play Modes notes):
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sp_dest_audio** |
 | continue | `0x4000d046` | after the lea |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
-| PMTR count (audio) | `0x400d38a8` | poke 30 → 38 when this module alone (**fill** expect; indices 30–36 reserved) |
+| PMTR count (audio) | `0x400d38a8` | poke 30 → 38 when this module alone; sink 30–36; pad_to=8 dest rejoin `0x4000d04a` |
 | PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label SPOS (**fill**) |
 
 Destination rule today: `d < 12` → page record word `d`; `d ≥ 12` → voice

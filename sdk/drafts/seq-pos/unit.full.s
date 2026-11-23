@@ -8,23 +8,24 @@
 |   sp_en[8]     address-mode enable (0 = follow stock playhead)
 |   sp_len[8]    last known pattern length per track (1..64; default 16)
 |
-| Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
-|   sp_dest_audio  PMTR==37 -> a1 = &sp_pos_w[track]; else stock lea
+| Symbols for later stock_guard wiring (production unit.s currently wires
+| only the pad_to=8 dest lea at SPOS=37):
+|   sp_dest_audio  PMTR==37 -> a1 = &sp_pos_w[track]; 30..36 sink; else stock
 |   sp_audio_step  tick audio pass: when enabled, replace raw step with
 |                  addressed step from SPOS scaled across sp_len[track]
 |   sp_level       FUNC+TRACK+LEVEL edits sp_pos_w / enables address mode
 |   sp_off         FUNC+TRACK+NO clears enable (follow stock again)
 |
-| Site plan: INVESTIGATION.md. Addresses from octabam LFO.md and
-| playmodes/INVESTIGATION.md (OS 1.40C).
+| Dest rejoin is 0x4000d04a (pad_to=8). Site plan: INVESTIGATION.md.
 
         .text
         .global sp_dest_audio, sp_audio_step, sp_level, sp_off, sp_init, sp_map
-        .global sp_pos_w, sp_en, sp_len
+        .global sp_pos_w, sp_en, sp_len, sp_dest_sink
 
         .equ    VOICE_BASE,  0x80000110
         .equ    PLAYHEAD,    0x800064d0
         .equ    SPOS_PMTR,   37
+        .equ    DEST_BACK,   0x4000d04a
         .equ    NOTIFY,      0x4005a2b8
         .equ    MAX_LEN,     64
 
@@ -87,12 +88,20 @@ sp_map:
         movem.l (%sp)+,%d1-%d3/%a0
         rts
 
-| ---- LFO dest lea replacement (audio engine) ---------------------------
-| Stock at 0x4000d042: lea (0,a0,d4.l*2),a1 then continues at 0x4000d046.
+| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
 | d4 = PMTR, a5 = voice record, a0 = page-record base for d<12.
 sp_dest_audio:
         cmpi.l  #SPOS_PMTR,%d4
-        bne.s   .stock_lea
+        beq.s   .own_lea
+        cmpi.l  #29,%d4
+        bls.s   .stock_lea
+        cmpi.l  #SPOS_PMTR,%d4
+        bhs.s   .stock_lea
+        lea     sp_dest_sink,%a1
+        cmpi.w  #0x7f00,%d0
+        jmp     (DEST_BACK).l
+.own_lea:
+        move.l  %d0,-(%sp)
         move.l  %a5,%d0
         subi.l  #VOICE_BASE,%d0
         asr.l   #6,%d0
@@ -102,10 +111,13 @@ sp_dest_audio:
         | Addressing an LFO at SPOS also arms address mode for that track.
         lea     sp_en,%a0
         move.b  #1,(%a0,%d0.l)
-        jmp     (0x4000d046).l
+        move.l  (%sp)+,%d0
+        cmpi.w  #0x7f00,%d0
+        jmp     (DEST_BACK).l
 .stock_lea:
         lea     (0,%a0,%d4.l*2),%a1
-        jmp     (0x4000d046).l
+        cmpi.w  #0x7f00,%d0
+        jmp     (DEST_BACK).l
 
 | ---- tick audio pass: remap the step argument --------------------------
 | Wired like playmodes pm_audio_step at 0x400a2d6a.
@@ -208,6 +220,8 @@ sp_off:
         .align 2
 sp_pos_w:
         .space  16
+sp_dest_sink:
+        .space  2
 sp_en:
         .space  8
 sp_len:
