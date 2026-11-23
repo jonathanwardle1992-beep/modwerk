@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Draft `swing-lfo` / `track-speed-lfo`: ColdFire assemble fix — replace illegal `move.b #1,(%a0,%d0.l)` with `moveq` + register store so lea-free peers assemble with `-mcpu=54455`/`5475`. No catalog pin; no forged twin evidence.
 - Draft LFO peers (RST…TSTR): MOP-61 lea-free contribute — drop private dest lea `0x4000d042` now that the base owns it (#25); park toward catalog without force-list. Tip packages + `--dev` twin wait on Jon’s base update.
 
 ## 23 November 2026

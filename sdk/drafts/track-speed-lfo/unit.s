@@ -22,7 +22,8 @@
 |
 | Coordinated map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD.
 |
-| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no immediate-to-indexed memory (move.b #imm,(%a0,%d0.l) → moveq + move.b Dn).
 | Do not rejoin at 0x4000d046 (4-byte lea-only) — reboots; use DEST_BACK.
 
         .text
@@ -169,7 +170,8 @@ ts_lfo_store:
         asr.l   #1,%d0
         andi.l  #7,%d0
         lea     ts_dirty,%a0
-        move.b  #1,(%a0,%d0.l)
+        moveq   #1,%d1
+        move.b  %d1,(%a0,%d0.l)
         lea     ts_spd_w,%a0
         move.w  (%a0,%d0.l*2),%d1
         lsr.l   #8,%d1

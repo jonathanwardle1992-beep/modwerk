@@ -21,7 +21,8 @@
 | contributed words.
 | base-owned after #21/#23 — do not poke them from this package.
 |
-| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no immediate-to-indexed memory (move.b #imm,(%a0,%d0.l) → moveq + move.b Dn).
 | Dest rejoin is 0x4000d04a (4-byte lea-only rejoin at 0x4000d046 reboots).
 
         .text
@@ -165,7 +166,8 @@ sw_after_store:
         asr.l   #1,%d0
         andi.l  #7,%d0
         lea     sw_dirty,%a0
-        move.b  #1,(%a0,%d0.l)
+        moveq   #1,%d1
+        move.b  %d1,(%a0,%d0.l)
         lea     sw_swing_w,%a0
         move.w  (%a0,%d0.l*2),%d1
         lsr.l   #8,%d1

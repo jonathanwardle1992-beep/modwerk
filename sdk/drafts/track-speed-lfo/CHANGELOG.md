@@ -4,6 +4,13 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-23 (MOP-65)
+
+- ColdFire assemble: `ts_lfo_store` dirty mark uses `moveq #1,%d1` /
+  `move.b %d1,(%a0,%d0.l)` instead of illegal immediate-to-indexed
+  `move.b #1,(%a0,%d0.l)`. Lea-free contribute shape unchanged. No twin
+  evidence claimed in this note.
+
 ## 0.1.0-experimental — 2026-11-22
 
 - Draft: maps per-track scale/speed (SCALE page, indices 0–6 / 2X–1/8X) to

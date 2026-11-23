@@ -1,5 +1,12 @@
 # Swing LFO testing
 
+### MOP-65 ColdFire assemble (docs note on 0.1.0-experimental)
+
+`sw_after_store` dirty mark: `moveq #1,%d1` then `move.b %d1,(%a0,%d0.l)`
+(ColdFire rejects `move.b #1,(%a0,%d0.l)`). `m68k-*-as -mcpu=54455` and
+`-mcpu=5475` assemble `unit.s` cleanly. Lea-free contribute unchanged. No
+twin / catalog pin in this note.
+
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink
