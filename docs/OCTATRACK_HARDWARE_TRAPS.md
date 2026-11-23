@@ -419,11 +419,14 @@ several extension modules can share a catalogue build.** Alone, each draft
 that adds a PMTR index (PROB 30 … TSTR 38) pokes the audio PMTR count and
 sinks the indexes it does not own so the lea redirect stays safe. Two such
 modules in one remix collide on that count poke and on the shared lea site.
-Treat the stopgap as single-extender only; a maintainer/upstream base change
-must own the extension table (labels, count, destination dispatch) as an
-event/table before multi-module catalogue listing. Drafts stay under
-`sdk/drafts/` until that lands and the other publication gates are met.
-Design sketch (not an implementation): [OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
+Treat the stopgap as single-extender only. The base now declares table
+`ot_lfo_pmtr_dest` (formatter `0x4003bf64`, count `0x400d38a8`); dest lea
+`0x4000d042` is coded but not claimed yet because FM Synth’s LFO-depth pad
+at `0x4000d03e` overlaps it. MOP-31: count + formatter alone still leave the
+SETUP encoder wrapping at stock max — the dial clamp site is unlocated.
+Drafts stay under `sdk/drafts/` until a flashed base, encoder clamp, lea
+claim and the other publication gates are met.
+See [OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
 Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
 

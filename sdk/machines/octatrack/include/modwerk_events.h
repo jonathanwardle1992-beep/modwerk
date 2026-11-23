@@ -138,4 +138,15 @@ struct modwerk_sequencer_rows { uint32_t count; struct modwerk_sequencer_row row
 #define MODWERK_EV_TAIL_KILL 30
 typedef void modwerk_ev_tail_kill(uint8_t *record, unsigned track);
 
+/* ot_lfo_pmtr_dest (table, contribute {"to": "ot_lfo_pmtr_dest", "order", "data"}): audio LFO SETUP PMTR past stock 0-29: the base owns the page count, destination lea and SETUP formatter; modules contribute one record each. The UI task (SETUP) and the audio LFO engine (destination resolve): short, no firmware call that can block. Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea at 0x4000d042 is implemented in the reader but not yet claimed in this table's sites: FM Synth's LFO-depth pad at 0x4000d03e length 8 overlaps it (owner-reviewed synth migration required before the base can own the lea). SETUP encoder clamp that bounds the dial past stock 29 is still unlocated (MOP-31); owning count+formatter alone does not make index 30 selectable on hardware. */
+#define MODWERK_OT_LFO_PMTR_DEST 31
+struct modwerk_lfo_pmtr_dest {
+    uint16_t index;                  /* destination index; 30-38 reserved for parked drafts */
+    uint16_t flags;                  /* MODWERK_LFO_PMTR_* */
+    const char *label;               /* SETUP string (PROB, RST, …), NUL-padded short name */
+    uint16_t *words;                 /* 8 live halfwords, one per audio track (LFO store form) */
+};
+#define MODWERK_LFO_PMTR_ABI 1u
+#define MODWERK_LFO_PMTR_AUDIO 1u     /* audio LFO page only (MIDI twin later) */
+
 #endif

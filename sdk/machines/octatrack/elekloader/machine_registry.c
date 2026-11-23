@@ -193,6 +193,8 @@ static unsigned sequencer(void)
     return n - 3u;
 }
 
+void modwerk_lfo_pmtr_tables_changed(void); /* lfo_pmtr_dest.c: ot_lfo_pmtr_dest count / cache */
+
 /* Masked, right after the loader rewrote the rows (loader.h): nothing stock reads may still name a module that left. */
 void modwerk_machine_tables_changed(void)
 {
@@ -206,6 +208,7 @@ void modwerk_machine_tables_changed(void)
     }
     for (unsigned k = 5; k < ROWS; ++k) mw_src_names[k] = (const char *)(uintptr_t)U32(0x400a78c8u + 4), mw_pb_table[k] = FLEX_PAGE;
     counts(n, sequencer());
+    modwerk_lfo_pmtr_tables_changed();
 }
 
 const char *mw_name(unsigned row)

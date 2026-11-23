@@ -1,9 +1,13 @@
-# Proposal: base-owned LFO PMTR extension table
+# Base-owned LFO PMTR extension table (`ot_lfo_pmtr_dest`)
 
-Status: **proposal only**. Nothing here changes the Modwerk base, `events.json`,
-loader ABI, catalogue pins or draft firmware. Drafts that add PMTR indexes
-30–38 stay under `sdk/drafts/` and keep declaring each other in
-`compatibility.conflicts` until an owner-reviewed base change lands.
+Status: **scaffold in the Modwerk base registry** (MOP-35). The table,
+formatter site and count ownership are declared in
+`sdk/machines/octatrack/events.json` and read by
+`sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c` / `.s`. Destination lea
+dispatch is implemented in that reader but **not yet claimed** as an owned
+site. The committed `octatrack-base.elemod` still needs an owner OS rebuild
+(`npm run octatrack:base -- --write`) before any unit runs this code.
+Catalogue pins and `sdk/octabam/modules/` promotion remain blocked.
 
 Related: [events and tables](module-guides/README.md#events),
 [propose an event](module-guides/README.md#propose-an-event),
@@ -27,7 +31,7 @@ add one extended destination:
 | 37 | SPOS | `seq-pos` |
 | 38 | TSTR | `time-stretch` |
 
-Alone, each draft:
+Alone, each draft still (until migrated):
 
 1. Pokes the audio LFO page **PMTR count** (stock site around `0x400d38a8`)
    from 30 up to “stock + this one”.
@@ -40,62 +44,61 @@ site. The alone-sink / single-extender stopgap is therefore **single-extender
 only**. Catalogue coexistence of PROB…TSTR needs the base to own the extension.
 
 FM Synth already overlaps the lea pad (`0x4000d03e` pad 8); Trig Prob lists
-`synth` in `conflicts` for that reason. A base table must also leave a reviewed
-path for that machine.
+`synth` in `conflicts` for that reason. Owning `0x4000d042` length 8 in the
+base would fail `modules:compat` against synth until that depth pad is
+migrated (owner-reviewed). The reader’s `mw_lfo_pmtr_dest` stub is ready;
+the events.json site list omits the lea until that lands.
 
-## What the base should own
+## What the base owns today
 
-Propose **one table** (preferred) plus the stock sites its reader detours, in a
-separate owner-reviewed base PR — not inside a module release.
+| Piece | Kind | Role | Landed? |
+| --- | --- | --- | --- |
+| `ot_lfo_pmtr_dest` | table (index 31, room 16) | Contributed records: index (≥30), label, 8 track halfwords, flags | Yes (registry + reader) |
+| Count | `own` at `0x400d38a8` | Publishes `30 + unique contributed indexes` on table change | Yes (source; needs base rebuild) |
+| Label formatter | `jmp` at `0x4003bf64` → `mw_lfo_pmtr_format` | On PMTR ≥30 with a record, print contributed label; else stock | Yes (source; needs base rebuild) |
+| Destination dispatch | `mw_lfo_pmtr_dest` (asm) | On PMTR ≥30, `a1 = words[track]`; else stock lea+cmpi | Code ready; **site not claimed** (synth overlap) |
+| SETUP encoder clamp | unknown | Bounds the SETUP dial past stock 29 | **Open** (MOP-31 / HW hunt) |
 
-Suggested names (final ABI is the owner’s call):
+### Record (ABI sketch in `modwerk_events.h`)
 
-| Piece | Kind | Role |
-| --- | --- | --- |
-| `ot_lfo_pmtr_dest` | table | Contributed records: index (≥30), 4-char SETUP label, destination word pointer or subscriber id, optional MIDI-side twin later |
-| Count / chooser | base reader | Owns the PMTR count poke; published count = 30 + number of contributed records (clamped to a room) |
-| Destination dispatch | base detour at `0x4000d042` (pad_to=8) | On PMTR ≥30, resolve the contributed record and load `a1`; else stock lea+`cmpi` |
-| Label formatter | base detour at formatter site (`0x4003bf64` family) | On PMTR ≥30, print the contributed label; else stock |
+```c
+struct modwerk_lfo_pmtr_dest {
+    uint16_t index;
+    uint16_t flags;       /* MODWERK_LFO_PMTR_AUDIO, … */
+    const char *label;
+    uint16_t *words;      /* 8 halfwords, track-indexed */
+};
+```
 
-### Record sketch (illustrative)
+Loader room refuses a 17th contributor. Duplicate indexes: first contribution
+wins. Guards for owned sites match the trig-prob draft’s filled 1.40C hashes.
 
-Not an ABI. A contributor would supply roughly:
+### Module side after a flashed base that owns these sites
 
-- `uint16_t index` — allocated destination (30–38 reserved for the drafts above; do not reuse without a coordinator update).
-- `char label[4]` — SETUP string (PROB, RST, …), NUL-padded like stock short names.
-- `void *dest` or a small bind id — where the LFO engine stores the halfword for the current track.
-- `uint16_t flags` — audio-only vs future MIDI PMTR, etc.
-- `order` — contribution order for stable SETUP scroll.
+Each draft drops its private count poke and formatter detour, contributes one
+`ot_lfo_pmtr_dest` record, and keeps destination-specific behaviour. Dest lea
+detours stay until the base claims `0x4000d042` after the synth migration.
+Manifests remove peer LFO entries from `compatibility.conflicts` only once
+`modules:compat` proves the shared sites are base-owned. Until then the
+mutual conflicts stay. Drafts remain under `sdk/drafts/` (no catalog force-list).
 
-Room: enough for the nine drafts plus headroom (for example 16 extended slots).
-Loader refuses a package that contributes past the room or that reuses an index.
+### What this does **not** claim
 
-### Module side after the base lands
-
-Each draft drops its private count poke, lea detour and formatter detour. It
-contributes one `ot_lfo_pmtr_dest` record and keeps only destination-specific
-behaviour (fire gate, length apply, slice publish, …). Manifests remove the
-peer LFO entries from `compatibility.conflicts` once `modules:compat` proves
-the shared sites are base-owned. Until then the mutual conflicts stay.
-
-### What this proposal does **not** claim
-
-- No `events.json` entry, no base rebuild, no loader capability bump in this
-  document’s landing PR.
 - No forged SETUP label proof, audible destination, Keep, or measured cycles.
 - No `sdk/catalog.json` pin and no move into `sdk/octabam/modules/`.
-- Index allocation 30–38 remains the Project lock; changing it needs a
-  coordinator update, not a silent rewrite here.
+- No claim that PROB is selectable on LFO SETUP on hardware yet: MOP-31 showed
+  count poke + formatter alone still wrap the encoder at stock max.
+- Index allocation 30–38 remains the Project lock.
 
 ## Migration path
 
-1. Owner reviews and merges the base table + site ownership PR.
-2. Rebuild / flash a base that advertises the new capability.
-3. Port each draft to contribute instead of patching; USB Undo twin of the tip.
-4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where the
-   module modulates timing/audio.
-5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
-6. Only then promote folder + catalog pin + owner first-release review.
+1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
+2. HW locates and base-owns the SETUP encoder clamp (parallel hunt).
+3. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.
+4. Port each draft to contribute; USB Undo twin of the tip.
+5. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
+6. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
+7. Only then promote folder + catalog pin + owner first-release review.
 
 ## PERSONALIZE sibling (out of band)
 
