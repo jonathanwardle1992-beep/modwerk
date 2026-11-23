@@ -77,14 +77,15 @@ No effect slot, no new Part knob page, and no FUNC+TRACK gesture.
 - Maps to stock modes 0..3 only; Repitch’s RPCH (4) is not selected by the
   LFO map in 0.1.0.
 - Shadow words are DRAM-only and do not survive reboot.
-- Hardware, ot_emu and USB Keep/Undo are untested.
+- MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Audible TSTR / panel / Keep / ot_emu not observed; no force-list.
+- Active `unit.s` is the load-safety stub (evidence index 31); production TSTR=38 path is `unit.full.s` (pad_to=8-safe, not the verified USB image).
 - **Not** listed in `sdk/catalog.json` until stock_guard hashes, packages and
   evidence exist (no force-list).
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). Draft only: fill_guards, native verify, emulator
-and hardware have not been run in this environment.
+See [TESTING.md](TESTING.md). fill_guards + USB Undo stub done (MOP-16); native
+verify of the production path, emulator, audible/panel and Keep remain open.
 
 ## Authorship and licences
 

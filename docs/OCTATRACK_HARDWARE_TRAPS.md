@@ -400,6 +400,13 @@ instruction, `ADDR:400888CC`) and USB went away until a power cycle, with the
 project file half-written (`dsp3-R4`). The build now refuses any absolute
 jump in the base's assembly that lands strictly inside a patched site.
 
+**Audio LFO destination lea at `0x4000d042` needs pad_to=8 on hardware.**
+Stock is `lea (0,a0,d4.l*2),a1` then `cmpi.w #0x7f00,d0` at `0x4000d046`.
+A 4-byte lea-only detour that rejoins at `0x4000d046` reboots an MKII on
+OS 1.40C. Match trig-prob: displace eight bytes, emit the `cmpi` in the
+replacement, and rejoin at `0x4000d04a`. Observed 22 November 2026 on base
+`6d23e888…` while USB-trying LFO PMTR draft stubs (MOP-16).
+
 **Stock can branch into the middle of a span a detour displaced.** That
 build check covers the base's own jumps, not stock's. A scale quantizer's
 eight-byte detour at `0x400449b8` displaced a stack push that a second

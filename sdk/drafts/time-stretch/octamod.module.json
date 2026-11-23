@@ -16,21 +16,21 @@
     "label": "TIME STRETCH",
     "family": "Playback",
     "summary": "Exposes SRC SETUP timestretch (TSTR) as an LFO PMTR destination (TSTR, index 38) so LFOs can address stretch mode.",
-    "overview": "Time Stretch makes the stock Flex/Static SRC SETUP TSTR row writable as LFO PMTR = TSTR. The live high byte maps to OFF / AUTO / NORM / BEAT and publishes into the live SRC SETUP TSTR byte. Shadows sync from the project’s existing TSTR until an LFO targets it. Index 38 follows the coordinator PMTR map after PROB/RST/SLIC/SWING/TSPD/TLEN/PHAS/SPOS.",
+    "overview": "Time Stretch makes the stock Flex/Static SRC SETUP TSTR row writable as LFO PMTR = TSTR. The live high byte maps to OFF / AUTO / NORM / BEAT and publishes into the live SRC SETUP TSTR byte. Shadows sync from the project\u2019s existing TSTR until an LFO targets it. Index 38 follows the coordinator PMTR map after PROB/RST/SLIC/SWING/TSPD/TLEN/PHAS/SPOS.",
     "highlights": [
       "LFO SETUP: PMTR = TSTR (index 38) addresses timestretch mode",
-      "Maps LFO high byte 0–127 → OFF / AUTO / NORM / BEAT",
-      "Base edit stays on stock SRC SETUP → TSTR (no new gesture)",
+      "Maps LFO high byte 0\u2013127 \u2192 OFF / AUTO / NORM / BEAT",
+      "Base edit stays on stock SRC SETUP \u2192 TSTR (no new gesture)",
       "ColdFire only: no DSP, no effect slot; not catalog-listed until evidence"
     ],
     "usage": [
       "On a Flex or Static track open SRC SETUP and note TSTR (OFF / AUTO / NORM / BEAT).",
       "In LFO SETUP set PMTR to TSTR and raise DEP so the LFO steps stretch mode.",
-      "Edit the base again from SRC SETUP → TSTR when no LFO is targeting it."
+      "Edit the base again from SRC SETUP \u2192 TSTR when no LFO is targeting it."
     ]
   },
   "access": {
-    "location": "SRC SETUP → TSTR for the base; LFO SETUP → PMTR = TSTR for modulation",
+    "location": "SRC SETUP \u2192 TSTR for the base; LFO SETUP \u2192 PMTR = TSTR for modulation",
     "steps": [
       "Select a Flex or Static audio track.",
       "Hold FUNC and press SRC; set TSTR with encoder E if you want a starting mode.",
@@ -43,7 +43,7 @@
       "name": "TSTR",
       "default": 0,
       "count": 128,
-      "doc": "LFO-addressable timestretch amount 0–127, mapped to OFF/AUTO/NORM/BEAT (0..3) and published to live SRC SETUP TSTR. Base edit is stock SRC SETUP → TSTR.",
+      "doc": "LFO-addressable timestretch amount 0\u2013127, mapped to OFF/AUTO/NORM/BEAT (0..3) and published to live SRC SETUP TSTR. Base edit is stock SRC SETUP \u2192 TSTR.",
       "labels": null
     }
   ],
@@ -54,14 +54,14 @@
     "conflicts": [],
     "uiClaims": [],
     "limitations": [
-      "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft under sdk/drafts/: not catalog-listed (no force-list). Active unit.s is a ColdFire pad_to=8 load-safety stub; production TSTR=38 path is unit.full.s.",
       "PMTR index 38 (TSTR). Coordinator map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD, 35 TLEN, 36 PHAS, 37 SPOS, 38 TSTR. Multi-module coexistence needs a base-owned PMTR-extension table (count poke at 0x400d38a8 and destination lea at 0x4000d042).",
       "Audio tracks only; MIDI LFOs unwired in 0.1.0.",
-      "Maps to stock modes 0..3 only; Repitch’s RPCH (4) is not selected by the LFO map in 0.1.0.",
+      "Maps to stock modes 0..3 only; Repitch\u2019s RPCH (4) is not selected by the LFO map in 0.1.0.",
       "Pickup and other machines without SRC SETUP TSTR are unwired.",
       "Live SRC SETUP byte only in 0.1.0; Part/battery copies not rewritten.",
       "Shadow words are DRAM-only and do not survive reboot.",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "MOP-16 (22 Nov 2026): private USB package SHA-256 e9181201\u2026 RAM-tried 10 s with Undo on base 6d23e888\u2026 (pad_to=8 dest stub, evidence index 31). Audible TSTR behaviour, panel, Keep, ot_emu and catalog packages are not observed / not forged."
     ]
   },
   "resources": {
@@ -101,7 +101,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state plus a sink word.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state plus a sink word.",
         "source": "TESTING.md"
       }
     }
