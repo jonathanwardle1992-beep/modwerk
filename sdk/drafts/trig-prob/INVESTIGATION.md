@@ -65,22 +65,34 @@ overlaps.
 | Gesture | FUNC + TRACK n + LEVEL |
 | uiClaims | `key:FUNC+TRACK+LEVEL` |
 | Toast | stock notifier `0x4005a2b8` (apply-scene) |
-| Key path | **fill**: TRACK held flag + LEVEL encoder handler |
+| TRACK hold | `0x40040250` → **tp_track_key** (playmodes site; length 6) |
+| LEVEL enc | `0x4004eb24` → **tp_level_enc** (pad_to=8; rejoin `0x4004eb2c`) |
+| FUNC flag | stock `0x46c7dd26` (nonzero while FUNCTION held) |
 
-Play Modes already takes TRACK + UP/DOWN. FUNC+TRACK+LEVEL is believed
-free on the main screen (not measured).
+### MOP-58 LEVEL site (DESKTOP stock_guard, OS 1.40C)
+
+| Field | Value |
+| --- | --- |
+| Address | `0x4004eb24` |
+| Length / pad | **8** (prefer pad_to=8; same prologue as CUE+LEVEL `0x4004e98c`) |
+| Stock bytes | `4feffff048d7003c` (`lea -16(sp),sp; movem.l d2-d5,(sp)`) |
+| stock_guard | `4c0570fc6ef0682508e64de2367e111c27f895b6b78e58c300b3f2e7b8010118` |
+| Rejoin | `0x4004eb2c` |
+| Length-6 alt | bytes `4feffff048d7` → guard `3d2695518d50d9d1cd4ed14fd391ccd9891f2ff58024327022f13b891dc99927` (not used) |
+
+Play Modes takes TRACK + UP/DOWN on the same TRACK site — listed in
+`compatibility.conflicts`. FUNC+TRACK+LEVEL consumes LEVEL when both
+FUNC and a TRACK key are held so stock track LEVEL does not also move.
 
 ## fill_guards.py checklist
 
 1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
 2. Print `stock_guard` for:
-   - `0x4000d042` length 4 (the lea) or 6 if padded
-   - `0x40006844` length 6 (confirm mute-modes' known hash)
-   - `0x400d38a8` length 4 (count word `30`)
-   - PMTR formatter entry / label table span once located
-   - LEVEL handler displace once located
+   - `0x40006844` length 6 (trig; mute-modes known hash)
+   - `0x40040250` length 6 (TRACK; playmodes known hash)
+   - `0x4004eb24` length 8 (LEVEL; MOP-58 DESKTOP hash above)
 3. Confirm MIDI engine lea offset if audio-only is lifted.
-4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
+4. Dest lea / count / formatter / beq stay base-owned — do not re-add.
 
 ## Open questions
 

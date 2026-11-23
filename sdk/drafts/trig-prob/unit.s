@@ -7,11 +7,14 @@
 |   tp_prob_w[8]  halfwords LFO writes (knob in bits 8-15, stock LFO store form)
 |   tp_base[8]    panel bases 0..127 (default 127 = always fire)
 |   tp_rng        xorshift32 for the fire roll
+|   tp_held_track TRACK key held as track+1 (0 = none); playmodes pattern
 |
-| Detour symbols (OS 1.40C, fill_guards.py + mute-modes / slow-lfo patterns):
+| Detour symbols (OS 1.40C, mute-modes / playmodes / output-matrix patterns):
 |   tp_trig        new-trig starter: drop the voice when the roll fails
+|   tp_track_key   TRACK press/release -> tp_held_track (playmodes site)
+|   tp_level_enc   plain LEVEL: FUNC + held TRACK -> tp_level (else stock)
 |   tp_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
-|   tp_level       FUNC+TRACK+LEVEL (callable; key path not wired yet)
+|   tp_level       FUNC+TRACK+LEVEL edit (base + live word + toast)
 |
 | USB runtime.json contributes tp_lfo_pmtr. Count / formatter / SETUP beq /
 | dest lea are base-owned after #21/#23/#25 — do not poke them from this
@@ -20,13 +23,19 @@
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
-        .global tp_trig, tp_level, tp_init, tp_roll
-        .global tp_prob_w, tp_base, tp_lfo_pmtr
+        .global tp_trig, tp_level, tp_level_enc, tp_track_key, tp_init, tp_roll
+        .global tp_prob_w, tp_base, tp_lfo_pmtr, tp_held_track
 
         .equ    VOICE_BASE,  0x80000110
         .equ    PROB_PMTR,   30
         .equ    NOTIFY,      0x4005a2b8
         .equ    TRIG_BACK,   0x4000684a
+        .equ    TRACK_BACK,  0x40040256
+        .equ    LEVEL_BACK,  0x4004eb2c
+        .equ    FUNC_HELD,   0x46c7dd26
+        .equ    LEV_ACC,     0x46c7d2bc
+        .equ    LEV_PUSH,    0x46c7debe
+        .equ    DIAL_STEP,   256
 
 | ---- defaults ----------------------------------------------------------
 tp_init:
@@ -39,6 +48,7 @@ tp_init:
         bpl.s   1b
         move.l  #0x00c0ffee,%d0
         move.l  %d0,tp_rng
+        clr.l   tp_held_track
         rts
 
 | ---- d0=track -> Z set KEEP, Z clear DROP ------------------------------
@@ -98,7 +108,76 @@ tp_trig:
         movea.l (%sp)+,%a2
         rts
 
-| ---- FUNC+TRACK+LEVEL (callable; key path still unwired) ---------------
+| ---- TRACK key @ 0x40040250 (playmodes pm_track_key; pad 6) ------------
+| handler(code, event): event 1 = press, 0 = release. Held as track+1.
+| Displaced: move.l %d2,-(%sp); move.l 8(%sp),%d1. Conflicts with playmodes.
+tp_track_key:
+        move.l  4(%sp),%d1
+        subi.l  #0x0f,%d1               | code 0x10..0x17 -> 1..8
+        beq.s   .trk_stock
+        moveq   #8,%d0
+        cmp.l   %d0,%d1
+        bhi.s   .trk_stock
+        move.l  8(%sp),%d0
+        cmpi.l  #1,%d0
+        bne.s   .trk_other
+        move.l  %d1,tp_held_track
+        bra.s   .trk_stock
+.trk_other:
+        tst.l   %d0
+        bne.s   .trk_stock
+        cmp.l   tp_held_track,%d1
+        bne.s   .trk_stock
+        clr.l   tp_held_track
+.trk_stock:
+        move.l  %d2,-(%sp)              | displaced
+        move.l  8(%sp),%d1              | displaced
+        jmp     (TRACK_BACK).l
+
+| ---- plain LEVEL @ 0x4004eb24 (pad_to=8; same prologue as CUE+LEVEL) ---
+| Stock: lea -16(sp),sp; movem.l d2-d5,(sp). Rejoin 0x4004eb2c.
+| DESKTOP fill: bytes 4feffff048d7003c; guard length 8.
+| When FUNC held and a TRACK key is held, step PROB and consume the turn
+| (do not also move stock track LEVEL). Else continue stock LEVEL.
+tp_level_enc:
+        lea     -16(%sp),%sp
+        movem.l %d2-%d5,(%sp)
+        tst.l   FUNC_HELD
+        beq.s   .lev_stock
+        move.l  tp_held_track,%d2
+        beq.s   .lev_stock
+        subq.l  #1,%d2                  | track 0..7
+        move.l  24(%sp),%d0             | encoder detents (cue_level / LEVEL ABI)
+        tst.l   LEV_PUSH                | pushed: ×7, as 0x4003240c
+        beq.s   1f
+        move.l  %d0,%d1
+        lsl.l   #3,%d1
+        sub.l   %d0,%d1
+        move.l  %d1,%d0
+1:      move.l  #DIAL_STEP,%d1
+        muls.l  %d1,%d0                 | plain LEVEL: 256 per detent
+        lea     LEV_ACC,%a0
+        add.l   (%a0),%d0
+        move.l  %d0,%d3
+        move.l  #DIAL_STEP,%d1
+        divs.l  %d1,%d0                 | whole steps toward zero -> d0
+        move.l  %d0,%d5                 | keep signed step count
+        muls.l  %d1,%d0
+        sub.l   %d0,%d3
+        move.l  %d3,(%a0)               | remainder, same sign as stock
+        tst.l   %d5
+        beq.s   .lev_done               | no step yet
+        move.l  %d2,%d0                 | track
+        move.l  %d5,%d1                 | delta
+        bsr.w   tp_level
+.lev_done:
+        movem.l (%sp),%d2-%d5
+        lea     16(%sp),%sp
+        rts
+.lev_stock:
+        jmp     (LEVEL_BACK).l
+
+| ---- FUNC+TRACK+LEVEL edit (d0=track 0..7, d1=signed delta) ------------
 tp_level:
         lea     -24(%sp),%sp
         movem.l %d2-%d4/%a0-%a1,(%sp)
@@ -169,6 +248,8 @@ tp_base:
         .align 2
 tp_rng:
         .long   0x00c0ffee
+tp_held_track:
+        .long   0
 tp_lbl_prob:
         .asciz  "PROB"
         .align 2

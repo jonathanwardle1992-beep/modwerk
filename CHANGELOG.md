@@ -2,6 +2,8 @@
 
 ## 23 November 2026
 
+- Draft Trig Prob (MOP-58): Wire FUNC+TRACK+LEVEL fire-gate control — TRACK hold at `0x40040250` (`tp_track_key`, playmodes site) and plain LEVEL at `0x4004eb24` pad_to=8 (`tp_level_enc`; DESKTOP OS 1.40C stock_guard `4c0570fc…`). Edits `tp_base` / `tp_prob_w` so rolls can drop below default 127. Conflicts add playmodes. No audible proof claimed (DESKTOP Undo twin); no catalog pin; no Accept; no elemod flash.
+
 - Draft Trig Prob (MOP-55): Unblocked upstream `make bus REMIX=test/cfmeter` via `git submodule update --init` (empty batch-bugfixes/peers). ot_emu `--mkii` PC-watch on a private TRIG PROB remix image fills `cycles.measured` **640** (= static; mid-PROB `tp_roll` 32 + 8-instr wrapper). cfmeter load/stress still null. LFO peer drafts unchanged. No catalog pin; no Accept; no elemod flash.
 
 - Draft Trig Prob (MOP-52): Keep-safe `--dev` twin Undo with WDM-KS USB MAIN capture (20 ch); SETUP PMTR=PROB reconfirmed; DEP 0 vs 127 hit rates matched so audible fire-gate stays unproven (panel LEVEL path still unwired). `evidence/performance.json` gains `cycles.static` 640 (authored×16); measured/load/stress null — ot_emu/cfmeter compose hard-blocked on incomplete upstream remix checkout. No catalog pin; no Accept; no elemod flash.

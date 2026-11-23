@@ -8,9 +8,10 @@ slot). Original OS 1.40C.
 
 **Experimental / not catalog-listed.** USB packages contribute
 `ot_lfo_pmtr_dest` (PROB) and drop base-owned count/formatter/beq/lea
-alone-sink sites (#21/#23/#25). Still conflicts with Mute Modes on the
-trig gate; panel LEVEL path unwired; not in `sdk/catalog.json`. See
-[TESTING.md](TESTING.md) and [INVESTIGATION.md](INVESTIGATION.md).
+alone-sink sites (#21/#23/#25). MOP-58 wires FUNC+TRACK+LEVEL (TRACK hold +
+plain LEVEL pad_to=8). Still conflicts with Mute Modes (trig) and Play Modes
+(TRACK site); not in `sdk/catalog.json`. See [TESTING.md](TESTING.md) and
+[INVESTIGATION.md](INVESTIGATION.md).
 
 ![Trig Prob thumbnail: probability bars feeding LFO PMTR PROB](presentation/thumbnail.svg)
 
