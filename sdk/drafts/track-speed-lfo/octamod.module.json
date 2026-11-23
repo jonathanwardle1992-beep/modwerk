@@ -70,7 +70,7 @@
     ],
     "uiClaims": [],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (TSPD index 34) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (TSPD index 34) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not in the configurator (no force-list) until audible TSPD=34 checks, store publish wiring and measured performance exist.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Per-track publish is effective in PER TRACK scale mode; under NORMAL mode the pattern scale still wins (0.1.0 does not auto-switch).",
@@ -121,7 +121,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TSPD 34). Production TSPD=34 unit linked (pad_to=8). Prior stub Undo reported (MOP-16). Store publish deferred; audible TSPD=34 / Keep / ot_emu not run. Drafts-only.",
+    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TSPD 34). Production TSPD=34 unit linked (pad_to=8). Prior stub Undo reported (MOP-16). Store publish deferred; audible TSPD=34 / Keep / ot_emu not run. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "86daa1b5d3ba7215a1e60bd09eb5375b9022df5f",
     "gates": [

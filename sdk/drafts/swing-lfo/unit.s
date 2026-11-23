@@ -16,13 +16,16 @@
 |   sw_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |
 | USB runtime.json contributes sw_lfo_pmtr. Count / formatter / SETUP beq are
+| Count / formatter / SETUP beq / dest lea are base-owned after
+| #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
+| contributed words.
 | base-owned after #21/#23 — do not poke them from this package.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 | Dest rejoin is 0x4000d04a (4-byte lea-only rejoin at 0x4000d046 reboots).
 
         .text
-        .global sw_dest_audio, sw_after_store, sw_publish, sw_sync, sw_init
+        .global sw_after_store, sw_publish, sw_sync, sw_init
         .global sw_swing_w, sw_dirty, sw_sink, sw_lfo_pmtr
 
         .equ    VOICE_BASE,     0x80000110
@@ -36,7 +39,6 @@
         .equ    SEQ_BANK,       0x800065bd
         .equ    SEQ_PATTERN,    0x800065be
         .equ    TRACK_SWING,    0x52
-        .equ    DEST_BACK,      0x4000d04a
         .equ    STORE_BACK,     0x4000d080
 
 | ---- defaults: clear dirty; sync shadows from the live pattern ---------
@@ -141,35 +143,9 @@ sw_publish:
         lea     20(%sp),%sp
         rts
 
-| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
-| Stock: lea (0,a0,d4.l*2),a1 ; cmpi.w #0x7f00,d0. Rejoin at 0x4000d04a.
-sw_dest_audio:
-        cmpi.l  #SWING_PMTR,%d4
-        beq.s   .swing_lea
-        cmpi.l  #PROB_PMTR,%d4
-        blo.s   .stock_lea
-        cmpi.l  #SLIC_PMTR,%d4
-        bhi.s   .stock_lea
-        lea     sw_sink,%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.swing_lea:
-        move.l  %d0,-(%sp)
-        move.l  %a5,%d0
-        subi.l  #VOICE_BASE,%d0
-        asr.l   #6,%d0
-        andi.l  #7,%d0
-        lea     sw_dirty,%a1
-        move.b  #1,(%a1,%d0.l)
-        lea     sw_swing_w,%a1
-        lea     (%a1,%d0.l*2),%a1
-        move.l  (%sp)+,%d0
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.stock_lea:
-        lea     (0,%a0,%d4.l*2),%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
+| Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
+| (MOP-61 dropped sw_dest_audio.)
+
 
 | ---- after LFO store (callable; wire at 0x4000d07a when span confirmed)
 | Stock pattern (seq-reset): move.w d0,(a1) then rejoin 0x4000d080.

@@ -63,7 +63,7 @@
     ],
     "uiClaims": [],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (TSTR index 38) and drop base-owned count/formatter/beq alone-sink sites (#21/#23). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea is still package-private (MOP-40/48 style). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "USB packages contribute ot_lfo_pmtr_dest (TSTR index 38) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not catalog-listed (no force-list). Linked unit.s is a pad_to=8 dest stub at production TSTR=38; full publish draft remains in unit.full.s; index-31 stub archived as unit.evidence-stub.s.",
       "Audio tracks only; MIDI LFOs unwired in 0.1.0.",
       "Maps to stock modes 0..3 only; Repitch’s RPCH (4) is not selected by the LFO map in 0.1.0.",
@@ -117,7 +117,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TSTR 38). Production TSTR=38 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible TSTR / Keep / ot_emu not observed; hardwareStatus remains untested.",
+    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TSTR 38). Production TSTR=38 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible TSTR / Keep / ot_emu not observed; hardwareStatus remains untested.",
     "hardwareStatus": "untested",
     "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
     "gates": [

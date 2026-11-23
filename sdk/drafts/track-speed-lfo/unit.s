@@ -15,6 +15,9 @@
 |   ts_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |
 | USB runtime.json contributes ts_lfo_pmtr. Count / formatter / SETUP beq are
+| Count / formatter / SETUP beq / dest lea are base-owned after
+| #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
+| contributed words.
 | base-owned after #21/#23 — do not poke them from this package.
 |
 | Coordinated map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD.
@@ -23,7 +26,7 @@
 | Do not rejoin at 0x4000d046 (4-byte lea-only) — reboots; use DEST_BACK.
 
         .text
-        .global ts_dest_audio, ts_lfo_store, ts_init
+        .global ts_lfo_store, ts_init
         .global ts_publish, ts_sync, ts_spd_w, ts_dirty, ts_sink, ts_lfo_pmtr
 
         .equ    VOICE_BASE,     0x80000110
@@ -37,7 +40,6 @@
         .equ    SEQ_PATTERN,    0x800065be
         .equ    TRACK_SCALE,    0x51
         .equ    SCALE_MAX,      6
-        .equ    DEST_BACK,      0x4000d04a
         .equ    STORE_BACK,     0x4000d080
 
 | ---- defaults: sync shadows from the live pattern ----------------------
@@ -145,32 +147,9 @@ ts_publish:
         lea     16(%sp),%sp
         rts
 
-| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
-ts_dest_audio:
-        cmpi.l  #TSPD_PMTR,%d4
-        beq.s   .ours
-        cmpi.l  #EXT_FIRST,%d4
-        blo.s   .stock_lea
-        lea     ts_sink,%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.stock_lea:
-        lea     (0,%a0,%d4.l*2),%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.ours:
-        move.l  %d0,-(%sp)
-        move.l  %a5,%d0
-        subi.l  #VOICE_BASE,%d0
-        asr.l   #6,%d0
-        andi.l  #7,%d0
-        lea     ts_dirty,%a1
-        move.b  #1,(%a1,%d0.l)
-        lea     ts_spd_w,%a1
-        lea     (%a1,%d0.l*2),%a1
-        move.l  (%sp)+,%d0
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
+| Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
+| (MOP-61 dropped ts_dest_audio.)
+
 
 | ---- after LFO store @ 0x4000d07a (displace move.w d0,(a1) + next) -----
 | Stock rejoin STORE_BACK. Confirm 6-byte span stock_guard before wiring.

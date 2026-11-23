@@ -18,12 +18,15 @@
 |   sr_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |
 | USB runtime.json contributes sr_lfo_pmtr. Count / formatter / SETUP beq are
+| Count / formatter / SETUP beq / dest lea are base-owned after
+| #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
+| contributed words.
 | base-owned after #21/#23 — do not poke them from this package.
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
-        .global sr_dest_audio, sr_lfo_store, sr_oneshot, sr_init
+        .global sr_lfo_store, sr_oneshot, sr_init
         .global sr_reset_track, sr_check_edge
         .global sr_rst_w, sr_prev, sr_sink, sr_lfo_pmtr
 
@@ -34,7 +37,6 @@
         .equ    RST_PMTR,    31
         .equ    THRESH,      64
         .equ    NOTIFY,      0x4005a2b8
-        .equ    DEST_BACK,   0x4000d04a
         .equ    STORE_BACK,  0x4000d080
 
 | ---- defaults ----------------------------------------------------------
@@ -87,33 +89,9 @@ sr_check_edge:
         lea     16(%sp),%sp
         rts
 
-| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
-| Stock: lea (0,a0,d4.l*2),a1 ; cmpi.w #0x7f00,d0. Rejoin at 0x4000d04a.
-| A 4-byte lea-only rejoin at 0x4000d046 reboots the unit (MOP-16); match
-| Trig Prob's pad_to=8 and replay the displaced cmpi before jumping back.
-sr_dest_audio:
-        cmpi.l  #RST_PMTR,%d4
-        beq.s   .rst_lea
-        cmpi.l  #PROB_PMTR,%d4
-        bne.s   .stock_lea
-        lea     sr_sink,%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.rst_lea:
-        move.l  %d0,-(%sp)
-        move.l  %a5,%d0
-        subi.l  #VOICE_BASE,%d0
-        asr.l   #6,%d0
-        andi.l  #7,%d0
-        lea     sr_rst_w,%a1
-        lea     (%a1,%d0.l*2),%a1
-        move.l  (%sp)+,%d0
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
-.stock_lea:
-        lea     (0,%a0,%d4.l*2),%a1
-        cmpi.w  #0x7f00,%d0
-        jmp     (DEST_BACK).l
+| Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
+| (MOP-61 dropped sr_dest_audio.)
+
 
 | ---- after LFO store (displace 6 bytes at 0x4000d07a) ------------------
 | Stock: move.w d0,(a1) + following 4 bytes. Rejoin at 0x4000d080.

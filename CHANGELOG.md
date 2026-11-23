@@ -1,5 +1,9 @@
 # Application changelog
 
+## Unreleased
+
+- Draft LFO peers (RST…TSTR): MOP-61 lea-free contribute — drop private dest lea `0x4000d042` now that the base owns it (#25); park toward catalog without force-list. Tip packages + `--dev` twin wait on Jon’s base update.
+
 ## 23 November 2026
 
 - Draft Trig Prob (MOP-58): Wire FUNC+TRACK+LEVEL fire-gate control — TRACK hold at `0x40040250` (`tp_track_key`, playmodes site) and plain LEVEL at `0x4004eb24` pad_to=8 (`tp_level_enc`; DESKTOP OS 1.40C stock_guard `4c0570fc…`). Edits `tp_base` / `tp_prob_w` so rolls can drop below default 127. Conflicts add playmodes. No audible proof claimed (DESKTOP Undo twin); no catalog pin; no Accept; no elemod flash.
