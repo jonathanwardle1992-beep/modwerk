@@ -1,19 +1,28 @@
 # Trig Prob testing
 
-## Publish ceiling (2026-11-22)
+## Publish ceiling (2026-11-22 / 23)
 
 Parked under `sdk/drafts/trig-prob/` (same pattern as #12 / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into
 `sdk/catalog.json`, build public packages, or forge
-`sdk/trig-prob-build-approval.json` / `play-start` approvals.
+`sdk/trig-prob-build-approval.json`.
 
 | Gate | Status |
 | --- | --- |
 | Source draft (`unit.s`, docs, thumbnail) | In PR #3 under `sdk/drafts/trig-prob/` |
 | `fill_guards.py` against original 1.40C + wired `manifest.py` | Done (self-hosted) |
 | Private ABI7 USB package | Done (872 B, sha `934ed0cee55dc6cc…`) — not published |
-| USB RAM trial + Undo | Done on base `6d23e888…` (see Hardware) |
-| Catalog list / configurator / publish | **Not allowed** without fuller evidence + review |
-| Publication-tree CI | Play Start parked via #12 (`sdk/drafts/play-start`). Trig Prob also parked in `sdk/drafts/` so `modules:check` does not demand publication evidence. Still **not** catalog-listed. |
+| USB RAM trial + Undo | Done on base `6d23e888…` (10 s + 50 s; see Hardware) |
+| Publication-tree CI / PR mergeability | Green on `7ea91317f` (rebased onto main `#12` / `356762794`); mergeable `CLEAN` |
+| Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
+| Audible PROB / LFO→PROB / panel key path | **Blocked** — needs `--dev` Modwerk base + USB panel/`rec` (or equivalent) |
+| Catalog list / public packages / forge approvals | **Forbidden** until audible/panel evidence + owner review |
+
+### Promotion checklist (after drafts land)
+
+1. Flash / boot a `--dev` Modwerk base; rebuild private package if source moves.
+2. Observe audible fire-gate at low PROB and LFO→PROB modulation; note Keep vs Undo.
+3. Wire + measure FUNC+TRACK+LEVEL (or document intentional omission) with toast/`key` evidence.
+4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, qualification evidence, owner review — never force-list ahead of that.
 
 ## Commands and exact revision
 
