@@ -88,3 +88,19 @@ free on the main screen (not measured).
 - Whether index 30 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
 - MIDI-track LFOs and MIDI trigs (v0.1 is audio tracks only).
 - Interaction with Play Modes' remapped steps (probability should follow the played step's fire, not the raw step).
+
+## MOP-31 hardware finding (23 Nov 2026, Keep-safe Undo)
+
+Private package `55863a3f…` on twin `a7227df2…` (no Accept):
+
+- Live poke `@0x400d38a8` reads `0000001f` (31); formatter `@0x4003bf64` is
+  detoured (repitch-ABI `tp_format` for value 30 → `"PROB"`).
+- LFO SETUP encoder A still wraps at stock max: on-screen **DEL SEND** then
+  **SRC PTCH**. Index 30 never selected; PROB label not observed.
+- Stock A[6] is a page-classifier (not a WAVE flat label table). DejaVu’s
+  WAVE pattern (count + in-place `moveq` clamp + icon bound) does not map
+  1:1; PMTR’s display path already has `moveq #31`, and that does not raise
+  the dial ceiling past 29.
+- **Gap:** SETUP encoder cardinality for PMTR is still stock despite the
+  count poke. Needs a found second clamp site or a base-owned LFO PMTR
+  extension table before PROB is selectable on SETUP.
