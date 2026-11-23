@@ -312,8 +312,11 @@ STOCK_RENDERER = 0x40004008
 # and the page resolver's LFO-descriptor load `movel #0x400d37f6,%d0; bras
 # 0x40031ed6` (the VOIC/CHRD page for a synth track).
 LFO_DEPTH_HOOK = 0x40003ca4              # the routine 0x40003b90
-LFO_DEPTH_HOOK2 = 0x4000d03e             # its copy inlined in the frame builder (0x4000cf40..)
+# Frame-builder copy: was 0x4000d03e pad 8 (overlapped dest lea 0x4000d042).
+# Now 0x4000d03a pad 8 (blt+movea+depth); rejoin 0x4000d042. OS 1.40C MOP-39.
+LFO_DEPTH_HOOK2 = 0x4000d03a
 LFO_DEPTH_STOCK = stock_guard(0x40003ca4, 8, "affe75cc6a50fffd392b3e1045e18d0fbf846ff2f30fe75be1e445e634f96cf9")
+LFO_DEPTH_STOCK2 = stock_guard(0x4000d03a, 8, "edad6c34dd38160990f820810eb670ef0185ec77bd8a4c70a4caff1436d572bd")
 LFO_PAGE_HOOK = 0x40031e62
 LFO_PAGE_STOCK = stock_guard(0x40031e62, 8, "e959e9faafc44ea9c6bfdd092ecc23526495873cc4bb235455ee04d45d4c7c4b")
 # MIDI IN (30 Sep 2026, poly.s "MIDI IN"): the STANDARD map's chromatic block
@@ -440,8 +443,9 @@ MODULE = Module(
         Detour(LFO_DEPTH_HOOK, LFO_DEPTH_STOCK, "poly", "po_lfo3",
                "LFO engine (the routine) depth read: LFO 3 reads depth 0 on a synth track",
                kind="jmp", pad_to=8),
-        Detour(LFO_DEPTH_HOOK2, stock_guard(0x4000d03e, 8, "affe75cc6a50fffd392b3e1045e18d0fbf846ff2f30fe75be1e445e634f96cf9"), "poly", "po_lfo3b",
-               "LFO engine (the frame builder's inlined copy) depth read: the same",
+        Detour(LFO_DEPTH_HOOK2, LFO_DEPTH_STOCK2, "poly", "po_lfo3b",
+               "LFO engine (frame builder): blt+movea+depth at 0x4000d03a; LFO 3 depth 0 on "
+               "synth tracks; rejoins 0x4000d042 so ot_lfo_pmtr_dest can own the lea",
                kind="jmp", pad_to=8),
         Detour(LFO_PAGE_HOOK, LFO_PAGE_STOCK, "poly", "po_lfopage",
                "page resolver LFO descriptor: a synth track gets the VOIC/CHRD clone",

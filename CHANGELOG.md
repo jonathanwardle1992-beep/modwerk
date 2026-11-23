@@ -2,9 +2,9 @@
 
 ## 23 November 2026
 
-- Draft Trig Prob: USB `runtime.json` contributes `tp_lfo_pmtr` to `ot_lfo_pmtr_dest` (PROB index 30, order 10). Drops alone-sink formatter/count/beq sites the base owns after #21/#23; keeps dest lea and trig gate (lea claim is MOP-39). No catalog pin; no octabam promote. MOP-37 twin Undo already showed SETUP PMTR=PROB with this contribute shape.
+- Draft Trig Prob: USB `runtime.json` contributes `tp_lfo_pmtr` to `ot_lfo_pmtr_dest` (PROB index 30, order 10). Drops alone-sink formatter/count/beq sites the base owns after #21/#23; keeps dest lea and trig gate until the lea claim lands (MOP-39). No catalog pin; no octabam promote. MOP-37 twin Undo already showed SETUP PMTR=PROB with this contribute shape.
 
-- Octatrack base scaffold: table `ot_lfo_pmtr_dest` (events.json index 31, room 16) with reader `lfo_pmtr_dest.c`/`.s`. Owns audio LFO PMTR formatter `0x4003bf64`, count word `0x400d38a8`, and SETUP encoder beq own/poke `0x4003923c` length 2 (stock `6734` → `4e71` nop; fall-through `0x4003923e`; MOP-34 twin proved SETUP PMTR=30 LCD PROB). Destination lea dispatch is coded but not claimed yet (FM Synth LFO-depth pad overlap at `0x4000d03e`). Committed `octatrack-base.elemod` unchanged until an owner OS rebuild. No catalog force-list; drafts stay under `sdk/drafts/`. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.
+- Octatrack base: `ot_lfo_pmtr_dest` claims audio LFO destination lea `0x4000d042` length 8 (pad_to=8 → `mw_lfo_pmtr_dest`, rejoin `0x4000d04a`), alongside formatter `0x4003bf64`, count `0x400d38a8`, and SETUP encoder beq `0x4003923c` (MOP-34/35). FM Synth `po_lfo3b` migrated to `0x4000d03a` pad 8 (stock `blt.s`+`movea.l`+depth; not `0x4000d03c` alone) so it no longer overlaps. Catalogue and USB synth are `0.1.3-experimental` after twin OS 1.40C recipe capture (`machine-recipes.json` image `2eadab75…`) and package rebuild (sha `d3ac64bb…`); `lagsBehind` dropped. Twin `--dev` RAM boot proved lea claim + contribute Undo SETUP PMTR=PROB (MOP-43). Committed `octatrack-base.elemod` still needs an owner OS rebuild / flash. No catalog force-list; drafts stay under `sdk/drafts/`. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.
 
 ## 21 October 2026
 

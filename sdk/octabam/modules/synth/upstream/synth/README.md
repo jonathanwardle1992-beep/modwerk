@@ -2257,7 +2257,7 @@ tables at `0x400d7480..0x400d7594`.
 - **LFO 3 is muted on a synth track whatever VOIC** (`po_lfo3` / `po_lfo3b`,
   detours at the depth read of the LFO engine's two copies -- the routine at
   `0x40003b90`, site `0x40003ca4`, and the copy inlined in the frame builder
-  at `0x4000cf40`, site `0x4000d03e`, the one that runs for the audio
+  at `0x4000cf40`, site `0x4000d03a` (was `0x4000d03e`; MOP-39 lea coexistence), the one that runs for the audio
   tracks' frames): LFO 3's default PMTR is PTCH, and a chord byte read as its
   depth was a slow pitch LFO (the same key gave a different pitch each
   press). LFO 1 and 2 are the synth's LFOs; the LFO SETUP page still lists

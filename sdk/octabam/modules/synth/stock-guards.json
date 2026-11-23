@@ -291,9 +291,9 @@
     },
     {
       "path": "upstream/synth/manifest.py",
-      "address": 1073795134,
+      "address": 1073795130,
       "length": 8,
-      "sha256": "affe75cc6a50fffd392b3e1045e18d0fbf846ff2f30fe75be1e445e634f96cf9"
+      "sha256": "edad6c34dd38160990f820810eb670ef0185ec77bd8a4c70a4caff1436d572bd"
     },
     {
       "path": "upstream/quantizer/manifest.py",

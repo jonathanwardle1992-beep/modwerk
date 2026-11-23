@@ -1,10 +1,9 @@
 # Base-owned LFO PMTR extension table (`ot_lfo_pmtr_dest`)
 
-Status: **scaffold in the Modwerk base registry** (MOP-35). The table,
-formatter, count and SETUP encoder beq are declared in
+Status: **registry + reader with dest lea claimed** (MOP-35 / MOP-39). The
+table, formatter, count, SETUP encoder beq and destination lea are declared in
 `sdk/machines/octatrack/events.json` and read by
-`sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c` / `.s`. Destination lea
-is coded as a stub but **not yet claimed** as an owned site. The committed
+`sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c` / `.s`. The committed
 `octatrack-base.elemod` still needs an owner OS rebuild
 (`npm run octatrack:base -- --write`) before any unit runs this code.
 Catalogue pins and `sdk/octabam/modules/` promotion remain blocked.
@@ -45,11 +44,11 @@ the beq site. The alone-sink / single-extender stopgap is therefore
 **single-extender only**. Catalogue coexistence of PROB…TSTR needs the base to
 own the extension.
 
-FM Synth already overlaps the lea pad (`0x4000d03e` pad 8); Trig Prob lists
-`synth` in `conflicts` for that reason. Owning `0x4000d042` length 8 in the
-base would fail `modules:compat` against synth until that depth pad is
-migrated (owner-reviewed). The reader’s `mw_lfo_pmtr_dest` stub is ready;
-the events.json site list omits the lea until that lands.
+FM Synth’s frame-builder depth mute (`po_lfo3b`) used to sit at `0x4000d03e`
+pad 8 and overlapped the lea. It now starts at `0x4000d03a` pad 8 (stock
+`blt.s` + `movea.l a5,a0` + depth) and rejoins at `0x4000d042`, so the base
+can own the lea. A plant at `0x4000d03c` alone is unsafe: stock `blt.s` at
+`0x4000d03a` targets `0x4000d03e` (mid-jmp).
 
 ## What the base owns today
 
@@ -59,7 +58,7 @@ the events.json site list omits the lea until that lands.
 | Count | `own` at `0x400d38a8` | Publishes `30 + unique contributed indexes` on table change | Yes (source; needs base rebuild) |
 | Label formatter | `jmp` at `0x4003bf64` → `mw_lfo_pmtr_format` | On PMTR ≥30 with a record, print contributed label; else stock | Yes (source; needs base rebuild) |
 | SETUP encoder beq | `own` at `0x4003923c` length 2 | Nop stock `beq.s` so PMTR uses WAVE’s clamp | Yes (source; MOP-34 twin proved) |
-| Destination dispatch | `mw_lfo_pmtr_dest` (asm) | On PMTR ≥30, `a1 = words[track]`; else stock lea+cmpi | Code ready; **site not claimed** (synth overlap) |
+| Destination lea | `jmp` at `0x4000d042` length 8 → `mw_lfo_pmtr_dest` | On PMTR ≥30, `a1 = words[track]`; else stock lea+cmpi; rejoin `0x4000d04a` | Yes (source; MOP-39; needs base rebuild) |
 
 ### SETUP encoder clamp (MOP-34 twin live-patch)
 
@@ -81,6 +80,16 @@ this nop plus the count poke. Jumping into `0x40039240` would skip the d5 push;
 the base reader pokes the 2-byte nop instead. Function entry `0x40038e04` is the
 whole page-2 encoder prologue — do not claim it for this fix.
 
+### Destination lea (MOP-39)
+
+| Field | Value |
+| --- | --- |
+| Address | `0x4000d042` |
+| Form | `jmp` → `mw_lfo_pmtr_dest` |
+| Length | **8** (lea + `cmpi.w #0x7f00,d0`) |
+| stock_guard (OS 1.40C) | `412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e` |
+| Rejoin | `0x4000d04a` |
+
 ### Record (ABI sketch in `modwerk_events.h`)
 
 ```c
@@ -93,36 +102,38 @@ struct modwerk_lfo_pmtr_dest {
 ```
 
 Loader room refuses a 17th contributor. Duplicate indexes: first contribution
-wins. Guards for owned sites match trig-prob / MOP-34 filled 1.40C hashes.
+wins. Guards for owned sites match trig-prob / MOP-34 / MOP-39 filled 1.40C hashes.
 
 ### Module side after a flashed base that owns these sites
 
-Each draft drops its private count poke, formatter detour and beq nop,
-contributes one `ot_lfo_pmtr_dest` record, and keeps destination-specific
-behaviour. Dest lea stays private until the base claims `0x4000d042`.
-Manifests remove peer LFO entries from `compatibility.conflicts` only once
-`modules:compat` proves the shared sites are base-owned. Until then the mutual
-conflicts stay. Drafts remain under `sdk/drafts/` (no catalog force-list).
+Each draft drops its private count poke, formatter detour, beq nop **and**
+destination lea detour, contributes one `ot_lfo_pmtr_dest` record, and keeps
+destination-specific behaviour. Manifests remove peer LFO entries from
+`compatibility.conflicts` only once `modules:compat` proves the shared sites
+are base-owned. Until then the mutual conflicts among drafts stay. Synth no
+longer overlaps the lea (MOP-39). Drafts remain under `sdk/drafts/` (no catalog
+force-list).
 
 **trig-prob (MOP-40):** `runtime.json` contributes `tp_lfo_pmtr` (index 30,
 order 10). Manifest no longer carries count/formatter/beq alone-sink sites.
-USB package keeps dest lea `0x4000d042` and trig gate `0x40006844`. MOP-37
-twin `2d1ac323…` proved SETUP PMTR=PROB under Undo with that contribute shape;
-alone-sink packages verify-reject on a base that owns the three sites.
+USB package still lists dest lea `0x4000d042` pending a follow-up drop now that
+the base owns it; trig gate `0x40006844` stays. MOP-37 twin `2d1ac323…` and
+MOP-43 twin `b20f20f1…` proved SETUP PMTR=PROB under Undo with the contribute
+shape (lea-free package on MOP-43).
 
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base
-  image (MOP-34 twin was Undo-only on a private package).
+  image (MOP-34/37 twins were Undo-only on private packages).
 - No `sdk/catalog.json` pin and no move into `sdk/octabam/modules/`.
 - Index allocation 30–38 remains the Project lock.
 
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
-2. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042` (MOP-39).
-3. Port each draft to contribute; drop private count/formatter/beq; USB Undo twin.
-   (`trig-prob` source port is MOP-40; remaining peers still alone-sink.)
+2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Done (MOP-39 source + MOP-43 twin).**
+3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
+   (`trig-prob` source port is MOP-40; drop package lea now that base owns it; remaining peers still alone-sink.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.

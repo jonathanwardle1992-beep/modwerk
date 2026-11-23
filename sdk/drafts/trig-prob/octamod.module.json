@@ -56,7 +56,6 @@
       "seq-reset",
       "slice-num",
       "swing-lfo",
-      "synth",
       "time-stretch",
       "track-len",
       "track-phase-offset",
@@ -71,7 +70,7 @@
       "Not in the configurator (no sdk/catalog.json entry) until a reviewed release.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
-      "Conflicts with FM Synth (synth): its LFO depth detour at 0x4000d03e pad 8 overlaps the PMTR destination lea at 0x4000d042.",
+      "FM Synth no longer overlaps the dest lea (po_lfo3b at 0x4000d03a; base claims 0x4000d042). Draft still privately claims the lea until contribute migration.",
       "Panel bases are DRAM-only in this draft and do not survive reboot; FUNC+TRACK+LEVEL key path still unwired.",
       "MOP-37 contribute Undo on twin 2d1ac323\u2026 showed SETUP PMTR=PROB; audible probability and Keep not tested."
     ]
