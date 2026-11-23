@@ -101,6 +101,41 @@ Private package `55863a3f…` on twin `a7227df2…` (no Accept):
   WAVE pattern (count + in-place `moveq` clamp + icon bound) does not map
   1:1; PMTR’s display path already has `moveq #31`, and that does not raise
   the dial ceiling past 29.
-- **Gap:** SETUP encoder cardinality for PMTR is still stock despite the
-  count poke. Needs a found second clamp site or a base-owned LFO PMTR
-  extension table before PROB is selectable on SETUP.
+- **Gap (named MOP-34):** SETUP encoder cardinality for PMTR is still stock
+  despite the count poke.
+
+## MOP-34 encoder clamp site (23 Nov 2026) — USB proven
+
+LFO page-2 encoder entry `0x40038e04`. After selecting audio/MIDI `P`, at
+`0x4003923a` stock does `tst.l d4; beq.s` (`6734` at `0x4003923c`):
+
+- **WAVE** (encoder B, `d4==1`) falls into the descriptor-count clamp body
+  starting at `0x4003923e` (`move.l d5,-(sp)` then `0x40039240` …
+  `d1 = d4+6` → `count[slot]-1`) — a count poke raises it.
+- **PMTR** (encoder A, `d4==0`) **skips** that clamp to `0x40039272`, so
+  `0x400d38a8→31` alone never lets the dial select index 30.
+
+### Proven live-patch (twin `a7227df2…`, Undo-only)
+
+Private package `f1463b5d…` (5 sites: 3 Detour + count poke + beq nop):
+
+| Field | Value |
+| --- | --- |
+| Site | `0x4003923c` |
+| Displace length | **2** (in-place poke, not a Detour) |
+| Stock bytes | `6734` (`beq.s` → `0x40039272`) |
+| Write | `4e71` (`nop`) |
+| stock_guard | `c874bc29e99f2e67290d6cdb1caa2a67a4d8ec079434fef4eaa0715e902f4ac1` |
+| Rejoin | N/A for poke; fall-through continues at **`0x4003923e`** (`move.l d5,-(sp)`) |
+| Common path after clamp | `0x40039272` (stock beq-skip target) |
+
+USB mid-trial (coarse +8 then fine edge): PMTR 15→…→29→**30**; further +1
+saturates at 30. LCD **LFO SETUP / PMTR = PROB**. Inventory rolled back empty.
+
+### Note for base PR #21 (`mw_lfo_pmtr_enc`)
+
+Claim **`0x4003923c` length 2** (Own/Poke), not a Detour at function entry
+`0x40038e04`. A stub that `jmp 0x40039240` skips the `move.l d5,-(sp)` at
+`0x4003923e` — enter the clamp at **`0x4003923e`**, or keep the 2-byte nop.
+Draft keeps this poke under `sdk/drafts/trig-prob` and does **not** touch
+`events.json` (avoid conflicting with #21’s claim).
