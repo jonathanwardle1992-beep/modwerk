@@ -116,7 +116,7 @@
     "report": "TESTING.md",
     "summary": "Draft under sdk/drafts/: pad_to=8 dest at SPOS=37 wired; private USB Undo load evidence exists for an earlier index-31 stub; address-mode/panel and Keep untested. Not catalog-listed.",
     "hardwareStatus": "reported",
-    "evidenceRevision": "8d846389893edf8ea7b30f06bceab08a5b87a26c",
+    "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [
       "verify.py"
     ]
