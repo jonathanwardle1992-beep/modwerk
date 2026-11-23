@@ -27,11 +27,10 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Production TSPD=34 unit with pad_to=8 dest. MOP-61: lea-free contribute. MOP-48: USB contributes "
-               "ot_lfo_pmtr_dest (TSPD 34); count/formatter alone-sink dropped. Guards from "
-               "local 1.40C. Prior MOP-16 USB Undo was an index-31 stub (unit.stub.s). "
-               "ts_lfo_store deferred pending store-site stock_guard. Audible TSPD=34 / "
-               "Keep / catalog not done. No force-list.",
+    proof_note="Production TSPD=34 unit with pad_to=8 dest. MOP-67: tip-matched lea-free .mwrm Undo "
+               "alone→PMTR 30 (planned 34) on twin b20f20f1… after #38/#39; LCD glyph not clear TSPD. "
+               "MOP-61 lea-free; MOP-48 ot_lfo_pmtr_dest. Guards from local 1.40C. "
+               "ts_lfo_store deferred. Audible / Keep / catalog not done. No force-list.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),

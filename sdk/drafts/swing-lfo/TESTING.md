@@ -1,5 +1,14 @@
 # Swing LFO testing
 
+### MOP-67 tip-matched USB Undo (docs note on 0.1.0-experimental)
+
+Private lea-free package `daf3bfbd…` / 696 B on tip `0cc6f0493`. RAM
+`--dev` twin `b20f20f1…` (default chunk). Alone → PMTR index **30**
+(planned **33**); count `1f`, beq nop, lea base; after+1 stays 30;
+Undo → `[]`. No Accept. LCD at 30 matches mop63 peer glyph (not clear
+`SWING`). Details:
+[evidence/usb-undo-mop67-2026-11-23.md](evidence/usb-undo-mop67-2026-11-23.md).
+
 ### MOP-66 unit.full.s assemble (docs note on 0.1.0-experimental)
 
 Archive `unit.full.s` (private dest-lea path) had the same illegal

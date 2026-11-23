@@ -1,5 +1,14 @@
 # Track Speed LFO testing
 
+### MOP-67 tip-matched USB Undo (docs note on 0.1.0-experimental)
+
+Private lea-free package `d0999f63…` / 696 B on tip `0cc6f0493`. RAM
+`--dev` twin `b20f20f1…` (default chunk). Alone → PMTR index **30**
+(planned **34**); count `1f`, beq nop, lea base; after+1 stays 30;
+Undo → `[]`. No Accept. LCD at 30 matches mop63 peer glyph (not clear
+`TSPD`). Details:
+[evidence/usb-undo-mop67-2026-11-23.md](evidence/usb-undo-mop67-2026-11-23.md).
+
 ### MOP-65 ColdFire assemble (docs note on 0.1.0-experimental)
 
 `ts_lfo_store` dirty mark: `moveq #1,%d1` then `move.b %d1,(%a0,%d0.l)`

@@ -4,6 +4,15 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-23 (MOP-67)
+
+- Tip-matched private `.mwrm` Undo-only SETUP contribute on RAM `--dev`
+  twin `b20f20f1…` (after #38/#39): alone → PMTR index **30** (planned
+  catalog **34**); count `1f`, beq nop, lea stays base; Undo → `[]`.
+  No Accept / catalog pin / elemod flash. LCD glyph at 30 matches mop63
+  peer pattern (not a clear `TSPD` word). See
+  `evidence/usb-undo-mop67-2026-11-23.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-23 (MOP-65)
 
 - ColdFire assemble: `ts_lfo_store` dirty mark uses `moveq #1,%d1` /

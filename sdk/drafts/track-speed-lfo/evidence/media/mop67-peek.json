@@ -1,0 +1,28 @@
+{
+  "id": "track-speed-lfo",
+  "label": "TSPD",
+  "plannedIndex": 34,
+  "aloneIndex": 30,
+  "sha": "d0999f63259518e1e042d6bdf8e8a9f6120d88ab9a436a3a74ddc066692ab63a",
+  "bytes": 696,
+  "hit30": true,
+  "inventoryDuring": [
+    {
+      "handle": 255,
+      "layout": 1,
+      "module": "426ad214",
+      "name": "TRACK SPEED"
+    }
+  ],
+  "count": "0000001f",
+  "lea": "4ef940ac7cb64e71",
+  "beq": "4e71",
+  "after30": 30,
+  "log": [
+    {
+      "tag": "start",
+      "pmtr": 30
+    }
+  ],
+  "inventoryAfter": []
+}

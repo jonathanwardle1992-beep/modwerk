@@ -29,10 +29,10 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C. MOP-61: lea-free contribute (base owns dest lea after #25). MOP-48: USB contributes ot_lfo_pmtr_dest "
-               "(SWING 33); count alone-sink dropped. Prior USB RAM trial+Undo (22 Nov 2026) "
-               "was on a temporary pad_to=8 stub (count 32 / index 31). Store hook deferred. "
-               "Audible swing / Keep not observed. No force-list.",
+    proof_note="Guards filled from local 1.40C. MOP-67: tip-matched lea-free .mwrm Undo alone→PMTR 30 "
+               "(planned 33) on twin b20f20f1… after #38/#39; LCD glyph not clear SWING. "
+               "MOP-61 lea-free contribute; MOP-48 ot_lfo_pmtr_dest. Store hook deferred. "
+               "Audible swing / Keep / catalog not observed. No force-list.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
