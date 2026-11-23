@@ -1,0 +1,19 @@
+{
+  "when": "2026-11-23T19:58:46.656Z",
+  "base": "6d23e888c47ab959762044c4facaa0b2b55fed85527284f38f3cea4d80beb58a",
+  "inventory": [
+    {
+      "handle": 255,
+      "layout": 1,
+      "module": "73bab3b1",
+      "name": "Mute Modes"
+    },
+    {
+      "handle": 255,
+      "layout": 1,
+      "module": "66166c56",
+      "name": "screen-off"
+    }
+  ],
+  "note": "post power-cycle Keep confirm"
+}

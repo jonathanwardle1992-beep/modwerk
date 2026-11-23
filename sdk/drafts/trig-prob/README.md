@@ -68,13 +68,15 @@ the base byte and refreshes that word.
 - Opening a project that somehow stored PMTR=30 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
-- `--dev` twin Undo (MOP-43 / MOP-49): SETUP PMTR scrolls to **PROB**.
-  Audible fire-gate, Keep, and measured cycles: **not done**.
+- `--dev` twin Undo (MOP-43 / MOP-49 / MOP-52): SETUP PMTR scrolls to **PROB**.
+  USB MAIN capture works (WDM-KS); audible fire-gate effect still **unproven**.
+  `cycles.static` 640; measured/cfmeter load still **null**.
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). `evidence/performance.json` stays an
-unmeasured ColdFire template until cfmeter / ot_emu yields real numbers.
+See [TESTING.md](TESTING.md) and `evidence/usb-audible-mop52-2026-11-23.md`.
+`evidence/performance.json` has static 640; measured/load/stress null until
+ot_emu/cfmeter composition is available.
 
 ## Authorship and licences
 

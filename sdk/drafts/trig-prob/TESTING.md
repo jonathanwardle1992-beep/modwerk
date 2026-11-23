@@ -101,8 +101,12 @@ Not compared in detail. Deliberate change when installed: LFO SETUP PMTR count
 
 ## Performance
 
-Unmeasured beyond DIAG during the 10 s trial (slot running, no new refusal
-spike attributed to the module). `evidence/performance.json` remains a template.
+`evidence/performance.json`: **`cycles.static` = 640** (40 authored instructions
+on the worst `tp_trig`+`tp_roll` path × 16 V4 envelope; not chip timing).
+`measured`, cfmeter `load`, and 60 s `stress` stay **null** — upstream octabam
+`make bus REMIX=test/cfmeter` hard-blocked on this host (missing batch-bugfixes
+upstream manifest); USB contribute draft is not a remix module. See
+`evidence/usb-audible-mop52-2026-11-23.md`.
 
 ## Resources
 

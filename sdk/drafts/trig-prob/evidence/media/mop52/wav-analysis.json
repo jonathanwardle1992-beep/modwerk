@@ -1,0 +1,38 @@
+{
+  "analysis": [
+    {
+      "file": "00-stopped-baseline.wav",
+      "seconds": 2.0,
+      "peak": 0.0,
+      "rms": 0.0,
+      "onsets_m40": 0,
+      "onset_rate_hz": 0.0,
+      "ioi_ms_median": null,
+      "ioi_ms_std": null,
+      "bytes": 352844
+    },
+    {
+      "file": "01-play-no-module.wav",
+      "seconds": 6.0,
+      "peak": 0.022064,
+      "rms": 0.00061,
+      "onsets_m40": 61,
+      "onset_rate_hz": 10.167,
+      "ioi_ms_median": 2.66,
+      "ioi_ms_std": 223.5,
+      "bytes": 1058444
+    },
+    {
+      "file": "06-play-with-prob-dest.wav",
+      "seconds": 10.0,
+      "peak": 0.022064,
+      "rms": 0.000623,
+      "onsets_m40": 103,
+      "onset_rate_hz": 10.3,
+      "ioi_ms_median": 2.99,
+      "ioi_ms_std": 283.19,
+      "bytes": 1764044
+    }
+  ],
+  "note": "WDM-KS 20ch MAIN L/R; Undo-only twin b20f20f1; package 649fc819"
+}
