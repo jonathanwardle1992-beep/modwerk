@@ -51,7 +51,9 @@ po_signed:
         rts
 
 | ---- LFO dest lea replacement (audio engine) --------------------------
-| Stock at 0x4000d042: lea (0,a0,d4.l*2),a1 then continues at 0x4000d046.
+| Stock at 0x4000d042: lea + cmpi.w #0x7f00,d0. Hardware needs pad_to=8
+| rejoin at 0x4000d04a (see linked unit.s). This full draft still uses the
+| 4-byte sketch; do not USB-load it as-is.
 | d4 = PMTR, a5 = voice record, a0 = page-record base for d<12.
 po_dest_audio:
         cmpi.l  #PHAS_PMTR,%d4
@@ -62,10 +64,12 @@ po_dest_audio:
         andi.l  #7,%d0
         lea     poff_w,%a1
         lea     (%a1,%d0.l*2),%a1
-        jmp     (0x4000d046).l
+        cmpi.w  #0x7f00,%d0
+        jmp     (0x4000d04a).l
 .stock_lea:
         lea     (0,%a0,%d4.l*2),%a1
-        jmp     (0x4000d046).l
+        cmpi.w  #0x7f00,%d0
+        jmp     (0x4000d04a).l
 
 | ---- fire-time bias ---------------------------------------------------
 | Wired after stock writes 0x80001904[t] (playmodes step handler path).

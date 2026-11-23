@@ -57,11 +57,11 @@
       "key:FUNC+TRACK+A"
     ],
     "limitations": [
-      "Draft: not in the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft under sdk/drafts/: not force-listed in the catalog. Production PHAS=36 / count 37 wired (pad_to=8); fire/panel still in unit.full.s.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "Conflicts with Trig Prob (and other PMTR extenders: seq-reset, slice-num, swing-lfo, track-speed, …) on the audio LFO destination lea and PMTR count poke until a shared PMTR-extend event exists. PHAS is index 36.",
+      "Conflicts with Trig Prob (and other PMTR extenders: seq-reset, slice-num, swing-lfo, track-speed, …) on the audio LFO destination lea and PMTR count poke until a shared PMTR-extend event exists. Alone sinks 30..35.",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
-      "Fire-time apply site, tick scale and USB Keep/Undo are untested. Hardware and ot_emu not run."
+      "MOP-16 USB Undo covered a pad_to=8 load stub at index 31 only. Index-36 private package / audible / Keep not run here. ot_emu not run."
     ]
   },
   "resources": {

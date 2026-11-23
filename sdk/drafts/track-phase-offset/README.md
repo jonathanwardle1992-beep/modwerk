@@ -7,11 +7,11 @@ modulate through a new PMTR destination, **PHAS**. ColdFire only (no DSP,
 no effect slot). Original OS 1.40C.
 
 **Draft.** Lives under `sdk/drafts/track-phase-offset/` (outside the
-publication tree). Source and documentation are in the tree; stock-guard
-hashes, native packages, emulator and hardware evidence are not done yet.
-The module is **not** listed in `sdk/catalog.json` and does not appear in
-the configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md)
-and [TESTING.md](TESTING.md).
+publication tree). Production **PHAS = index 36** with PMTR count poke **37**
+is wired (`pad_to=8` dest). MOP-16 USB Undo covered an earlier index-31 load
+stub only — index-36 was not re-trialled here. **Not** listed in
+`sdk/catalog.json`. See [INVESTIGATION.md](INVESTIGATION.md) and
+[TESTING.md](TESTING.md).
 
 ![Track Phase Offset thumbnail: track clocks feeding LFO PMTR PHAS](presentation/thumbnail.svg)
 

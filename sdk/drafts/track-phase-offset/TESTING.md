@@ -65,5 +65,7 @@ for a private package build).
 Pending: FUNC+TRACK+A toast and LFO SETUP with PMTR=PHAS.
 
 ## MOP-16 (22 Nov 2026)
-- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888â€¦` (pad_to=8 dest stub at **index 31 / count 32**).
+- **Production PHAS=36 / count 37** is now wired in source with the same pad_to=8 pattern; **not** re-trialled on USB in this environment (no device / no OS file here). Do not forge index-36 hardware evidence from the stub trial.
 

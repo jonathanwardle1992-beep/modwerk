@@ -30,4 +30,5 @@ Agent: bc-e8a5b0c4-9a46-51bd-9b97-38e6437c5652
 ## Note
 
 4-byte lea-only rejoins at `0x4000d046` reboot this unit; use trig-prob's pad_to=8 / `0x4000d04a` pattern.
-Production PMTR index remains the draft's allocated slot once a base-owned destination table exists.
+
+**Production source (later on this branch):** `unit.s` / manifest now target **PHAS index 36** with count poke **37** and sinks for 30..35, still pad_to=8. That build was **not** USB-trialled here — do not treat this note as evidence for index 36.

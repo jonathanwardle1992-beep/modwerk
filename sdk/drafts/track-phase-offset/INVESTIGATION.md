@@ -48,13 +48,18 @@ per-step micro-timing alone, or LFO waveform phase.
 
 ## LFO destination (audio)
 
+Hardware (MOP-16): displace **8** bytes at `0x4000d042` (`lea` + `cmpi.w #0x7f00,d0`)
+and rejoin at **`0x4000d04a`**. A 4-byte lea-only detour rejoining at `0x4000d046`
+reboots this unit. Linked `unit.s` follows that pad_to=8 pattern for **PHAS=36**,
+sinking 30..35 when alone; count poke `0x400d38a8` → **37**.
+
 From octabam `LFO.md`:
 
 | what | address | note |
 | --- | --- | --- |
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
-| destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **po_dest_audio** |
-| continue | `0x4000d046` | after the lea |
+| destination lea+cmpi | `0x4000d042` | 8-byte pad → **po_dest_audio** |
+| continue | `0x4000d04a` | after lea+cmpi (4-byte/`0x4000d046` reboots) |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → **≥37** (**fill** expect) |
 | PMTR count (MIDI) | `0x400d4214` (inferred beside WAVE `0x400d4218`) | optional; v0.1 audio-only |
