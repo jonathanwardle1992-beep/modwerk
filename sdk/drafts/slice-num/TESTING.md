@@ -61,3 +61,7 @@ the desk lock is free and a safe RAM trial is authorized.
 ## OT UI capture evidence
 
 Pending: SRC SETUP â†’ SLIC and LFO SETUP with PMTR=SLIC.
+
+## MOP-16 (22 Nov 2026)
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
