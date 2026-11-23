@@ -1,15 +1,15 @@
-# Trig Prob — MOP-58 DESKTOP Undo twin (audible fire-gate)
+# Trig Prob — MOP-58/59 DESKTOP Undo twin (fire-gate)
 
-Cloud source wire only. **No audible proof claimed here.** DESKTOP-JH92J0W
-(or equivalent with OS 1.40C + Elekloader + WDM-KS) must run Keep-safe Undo.
+MOP-58 landed the FUNC+TRACK+LEVEL wire. MOP-59 ran Keep-safe Undo on
+DESKTOP-JH92J0W (OS 1.40C + Elekloader + WDM-KS).
 
 ## Why
 
 MOP-52: DEP0≡DEP127 hit rates while panel LEVEL was unwired (defaults 127 =
-always fire). MOP-58 lands FUNC+TRACK+LEVEL so `tp_base` / `tp_prob_w` can
+always fire). MOP-58 wires FUNC+TRACK+LEVEL so `tp_base` / `tp_prob_w` can
 leave 127 and `tp_trig` can drop.
 
-## Sites (package after this PR)
+## Sites (package)
 
 | Address | Symbol | Notes |
 | --- | --- | --- |
@@ -22,25 +22,26 @@ leave 127 and `tp_trig` can drop.
 
 1. Confirm production Keep; note base + inventory. Prefer Jon power-cycle first.
 2. Build / reuse a `--dev` twin of current fork `main` tip (same recipe family as mop49 `b20f20f1…`).
-3. Rebuild private lea-free+panel package from this branch (`manifest.py` three detours).
-4. `try` the package under Undo (no Accept). Inventory should show TRIG PROB alone (clear mute-modes first — trig conflict).
-5. Panel: hold **FUNC** + **TRACK 1**, turn **LEVEL** down until toast `T1 PROB xx%` with xx well below 100 (aim ~0–50%).
-6. PLAY a track with dense trigs; capture WDM-KS MAIN (~8–10 s) at low PROB, then raise to ~100% and capture again.
-7. Compare hit rates / IOI — expect a clear drop at low PROB. Optional: LFO PMTR=PROB DEP sweep after panel base is mid-range.
-8. Undo → inventory `[]`. Leave unit for Jon power-cycle. **No Accept.**
+3. Rebuild private lea-free+panel package (`manifest.py` three detours).
+4. `try` under Undo (no Accept). Clear mute-modes first (trig conflict).
+5. **USB hold order:** hold **TRACK n first**, then **FUNC**, then turn **LEVEL** until toast `Tn PROB xx%`. FUNC-first often skips the TRACK press into `0x40040250` over USB panel-bit keys.
+6. PLAY; capture WDM-KS MAIN (~8–10 s) at low PROB, then ~100%, compare hit rates.
+7. Undo → inventory `[]`. Leave unit for Jon power-cycle. **No Accept.**
 
-## Record
+## Record (MOP-59 DESKTOP, 23 Nov 2026 Europe/London)
 
 | Field | Value |
 | --- | --- |
-| Twin configHash | _(DESKTOP)_ |
-| Package sha / bytes | _(DESKTOP)_ |
-| Toast seen | _(DESKTOP)_ |
-| Hit-rate low vs 100% | _(DESKTOP — do not invent)_ |
+| Twin configHash | `b20f20f14e72a195…` |
+| Package sha / bytes | `2dd3f8d8…` / 1074 B (tip `ee8e32143`) |
+| Toast seen | **yes** — `T1 PROB` 06%, 21%, 37%, 100% (TRACK-then-FUNC) |
+| Hit-rate low vs 100% | **no delta** — WDM-KS MAIN ~11 onsets/s at −40 dBFS both ways (T2–T8 LEVEL-minimised; T1 at 06% toast). Not claimed as fire-gate audible proof. |
 | Accept | **none** |
+| Leave | Undo `[]`; ask Jon power-cycle for Keep `6d23e888…` |
 
 ## Honesty
 
-Cloud cannot hear the unit. A green PR with this wire is not audible proof.
-Only a DESKTOP capture with differing hit rates (or an explicit hardware
-limit) closes the fire-gate evidence gap.
+Panel path is proven on hardware. Audible drop through `tp_trig` is still open:
+identical MAIN rates under a 06% toast mean the capture did not show gating, or
+the audible energy is not dominated by gated new-trig voices on T1. Do not treat
+toast alone as behavioural proof.
