@@ -71,8 +71,9 @@ the base byte and refreshes that word.
   measured (expected: stock clamps or draws an empty label).
 - `--dev` twin Undo (MOP-43 / MOP-49 / MOP-52): SETUP PMTR scrolls to **PROB**.
   USB MAIN capture works (WDM-KS); panel toast proven (incl. 00%); audible
-  fire-gate drop still **unproven** after MOP-63 pattern scan (trig counter
-  frozen on A–H / live TRIG; see evidence/usb-audible-mop63-2026-11-23.md).
+  fire-gate drop still **unproven** after MOP-63/64 probes (trig counter
+  frozen on STATIC/FLEX, LOOP OFF, A–D subsample, live TRIG; see
+  evidence/usb-audible-mop64-2026-11-23.md).
   `cycles.static` / `cycles.measured` **640** (MOP-55 ot_emu); cfmeter load
   ISR **154.3→155.4 µs** and 62 s stress OK (MOP-57 ot_emu).
 

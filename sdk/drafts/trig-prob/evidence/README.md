@@ -12,6 +12,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-fire-gate-mop58-desktop.md` | DESKTOP Undo-only steps to prove panel fire-gate (no forged audio) |
 | `usb-audible-mop60-2026-11-23.md` | MOP-60: toast 00% proven; MAIN drop blocked (STATIC fixture / no trig-counter advance) |
 | `usb-audible-mop63-2026-11-23.md` | MOP-63: tip-base Keep; pattern scan A–H + live TRIG; toast reconfirmed; audible still blocked |
+| `usb-audible-mop64-2026-11-23.md` | MOP-64: Keep `eb667962…`/24; FLEX+LOOP OFF+bank subsample; counter still frozen; audible not claimed |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs **audible fire-gate** (a fixture where `0x40006844` new trigs
@@ -19,5 +20,5 @@ actually run, then low PROB vs 100% MAIN hit-rate under Undo), a filled
 `tests.qualification`, and publication OT UI. Measured cycles (MOP-55) and
 cfmeter load/stress (MOP-57, emulator) filled. SETUP PMTR=PROB and panel toast
 (including 00%) are proven on `--dev` twins. USB MAIN capture works (WDM-KS);
-gating effect still unproven on the STATIC A04 card used in MOP-59/60. No catalog
+gating effect still unproven on this card (MOP-59/60/63/64). No catalog
 force-list.
