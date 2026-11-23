@@ -14,8 +14,10 @@
 |                  store-site detour deferred until 0x4000d07a span confirmed)
 |   sw_publish / sw_sync  pattern track byte tr+0x52 <-> shadow
 |
-| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no immediate-to-indexed memory (move.b #imm,(%An,%Dn) → moveq + move.b Dn).
 | Dest rejoin is 0x4000d04a (4-byte lea-only rejoin at 0x4000d046 reboots).
+| Archive only — linked production unit is unit.s (lea-free contribute).
 
         .text
         .global sw_dest_audio, sw_after_store, sw_publish, sw_sync, sw_init
@@ -151,14 +153,17 @@ sw_dest_audio:
         jmp     (DEST_BACK).l
 .swing_lea:
         move.l  %d0,-(%sp)
+        move.l  %d1,-(%sp)
         move.l  %a5,%d0
         subi.l  #VOICE_BASE,%d0
         asr.l   #6,%d0
         andi.l  #7,%d0
         lea     sw_dirty,%a1
-        move.b  #1,(%a1,%d0.l)
+        moveq   #1,%d1
+        move.b  %d1,(%a1,%d0.l)
         lea     sw_swing_w,%a1
         lea     (%a1,%d0.l*2),%a1
+        move.l  (%sp)+,%d1
         move.l  (%sp)+,%d0
         cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
@@ -185,7 +190,8 @@ sw_after_store:
         asr.l   #1,%d0
         andi.l  #7,%d0
         lea     sw_dirty,%a0
-        move.b  #1,(%a0,%d0.l)
+        moveq   #1,%d1
+        move.b  %d1,(%a0,%d0.l)
         lea     sw_swing_w,%a0
         move.w  (%a0,%d0.l*2),%d1
         lsr.l   #8,%d1

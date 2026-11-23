@@ -1,5 +1,12 @@
 # Swing LFO testing
 
+### MOP-66 unit.full.s assemble (docs note on 0.1.0-experimental)
+
+Archive `unit.full.s` (private dest-lea path) had the same illegal
+immediate-to-indexed dirty marks; now `moveq` + Dn (with d1 save in
+`.swing_lea`). Assembles `-mcpu=54455`/`5475`. Linked production unit
+remains `unit.s`. No twin / catalog pin.
+
 ### MOP-65 ColdFire assemble (docs note on 0.1.0-experimental)
 
 `sw_after_store` dirty mark: `moveq #1,%d1` then `move.b %d1,(%a0,%d0.l)`
