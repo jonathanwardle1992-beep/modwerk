@@ -1549,13 +1549,20 @@
    "key": null,
    "room": 16,
    "declaration": "struct modwerk_lfo_pmtr_dest {\n    uint16_t index;                  /* destination index; 30-38 reserved for parked drafts */\n    uint16_t flags;                  /* MODWERK_LFO_PMTR_* */\n    const char *label;               /* SETUP string (PROB, RST, \u2026), NUL-padded short name */\n    uint16_t *words;                 /* 8 live halfwords, one per audio track (LFO store form) */\n};\n#define MODWERK_LFO_PMTR_ABI 1u\n#define MODWERK_LFO_PMTR_AUDIO 1u     /* audio LFO page only (MIDI twin later) */",
-   "when": "audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter and (once claimed) the page-2 encoder path that WAVE already clamps; modules contribute one record each",
+   "when": "audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter and the PMTR beq that skipped WAVE's descriptor-count clamp; modules contribute one record each",
    "context": "the UI task (SETUP) and the audio LFO engine (destination resolve): short, no firmware call that can block",
-   "contract": "Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea at 0x4000d042 is implemented in the reader but not yet claimed: FM Synth's LFO-depth pad at 0x4000d03e length 8 overlaps it (owner-reviewed synth migration required). SETUP encoder (MOP-34 RE): LFO page-2 encoder at 0x40038e04 \u2014 when d4==0 (PMTR) stock beq-skips the descriptor-count clamp WAVE uses at 0x40039240; both rejoin later. Live: count=31 while PMTR sticks at 29 then wraps to 0. Reader stub mw_lfo_pmtr_enc sends PMTR into 0x40039240; do not invent other addresses. Claim 0x40038e04 in this table's sites only after twin live-patch confirms displace length and OS guard.",
+   "contract": "Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea at 0x4000d042 is implemented in the reader but not yet claimed: FM Synth's LFO-depth pad at 0x4000d03e length 8 overlaps it (owner-reviewed synth migration required). SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses.",
    "order": "lower first, then module id: SETUP scroll order among extended destinations. Drafts: PROB 30 order 10, RST 31 order 20, \u2026 TSTR 38 order 90.",
    "subscribers": [],
-   "orderEvidence": "Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts still alone-sink until they migrate after a flashed base that owns these sites.",
+   "orderEvidence": "Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts still alone-sink until they migrate after a flashed base that owns these sites. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d\u2026).",
    "sites": [
+    {
+     "site": "0x4003923c",
+     "length": 2,
+     "guard": "c874bc29e99f2e67290d6cdb1caa2a67a4d8ec079434fef4eaa0715e902f4ac1",
+     "op": "own",
+     "what": "LFO page-2 encoder: nop PMTR beq (stock 6734) so SETUP uses WAVE's descriptor-count clamp; fall-through 0x4003923e (MOP-34 twin, OS 1.40C)"
+    },
     {
      "site": "0x4003bf64",
      "length": 8,

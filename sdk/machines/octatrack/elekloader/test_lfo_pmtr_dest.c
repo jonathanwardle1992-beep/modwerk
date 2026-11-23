@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
- * Host check of ot_lfo_pmtr_dest (lfo_pmtr_dest.c): count poke, label resolve,
- * destination halfword pick, first-index-wins. No stock bytes. */
+ * Host check of ot_lfo_pmtr_dest (lfo_pmtr_dest.c): count poke, PMTR beq nop,
+ * label resolve, destination halfword pick, first-index-wins. No stock bytes. */
 #define MW_HOST
 #include <stdint.h>
 #include <stdio.h>
@@ -10,9 +10,11 @@ static unsigned failures;
 #define CHECK(x) do { if (!(x)) { failures++; fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); } } while (0)
 
 static uint8_t count_word[4] = {0, 0, 0, 30}; /* stock PMTR count 30 */
+static uint8_t beq_word[2] = {0x67, 0x34}; /* stock beq.s at 0x4003923c */
 static uint8_t *host_at(uint32_t a)
 {
     if (a == 0x400d38a8u) return count_word;
+    if (a == 0x4003923cu) return beq_word;
     fprintf(stderr, "unmapped %#x\n", a); exit(2);
 }
 
@@ -58,12 +60,14 @@ int main(void)
 
     masked = 1; set_rows(one, 1); modwerk_lfo_pmtr_tables_changed(); masked = 0;
     CHECK(count_word[0] == 0 && count_word[1] == 0 && count_word[2] == 0 && count_word[3] == 31);
+    CHECK(beq_word[0] == 0x4e && beq_word[1] == 0x71); /* nop; fall-through 0x4003923e */
     CHECK(strcmp(mw_lfo_pmtr_label(30), "PROB") == 0);
     CHECK(mw_lfo_pmtr_resolve(30, 3) == words_a + 3);
     CHECK(mw_lfo_pmtr_resolve(31, 0) == 0);
 
     masked = 1; set_rows(two, 2); modwerk_lfo_pmtr_tables_changed(); masked = 0;
     CHECK(count_word[3] == 32);
+    CHECK(beq_word[0] == 0x4e && beq_word[1] == 0x71);
     CHECK(strcmp(mw_lfo_pmtr_label(31), "RST") == 0);
 
     masked = 1; set_rows(clash, 3); modwerk_lfo_pmtr_tables_changed(); masked = 0;
@@ -72,6 +76,7 @@ int main(void)
 
     masked = 1; lfo_row[0] = 0; modwerk_lfo_pmtr_tables_changed(); masked = 0;
     CHECK(count_word[3] == 30);
+    CHECK(beq_word[0] == 0x4e && beq_word[1] == 0x71); /* base keeps the owned nop */
 
     if (failures) { fprintf(stderr, "%u failure(s)\n", failures); return 1; }
     puts("ok");

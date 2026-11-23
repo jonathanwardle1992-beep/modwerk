@@ -1,9 +1,10 @@
 /* SPDX-License-Identifier: MIT
  * Reader of the ot_lfo_pmtr_dest table (events.json): audio LFO SETUP labels past
- * stock 0–29, the page PMTR count poke, and destination resolve for the lea stub
- * in lfo_pmtr_dest.s. Formatter site 0x4003bf64 and count word 0x400d38a8 are
- * owned by the table. Dest lea at 0x4000d042 is implemented here but not yet an
- * owned site: FM Synth’s LFO-depth pad at 0x4000d03e length 8 overlaps it. */
+ * stock 0–29, the page PMTR count poke, the PMTR beq nop so SETUP uses WAVE's
+ * descriptor-count clamp, and destination resolve for the lea stub in
+ * lfo_pmtr_dest.s. Owned sites: formatter 0x4003bf64, count 0x400d38a8, encoder
+ * beq 0x4003923c (MOP-34 twin: 6734→4e71). Dest lea at 0x4000d042 is coded but
+ * not yet claimed: FM Synth’s LFO-depth pad at 0x4000d03e length 8 overlaps it. */
 #include <stdint.h>
 #include "loader.h"
 #include "modwerk_events.h"
@@ -11,6 +12,8 @@
 #define LFO_PMTR (MODWERK_OT_LFO_PMTR_DEST - RUNTIME_EVENTS)
 #define STOCK_COUNT 30u
 #define COUNT_ADDR 0x400d38a8u
+#define BEQ_ADDR 0x4003923cu
+#define BEQ_NOP 0x4e71u /* stock was 6734 beq.s → 0x40039272; fall-through 0x4003923e */
 #define ROOM 16u
 
 typedef struct modwerk_lfo_pmtr_dest Dest;
@@ -52,14 +55,29 @@ static void put32(uint32_t at, uint32_t v)
     p[3] = (uint8_t)v;
 }
 
+static uint16_t get16(uint32_t at)
+{
+    const uint8_t *p = modwerk_machine_code(at);
+    return (uint16_t)(((uint16_t)p[0] << 8) | p[1]);
+}
+
+static void put16(uint32_t at, uint16_t v)
+{
+    modwerk_machine_flush_data(at, 2);
+    uint8_t *p = modwerk_machine_code(at);
+    p[0] = (uint8_t)(v >> 8);
+    p[1] = (uint8_t)v;
+}
+
 /* Masked, after the loader rewrote table rows (same moment as machine/sequencer). */
 void modwerk_lfo_pmtr_tables_changed(void)
 {
     const Dest *d[ROOM];
     unsigned n = collect(d, ROOM);
     uint32_t count = STOCK_COUNT + n;
-    if (published == (n | 1u << 16) && get32(COUNT_ADDR) == count) return;
+    if (published == (n | 1u << 16) && get32(COUNT_ADDR) == count && get16(BEQ_ADDR) == BEQ_NOP) return;
     put32(COUNT_ADDR, count);
+    put16(BEQ_ADDR, BEQ_NOP); /* PMTR falls into WAVE's clamp at 0x4003923e */
     modwerk_machine_invalidate_code();
     published = n | 1u << 16;
 }

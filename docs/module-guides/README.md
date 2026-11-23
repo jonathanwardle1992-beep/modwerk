@@ -159,7 +159,7 @@ The more of these the base owns, the more modules combine. Each is an event or a
 | MIDI generators on a MIDI track's SRC SETUP | Not built: a base table of MIDI sources, as `ot_machines` is for audio tracks |
 | Stock DSP effects a module hooks (Sidechain Compressor, Output Matrix) | Not built: DSP-side taps, one owner per stock site |
 | Module settings | Not built: upstream octabam's [OTX settings store proposal](https://github.com/sambanks/octabam/blob/main/docs/proposals/OTX_PROJECT_PROPOSAL.md) |
-| Audio LFO PMTR destinations past stock 0–29 | Base table `ot_lfo_pmtr_dest` scaffold (formatter + count owned; dest lea deferred for FM Synth overlap; encoder `0x40038e04`→clamp `0x40039240` stubbed from MOP-34 RE, not claimed yet): [LFO PMTR extension](../OCTATRACK_LFO_PMTR_EXTENSION.md). Drafts stay alone-sink under `sdk/drafts/` until a flashed base and migration |
+| Audio LFO PMTR destinations past stock 0–29 | Base table `ot_lfo_pmtr_dest` scaffold (formatter + count + encoder beq own/poke `0x4003923c` 6734→4e71; dest lea deferred for FM Synth overlap): [LFO PMTR extension](../OCTATRACK_LFO_PMTR_EXTENSION.md). Drafts stay alone-sink under `sdk/drafts/` until a flashed base and migration |
 | PERSONALIZE menu rows | Not built: Mute Modes and Play Start both grow the arrays / ANDY width; see [PERSONALIZE table proposal](../OCTATRACK_PERSONALIZE_TABLE.md) |
 
 ### Read the gate's message

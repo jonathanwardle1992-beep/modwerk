@@ -1,11 +1,11 @@
 # Base-owned LFO PMTR extension table (`ot_lfo_pmtr_dest`)
 
 Status: **scaffold in the Modwerk base registry** (MOP-35). The table,
-formatter site and count ownership are declared in
+formatter, count and SETUP encoder beq are declared in
 `sdk/machines/octatrack/events.json` and read by
 `sdk/machines/octatrack/elekloader/lfo_pmtr_dest.c` / `.s`. Destination lea
-and SETUP encoder seams are coded as stubs but **not yet claimed** as owned
-sites. The committed `octatrack-base.elemod` still needs an owner OS rebuild
+is coded as a stub but **not yet claimed** as an owned site. The committed
+`octatrack-base.elemod` still needs an owner OS rebuild
 (`npm run octatrack:base -- --write`) before any unit runs this code.
 Catalogue pins and `sdk/octabam/modules/` promotion remain blocked.
 
@@ -38,10 +38,12 @@ Alone, each draft still (until migrated):
 2. Detours the destination **lea** (stock `0x4000d042`, pad_to=8 with the
    following `cmpi`) so its index writes that module’s live word.
 3. Detours the PMTR **formatter** so the SETUP label prints for its index.
+4. Nops the PMTR **beq** that skipped WAVE’s descriptor-count clamp (MOP-34).
 
-Two such modules in one remix collide on the count poke and on the shared lea
-site. The alone-sink / single-extender stopgap is therefore **single-extender
-only**. Catalogue coexistence of PROB…TSTR needs the base to own the extension.
+Two such modules in one remix collide on the count poke, the shared lea, and
+the beq site. The alone-sink / single-extender stopgap is therefore
+**single-extender only**. Catalogue coexistence of PROB…TSTR needs the base to
+own the extension.
 
 FM Synth already overlaps the lea pad (`0x4000d03e` pad 8); Trig Prob lists
 `synth` in `conflicts` for that reason. Owning `0x4000d042` length 8 in the
@@ -56,19 +58,28 @@ the events.json site list omits the lea until that lands.
 | `ot_lfo_pmtr_dest` | table (index 31, room 16) | Contributed records: index (≥30), label, 8 track halfwords, flags | Yes (registry + reader) |
 | Count | `own` at `0x400d38a8` | Publishes `30 + unique contributed indexes` on table change | Yes (source; needs base rebuild) |
 | Label formatter | `jmp` at `0x4003bf64` → `mw_lfo_pmtr_format` | On PMTR ≥30 with a record, print contributed label; else stock | Yes (source; needs base rebuild) |
+| SETUP encoder beq | `own` at `0x4003923c` length 2 | Nop stock `beq.s` so PMTR uses WAVE’s clamp | Yes (source; MOP-34 twin proved) |
 | Destination dispatch | `mw_lfo_pmtr_dest` (asm) | On PMTR ≥30, `a1 = words[track]`; else stock lea+cmpi | Code ready; **site not claimed** (synth overlap) |
-| SETUP encoder | `mw_lfo_pmtr_enc` (asm) | PMTR must hit WAVE’s count clamp, not skip it | Stub ready; **site not claimed** (need guard + length) |
 
-### SETUP encoder clamp (MOP-34 RE)
+### SETUP encoder clamp (MOP-34 twin live-patch)
 
-Exact addresses only (do not invent others):
+Exact numbers only (do not invent others):
 
-| Address | Role |
+| Field | Value |
 | --- | --- |
-| `0x40038e04` | LFO page-2 encoder decision: when **d4==0** (PMTR), stock **beq-skips** the count clamp |
-| `0x40039240` | Descriptor-count clamp WAVE already uses; both paths rejoin later |
+| Address | `0x4003923c` |
+| Form | Own / Poke (**not** a Detour at `0x40038e04`) |
+| Length | **2** |
+| Stock | `6734` (`beq.s` → `0x40039272`) |
+| Write | `4e71` (`nop`) |
+| stock_guard (OS 1.40C) | `c874bc29e99f2e67290d6cdb1caa2a67a4d8ec079434fef4eaa0715e902f4ac1` |
+| Rejoin | N/A (in-place). Fall-through continues at **`0x4003923e`** (`move.l d5,-(sp)`) |
+| Clamp body | `0x4003923e` then `0x40039240` |
 
-MOP-31/34 live: count word already `31` while SETUP PMTR still sticks at **29** then wraps to **0**. So poking `0x400d38a8` alone never moves the PMTR dial — PMTR never enters `0x40039240`. The base stub `mw_lfo_pmtr_enc` sends PMTR into `0x40039240` instead of taking the skip. Twin live-patch of that skip is in progress; claim `0x40038e04` in `events.json` only after that patch confirms displace length and an OS SHA-256 guard is filled (no invented guards).
+Twin USB Undo proved SETUP can reach PMTR index **30** with LCD **PROB** after
+this nop plus the count poke. Jumping into `0x40039240` would skip the d5 push;
+the base reader pokes the 2-byte nop instead. Function entry `0x40038e04` is the
+whole page-2 encoder prologue — do not claim it for this fix.
 
 ### Record (ABI sketch in `modwerk_events.h`)
 
@@ -82,35 +93,33 @@ struct modwerk_lfo_pmtr_dest {
 ```
 
 Loader room refuses a 17th contributor. Duplicate indexes: first contribution
-wins. Guards for owned sites match the trig-prob draft’s filled 1.40C hashes.
+wins. Guards for owned sites match trig-prob / MOP-34 filled 1.40C hashes.
 
 ### Module side after a flashed base that owns these sites
 
-Each draft drops its private count poke and formatter detour, contributes one
-`ot_lfo_pmtr_dest` record, and keeps destination-specific behaviour. Dest lea
-and encoder detours stay private (or unused) until the base claims
-`0x4000d042` / `0x40038e04`. Manifests remove peer LFO entries from
-`compatibility.conflicts` only once `modules:compat` proves the shared sites
-are base-owned. Until then the mutual conflicts stay. Drafts remain under
-`sdk/drafts/` (no catalog force-list).
+Each draft drops its private count poke, formatter detour and beq nop,
+contributes one `ot_lfo_pmtr_dest` record, and keeps destination-specific
+behaviour. Dest lea stays private until the base claims `0x4000d042`.
+Manifests remove peer LFO entries from `compatibility.conflicts` only once
+`modules:compat` proves the shared sites are base-owned. Until then the mutual
+conflicts stay. Drafts remain under `sdk/drafts/` (no catalog force-list);
+alone-sink for the draft poke lives on PR #22 while this base claim is on #21.
 
 ### What this does **not** claim
 
-- No forged SETUP label proof, audible destination, Keep, or measured cycles.
+- No forged Keep, audible destination, or measured cycles on a rebuilt base
+  image (MOP-34 twin was Undo-only on a private package).
 - No `sdk/catalog.json` pin and no move into `sdk/octabam/modules/`.
-- No claim that PROB is selectable on LFO SETUP on hardware yet: encoder
-  claim + flashed base + twin confirmation still outstanding.
 - Index allocation 30–38 remains the Project lock.
 
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
-2. Finish twin live-patch of the `0x40038e04` PMTR skip → fill guard → claim encoder site.
-3. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.
-4. Port each draft to contribute; USB Undo twin of the tip.
-5. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
-6. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
-7. Only then promote folder + catalog pin + owner first-release review.
+2. Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.
+3. Port each draft to contribute; drop private count/formatter/beq; USB Undo twin.
+4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
+5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
+6. Only then promote folder + catalog pin + owner first-release review.
 
 ## PERSONALIZE sibling (out of band)
 
