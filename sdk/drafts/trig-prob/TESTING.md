@@ -115,7 +115,10 @@ Parked in `sdk/drafts/` until publication evidence is complete. Community change
 ## MOP-22 / MOP-23 evidence (23 Nov 2026)
 
 - Twin Undo of package `934ed0cee55dc6cc…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
-- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Audible / SETUP PMTR label: **still open**. MOP-31 Undo mid-trial
+  (`55863a3f…` on `a7227df2…`): count poke live at 31 and formatter
+  detoured, but SETUP encoder wrapped stock DEL SEND → SRC PTCH; **PROB
+  not observed**. No Accept (Keep-safe).
 - Catalog / `sdk/octabam/modules/`: **not yet**.
 
 ## MOP-28 USB Undo (23 November 2026)

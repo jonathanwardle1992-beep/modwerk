@@ -116,16 +116,21 @@ tp_trig:
         movea.l (%sp)+,%a2
         rts
 
-| ---- PMTR formatter @ 0x4003bf64 ---------------------------------------
+| ---- PMTR formatter @ 0x4003bf64 (pad_to=8) ----------------------------
+| Stock A[6] is a page-classifier (MIDI flag, range split, jump table into
+| SRC/AMP/FX/DEL name tables) — not a flat 30-pointer label array like WAVE.
+| Growing labels therefore cannot be a TableGrow of one pointer table; the
+| honest single-module stopgap is to intercept value 30 here. ABI matches
+| repitch's tstr_fmt: fmt(buf, value) with buf already at 4(sp); replace
+| value at 8(sp) with a literal label and jmp sprintf (0x40013a08).
+| The previous pea+push form could leave sprintf's args wrong on this path.
 tp_format:
         move.l  8(%sp),%d0
         cmpi.l  #PROB_PMTR,%d0
         bne.s   .stock_fmt
-        pea     tp_lbl_prob
-        move.l  8(%sp),-(%sp)
-        jsr     (SPRINTF).l
-        addq.l  #8,%sp
-        rts
+        lea     tp_lbl_prob,%a0
+        move.l  %a0,8(%sp)
+        jmp     (SPRINTF).l
 .stock_fmt:
         lea     -20(%sp),%sp
         movem.l %d2-%d3/%a2-%a4,(%sp)
