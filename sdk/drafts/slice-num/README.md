@@ -7,11 +7,12 @@ destination **SLIC**, so stock LFOs can address slice number. ColdFire only
 (no DSP, no effect slot). Original OS 1.40C.
 
 **Draft.** Parked under `sdk/drafts/slice-num/` (not `sdk/octabam/modules/`).
-Guards are filled and a private USB RAM **Undo** of a ColdFire-safe
-`pad_to=8` dest stub is recorded (MOP-16). Audible LFO→SLIC is **not**
-proven, so the module stays out of `sdk/catalog.json` and the configurator.
-Full publish logic lives in `unit.full.s`; shipped `unit.s` is the evidence
-stub. See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
+Guards are filled; linked `unit.s` is the production SLIC=32 `pad_to=8` dest
+stub (index-31 stub archived as `unit.evidence-stub.s`). Twin USB **Undo** of
+production-index package `4aba505cdf7a47f8…` is recorded (MOP-16/18/22).
+Audible LFO→SLIC is **not** proven, so the module stays out of
+`sdk/catalog.json`. Full publish logic remains in `unit.full.s`. See
+[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Slice Num thumbnail: slice grid feeding LFO PMTR SLIC](presentation/thumbnail.svg)
 

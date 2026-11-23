@@ -407,6 +407,14 @@ OS 1.40C. Match trig-prob: displace eight bytes, emit the `cmpi` in the
 replacement, and rejoin at `0x4000d04a`. Observed 22 November 2026 on base
 `6d23e888…` while USB-trying LFO PMTR draft stubs (MOP-16).
 
+**`--accept` on an empty `--dev` twin can rewrite the card module set.**
+Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
+with an empty twin inventory, production later showed inventory `[]` (Kept
+Mute Modes / Screen Off gone until re-Kept). Prefer Undo-only load proofs on
+twins when the card set must be preserved; restore Keep separately on
+production when needed. Live-panel Accept on a twin is only safe when the
+card impact is understood or the Keep set is reinventoried first.
+
 **Stock can branch into the middle of a span a detour displaced.** That
 build check covers the base's own jumps, not stock's. A scale quantizer's
 eight-byte detour at `0x400449b8` displaced a stack push that a second

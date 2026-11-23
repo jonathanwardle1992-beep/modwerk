@@ -1,6 +1,14 @@
 | SPDX-License-Identifier: MIT
-| USB load evidence unit — lea+cmpi pad_to=8 (trig-prob pattern).
-| Evidence: count 32 / index 31; index 30 sunk. Full draft retained as unit.full.s.
+| SPDX-FileCopyrightText: 2026 jonathanwardle1992-beep
+|
+| SLICE NUM -- production LFO PMTR destination (index 32).
+|
+| Leaves the MOP-16 USB evidence stub (temporary index 31). Uses the
+| measured pad_to=8 lea+cmpi rejoin at 0x4000d04a (4-byte lea-only to
+| 0x4000d046 reboots this unit). Alone: count poke 30 -> 33; indices
+| 30..31 sink so stock does not index off a page/voice record.
+|
+| Full draft remains in unit.full.s until store/panel sites are guarded.
 | Assembled -mcpu=54455 (ColdFire).
 
         .text
@@ -8,8 +16,7 @@
         .global sn_dest_audio_w, sn_dest_audio_sink
 
         .equ    VOICE_BASE,  0x80000110
-        .equ    OWN_PMTR,    31
-        .equ    PROB_PMTR,   30
+        .equ    OWN_PMTR,    32
         .equ    DEST_BACK,   0x4000d04a
 
 sn_dest_audio_init:
@@ -18,13 +25,19 @@ sn_dest_audio_init:
 1:      clr.w   (%a0)+
         subq.l  #1,%d0
         bpl.s   1b
+        clr.w   sn_dest_audio_sink
         rts
 
+| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
+| d4 = PMTR, a5 = voice record, a0 = page-record base for d<12.
 sn_dest_audio:
         cmpi.l  #OWN_PMTR,%d4
         beq.s   .own_lea
-        cmpi.l  #PROB_PMTR,%d4
-        bne.s   .stock_lea
+        cmpi.l  #29,%d4
+        bls.s   .stock_lea
+        | 30..31 reserved siblings when this module alone grows the count
+        cmpi.l  #OWN_PMTR,%d4
+        bhs.s   .stock_lea
         lea     sn_dest_audio_sink,%a1
         cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
