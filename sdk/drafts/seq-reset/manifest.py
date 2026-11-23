@@ -17,7 +17,7 @@ LFO-destination table remains the shared fix for the lea/count clash.
 
 Stock sites (OS 1.40C; fill_guards.py + INVESTIGATION.md):
 
-  0x4000d042  audio LFO engine destination lea -> sr_dest_audio
+  0x4000d042  audio LFO engine destination lea+cmpi (pad_to=8) -> sr_dest_audio
   0x4000d07a  audio LFO destination store -> sr_lfo_store
   0x400d38a8  audio LFO page PMTR value count (30 -> 32)
 
@@ -43,19 +43,21 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C; private USB package RAM trial+Undo "
-               "on base 6d23e888… (22 Nov 2026) after clearing FM Synth site conflict. "
-               "Audible RST / FUNC+TRACK+YES and Keep not tested.",
+    proof_note="Guards filled from local 1.40C. Early private package 25d68eb5… "
+               "(4-byte lea rejoin at 0x4000d046) must not be retried — MOP-16 "
+               "observed unit reboot. Dest now pad_to=8 → 0x4000d04a like Trig Prob; "
+               "rebuild + USB re-trial required. Audible RST / Keep not tested.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
     detours=(
         Detour(
             0x4000D042,
-            stock_guard(0x4000D042, 4, "945592412f11fed6902cbcc5cd4cb67a69ccc0696098fed9b9d8f6af20bb15da"),
+            stock_guard(0x4000D042, 8, "412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e"),
             "unit",
             "sr_dest_audio",
-            "audio LFO destination lea: PMTR 31 -> sr_rst_w[track]; 30 -> sink",
+            "audio LFO destination lea+cmpi: PMTR 31 -> sr_rst_w[track]; 30 -> sink",
+            pad_to=8,
         ),
         # sr_lfo_store at 0x4000d07a deferred: 6-byte span includes the following
         # stock insn; wire after confirming rejoin so the engine stack stays intact.

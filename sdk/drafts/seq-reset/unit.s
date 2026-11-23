@@ -30,7 +30,7 @@
         .equ    RST_PMTR,    31
         .equ    THRESH,      64
         .equ    NOTIFY,      0x4005a2b8
-        .equ    DEST_BACK,   0x4000d046
+        .equ    DEST_BACK,   0x4000d04a
         .equ    STORE_BACK,  0x4000d080
 
 | ---- defaults ----------------------------------------------------------
@@ -83,14 +83,17 @@ sr_check_edge:
         lea     16(%sp),%sp
         rts
 
-| ---- LFO dest lea replacement (audio engine) ---------------------------
-| Stock at 0x4000d042: lea (0,a0,d4.l*2),a1 then continues at 0x4000d046.
+| ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
+| Stock: lea (0,a0,d4.l*2),a1 ; cmpi.w #0x7f00,d0. Rejoin at 0x4000d04a.
+| A 4-byte lea-only rejoin at 0x4000d046 reboots the unit (MOP-16); match
+| Trig Prob's pad_to=8 and replay the displaced cmpi before jumping back.
 sr_dest_audio:
         cmpi.l  #RST_PMTR,%d4
         beq.s   .rst_lea
         cmpi.l  #PROB_PMTR,%d4
         bne.s   .stock_lea
         lea     sr_sink,%a1
+        cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
 .rst_lea:
         move.l  %d0,-(%sp)
@@ -101,9 +104,11 @@ sr_dest_audio:
         lea     sr_rst_w,%a1
         lea     (%a1,%d0.l*2),%a1
         move.l  (%sp)+,%d0
+        cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
 .stock_lea:
         lea     (0,%a0,%d4.l*2),%a1
+        cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
 
 | ---- after LFO store (displace 6 bytes at 0x4000d07a) ------------------

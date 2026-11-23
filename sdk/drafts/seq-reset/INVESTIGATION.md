@@ -50,7 +50,8 @@ From `docs/firmware/LFO.md` (octabam):
 | --- | --- | --- |
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sr_dest_audio** |
-| continue | `0x4000d046` | after the lea |
+| next stock insn | `0x4000d046` | `cmpi.w #0x7f00,d0` (must be in the displace) |
+| continue | `0x4000d04a` | after lea+cmpi (`pad_to=8`; **not** `0x4000d046`) |
 | destination store | `0x4000d07a` | `movew d0,a1@` → **sr_lfo_store** watch |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → **32** (**fill** expect) |
@@ -97,7 +98,7 @@ FUNC+TRACK+YES is believed free (not measured).
 
 1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
 2. Print `stock_guard` for:
-   - `0x4000d042` length 4 (the lea) or 6 if padded
+   - `0x4000d042` length **8** (lea + `cmpi.w #0x7f00,d0`; `pad_to=8`)
    - `0x4000d07a` length enough for a 6-byte jmp displace (confirm insn span)
    - `0x400d38a8` length 4 (count word `30`)
    - PMTR formatter entry / label table span once located

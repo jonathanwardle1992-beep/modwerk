@@ -61,8 +61,8 @@
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "PMTR index 31 = RST (Trig Prob keeps 30; Swing and later take 32+). Alone, count poke is 30\u219232 with index 30 sunk. Shared lea/count still needs a base-owned LFO-destination table before co-listing with other extenders; do not force-list without evidence.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
-      "Hardware, ot_emu and USB Keep/Undo are untested.",
-      "USB RAM trial+Undo observed after clearing FM Synth lea overlap; store detour and panel not tested on non-dev base."
+      "Hardware, ot_emu and USB Keep/Undo are untested for behavioural RST.",
+      "Early private package 25d68eb5 (4-byte lea rejoin at 0x4000d046) reboots on retry; dest now pad_to=8 to 0x4000d04a like Trig Prob — rebuild required. Store detour and panel not tested."
     ]
   },
   "resources": {
@@ -109,9 +109,9 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "summary": "Draft: pad_to=8 dest fix after MOP-16 reboot on 4-byte lea package; rebuild + re-trial required. Store/panel untested.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "8404ef8c845568fc81d8e8e8b5cda1eec666bf70",
+    "evidenceRevision": "02d482c2e0dfbe1ebb48199db7eb9b6ca0673726",
     "gates": [
       "modules/seq-reset/verify.py"
     ]
