@@ -1,4 +1,4 @@
-# Micro Timing per track testing
+﻿# Micro Timing per track testing
 
 ## Publish ceiling (2026-11-23)
 
@@ -8,9 +8,9 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | --- | --- |
 | Source draft (`microtiming.s`, docs, thumbnail, emu LCD) | This folder |
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
-| Private USB / card package of **this** tip | **Open** — MICRO T9 was a different private card |
-| USB RAM trial + Undo / Keep of this package | **Open** — leave notes under `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | **Open** — `media/` holds headless `ot_emu` only |
+| Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
+| USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
+| Hardware LCD (USB screenshot bridge) of this tip | **Done** mid-trial twin (MOP-25) — `evidence/media/hw-trig-edit*.png`; emu frames remain in `media/` |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
@@ -69,3 +69,10 @@ Plan, recorded in `media/capture.json`: dismiss the date prompt, press REC, FUNC
 Observed on those frames: MICRO T is highlighted under TRIGS, the lane cursor sits on the centre mark, and the footer reads `MT1:ON GRID`. After the scroll, TRIGS is off the top and REC.TRG is the bottom row.
 
 Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI trig pages, and any frame of the source at `13d33940`. Unit USB/LCD evidence belongs under `evidence/media/` with its own provenance. Never commit firmware, dumps or cards.
+
+## MOP-25 hardware (23 Nov 2026)
+
+- Private package `53a3e55d…` (2978 B) built and USB Undo'd on production `6d23e888…` (Keep Mute Modes + Screen Off left intact).
+- Twin mid-trial LCD: TRACK TRIG EDIT shows **MICRO T** / `MT1:ON GRID` — see `evidence/usb-hw-mop25-2026-11-23.md` and `evidence/media/hw-trig-edit*.png`.
+- LEVEL audio/MIDI behaviour and Keep still open. No catalogue force-list.
+
