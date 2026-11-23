@@ -15,9 +15,10 @@ listed in `sdk/catalog.json`.
   the shared base-owned PMTR extension table needed before several of these
   modules can ship together; alone this draft would grow the count to 35
   and sink 30..33.
-- Not listed in the configurator yet: stock_guard spans, native packages,
-  emulator and hardware evidence are still required. No FUNC+TRACK
-  gesture; stock SCALE page remains the base editor. Prefer LFO dest-store
-  publish over Euclid’s post-LFO frame site.
 - Staged in `sdk/drafts/track-speed-lfo/` so the publication check does not
-  require qualification evidence before listing.
+  require qualification evidence before listing. **Not** force-listed.
+- Documentation (same version): private USB RAM Undo of a ColdFire
+  `pad_to=8` dest stub is recorded under `evidence/` (MOP-16; package
+  `3a83ba0a…`, base `6d23e888…`). Linked `unit.s` is that stub (temporary
+  index 31 / count 32); production TSPD=34 remains in `unit.full.s`. No
+  Keep, no audible TSPD=34 claim, no catalog list.

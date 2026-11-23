@@ -7,12 +7,15 @@ Maps each audio track’s **scale (speed)** to a new LFO **PMTR** destination,
 effect slot). Original OS 1.40C.
 
 **Draft** under `sdk/drafts/track-speed-lfo/` (outside the publication
-tree). Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence are not done yet. The
-module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. Release notes for this draft live in
-[CHANGELOG.md](CHANGELOG.md) (no catalog changelog until listing). See
-[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
+tree). Stock-guard hashes are filled; a private USB RAM **Undo** trial of a
+ColdFire `pad_to=8` destination stub is reported
+([evidence/usb-ram-trial-2026-11-22.md](evidence/usb-ram-trial-2026-11-22.md)).
+The linked `unit.s` is that evidence stub (temporary index 31); the full
+TSPD=34 draft stays in `unit.full.s`. The module is **not** listed in
+`sdk/catalog.json` (no force-list) until the production index, audible
+checks, measured performance and Keep/persistence evidence land. Release
+notes: [CHANGELOG.md](CHANGELOG.md). See [INVESTIGATION.md](INVESTIGATION.md)
+and [TESTING.md](TESTING.md).
 
 ![Track Speed LFO thumbnail: scale steps feeding LFO PMTR TSPD](presentation/thumbnail.svg)
 
@@ -80,12 +83,13 @@ No effect slot and no new Part knob page. No FUNC+TRACK+LEVEL gesture
 - While an LFO is writing TSPD for a track, SCALE edits to that track are
   overwritten on publish. Clear dirty by leaving PMTR≠TSPD and letting
   sync run.
-- Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
+- USB RAM **Undo** for the pad_to=8 stub: reported (no Keep). Audible
+  TSPD=34 behaviour, `ot_emu` and chip timing: **not tested**.
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). No performance record or hardware report
-yet; `evidence/performance.json` is a coldfire template placeholder.
+See [TESTING.md](TESTING.md) and [evidence/hardware.md](evidence/hardware.md).
+`evidence/performance.json` remains a coldfire template placeholder.
 
 ## Authorship and licences
 
