@@ -13,7 +13,7 @@ MODULE = Module(
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Guards filled from local 1.40C; private USB RAM trial+Undo on base 6d23e888… (22 Nov 2026). Dest pad_to=8 stub; production index deferred.",
+    proof_note="Guards filled from local 1.40C; private USB RAM trial+Undo on base 6d23e888… (22 Nov 2026). Dest pad_to=8 stub (own index 31). Audible SLIC unproven; production index 32 deferred; no force-list.",
     linked=(Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),),
     detours=(
         Detour(

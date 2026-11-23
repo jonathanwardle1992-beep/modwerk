@@ -16,7 +16,7 @@
     "label": "SLICE NUM",
     "family": "Playback",
     "summary": "Exposes each audio track’s SRC SETUP SLIC value as LFO PMTR destination SLIC so LFOs can address slice number.",
-    "overview": "Slice Num maps the stock per-track slice index (SRC SETUP → SLIC) to a new LFO SETUP PMTR destination, SLIC, at index 32. Any audio-track LFO can then address which slice plays with stock depth, waves, locks and scenes. The stock SRC SETUP SLIC encoder remains the base editor; when an LFO writes SLIC, the module publishes the clamped index into the live SRC SETUP byte playback already follows. Index 32 is the coordinator lock for SLIC; a base-owned LFO-destination table is the intended shared grow path. Parked under sdk/drafts/ until evidence.",
+    "overview": "Slice Num maps the stock per-track slice index (SRC SETUP → SLIC) to a new LFO SETUP PMTR destination, SLIC, at index 32. Any audio-track LFO can then address which slice plays with stock depth, waves, locks and scenes. The stock SRC SETUP SLIC encoder remains the base editor; when an LFO writes SLIC, the module publishes the clamped index into the live SRC SETUP byte playback already follows. Index 32 is the coordinator lock for SLIC; a base-owned LFO-destination table is the intended shared grow path. Parked under sdk/drafts/. USB RAM Undo of a ColdFire pad_to=8 dest stub is recorded; audible LFO→SLIC is not yet proven.",
     "highlights": [
       "LFO SETUP: PMTR = SLIC (index 32)",
       "Publishes into stock live SRC SETUP SLIC (0x80000830 + 72·t + 1)",
@@ -53,12 +53,13 @@
     "conflicts": [],
     "uiClaims": [],
     "limitations": [
-      "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator until stock_guard hashes, packages and evidence exist.",
+      "Draft under sdk/drafts/: not in sdk/octabam/modules/ or the configurator. No force-list until audible LFO→SLIC is proven.",
+      "Shipped unit.s is a MOP-16 ColdFire-safe pad_to=8 dest stub (count→32, own index 31, sink 30). Full index-32 publish logic is retained in unit.full.s and is not yet hardware-proven.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "PMTR index 32 (coordinator lock); alone pokes count 30→33 and sinks 30–31. A base-owned LFO-destination table is required before several custom destinations coexist.",
-      "Live SLIC only in 0.1.0; Part/battery SRC SETUP copies are not rewritten.",
+      "Production PMTR index 32 (coordinator lock); alone would poke count 30→33 and sink 30–31. A base-owned LFO-destination table is required before several custom destinations coexist.",
+      "Live SLIC only in the full draft; Part/battery SRC SETUP copies are not rewritten.",
       "Clamp 0–63 is provisional; stock OFF/range encoding unmeasured.",
-      "Hardware, ot_emu and USB Keep/Undo are untested."
+      "USB RAM Undo of the stub package is recorded (base 6d23e888…, 22 Nov 2026). Audible SLIC, Keep, panel/--dev and ot_emu are not observed."
     ]
   },
   "resources": {
@@ -105,9 +106,9 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "summary": "fill_guards + private USB package + RAM Undo of pad_to=8 dest stub (MOP-16). Audible LFO→SLIC, Keep and ot_emu not observed; hardwareStatus remains untested.",
     "hardwareStatus": "untested",
-    "evidenceRevision": "6edb40cf301e63d1b9582b94e09ebae11be7a406",
+    "evidenceRevision": "3a0efa8ba90c8cb428a3eb200e4b2d8d82a50040",
     "gates": [
       "verify.py"
     ]

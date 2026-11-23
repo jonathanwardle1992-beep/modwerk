@@ -100,6 +100,11 @@ live byte is the intended modulation path for v0.1.
 3. Confirm MIDI engine lea offset if audio-only is lifted.
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
 
+**MOP-16 status:** dest lea + count guards filled for a **pad_to=8** USB
+evidence stub (`unit.s`); 4-byte lea-only rejoins at `0x4000d046` reboot
+this unit. Full draft (`unit.full.s`, index 32 + publish) still needs a
+base-owned destination table and audible confirmation before promotion.
+
 ## Open questions
 
 - Exact stock SLIC value range / OFF encoding (clamp 0..63 provisional).
@@ -108,3 +113,5 @@ live byte is the intended modulation path for v0.1.
 - Scene-lock map for destinations past 29 (`PARAM_PAGES`).
 - Shared base PMTR-extension table (preferred over pairwise conflicts).
 - Interaction with Beat Slicer / SNAP / reverse / timestretch (unmeasured).
+- Why audible LFO→SLIC was not observed on the stub trial (expected for
+  dest-only stub without publish path; confirm on `unit.full.s`).
