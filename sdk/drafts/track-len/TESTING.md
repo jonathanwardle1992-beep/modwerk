@@ -59,3 +59,7 @@ trial at last check (`artifacts/octatrack-unit-lock.json`).
 ## OT UI capture evidence
 
 Pending: FUNC+TRACK+LEVEL toast and LFO SETUP with PMTR=TLEN.
+
+## MOP-16 (22 Nov 2026)
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
