@@ -71,6 +71,13 @@ in the protected bootloader range). macOS and USB disk mode are unaffected.
 no driver install, next to the card's mass storage (flashed base `19d37e25`
 and `ee76c36f` (S54), 12 October 2026), and libusb drives it.
 
+**Another Elektron box on the same host can shadow the Octatrack in a plain
+`idVendor=0x1935` libusb find.** Analog Heat +FX (`0x1935:0xb53`) enumerates
+first on DESKTOP-JH92J0W and has no Modwerk vendor interface
+`(0xff, 0x4d, 1)`. `scripts/octatrack-usb-bridge.py` must walk every Elektron
+device and claim the one that exposes that interface (observed 23 November
+2026, MOP-28).
+
 **WinUSB refuses a control transfer longer than 4,096 bytes** ("Invalid
 parameter", before anything reaches the wire); macOS and Linux take the
 protocol's 4,148-byte frames. Every frame must fit 4 KiB: the client sends

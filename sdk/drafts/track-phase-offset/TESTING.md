@@ -75,3 +75,7 @@ Pending: FUNC+TRACK+A toast and LFO SETUP with PMTR=PHAS.
 - Twin Undo of package `694f53e10902142a…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
 - Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
 - Catalog / `sdk/octabam/modules/`: **not yet**.
+
+## MOP-28 USB Undo (23 November 2026)
+
+Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `694f53e10902142a…` (282 B). Slot running, rolled back, twin inventory `[]`. No Accept. Audible destination not observed. SETUP extended PMTR label not confirmed. Still draft-only.

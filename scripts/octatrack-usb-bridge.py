@@ -66,22 +66,29 @@ def dispose_device(dev):
 
 
 def open_unit():
-    """(device, vendor interface), claimed; None while no unit runs the test base."""
-    dev = usb.core.find(idVendor=0x1935)
-    if dev is None:
-        return None
-    claimed = False
-    try:
-        vendor = [i.bInterfaceNumber for i in dev.get_active_configuration()
-                  if (i.bInterfaceClass, i.bInterfaceSubClass, i.bInterfaceProtocol) == (0xff, 0x4d, 1)]
-        if len(vendor) != 1:
-            return None
-        usb.util.claim_interface(dev, vendor[0])
-        claimed = True
-        return dev, vendor[0]
-    finally:
-        if not claimed:
-            dispose_device(dev)  # enumeration/claim failures may already hold a handle
+    """(device, vendor interface), claimed; None while no unit runs the test base.
+
+    Walk every Elektron (0x1935) device: another box on the same host (Analog Heat,
+    etc.) can win a plain idVendor find and has no Modwerk vendor interface.
+    """
+    for candidate in usb.core.find(find_all=True, idVendor=0x1935) or ():
+        claimed = False
+        try:
+            try:
+                cfg = candidate.get_active_configuration()
+            except usb.core.USBError:
+                continue
+            vendor = [i.bInterfaceNumber for i in cfg
+                      if (i.bInterfaceClass, i.bInterfaceSubClass, i.bInterfaceProtocol) == (0xff, 0x4d, 1)]
+            if len(vendor) != 1:
+                continue
+            usb.util.claim_interface(candidate, vendor[0])
+            claimed = True
+            return candidate, vendor[0]
+        finally:
+            if not claimed:
+                dispose_device(candidate)  # enumeration/claim failures may already hold a handle
+    return None
 
 
 def serve_request(unit, held, line):
