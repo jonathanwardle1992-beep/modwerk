@@ -1,64 +1,37 @@
-"""TRACK SPEED LFO -- per-track scale (speed) as LFO PMTR destination TSPD.
-
-Exposes each audio track's scale/speed index (SCALE page: 2X .. 1/8X) as
-LFO SETUP PMTR = TSPD (index 34). Stock LFOs can then modulate track speed
-with DEP, WAVE, MULT, TRIG, p-locks and scenes. The live destination word
-is a DRAM halfword; after an LFO store the module maps the high byte onto
-scale indices 0..6 and publishes into the pattern track-record scale byte
-Euclid and playmodes already read (tr+0x51).
-
-Panel edit stays stock: the SCALE page (PER TRACK mode for per-track
-effect). When no LFO has written TSPD for a track, the shadow halfword
-re-syncs from that byte so the base follows the menu.
-
-Coordinated PMTR extension map (draft):
-
-  30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD (this module).
-
-  Growing the count and sharing the destination lea must eventually be a
-  base-owned PMTR extension table (owner-reviewed). Until then this draft
-  alone would poke count 30 -> 35, redirect 34 to ts_spd_w, and sink
-  indices 30..33 into ts_sink so dialing reserved holes is safe. Prefer
-  the base table over stacking pokes when several extension modules ship.
-
-Stock sites (OS 1.40C; see INVESTIGATION.md):
-
-  0x4000d042  audio LFO engine destination lea (LFO.md §5)
-  halfword store after that lea (fill: ts_after_store)
-  0x400d38a8  audio LFO page PMTR value count (30)
-  PMTR label / formatter path for index 34 (fill)
-  optional: post-LFO frame site 0x4000d562 (Euclid) — prefer store hook
-
-Detours and pokes stay empty until fill_guards.py has been run against a
-local original 1.40C extraction: Modwerk refuses stock spans that are not
-SHA-256 guarded, and this cloud checkout has no OS file. The linked unit
-is complete and position-independent.
-
-Not listed in sdk/catalog.json until native packages and evidence exist.
-"""
-
+"""TRACK SPEED — lea+cmpi pad_to=8 + PMTR count wired for private USB evidence."""
 import os
-
-from remix.schema import Category, Proof, Gate, Kind, Linked, Module
-
+from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module, Poke
+from remix.stock_guard import stock_guard
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
-
+H = bytes.fromhex
 MODULE = Module(
     name="track-speed-lfo",
     key="TRACK SPEED",
     kind=Kind.CF_PATCH,
-    doc="Per-track scale (speed) as LFO PMTR destination TSPD.",
+    doc="TRACK SPEED LFO PMTR draft (USB load evidence stub, pad_to=8).",
     category=Category.MACHINES,
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
-    proof_note="Source draft: unit assembled in review only; stock_guard spans, "
-               "ot_emu and hardware not run. Run modules/track-speed-lfo/fill_guards.py "
-               "against local 1.40C before a native build.",
-    linked=(
-        Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
+    proof_note="Guards filled from local 1.40C; private USB RAM trial+Undo on base 6d23e888… (22 Nov 2026). Dest pad_to=8 stub; production index deferred.",
+    linked=(Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),),
+    detours=(
+        Detour(
+            0x4000D042,
+            stock_guard(0x4000D042, 8, "412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e"),
+            "unit",
+            "ts_dest_audio",
+            "audio LFO destination lea+cmpi (pad_to=8); PMTR 31 -> ts_dest_audio_w[track]; 30 sunk",
+            pad_to=8,
+        ),
     ),
-    detours=(),
-    pokes=(),
+    pokes=(
+        Poke(
+            0x400D38A8,
+            stock_guard(0x400D38A8, 4, "560231689713a5933b6c8ac3e6b2f243730e49e1c6b0c610c41e8e8dad26044c"),
+            H("00000020"),
+            "audio LFO page PMTR count poke (evidence 32)",
+        ),
+    ),
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
 )

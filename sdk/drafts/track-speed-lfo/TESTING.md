@@ -60,3 +60,7 @@ USB path (`/tmp/modwerk-ot.sock` absent).
 ## OT UI capture evidence
 
 Pending: SCALE page (PER TRACK) and LFO SETUP with PMTR=TSPD.
+
+## MOP-16 (22 Nov 2026)
+- fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
+
