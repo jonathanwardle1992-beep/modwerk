@@ -68,6 +68,7 @@ overlaps.
 | TRACK hold | `0x40040250` → **tp_track_key** (playmodes site; length 6) |
 | LEVEL enc | `0x4004eb24` → **tp_level_enc** (pad_to=8; rejoin `0x4004eb2c`) |
 | FUNC flag | stock `0x46c7dd26` (nonzero while FUNCTION held) |
+| USB order | Hold **TRACK first**, then FUNC, then LEVEL (MOP-59: FUNC-first often skips TRACK into the site) |
 
 ### MOP-58 LEVEL site (DESKTOP stock_guard, OS 1.40C)
 
