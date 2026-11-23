@@ -75,3 +75,9 @@ PMTR=SPOS.
 ## Production SPOS=37 restore
 
 `unit.s` restored coordinator-lock **SPOS index 37** (left the temporary evidence index 31). Dest uses pad_to=8 / rejoin `0x4000d04a`; alone count 30→38; 30..36 sink. Address-mode and panel remain in `unit.full.s` until those sites are guarded. **Do not force-list.**
+
+## MOP-22 / MOP-23 evidence (23 Nov 2026)
+
+- Twin Undo of package `d978ae27339e694a…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
+- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Catalog / `sdk/octabam/modules/`: **not yet**.

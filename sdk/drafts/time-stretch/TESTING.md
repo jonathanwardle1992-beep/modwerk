@@ -67,3 +67,9 @@ Pending: SRC SETUP → TSTR and LFO SETUP with PMTR=TSTR.
 ## MOP-16 (22 Nov 2026)
 - fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
 
+
+## MOP-22 / MOP-23 evidence (23 Nov 2026)
+
+- Twin Undo of package `e8d00ee0479fd276…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
+- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Catalog / `sdk/octabam/modules/`: **not yet**.

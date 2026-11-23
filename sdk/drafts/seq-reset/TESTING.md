@@ -27,3 +27,9 @@ Cloud cannot advance past this line: no local 1.40C OS, no USB sock.
 1. Confirm store insn span at `0x4000d07a`; wire `sr_lfo_store`; rebuild.
 2. Observe audible RST (and panel if `--dev` base available).
 3. Only then: promote to `sdk/octabam/modules/`, restore changelog, catalog list.
+
+## MOP-22 / MOP-23 evidence (23 Nov 2026)
+
+- Twin Undo of package `0667c69f7da74346…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
+- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Catalog / `sdk/octabam/modules/`: **not yet**.

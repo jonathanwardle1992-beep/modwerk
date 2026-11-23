@@ -73,3 +73,9 @@ Pending: TRACK TRIG EDIT → SWING and LFO SETUP with PMTR=SWING.
 - Production unit now uses SWING=33 / count ≥ 34; that tip needs a fresh
   USB trial before claiming production-index hardware evidence.
 
+
+## MOP-22 / MOP-23 evidence (23 Nov 2026)
+
+- Twin Undo of package `112c38adc752ae98…`: **OK** (8 s, no Accept). See `evidence/usb-undo-mop22-2026-11-23.md`.
+- Audible / SETUP PMTR label: **still open** (no USB `rec`; twin Accept deferred to protect production Keep).
+- Catalog / `sdk/octabam/modules/`: **not yet**.
