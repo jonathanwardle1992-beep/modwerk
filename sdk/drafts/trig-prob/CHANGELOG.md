@@ -12,6 +12,15 @@ added when the module is catalog-listed.
   MOP-113 checklist; README / TESTING pointers restated. No Accept; no
   invented audible claims.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-160 dig)
+
+- Exhaust dig after [#134](https://github.com/jonathanwardle1992-beep/modwerk/pull/134)
+  + Jon PC: five fixtures (LOOP OFF sparse, live TRIG under PLAY, STOP+live
+  TRIG, FLEX stick attempt, flex+live). Gate **pass** every time; USB T1/hot
+  peaks never move with PROB (RECORDING1 stick fail on D). **Dead end** for
+  audible on this path — honestNullAudible. Undo `[]`. See
+  `evidence/usb-audible-mop160-dig-2026-11-24.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-160 retry)
 
 - Retry after [#132](https://github.com/jonathanwardle1992-beep/modwerk/pull/132)
