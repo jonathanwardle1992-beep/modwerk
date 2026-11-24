@@ -12,6 +12,14 @@ added when the module is catalog-listed.
   MOP-113 checklist; README / TESTING pointers restated. No Accept; no
   invented audible claims.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-160 retry)
+
+- Retry after [#132](https://github.com/jonathanwardle1992-beep/modwerk/pull/132)
+  + Jon PC: park T1 LFO PMTR off PROB before toast. Words `0000`/`7f00`
+  stick; FLEX drops gate **pass** (+16289→0). WAV peaks still identical
+  → **honestNullAudible** (mop87 class); **audible not proven**. Undo
+  `[]`. See `evidence/usb-audible-mop160-retry-2026-11-24.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-160)
 
 - Keep-safe Undo queue #9 PROB on tip24 Keep (`eb667962…`/24) after SPOS
@@ -19,7 +27,8 @@ added when the module is catalog-listed.
   Toast LCD `T1 PROB 00%`/`100%` proven; words T1 stuck `4000` from load
   (gate fail: drops ~+7k at both arms). WAV peaks ~null; onset Δ not
   claimed without gate. Undo `[]`. **Audible not proven.** No Accept /
-  catalog pin. See `evidence/usb-audible-mop160-2026-11-24.md`.
+  catalog pin. See `evidence/usb-audible-mop160-2026-11-24.md`. Superseded
+  on gate by MOP-160 retry (LFO park).
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-151)
 
