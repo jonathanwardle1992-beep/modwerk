@@ -8,6 +8,22 @@ MIDI queue 0; hangs 0; dropped 0. No Accept. Evidence:
 [`evidence/usb-stress-mop181-2026-11-24.md`](evidence/usb-stress-mop181-2026-11-24.md);
 [`evidence/performance.json`](evidence/performance.json). Catalog **SHUT**.
 
+### MOP-182 hub sync after cycles measured (pointer, tip-only)
+
+After mop179 ColdFire cycles measured **752** / load **287.8** µs /
+stress **incomplete** (closed by [MOP-181](#mop-181-coldfire-60-s-stress-reached-docs-note-on-010-experimental)):
+consolidate remaining gates — dual-install inventory+remapper **Proven**;
+words-move still **Open** / frozen tip remapper; SETUP label **Proven**;
+toast pages **USB miss** / still **Open**; `tests.qualification` **Not
+started** (recipe tip only); cycles **Filled (emulator)** after mop181;
+catalog **SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
+Prior stamp:
+[MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-180 hub sync after cycles static (pointer, tip-only)
 
 After mop178 ColdFire cycles static **752**: consolidate remaining gates —
@@ -20,6 +36,8 @@ catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
 Prior stamp:
 [MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
+Current stamp:
+[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -36,7 +54,7 @@ started** (recipe tip only); cycles **Unmeasured** at that stamp; catalog
 Prior stamp:
 [MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
 Current stamp:
-[MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
+[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -60,7 +78,7 @@ Catalog stays **SHUT**.
 
 ### MOP-176 qualification stub fill recipe (pointer, tip-only)
 
-After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180: QLR-shaped ordered fill recipe for later
+After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182: QLR-shaped ordered fill recipe for later
 `tests.qualification` (anti-patterns, identity command, one coldfire
 cycles record → mop170, memory region names, hardware functional shape,
 docs write-back). Leave object absent; no invented numbers; catalog still
@@ -88,7 +106,7 @@ qualification / cycles **paths** only; catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
 Current stamp:
-[MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
+[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -101,7 +119,7 @@ remapper; qualification / cycles / SETUP **paths** only (historical —
 SETUP label filled by mop172). Catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Current stamp:
-[MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
+[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -163,7 +181,7 @@ remapper Proven; words-move open / mop169). Remaining gates: qualification, cycl
 (SETUP label Proven mop172; toast USB miss mop175; cycles Partial mop178);
 fill path
 [MOP-168](#mop-168-qualification-stub-fill-path-pointer-tip-only); hub sync
-[MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
+[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Evidence:
@@ -264,7 +282,7 @@ moveq). Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Keep-safe
 Undo coexist WAV is **audibleProven** (MOP-157 / mop157 — onset Δ −254;
 peaks near-null; jump-colour gap; Detour-on-twin honesty); catalog pin
-still **SHUT** (MOP-162 / MOP-113 / **MOP-180**). Base `ev_audio_step`
+still **SHUT** (MOP-162 / MOP-113 / **MOP-182**). Base `ev_audio_step`
 landed (MOP-102); dual-install inventory + tip remapper **Proven**
 (mop167); **words-move** still open (mop169); SETUP PMTR=SPOS label
 **Proven** (mop172); toast USB **miss** mop175. Also open:

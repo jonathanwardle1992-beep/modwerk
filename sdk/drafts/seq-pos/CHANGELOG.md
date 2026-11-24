@@ -11,6 +11,16 @@ added when the module is catalog-listed.
   `usb-stress-mop181-2026-11-24.md`; `performance.json` stress filled.
   Catalog SHUT.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-182)
+
+- Tip-docs hub sync after mop179 cycles measured **752** / load **287.8** µs
+  / stress **incomplete**: catalog-gate + remaining-gate tables then showed
+  cycles **Partial** (measured+load filled; ≥60 s soak still open at that
+  stamp — closed by mop181); words-move / qualification / toast pages still
+  open; catalog still **SHUT**. Hub MOP-182; evidence
+  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
+  force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-179)
 
 - Keep-safe measured / load / stress dig (mop170): ot_emu PC-watch worst
@@ -23,9 +33,10 @@ added when the module is catalog-listed.
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-180)
 
 - Tip-docs hub sync after mop178 cycles static **752**: catalog-gate +
-  remaining-gate tables now show cycles **Partial** (`static=752`;
-  measured/load/stress later mop179); words-move / qualification / toast
-  pages still open; catalog still **SHUT**. Hub MOP-180; evidence
+  remaining-gate tables then showed cycles **Partial** (`static=752`;
+  measured/load/stress still null at that stamp); words-move /
+  qualification / toast pages still open; catalog still **SHUT**. Hub
+  MOP-180 (historical; current MOP-182); evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
   force-list; no invented readiness.
 
@@ -45,7 +56,7 @@ added when the module is catalog-listed.
   `tests.qualification` still **Not started** (recipe tip only); words-move
   / cycles still open; catalog still **SHUT**. Hub MOP-177; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
-  force-list; no invented readiness. (Current stamp MOP-180 after mop178.)
+  force-list; no invented readiness. (Current stamp MOP-182 after mop179.)
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-176)
 
@@ -82,7 +93,7 @@ added when the module is catalog-listed.
   catalog still **SHUT**. Hub MOP-173; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
   force-list; no invented readiness. (SETUP hardware fill: mop172;
-  current stamp MOP-180.)
+  current stamp MOP-182.)
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-172)
 

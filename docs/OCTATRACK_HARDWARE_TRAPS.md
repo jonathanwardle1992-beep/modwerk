@@ -488,6 +488,8 @@ measured/load dig
 [MOP-181](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-stress-reached-mop-181);
 hub sync after cycles static
 [MOP-180](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180);
+hub sync after cycles measured
+[MOP-182](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
