@@ -82,7 +82,7 @@
     ]
   },
   "resources": {
-    "recorded": "22 November 2026; source draft, unmeasured",
+    "recorded": "24 November 2026; ColdFire emulator cycles measured (mop179/181); memory still unmeasured",
     "storage": {
       "label": "DRAM unit and per-track state",
       "display": "Unmeasured",
@@ -93,20 +93,20 @@
       "source": "TESTING.md"
     },
     "processing": {
-      "label": "ColdFire, per audio step and per LFO frame when PMTR=SPOS",
-      "display": "Unmeasured",
-      "value": null,
-      "unit": "instructions/event",
-      "method": "unmeasured",
-      "conditions": "One map per enabled audio track step; destination lea redirect when PMTR is SPOS.",
+      "label": "ColdFire, per audio step when address mode is on",
+      "display": "752 cycles/event worst (emulator)",
+      "value": 752,
+      "unit": "cycles/event",
+      "method": "emulator",
+      "conditions": "mop179 ot_emu PC-watch worst 47 authored ×16 = 752 (SPOS 0/127 address-on); matches mop178 static. Load Δ ISR 0.0 µs vs stock under matched flood (address mode off). mop181 stress 62 s REACHED. Emulator ≠ chip. See evidence/performance.json.",
       "source": "TESTING.md"
     },
     "impact": {
       "conditions": "Eight audio tracks in address mode; up to three LFOs per track on SPOS.",
       "cpu": {
         "level": "minimal",
-        "basis": "source-estimate",
-        "rationale": "A short scale/clamp on each enabled track step and a compare on the LFO destination lea when PMTR is SPOS. No per-sample DSP work.",
+        "basis": "measured-comparison",
+        "rationale": "Emulator worst event 752 cycles/event (budget 4790). Matched CF METER flood: stock/module longest 287.8/287.8 µs (Δ 0 with address mode off). No per-sample DSP work. Emulator figures, not the unit's time.",
         "source": "TESTING.md"
       },
       "dsp": {
@@ -118,14 +118,14 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8×(2+1+1) bytes of per-track state (authored estimate; bytes unmeasured).",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-102: base ev_audio_step at 0x400a2d6a; draft order 50. MOP-110 tip: next-audible Keep-safe protocol (remapper peeks + WAV plan; links MOP-100/MOP-83/MOP-92/101/102). MOP-73 after_store arms enable; MOP-61 SPOS 37. Audible + Undo dual-install + catalog open. Drafts-only.",
+    "summary": "MOP-186: qualification.example cycles filled from mop179/181 (752/4790); tests.qualification still absent pending owner + memory. MOP-184 words-move Proven; MOP-181 stress REACHED; MOP-183 Detours Stalled. MOP-102 remapper; mop157 audibleProven. Catalog SHUT. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [

@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-186 qualification stub fill (tip — mop176 + measured)
+
+Tip filled `qualification.example.json` ColdFire cycles from
+[`evidence/performance.json`](evidence/performance.json) (worstCase /
+budget **752** / **4790**; mop179 measured; mop181 stress **62 s
+REACHED**). `sourceSha256` computed; memory integers **null**; hardware
+**pending** (no owner sign-off); `tests.qualification` still **absent**.
+Toast still **Open** (USB); Detours **Stalled** (#154); words-move
+**Proven** (#153). Catalog **SHUT**. Evidence:
+[`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186).
+**No twin / Accept / force-list**.
+
 ### MOP-183 Play Modes Detours → `runtime.json` (tip — honest stall)
 
 Tip recipe for Play Modes audio-step Detour → module `runtime.json`
@@ -394,20 +408,23 @@ Record: [`evidence/performance.json`](evidence/performance.json). Emulator
 
 ## Qualification stub
 
-Draft has `qualification.example.json` only — **no**
-`tests.qualification` in the manifest until measured. Fill path tip
-MOP-168 binds identity to mop157 lineage and keeps nulls/placeholders
-until owner-reviewed results exist; MOP-176 expands §1 into a QLR-shaped
-ordered recipe (cite structure only — never copy QLR numbers). See
-[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
-§1,
-[`evidence/qualification-fill-recipe-mop176-2026-11-24.md`](evidence/qualification-fill-recipe-mop176-2026-11-24.md),
-and [`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
+MOP-186 tip filled [`qualification.example.json`](qualification.example.json)
+with measured ColdFire cycles (**752** / budget **4790**, method
+`emulator`) and computed `sourceSha256`; memory region names stay null;
+hardware stays **pending**. **No** `tests.qualification` in the manifest
+until owner review + measured memory + hardware functional report
+(mop176 §G — incomplete records fail publication). Fill path tip
+MOP-168 / recipe MOP-176; fill sheet
+[`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md).
+Cite QLR structure only — never copy QLR numbers. See
+[`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
 
 ## Resources
 
-Unmeasured. Authored estimate: one DRAM unit (code + 16 halfwords + 8
-enable + 8 length + toast), a few stock pokes/detours, no DSP memory.
+Processing: emulator **752** `cycles/event` worst (mop179; matches static
+mop178). Storage still unmeasured. Authored estimate: one DRAM unit
+(code + 16 halfwords + 8 enable + 8 length + toast), a few stock
+pokes/detours, no DSP memory.
 
 ## Hardware
 

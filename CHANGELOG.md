@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-186): SPOS qualification stub fill from mop176 recipe +
+  mop179/181 measured cycles — `qualification.example.json` ColdFire
+  worstCase/budget **752**/**4790**; `sourceSha256` computed; memory null;
+  hardware **pending**; `tests.qualification` still **absent** (pending
+  owner). Remaining-gate tables: Detours **Stalled** (#154); words-move
+  **Proven** (#153); stress **Proven** (#152); toast **Open** waiting USB.
+  Catalog **SHUT**. Evidence `qualification-fill-mop186-2026-11-24.md`.
+  No USB / Accept.
+
 - Docs (MOP-183): SPOS Play Modes Detours → `runtime.json` tip recipe
   (honest stall) — landing source needs owner-approved Play Modes version
   + `playmodes-build-approval.json` (tip cannot invent). Gate **Stalled**;

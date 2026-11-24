@@ -11,9 +11,11 @@ capture + MOP-175 FUNC+TRACK toast USB miss + MOP-174 hub sync + MOP-177
 hub sync after toast miss and qual recipe + MOP-180 hub sync after mop178
 cycles static **752** + MOP-182 hub sync after mop179 measured (stress
 then incomplete) + **MOP-183** Play Modes Detours → `runtime.json`
-tip recipe (honest stall). Docs refresh after #130 / #131 / #133 / #136 / #137 /
+tip recipe (honest stall) + **MOP-184** words-move **Proven** +
+**MOP-186** qualification stub fill (cycles into example; object absent;
+pending owner). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 #138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 /
-#148 / #149 / #150 / #151 / #152; **no** Accept / lifecycle /
+#148 / #149 / #150 / #151 / #152 / #153 / #154; **no** Accept / lifecycle /
 `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
@@ -22,22 +24,23 @@ tip recipe (honest stall). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 | --- | --- |
 | Contribute / SETUP PMTR=SPOS (index 37) on tip twin | Proven (MOP-68/73); alone dial-max 30 vs dest 37 needs coexist (MOP-122) |
 | `sp_on_store` arms enable; Detour `0x400a2d6a` → `sp_audio_step` | Proven (MOP-73 words move / after_store calls) |
-| Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); dual-install inventory + tip remapper **Proven** (mop167); **words-move** still open |
+| Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); dual-install inventory + tip remapper **Proven** (mop167); words-move **Proven** (mop184) |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942` on twin `775d9322…`); mop157 Detour-on-twin honesty retained |
-| Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md) — T1 unique **33** under tip remapper alt DEP/SPD+wiggle; mop169 stall unique=1 @ `0x4000`) |
+| Dual-install words-move peek | **Proven** ([#153](https://github.com/jonathanwardle1992-beep/modwerk/pull/153) / [mop184](usb-words-move-mop184-2026-11-24.md) — T1 unique **33**; mop169 stall unique=1 @ `0x4000`) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
-| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
+| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152) / [mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
-| FUNC+TRACK toast pages | **USB miss** / still **Open** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); no publication toast PNGs) |
-| Standalone Play Modes `.mwrm` → `runtime.json` | **Stalled** — tip recipe [mop183](playmodes-runtime-mop183-2026-11-24.md); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
-| `tests.qualification` filled + owner review | Not started (example stub only; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md)) |
+| FUNC+TRACK toast pages | **Open** — waiting USB ([mop175](usb-toasts-miss-mop175-2026-11-24.md); no publication toast PNGs) |
+| Standalone Play Modes `.mwrm` → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [mop183](playmodes-runtime-mop183-2026-11-24.md)); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
+| `tests.qualification` filled + owner review | **Partial stub** / **pending owner** — cycles filled in `qualification.example.json` ([mop186](qualification-fill-mop186-2026-11-24.md)); object still **absent**; memory null; hardware pending; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
-bytes ≠ tip-matched remapper proof (mop167 closed that half). Tip remapper
-words-move still open (mop169). SETUP label Proven ≠ toast USB miss ≠
-qualification recipe ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
+**Proven** (mop184). SETUP label Proven ≠ toast USB miss ≠ qualification
+stub fill ≠ owner-reviewed `tests.qualification` ≠ catalog pin. Do not
+force-list. Hub checklist:
+[MOP-113 / MOP-162 / MOP-186](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -52,6 +55,8 @@ Hub sync after cycles measured:
 [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
 Play Modes Detours → `runtime.json` tip recipe (stalled):
 [MOP-183](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
+Qualification stub fill (cycles into example; object absent):
+[MOP-186](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186).
 
 ## Shared session traps (still required)
 
@@ -66,22 +71,25 @@ Play Modes Detours → `runtime.json` tip recipe (stalled):
 
 1. ~~**Dual-install words-move**~~ — **Proven** [mop184](usb-words-move-mop184-2026-11-24.md)
    (mop169 stall cited; inventory+remapper mop167).
-2. Owner-reviewed `tests.qualification` bound to mop157 identity (no
-   invented numbers) — outline tip:
+2. Owner-reviewed `tests.qualification` in the manifest — tip filled
+   cycles stub ([mop186](qualification-fill-mop186-2026-11-24.md);
+   `qualification.example.json`); object still **absent** pending
+   measured memory + owner functional report. Outline
    [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md);
-   QLR-shaped fill recipe:
+   recipe
    [`qualification-fill-recipe-mop176-2026-11-24.md`](qualification-fill-recipe-mop176-2026-11-24.md).
    Measured ColdFire cycles — **Filled (emulator)** static/measured
    **752**; load filled; stress **REACHED** ([mop181](usb-stress-mop181-2026-11-24.md);
-   mop179 Part path ILLEGAL; static dig [mop178](usb-cycles-mop178-2026-11-24.md);
-   recipe
-   [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md)).
+   mop179 Part path ILLEGAL; static dig [mop178](usb-cycles-mop178-2026-11-24.md)).
 3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
-   USB **miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md); recipe
-   [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP label
-   already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not publish
-   miss frames as toast evidence.
-4. Catalog pin / migration step 6 — only after the gates above; never
+   still **Open** waiting USB [mop175](usb-toasts-miss-mop175-2026-11-24.md);
+   recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP
+   label already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not
+   publish miss frames as toast evidence.
+4. Play Modes Detours → `runtime.json` — **Stalled**
+   [mop183](playmodes-runtime-mop183-2026-11-24.md) (owner-approved
+   version + package rebuild).
+5. Catalog pin / migration step 6 — only after the gates above; never
    force-list.
 
 Audible fixture retained:
@@ -92,7 +100,7 @@ Audible fixture retained:
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
 - Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-176 /
   MOP-170 / MOP-171 / MOP-172 / MOP-173 / MOP-174 / MOP-175 / MOP-177 /
-  MOP-178 / MOP-179 / MOP-180 / **MOP-182**)
+  MOP-178 / MOP-179 / MOP-180 / MOP-182 / MOP-183 / MOP-184 / **MOP-186**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.
