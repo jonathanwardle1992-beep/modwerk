@@ -1,5 +1,13 @@
 # Seq Pos testing
 
+### MOP-157 USB audible coexist Undo (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip-matched coexist MWMS (mop73 SPOS **620 B**) → SETUP PMTR
+**37**; peeks moved (`sp_en` armed); WAV A/B onset Δ **−254** samples →
+**audibleProven** (peaks near-null). Undo → `[]`. **No Accept.** Evidence:
+[`evidence/usb-audible-mop157-2026-11-24.md`](evidence/usb-audible-mop157-2026-11-24.md).
+Next: queue #9 PROB after Jon PC / Keep restore.
+
 ### MOP-110 next audible fixture (pointer, tip-only)
 
 Concrete Keep-safe Undo audible protocol for lever **#8 SPOS**: remapper-aware
