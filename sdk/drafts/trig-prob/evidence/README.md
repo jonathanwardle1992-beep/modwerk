@@ -31,6 +31,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `next-audible-fixture-mop111-2026-11-24.md` | MOP-111: Keep-safe Undo audible protocol consolidating #67 stuck-sample + #69 histogram + drop-preflight (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-81/86/90 gates; tip-only; cites mop98 stick-abort honesty. MOP-114: last MOP-100 queue tip path after Keep restore. MOP-134 / **MOP-143**: executable after-SPOS trial (alone dest 30 OK; abort honesty) |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
+Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
+next USB is #9 PROB —
+[MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151).
 Executable next-USB trial sheet after the SPOS tip (hub, tip-only; mop110 /
 #78 prior queue tip; alone dest **30** OK):
 [MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)

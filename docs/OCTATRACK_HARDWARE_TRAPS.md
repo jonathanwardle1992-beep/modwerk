@@ -461,7 +461,8 @@ coexist MWMS — after PHAS
 [MOP-133 SPOS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
-needed) —
+needed) — after SPOS
+[MOP-151 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) →
 [MOP-134 PROB trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
 (**MOP-143** stick-abort honesty from mop91/mop98; Keep-safe Undo + ASK JON
 PC; no invented audible claims).
@@ -563,7 +564,12 @@ coexist dest **36**; tip-ready only — no invented audible). **After** that
 PHAS session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #8 SPOS**
 ([MOP-150 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150) →
 [MOP-133](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133),
-coexist dest **37**; tip-ready only — no invented audible). Operator /
+coexist dest **37**; tip-ready only — no invented audible). **After** that
+SPOS session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #9 PROB**
+([MOP-151 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) →
+[MOP-134](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134),
+**MOP-143** strengthen; alone dest **30** OK; tip-ready only — no invented
+audible). Operator /
 resume / peeks:
 [Screen Off soft after RAM twins (MOP-116)](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
 [MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#tip24-inventory-mop-118),

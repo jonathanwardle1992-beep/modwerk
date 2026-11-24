@@ -21,7 +21,12 @@ tip-only; mop109 peeks; remapper + WAV from mop110):
 [MOP-133](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)
 — coexist MWMS dest **37**; remapper peeks at `0x400a2d6a`; no USB /
 Accept / catalog force-list in that tip. Leave PHAS / TLEN / TSTR / RST /
-PROB siblings alone. No invented SPOS audible claims.
+PROB siblings alone. No invented SPOS audible claims. Post-SPOS handoff
+(tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC, next USB is #9
+PROB —
+[MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)
+→ [MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+(**MOP-143**).
 
 Catalogue still needs measured cycles, audible address-mode proof, a filled
 `tests.qualification`, monochrome `media/` OT UI with provenance, and Keep-safe

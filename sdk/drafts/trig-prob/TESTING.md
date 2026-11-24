@@ -10,13 +10,23 @@ Screen Off notes). See
 Links MOP-100 queue + MOP-81/86/90 catalog gates. **No twin / Accept /
 force-list** in this tip; cites mop98 stick-abort honesty (do not re-run).
 
+### MOP-151 post-SPOS handoff (pointer, tip-only)
+
+After SPOS Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #9 PROB**
+(this tip / MOP-134 + **MOP-143**; alone dest **30** OK). Hub handoff:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151).
+Executable trial remains MOP-134. **No twin / Accept / force-list**; no
+invented audible claims; leave mop98 twin alone.
+
 ### MOP-134 queue #9 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for PROB — **next USB after the SPOS tip**
-(mop110 / #78). Stitches mop111 peeks + MOP-97 histogram + MOP-91
-stuck-sample + mop98 stick-abort honesty + drop-preflight + WAV plan;
-alone dest **30** OK (coexist dial only if peers needed). **MOP-143**
-strengthens abort honesty on that sheet. Hub:
+(mop110 / #78; handoff
+[MOP-151](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)).
+Stitches mop111 peeks + MOP-97 histogram + MOP-91 stuck-sample + mop98
+stick-abort honesty + drop-preflight + WAV plan; alone dest **30** OK
+(coexist dial only if peers needed). **MOP-143** strengthens abort honesty
+on that sheet. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
 **No twin / Accept / force-list** in this tip; Keep-safe Undo + ASK JON PC.
 

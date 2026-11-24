@@ -19,6 +19,13 @@ After PHAS Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #8 SPOS**
 Executable trial remains MOP-133. **No twin / Accept / force-list**; no
 invented audible claims.
 
+### MOP-151 post-SPOS handoff (pointer, tip-only)
+
+After SPOS Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #9 PROB**
+(MOP-134 tip / **MOP-143** strengthen; alone dest **30** OK). Hub handoff:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151).
+**No twin / Accept / force-list**; no invented audible claims.
+
 ### MOP-133 queue #8 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for SPOS — **next USB after the PHAS tip**
