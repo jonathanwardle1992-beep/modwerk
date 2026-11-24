@@ -114,7 +114,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-71: after_store sw_on_store → tr+0x52 (base owns store). MOP-61 lea-free contribute; MOP-48 ot_lfo_pmtr_dest (SWING 33). Audible swing / Keep / catalog open. Drafts-only.",
+    "summary": "MOP-71: after_store sw_on_store → tr+0x52 (base owns store). MOP-103 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 SWING 33. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
     "gates": [

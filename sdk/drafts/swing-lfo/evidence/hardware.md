@@ -19,7 +19,8 @@ package `b20cbeb6…`, pad_to=8 dest lea, 10 s `device try` + Undo on base
 
 1. Tip-matched private rebuild of contribute `unit.s` (SWING=33) when the
    twin host changes.
-2. Audible swing energy move under Undo (null delta allowed; do not invent).
+2. Audible swing energy move under Undo (null delta allowed; do not invent) —
+   Keep-safe protocol tip: [next-audible-fixture-mop103-2026-11-24.md](next-audible-fixture-mop103-2026-11-24.md).
 3. PMTR label formatter / UI captures for index 33; then promote + catalog
    list after owner review.
 4. Keep only if separately authorized.

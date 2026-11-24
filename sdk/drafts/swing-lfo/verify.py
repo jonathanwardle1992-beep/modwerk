@@ -6,5 +6,5 @@ print(
 )
 print(
     "swing-lfo: lea-free after MOP-61; base owns 0x4000d042 and 0x4000d07a; "
-    "audible swing still open"
+    "audible swing still open (MOP-103 fixture tip; MOP-84 gate closed)"
 )

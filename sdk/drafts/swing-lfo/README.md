@@ -13,7 +13,9 @@ Production target is PMTR **SWING = 33**. MOP-71 publish uses contribute
 `after_store` → `sw_on_store` (base owns the dest store). Early USB Undo
 of an index-31 stub is retained under
 `evidence/usb-ram-trial-2026-11-22.md`. **Not** listed in
-`sdk/catalog.json` (no force-list) until audible swing lands. See
+`sdk/catalog.json` (no force-list) until audible swing lands. Keep-safe
+audible protocol tip: [MOP-103 fixture](evidence/next-audible-fixture-mop103-2026-11-24.md)
+(queue lever #1 after MOP-100; catalog gate MOP-84). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Swing LFO thumbnail: track swing grid feeding LFO PMTR SWING](presentation/thumbnail.svg)

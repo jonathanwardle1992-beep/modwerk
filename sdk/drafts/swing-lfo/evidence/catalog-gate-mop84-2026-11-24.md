@@ -20,7 +20,9 @@ Byte publish is not an audible claim. Do not force-list.
 
 Undo-only fixture where track swing **sounds** different at low vs high SWING
 (or vs stock). Warn: RAM twin without Screen Off softs UP+NO (MOP-76).
-Never lifecycle.
+Never lifecycle. Concrete Keep-safe protocol (peeks + WAV plan, tip-only):
+[`next-audible-fixture-mop103-2026-11-24.md`](next-audible-fixture-mop103-2026-11-24.md)
+(MOP-103; ordered as lever #1 in the MOP-100 audible USB queue).
 
 ## Docs touched
 
