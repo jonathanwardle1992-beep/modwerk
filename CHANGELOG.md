@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-112): index landed audible USB tip fixtures on the MOP-100 queue
+  (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — links mop103…mop110 paths for
+  SWING/TSPD/SLIC/TLEN/TSTR/RST/PHAS/SPOS; PROB row keeps a MOP-111 TODO.
+  No USB twin / Accept / catalog pin; leaves mop98 twin and draft CHANGELOGs
+  alone.
+
 - Draft `time-stretch` (MOP-107): tip-only Keep-safe Undo audible protocol for
   queue lever #5 TSTR — `evidence/next-audible-fixture-mop107-…` (preflight
   peeks on live SRC SETUP / `after_store` / `xs_tstr_w`, WAV A/B compare plan,
