@@ -22,7 +22,7 @@ BASE = 0x40000400
 # Count / formatter / beq are base-owned after #21/#23 — not in this package.
 SITES = (
     ("ts_dest_audio lea+cmpi (USB keeps; base owns after MOP-39)", 0x4000D042, 8, "audio LFO destination lea+cmpi → ts_dest_audio (pad_to=8)"),
-    ("ts_lfo_store", 0x4000D07A, 6, "audio LFO store + next insn → ts_lfo_store (confirm span)"),
+    ("ts_after_store span (hash only; do not Detour)", 0x4000D07A, 6, "stock store span — base mw_lfo_pmtr_store + contribute after_store → ts_on_store"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 
@@ -52,7 +52,7 @@ def main() -> int:
         print(f'stock_guard({addr:#x}, {length}, "{sha}")')
         print()
     print("# Count poke alone is 30→35; sink 30..33 (PROB/RST/SLIC/SWING). Prefer base PMTR table.")
-    print("# Wire ts_lfo_store only after confirming the 6-byte store span rejoin at 0x4000d080.")
+    print("# Do not wire a private 0x4000d07a / ts_lfo_store detour — base mw_lfo_pmtr_store + contribute after_store (MOP-71/92).")
     return 0
 
 

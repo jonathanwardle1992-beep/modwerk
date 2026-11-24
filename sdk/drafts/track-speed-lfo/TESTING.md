@@ -2,7 +2,8 @@
 
 ### MOP-92 store-claim hygiene (docs-only, no twin)
 
-Stale “wire `ts_lfo_store` / store deferred” tips corrected: base owns the
+Stale “wire `ts_lfo_store` / store deferred” tips corrected (MOP-92/93,
+including `fill_guards.py`): base owns the
 dest store; MOP-71 `ts_on_store` is the publish path. Next gate remains
 audible TSPD / PER TRACK (MOP-84). No Accept / catalog pin.
 
