@@ -14,6 +14,14 @@
   invented cycle counts. (`performance.json` method still cites mop168 §2,
   which points at this recipe.)
 
+- Docs (MOP-169): SPOS words dig on tip remapper twin `775d9322…` — tip dual
+  fires `after_store` (Δ 7543) with PMTR **37** / enArmed while `sp_pos_w`
+  stays unique=1 at `0x4000`; tip alone dial-max **30**; mop157 Detour on
+  tip twin refusal **9**; Undo `[]`; no Accept. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS + draft seq-pos
+  evidence (`usb-words-dig-mop169-2026-11-24.md`) / README / TESTING /
+  CHANGELOG. Catalog stays **SHUT**.
+
 - Docs (MOP-168): SPOS tip-docs for `tests.qualification` stub fill path
   (owner-reviewable structure bound to mop157 identity; no invented
   numbers) + remaining eligibility notes — ColdFire cycles /

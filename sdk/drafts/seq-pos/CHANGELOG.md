@@ -13,6 +13,15 @@ added when the module is catalog-listed.
   `cycles-performance-plan-mop170-2026-11-24.md`. No USB / Accept /
   force-list; no invented cycle counts.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-169)
+
+- USB words dig on tip remapper twin `775d9322…`: tip dual remapper
+  `4ef940ac7942`, dial-max / PMTR **37**, enArmed, `mw_lfo_dbg` afterStore
+  Δ **7543**, yet `sp_pos_w` unique=1 stuck at **`0x4000`**. Tip alone
+  dial-max **30** (cannot reach SPOS). mop157 Detour 620 B → refusal **9**
+  on tip twin. Words-move remains Detour-path-only (mop157). Undo `[]`;
+  no Accept. Evidence `usb-words-dig-mop169-2026-11-24.md`. Catalog SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-168)
 
 - Tip-docs: `tests.qualification` stub fill path (owner-reviewable

@@ -1588,13 +1588,22 @@ did not move**; WAV onset Δ −2878 recorded without dual-install audible
 claim; Undo `[]`; no Accept. Evidence:
 [`usb-dual-install-mop167-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md).
 
+**MOP-169 dug the frozen words** on the same tip twin: tip dual still
+tip-matched remapper + PMTR **37** + **enArmed**, and `mw_lfo_dbg`
+**afterStore Δ 7543** under PLAY, yet `sp_pos_w` stayed unique=1 at
+**`0x4000`**. Tip alone cannot dial past **30**. mop157 Detour 620 B on
+this twin → **refusal 9** (owned site) — Detour control not runnable here.
+Words-move remains Detour-path-only (mop157). Undo `[]`; no Accept.
+Evidence:
+[`usb-words-dig-mop169-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md).
+
 **Remaining gates vs Keep catalog SHUT (cite only — no invented claims):**
 
 | Gate | Status |
 | --- | --- |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
-| Dual-install words-move peek | **Open** (mop167: unique=1) |
+| Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; after_store live) |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — path [MOP-168](#spos-qualification-stub-fill-path-mop-168) |

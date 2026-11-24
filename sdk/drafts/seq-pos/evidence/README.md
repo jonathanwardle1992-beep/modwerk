@@ -15,6 +15,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop157-2026-11-24.md` | MOP-157: coexist Undo WAV A/B — mop73 620 B, PMTR 37, peeks moved, onset −254 → audibleProven; Detour-on-twin honesty (MOP-166); Undo `[]`; no Accept |
 | `dual-install-keep-proof-mop166-2026-11-24.md` | MOP-166: tip-only Play Modes order 40 + SPOS order 50 Keep proof protocol on tip-matched `ev_audio_step` (no private Detour); remaining gates noted |
 | `usb-dual-install-mop167-2026-11-24.md` | MOP-167: ran mop166 sheet — inventory dual + tip remapper `4ef940ac7942`; dial-max 37; enArmed; words **not** moved; Undo `[]`; no Accept |
+| `usb-words-dig-mop169-2026-11-24.md` | MOP-169: tip dual afterStore Δ 7543 / words frozen `0x4000`; tip alone dial-max 30; Detour on tip twin refusal 9; Undo `[]`; no Accept |
 | `qualification-fill-path-mop168-2026-11-24.md` | MOP-168: tip-only `tests.qualification` stub fill path (mop157-bound identity; no invented numbers) + ColdFire cycles plan + SETUP PMTR monochrome / `capture.json` provenance; gates stay open |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
@@ -40,7 +41,8 @@ next USB is #9 PROB —
 (**MOP-143**).
 
 Catalogue still needs measured cycles, tip-matched **words-move** under
-dual-install (mop167 inventory/remapper half landed), a filled
+dual-install (mop167 inventory/remapper half landed; mop169: after_store
+live / words still `0x4000`), a filled
 `tests.qualification`, monochrome `media/` OT UI with provenance, and
 owner-approved Play Modes `runtime.json` before pin (alone dial-max blocks
 dest **37** until coexist — MOP-68 / MOP-122 ABI). Base event landed

@@ -20,7 +20,8 @@ Protocol: [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-pro
 | Accept / lifecycle / catalog | **none** |
 
 **Inventory dual + tip-matched remapper (no private Detour): proven.**  
-**Full mop166 peek gate (words move): not met this run** — leave dualInstallProven false for that half. Catalog stays **SHUT**.
+**Full mop166 peek gate (words move): not met this run** — leave dualInstallProven false for that half. Catalog stays **SHUT**.  
+Follow-up dig: [`usb-words-dig-mop169-2026-11-24.md`](usb-words-dig-mop169-2026-11-24.md) (after_store live; words still `0x4000`).
 
 ## Packages (private, tip-matched)
 

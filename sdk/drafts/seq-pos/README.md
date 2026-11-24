@@ -22,7 +22,9 @@ do **not** invent readiness. Checklist:
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification / cycles / SETUP provenance fill path
-[MOP-168](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
+[MOP-168](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
+words dig (tip remapper after_store live / words frozen `0x4000`)
+[MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

@@ -8,7 +8,9 @@ Host tip after #134 (`ffbdad23e`; main later may move). Hub already lists
 **Docs only when written** — no Accept, no lifecycle, no
 `sdk/catalog.json` force-list. Do **not** invent peeks / WAV here.
 **MOP-167 ran this sheet:** [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md)
-(inventory dual + tip remapper proven; words-move open).
+(inventory dual + tip remapper proven; words-move open).  
+**MOP-169 dug words:** [`usb-words-dig-mop169-2026-11-24.md`](usb-words-dig-mop169-2026-11-24.md)
+(after_store Δ 7543; words frozen `0x4000`; Detour control refusal 9).
 
 ## Why this note
 
