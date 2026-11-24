@@ -11,8 +11,10 @@ slot). Original OS 1.40C.
 **Draft.** Source and documentation are in the tree; stock-guard hashes,
 native packages, emulator and hardware evidence are not done yet. The
 module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+configurator until those land. Keep-safe audible protocol tip:
+[MOP-108 fixture](evidence/next-audible-fixture-mop108-2026-11-24.md)
+(queue lever #6 after MOP-100; catalog gate MOP-84). See
+[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Reset thumbnail: LFO rising edge resetting a track playhead to step 1](presentation/thumbnail.svg)
 

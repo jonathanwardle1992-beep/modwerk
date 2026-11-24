@@ -1,5 +1,14 @@
 # Seq Reset testing
 
+### MOP-108 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#6 RST**: preflight
+peeks (`after_store` → `sr_on_store`, rising-edge / `sr_prev`, step clear
+sites), WAV A/B compare plan, twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop108-2026-11-24.md`](evidence/next-audible-fixture-mop108-2026-11-24.md).
+Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
+in this tip; leaves TSPD / TLEN / TSTR siblings alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **RST is lever #6**. Shared note:

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Draft `seq-reset` (MOP-108): tip-only Keep-safe Undo audible protocol for
+  queue lever #6 RST — `evidence/next-audible-fixture-mop108-…` (preflight
+  peeks on `sr_on_store` / rising-edge / step clear sites, WAV A/B compare
+  plan, MOP-76 twin trap). Links MOP-100 queue + MOP-84 catalog gate. No USB
+  twin / Accept / catalog pin; leaves TSPD / TLEN / TSTR siblings alone.
+
 - Draft `slice-num` (MOP-105): tip-only Keep-safe Undo audible protocol for
   queue lever #3 SLIC — `evidence/next-audible-fixture-mop105-…` (preflight
   peeks on live SRC SETUP / `after_store` / `sn_slic_w`, WAV A/B compare plan,
