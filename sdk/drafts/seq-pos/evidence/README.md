@@ -13,6 +13,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `next-audible-fixture-mop110-2026-11-24.md` | MOP-110: Keep-safe Undo audible protocol (remapper peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-83 gate + MOP-92/101/102; tip-only. MOP-133: prefer coexist MWMS (alone dial-max 30 vs dest 37) |
 | `usb-audible-mop157-2026-11-24.md` | MOP-157: coexist Undo WAV A/B — mop73 620 B, PMTR 37, peeks moved, onset −254 → audibleProven; Detour-on-twin honesty (MOP-166); Undo `[]`; no Accept |
 | `dual-install-keep-proof-mop166-2026-11-24.md` | MOP-166: tip-only Play Modes order 40 + SPOS order 50 Keep proof protocol on tip-matched `ev_audio_step` (no private Detour); remaining gates noted; **not** run |
+| `qualification-fill-path-mop168-2026-11-24.md` | MOP-168: tip-only `tests.qualification` stub fill path (mop157-bound identity; no invented numbers) + ColdFire cycles plan + SETUP PMTR monochrome / `capture.json` provenance; gates stay open |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,
@@ -26,6 +27,8 @@ Accept / catalog force-list in that tip. Leave PHAS / TLEN / TSTR / RST /
 PROB siblings alone. SPOS audible claim landed (mop157 / #130); tip
 strengthen (mop157 honesty + dual-install protocol):
 [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
+Qualification / cycles / SETUP provenance fill path:
+[MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)

@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Docs (MOP-168): SPOS tip-docs for `tests.qualification` stub fill path
+  (owner-reviewable structure bound to mop157 identity; no invented
+  numbers) + remaining eligibility notes — ColdFire cycles /
+  `performance.json` plan (ot_emu / cfmeter / `perf:audit`) and SETUP
+  PMTR=SPOS monochrome `media/` + `capture.json` provenance path.
+  Gates stay open; catalog still **SHUT**. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS pointer + draft
+  seq-pos evidence
+  (`qualification-fill-path-mop168-2026-11-24.md`) / README / TESTING /
+  CHANGELOG. Tip-docs only; no USB twin / Accept / catalog force-list; no
+  invented cycle counts or SETUP label claims.
+
 - Docs (MOP-166): SPOS tip strengthen for publishability — mop157 honesty
   (remapper Detour-on-twin ≠ tip-matched base `ev_audio_step`; jump-colour
   unverified; peeks ≠ audible) + dual-install Keep proof protocol tip

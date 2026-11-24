@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-168)
+
+- Tip-docs: `tests.qualification` stub fill path (owner-reviewable
+  structure bound to mop157 identity; no invented numbers) + remaining
+  eligibility notes — ColdFire cycles / `performance.json` plan and SETUP
+  PMTR=SPOS monochrome `media/` + `capture.json` provenance path. Gates
+  stay open; catalog still **SHUT**. Hub MOP-168; evidence
+  `qualification-fill-path-mop168-2026-11-24.md`. No USB / Accept /
+  force-list; no invented cycle counts or SETUP label claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-166)
 
 - Tip-docs strengthen for publishability: mop157 honesty (remapper

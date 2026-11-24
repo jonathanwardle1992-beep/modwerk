@@ -102,9 +102,9 @@ relabel mop157 onset Δ as dual-install proof.
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
 | Tip-matched base remapper (no private Detour) | **Open** (mop157 Detour-on-twin) |
 | Dual-install Keep proof (this sheet) | **Open** — protocol only |
-| `tests.qualification` + owner review | **Not started** |
-| Measured cycles (`performance.json`) | **Unmeasured** |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** |
+| `tests.qualification` + owner review | **Not started** — fill path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
+| Measured cycles (`performance.json`) | **Unmeasured** — plan [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -113,7 +113,9 @@ relabel mop157 onset Δ as dual-install proof.
 - Claim honesty: [`usb-audible-mop157-2026-11-24.md`](usb-audible-mop157-2026-11-24.md)
 - Catalog ceiling: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Audible fixture: [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
+- Qualification / cycles / SETUP path: [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md)
 - Remapper lineage: MOP-92 · MOP-101 · MOP-102
 - Hub trial: [MOP-133](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)
 - Hub strengthen: [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
+- Hub fill path: [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168)
 - Soft UP+NO: MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`
