@@ -147,10 +147,15 @@ MOP-83 gates.
 
 | Already true | Still open |
 | --- | --- |
-| Keep-safe Undo coexist audible (onset Δ −254) | Jump colour; tip-matched remapper |
+| Keep-safe Undo coexist audible (onset Δ −254) | Jump colour |
 | Coexist dial-max **38** / PMTR **37** | Alone dial-max **30** (needs coexist for SETUP) |
-| Peeks / `sp_en` arm | Dual-install Keep proof (PM + SPOS) |
-| Claim + Undo `[]` honesty | Measured cycles; filled qualification; SETUP media |
+| Tip-matched remapper + dual inventory (mop167) | Dual-install **words-move** (mop169) |
+| SETUP PMTR=SPOS label (mop172) | Toast pages; measured cycles; filled qualification |
+
+**Expanded recipe (MOP-176):** QLR-shaped ordered fill (anti-patterns,
+identity command, coldfire cycles / memory / hardware / docs / placement)
+— still no invented numbers:
+[`qualification-fill-recipe-mop176-2026-11-24.md`](qualification-fill-recipe-mop176-2026-11-24.md).
 
 ## 2. Cycles plan (`evidence/performance.json`)
 
@@ -240,7 +245,7 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
-| `tests.qualification` + owner review | **Not started** — fill path documented (this sheet) |
+| `tests.qualification` + owner review | **Not started** — outline this sheet; full recipe [mop176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Unmeasured** — outline here; full recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
@@ -256,6 +261,8 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 
 Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)
 (prior [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173)).
+Qualification fill recipe after this tip:
+[MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176).
 
 ## Cross links
 
@@ -265,8 +272,10 @@ Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publis
 - Cycles stub: [`performance.json`](performance.json)
 - Cycles recipe: [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md)
 - SETUP provenance recipe: [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](setup-pmtr-provenance-plan-mop171-2026-11-24.md)
+- Qualification fill recipe: [`qualification-fill-recipe-mop176-2026-11-24.md`](qualification-fill-recipe-mop176-2026-11-24.md)
 - Qualification scaffold: [`../qualification.example.json`](../qualification.example.json)
 - Hub strengthen: [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
 - Hub this tip: [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168)
+- Hub fill recipe: [MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176)
 - Hub cycles tip: [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170)
 - Hub SETUP tip: [MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171)

@@ -466,6 +466,7 @@ mop157; tip strengthen
 **Proven** mop167 / words frozen tip remapper mop169; qualification /
 cycles tip paths
 [MOP-168](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168) /
+[MOP-176](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176) /
 [MOP-170](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170);
 SETUP recipe
 [MOP-171](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);

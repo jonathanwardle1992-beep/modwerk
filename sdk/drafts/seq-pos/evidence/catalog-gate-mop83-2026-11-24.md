@@ -2,12 +2,12 @@
 
 Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
 MOP-167 dual-install inventory/remapper + MOP-169 words dig + MOP-168
-qualification fill path + MOP-170 ColdFire cycles / `performance.json`
-recipe + MOP-171 SETUP PMTR monochrome / `capture.json` recipe +
-MOP-172 SETUP hardware capture + **MOP-174** hub sync. Docs refresh after
-#130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 / #141 / #142 /
-#143; **no** twin / Accept / lifecycle / `sdk/catalog.json` force-list from
-this note.
+qualification fill path + MOP-176 QLR-shaped fill recipe + MOP-170 ColdFire
+cycles / `performance.json` recipe + MOP-171 SETUP PMTR monochrome /
+`capture.json` recipe + MOP-172 SETUP hardware capture + **MOP-174** hub
+sync. Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 /
+#140 / #141 / #142 / #143 / #144; **no** twin / Accept / lifecycle /
+`sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
 
@@ -22,7 +22,7 @@ this note.
 | Measured cycles (`performance.json`) | **Unmeasured** (all null; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md)) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); toasts still open) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
-| `tests.qualification` filled + owner review | Not started (example stub only; fill path MOP-168) |
+| `tests.qualification` filled + owner review | Not started (example stub only; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md)) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
@@ -55,8 +55,10 @@ Hub sync after SETUP capture:
    [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md),
    [`usb-words-dig-mop169-2026-11-24.md`](usb-words-dig-mop169-2026-11-24.md).
 2. Owner-reviewed `tests.qualification` bound to mop157 identity (no
-   invented numbers) — fill path tip:
-   [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md).
+   invented numbers) — outline tip:
+   [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md);
+   QLR-shaped fill recipe:
+   [`qualification-fill-recipe-mop176-2026-11-24.md`](qualification-fill-recipe-mop176-2026-11-24.md).
    Measured ColdFire cycles — recipe tip:
    [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md).
 3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
@@ -71,8 +73,8 @@ Audible fixture retained:
 ## Docs touched
 
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
-- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-170 /
-  MOP-171 / MOP-172 / MOP-173 / **MOP-174**)
+- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-176 /
+  MOP-170 / MOP-171 / MOP-172 / MOP-173 / **MOP-174**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

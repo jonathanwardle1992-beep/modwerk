@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-176): SPOS tip strengthen — QLR-shaped `tests.qualification`
+  fill recipe after MOP-168 §1 (anti-patterns, identity command, coldfire
+  cycles → mop170, memory region names, hardware functional shape, docs
+  write-back); leave object absent; no invented numbers; catalog still
+  **SHUT**. Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-176) +
+  HARDWARE_TRAPS pointer + draft seq-pos evidence
+  (`qualification-fill-recipe-mop176-2026-11-24.md`) / README / TESTING /
+  CHANGELOG. Tip-docs only; no USB twin / Accept / catalog force-list.
+
 - Docs (MOP-174): hub sync SPOS publishability gates after mop172 SETUP
   PMTR=SPOS hardware capture — SETUP label **Proven** (toasts open);
   words-move still **Open**; qualification / cycles tip **paths** only;

@@ -106,7 +106,7 @@ relabel mop157 onset Δ as dual-install proof.
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
-| `tests.qualification` + owner review | **Not started** — fill path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
+| `tests.qualification` + owner review | **Not started** — outline [MOP-168](qualification-fill-path-mop168-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |

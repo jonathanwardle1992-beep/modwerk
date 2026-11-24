@@ -159,7 +159,7 @@ honest until the session exists.
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** — [mop167](usb-dual-install-mop167-2026-11-24.md) / [mop169](usb-words-dig-mop169-2026-11-24.md) afterStore live / words frozen `0x4000` |
-| `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) fill path |
+| `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) outline; [mop176](qualification-fill-recipe-mop176-2026-11-24.md) recipe |
 | Measured cycles (`performance.json`) | **Unmeasured** — [mop170](cycles-performance-plan-mop170-2026-11-24.md) recipe |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe this sheet) |
 | `sdk/catalog.json` | **Must stay absent** |

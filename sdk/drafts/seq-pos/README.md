@@ -24,6 +24,8 @@ tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
 [MOP-168](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
+qualification fill recipe
+[MOP-176](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176);
 words dig (tip remapper afterStore live / words frozen `0x4000`)
 [MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md);
 cycles recipe
@@ -121,7 +123,9 @@ that word and sets enable.
 See [TESTING.md](TESTING.md). No performance record or hardware report
 yet; add `evidence/performance.json` from the coldfire perf:audit
 template when measurements exist. Qualification stub fill path (tip-only, no invented numbers):
-[evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md).
+[evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md);
+QLR-shaped fill recipe:
+[evidence/qualification-fill-recipe-mop176-2026-11-24.md](evidence/qualification-fill-recipe-mop176-2026-11-24.md).
 ColdFire cycles / `performance.json` recipe (still unmeasured):
 [evidence/cycles-performance-plan-mop170-2026-11-24.md](evidence/cycles-performance-plan-mop170-2026-11-24.md).
 SETUP PMTR monochrome / `capture.json` recipe:

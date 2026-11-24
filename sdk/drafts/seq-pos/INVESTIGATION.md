@@ -119,6 +119,8 @@ Modes dual-install **words-move** remains a coexistence publication gap
 `evidence/dual-install-keep-proof-mop166-2026-11-24.md`). Also open:
 `tests.qualification`, standalone Play Modes Detours — fill path tip
 MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
+QLR-shaped fill recipe tip MOP-176
+(`evidence/qualification-fill-recipe-mop176-2026-11-24.md`);
 measured ColdFire cycles — recipe tip MOP-170
 (`evidence/cycles-performance-plan-mop170-2026-11-24.md`). SETUP PMTR=SPOS
 label **Proven** mop172 (`evidence/usb-setup-pmtr-mop172-2026-11-24.md`;
@@ -148,6 +150,8 @@ no behaviour change in this tip.
 - Owner-reviewed `tests.qualification` + measured cycles before any catalog
   pin (audible half already landed: mop157); qualification fill path tip
   MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
+  QLR-shaped fill recipe tip MOP-176
+  (`evidence/qualification-fill-recipe-mop176-2026-11-24.md`);
   cycles recipe tip MOP-170
   (`evidence/cycles-performance-plan-mop170-2026-11-24.md`); audible
   protocol tip retained in
