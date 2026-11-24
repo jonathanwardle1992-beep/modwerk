@@ -1,15 +1,25 @@
 # Seq Pos testing
 
+### MOP-189 Play Modes 0.2.1 dual-install USB verify (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin `775d9322…` tip dual after mop188 tip (#158 /
+`96c633d09`). Source-built Play Modes **0.2.1** `runtime.json` package +
+draft SEQ POS + LFO peers: inventory dual; remapper `4ef940ac7942`;
+dial/PMTR **37**; words unique **25** / afterStore **35664**; runtime
+path **live**. Undo `[]`; **ASK JON PC**. No Accept. Evidence:
+[`evidence/usb-playmodes-dual-mop189-2026-11-24.md`](evidence/usb-playmodes-dual-mop189-2026-11-24.md).
+Catalog **SHUT**.
+
 ### MOP-187 hub sync after toast re-probe miss + qual stub (pointer, tip-only)
 
 After mop185 FUNC+TRACK toast USB TRACK-held re-probe miss + mop186
 qualification stub fill: consolidate remaining gates — dual-install
 remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
 (mop181); SETUP PMTR **Proven** (mop172); toast FUNC+TRACK **Open/miss**
-(mop175 + mop185); Detours → `runtime.json` **Tip landed** (mop188;
-USB verify pending; published 0.1.1 `.mwrm` still Detours); qualification
-**Partial stub** / `tests.qualification` **pending owner** (mop186);
-catalog **SHUT**. Hub:
+(mop175 + mop185); Detours → `runtime.json` **Tip landed** (mop188) /
+USB **Proven** (mop189; published 0.1.1 `.mwrm` still Detours);
+qualification **Partial stub** / `tests.qualification` **pending owner**
+(mop186); catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187).
 Prior stamp:
 [MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).

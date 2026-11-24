@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-189): Keep-safe USB Undo dual-install verify after Play Modes
+  0.2.1 tip (#158 / `96c633d09`) — tip twin tip dual: source-built 0.2.1
+  `runtime.json` package + draft SEQ POS; inventory dual; remapper
+  `4ef940ac7942`; dial/PMTR **37**; words unique **25** / afterStore
+  **35664**; runtime path **live**; Undo `[]`; ASK JON PC; no Accept.
+  Catalog **SHUT**. Evidence
+  `sdk/drafts/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md`.
+
 - Play Modes 0.2.1-experimental (MOP-188): runtime package only — on a
   Modwerk base that owns `0x400a2d6a`, subscribe to `ev_audio_step` (order
   40) instead of Detouring (`runtime.json` replaces `pm_audio_step`;
@@ -10,7 +18,7 @@
   subscribe/callWrappers retired. Owner `sdk/playmodes-build-approval.json`
   bound to exact version/`sourceSha256`; OT UI retained at 0.2.0. Published
   standalone 0.1.1 `.mwrm` still Detours (`lagsBehind` 0.2.1). Hub remaining
-  gate: Detours **Tip landed** (USB Undo dual-install verify follows tip).
+  gate: Detours **Tip landed**; USB Undo dual-install **Proven** (mop189).
   Catalog **SHUT**. Evidence
   `sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md`.
   No Accept / lifecycle / force-list.

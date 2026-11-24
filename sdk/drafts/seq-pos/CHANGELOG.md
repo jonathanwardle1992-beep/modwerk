@@ -3,14 +3,23 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-189)
+
+- Keep-safe USB Undo dual-install verify after Play Modes 0.2.1 tip
+  (#158 / `96c633d09`): tip twin `775d9322…` tip dual; source-built PM
+  0.2.1 `runtime.json` (15998 B) + draft SEQ POS; inventory dual;
+  remapper `4ef940ac7942`; dial/PMTR **37**; words unique **25** /
+  afterStore **35664**; runtime path **live**; Undo `[]`; ASK JON PC; no
+  Accept. Evidence `usb-playmodes-dual-mop189-2026-11-24.md`. Catalog SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-187)
 
 - Tip-docs hub sync after mop185 FUNC+TRACK toast USB TRACK-held re-probe
   miss + mop186 qualification stub fill: catalog-gate + remaining-gate
   tables now show remapper+words-move **Proven** (mop167/184); stress
   ≥60 s **Proven** (mop181); SETUP PMTR **Proven** (mop172); toast
-  **Open/miss** (mop175 + mop185); Detours → `runtime.json` **Stalled**
-  (mop183; needs owner Play Modes approval); qualification **Partial
+  **Open/miss** (mop175 + mop185); Detours → `runtime.json` then **Tip
+  landed** (mop188) / USB **Proven** (mop189); qualification **Partial
   stub** / `tests.qualification` **pending owner** (mop186); catalog
   still **SHUT**. Hub MOP-187; evidence `catalog-gate-mop83-2026-11-24.md`
   (+ cross-links). No USB / Accept / force-list; no invented readiness.

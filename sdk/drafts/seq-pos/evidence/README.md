@@ -29,6 +29,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-setup-pmtr-mop172-2026-11-24.md` | MOP-172: ran mop171 — tip dual PMTR **37**; hardware `ot-setup-pmtr-spos.png` + `capture.json`; Undo `[]`; no Accept |
 | `usb-toasts-miss-mop175-2026-11-24.md` | MOP-175: FUNC+TRACK toast USB miss — SRC/LEV / DISARM ALL; no `Tn SPOS` glyphs; Undo `[]`; no Accept |
 | `usb-toasts-reprobe-mop185-2026-11-24.md` | MOP-185: TRACK-held re-probe miss — AMP SETUP / RELOAD PAGE; mop175-shaped compare still SRC/LEV / DISARM ALL; Undo `[]`; no Accept |
+| `usb-playmodes-dual-mop189-2026-11-24.md` | MOP-189: Play Modes 0.2.1 runtime + SEQ POS dual-install USB **Proven** — remapper match; PMTR **37**; words unique **25**; Undo `[]`; no Accept |
 | `media/` | Twin/unit panel PNGs; publication SETUP PMTR=SPOS under `../media/` (mop172); toast pages USB miss (mop175/mop185) — still open |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,
