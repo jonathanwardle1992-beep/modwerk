@@ -9,13 +9,22 @@ twin-trap / Screen Off notes. See
 Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
 in this tip; leaves mop104 TSPD and mop98 twin alone.
 
+### MOP-142 post-SLIC handoff (pointer, tip-only)
+
+After SLIC Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #4 TLEN**
+(this tip; coexist dest **35**). Hub handoff:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-slic-handoff-to-queue-4-tlen-mop-142).
+Executable trial remains MOP-129. **No twin / Accept / force-list**; no
+invented audible claims.
+
 ### MOP-129 queue #4 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for TLEN — **next USB after SLIC #3**
 peeks (mop105; leave SLIC sibling tip alone). Prefer tip-matched
 **coexist MWMS** when dial needs peers (alone dial-max 30 vs dest **35**;
 same ABI as SWING MOP-122 / TSPD MOP-126 / #95/#96), mop106 peeks + WAV
-plan. Hub:
+plan. Handoff [MOP-142](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-slic-handoff-to-queue-4-tlen-mop-142);
+trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129).
 **No twin / Accept / force-list** in this tip.
 

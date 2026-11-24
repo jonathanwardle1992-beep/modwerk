@@ -11,10 +11,12 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-publish-mop72-2026-11-24.md` | MOP-72: coexist after_store publish — PMTR 35, words + `tr+0x50` moved; Undo; no Accept |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
-Executable next-USB trial sheet after SLIC #3 peeks (hub, tip-only; leave
-SLIC sibling alone):
+Post-SLIC handoff (tip-only): after SLIC peeks/WAV + Undo `[]` + Jon PC,
+next USB is #4 TLEN —
+[MOP-142](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-slic-handoff-to-queue-4-tlen-mop-142).
+Executable trial sheet (hub, tip-only; leave SLIC sibling alone):
 [MOP-129](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129)
-— coexist MWMS if dial needs peers; peeks from mop106; WAV plan; no USB /
+— coexist MWMS dest **35**; peeks from mop106; WAV plan; no USB /
 Accept / catalog force-list in that tip.
 
 Catalogue still needs measured cycles, an **audible** TLEN loop move

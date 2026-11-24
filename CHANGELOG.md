@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-142): clear post-SLIC handoff — after SLIC Undo peeks/WAV +
+  Undo `[]` + Jon PC, **next USB = queue #4 TLEN** (MOP-129 tip; coexist
+  dest **35**). Hub one short section + cross-links in
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` / HARDWARE_TRAPS / slice-num +
+  track-len TESTING. Tip-docs only; no USB twin / Accept / catalog
+  force-list; no invented audible claims.
+
 - Docs (MOP-141): one-page Keep-safe Undo **peeks** cheat for queue #3
   SLIC under coexist MWMS (dest **32**) — mop117-style; USB operator path
   after Jon PC unmistakable (peeks → MOP-128 WAV). Hub

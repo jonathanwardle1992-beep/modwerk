@@ -26,7 +26,11 @@ session** once SWING #1 is audibleProven (#97) and the TSPD tip landed
 (alone dial-max 30 vs dest **32**; same ABI as SWING MOP-122 / #95/#96),
 mop105 peeks + WAV plan. Start peeks from MOP-141; full trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
-**No twin / Accept / force-list** in this tip.
+**After** this SLIC session (peeks/WAV + Undo `[]` + Jon PC): next USB is
+#4 TLEN —
+[MOP-142 handoff](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-slic-handoff-to-queue-4-tlen-mop-142)
+→ MOP-129 (coexist dest **35**). **No twin / Accept / force-list** in this
+tip.
 
 ### MOP-100 audible USB queue (pointer)
 
