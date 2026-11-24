@@ -498,34 +498,47 @@ twins when the card set must be preserved; restore Keep separately on
 production when needed. Live-panel Accept on a twin is only safe when the
 card impact is understood or the Keep set is reinventoried first.
 
-**A RAM twin without Screen Off makes UP+NO look soft until Keep returns.**
-Observed 24 November 2026 (MOP-76): on twin `5dc7059c…` with inventory
-TRIG PROB only, USB `UP+NO` left the LCD lit; after power-cycle to Keep
-`eb667962…` (24 modules including Screen Off `66166c56` beside Mute Modes
-`73bab3b1`), the physical chord worked again. Mute Modes does not claim
-`key:UP+NO`, and Screen Off's blank flag is RAM-only by design (forgotten at
-power-on while the module stays Kept). Before calling Screen Off soft after
-a reboot, confirm Identify base and that inventory still names `screen-off`;
-do not diagnose Keep soft while a twin is still in RAM. Cross-links:
-[Screen Off soft after RAM twins (MOP-116)](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
-[MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#tip24-inventory-mop-118)
-(Mute Modes half),
-[MOP-114 resume](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114),
-[MOP-117 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117).
+**A RAM `--dev` twin with empty (or Screen-Off-free) inventory softens
+Screen Off `UP+NO` until Keep returns.** Observed 24 November 2026
+(MOP-76 / MOP-116 lineage): on twin `5dc7059c…` with inventory TRIG PROB
+only, USB `UP+NO` left the LCD lit; after a **physical** power-cycle to
+Keep `eb667962…` (inventory **24**, Screen Off `66166c56` beside Mute
+Modes `73bab3b1`), the physical chord worked again. Mute Modes does not
+claim `key:UP+NO`, and Screen Off's blank flag is RAM-only by design
+(forgotten at power-on while the module stays Kept) — soft means the
+hooks/module are absent from the live twin inventory, not a Keep-resident
+clash. Before calling Screen Off soft after a reboot, confirm Identify
+base is Keep and inventory still names `screen-off`; do not diagnose Keep
+soft while a twin digest is still in RAM.
 
 **Keep tip24 carries Mute Modes + Screen Off; empty `--dev` twins make both
 soft until power-cycle.** Observed across MOP-21 Keep restore and later
 twin sessions (MOP-118): healthy Keep `eb667962…` inventory **24** names
 Mute Modes `73bab3b1` and Screen Off `66166c56` together. A fresh RAM
-`--dev` twin boots with empty live inventory, so Mute Modes mute behaviour
-and the Screen Off chord are both absent (soft) until Jon power-cycles
-back to Keep — same restore path as the MOP-76 Screen Off trap,
-[MOP-116 Screen Off operator](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
+`--dev` twin boots with **empty** live inventory, so Mute Modes mute
+behaviour and the Screen Off chord are both absent (soft) until Jon
+power-cycles back to Keep — tip24 restores **only** after that physical
+PC, same path as the MOP-76 Screen Off trap.
+
+**Keep-safe twin leave (MOP-76 / MOP-116 / MOP-118).** After any RAM
+`--dev` twin session: **Undo → inventory `[]`**, leave the unit on that
+empty twin, then **ASK JON power-cycle** before the next twin **or**
+before judging Keep soft. **Never** Accept / lifecycle / `device
+lifecycle` during Keep-safe work (MOP-20 emptied Keep via `--accept` on
+an empty twin; accidental Accept also MOP-67 / MOP-74). Do **not** invent
+audible claims, force-list `sdk/catalog.json`, or treat this note as USB
+authorization. Hub after Jon PC: coexist dial-max for dest **31–38**
+(alone dial-max stays **30** —
+[MOP-122](OCTATRACK_LFO_PMTR_EXTENSION.md#alone-dial-max-30-vs-dest-33-mop-122);
+[ordered queue / MOP-136](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
+and **next USB = #3 SLIC**
+([MOP-128](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128);
+SWING+TSPD already **audibleProven**, SLIC tip-ready only). Operator /
+resume / peeks:
+[Screen Off soft after RAM twins (MOP-116)](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
+[MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#tip24-inventory-mop-118),
 [MOP-114 resume](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114),
-and
 [MOP-117 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117).
-This note is the Mute Modes / tip24 inventory half. No Accept /
-lifecycle / catalog force-list from the note alone.
 
 **MWMS whole-set baseline is the MWS1 journal digest, not the base hash.**
 On an empty `--dev` twin, `status` / Identify may show `active` equal to the
