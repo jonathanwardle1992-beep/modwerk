@@ -11,10 +11,13 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-publish-mop72-2026-11-24.md` | MOP-72: coexist after_store publish — PMTR 38, words + live SRC TSTR moved; Undo; no Accept |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
+Post-TLEN handoff (tip-only): after TLEN peeks/WAV + Undo `[]` + Jon PC,
+next USB is #5 TSTR —
+[MOP-146](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tlen-handoff-to-queue-5-tstr-mop-146).
 Executable next-USB trial sheet after TLEN tip / Keep restore (hub,
 tip-only):
 [MOP-130](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130)
-— coexist MWMS if dial needs peers; peeks from mop107; WAV plan; no USB /
+— coexist MWMS dest **38**; peeks from mop107; WAV plan; no USB /
 Accept / catalog force-list in that tip.
 
 Catalogue still needs measured cycles, an **audible** TSTR mode move
