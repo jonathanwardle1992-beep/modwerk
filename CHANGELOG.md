@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-117): one thin Keep-safe Undo peeks cheat-sheet for all nine
+  MOP-100 levers in queue order (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) —
+  SWING…PROB each point at landed `next-audible-fixture-mop*` peeks
+  (mop103…mop111). Catalog gates stay SHUT; no USB twin / Accept /
+  catalog force-list; leaves draft CHANGELOGs alone.
+
 - Docs (MOP-114): short Keep-safe twin resume checklist after Jon
   power-cycles (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — confirm Keep
   `eb667962` tip24 + Screen Off / inventory 24, then MOP-98 stuck-sample
