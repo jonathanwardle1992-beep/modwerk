@@ -15,10 +15,13 @@ incomplete) + **MOP-183** Play Modes Detours → `runtime.json`
 tip recipe (honest stall) + **MOP-184** words-move **Proven** +
 **MOP-186** qualification stub fill (cycles into example; object absent;
 pending owner) + **MOP-187** hub sync after mop185 toast re-probe miss +
-mop186 qual stub. Docs refresh after #130 / #131 / #133 / #136 / #137 /
-#138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 /
-#148 / #149 / #150 / #151 / #152 / #153 / #154 / #155 / #156; **no** Accept /
-lifecycle / `sdk/catalog.json` force-list from this note.
+mop186 qual stub + **MOP-188** Play Modes 0.2.1 `runtime.json` tip (#158) +
+**MOP-189** USB dual-install **Proven** (#159) + **MOP-190** hub sync after
+Play Modes tip + USB prove. Docs refresh after #130 / #131 / #133 / #136 /
+#137 / #138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 /
+#148 / #149 / #150 / #151 / #152 / #153 / #154 / #155 / #156 / #157 / #158 /
+#159; **no** Accept / lifecycle / `sdk/catalog.json` force-list from this
+note.
 
 ## Why catalog stays closed
 
@@ -42,7 +45,7 @@ bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
 **Proven** (mop184). SETUP label Proven ≠ toast USB miss ≠ qualification
 stub fill ≠ owner-reviewed `tests.qualification` ≠ catalog pin. Do not
 force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-187](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-190](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -55,12 +58,17 @@ Hub sync after cycles static:
 [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
 Hub sync after cycles measured:
 [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
-Play Modes Detours → `runtime.json` tip recipe (stalled):
-[MOP-183](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
+Play Modes Detours → `runtime.json` tip recipe (stalled then landed):
+[MOP-183](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183) /
+[MOP-188](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-188).
+USB dual-install after Play Modes 0.2.1:
+[MOP-189](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-021-dual-install-usb-mop-189).
 Qualification stub fill (cycles into example; object absent):
 [MOP-186](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186).
 Hub sync after toast re-probe miss + qual stub:
 [MOP-187](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187).
+Hub sync after Play Modes tip + USB prove:
+[MOP-190](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190).
 
 ## Shared session traps (still required)
 
@@ -109,7 +117,7 @@ Audible fixture retained:
 - Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-176 /
   MOP-170 / MOP-171 / MOP-172 / MOP-173 / MOP-174 / MOP-175 / MOP-177 /
   MOP-178 / MOP-179 / MOP-180 / MOP-182 / MOP-183 / MOP-184 / MOP-185 /
-  MOP-186 / MOP-187 / MOP-188 / **MOP-189**)
+  MOP-186 / MOP-187 / MOP-188 / MOP-189 / **MOP-190**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

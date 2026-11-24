@@ -500,8 +500,12 @@ qualification stub fill (cycles into example; object absent; pending owner)
 [MOP-186](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186);
 hub sync after toast re-probe miss + qual stub
 [MOP-187](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187);
+Play Modes Detours → `runtime.json` tip land
+[MOP-188](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-188);
 Play Modes 0.2.1 dual-install USB
 [MOP-189](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-021-dual-install-usb-mop-189);
+hub sync after Play Modes tip + USB prove
+[MOP-190](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

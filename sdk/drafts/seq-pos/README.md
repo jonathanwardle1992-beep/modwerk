@@ -19,12 +19,12 @@ Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 pending owner; dual-install **words-move Proven** mop184; measured/
 load/stress cycles **Filled (emulator)** mop178/179/181; inventory+
 remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172; toast
-**Open/miss** mop175 + mop185; Play Modes Detours **Tip landed** mop188
-(USB verify pending; 0.1.1 `.mwrm` still Detours); qualification
-**Partial stub** / pending owner mop186);
+**Open/miss** mop175 + mop185; Play Modes Detours → runtime **Proven**
+mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours / `lagsBehind`);
+qualification **Partial stub** / pending owner mop186);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-187](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-190](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -50,7 +50,10 @@ after cycles static
 prior [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182);
 [MOP-183](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183);
 [MOP-186](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186);
-current [MOP-187](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187).
+[MOP-187](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187);
+[MOP-188](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-188);
+[MOP-189](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-021-dual-install-usb-mop-189);
+current [MOP-190](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -105,10 +108,12 @@ that word and sets enable.
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
 - **Conflicts with Play Modes** while the **published** standalone 0.1.1
-  `.mwrm` still Detours the tick audio step remap site (`0x400a2d6a`).
-  MOP-183 tip recipe (stalled on owner-approved Play Modes version) would
-  drop that Detour for event packages; base owns `ev_audio_step` after
-  MOP-102 — see
+  `.mwrm` still Detours the tick audio step remap site (`0x400a2d6a`)
+  (`lagsBehind` 0.2.1). Tip Play Modes 0.2.1 drops that Detour for event
+  packages (`runtime.json` / mop188); USB dual-install **Proven** (mop189);
+  base owns `ev_audio_step` after MOP-102 — see
+  [evidence/playmodes-runtime-mop188-2026-11-24.md](evidence/playmodes-runtime-mop188-2026-11-24.md),
+  [evidence/usb-playmodes-dual-mop189-2026-11-24.md](evidence/usb-playmodes-dual-mop189-2026-11-24.md),
   [evidence/playmodes-runtime-mop183-2026-11-24.md](evidence/playmodes-runtime-mop183-2026-11-24.md),
   [evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md](evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md),
   [evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md](evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md),

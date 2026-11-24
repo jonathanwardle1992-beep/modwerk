@@ -113,7 +113,7 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-187). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-190). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
@@ -122,11 +122,12 @@ Modes dual-install inventory+remapper **Proven** mop167; words-move
 `qualification.example.json`; object absent); fill path tip MOP-168 /
 recipe MOP-176. ColdFire cycles **Filled (emulator)** (`static`/`measured`
 **752** mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181
-/#152). Play Modes Detours → `runtime.json` **Tip landed** mop188
-(`evidence/playmodes-runtime-mop188-2026-11-24.md`; Play Modes 0.2.1 +
+/#152). Play Modes Detours → `runtime.json` **Proven** mop188 tip +
+mop189 USB (`evidence/playmodes-runtime-mop188-2026-11-24.md` /
+`evidence/usb-playmodes-dual-mop189-2026-11-24.md`; Play Modes 0.2.1 +
 owner approval; published 0.1.1 `.mwrm` still Detours / `lagsBehind`;
-USB Undo verify follows tip; recipe mop183). SETUP PMTR=SPOS
-label **Proven** mop172; toast **Open/miss** mop175 + mop185. See
+recipe mop183). SETUP PMTR=SPOS label **Proven** mop172; toast
+**Open/miss** mop175 + mop185. See
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
@@ -167,13 +168,13 @@ no behaviour change in this tip.
 @ `0x4000`). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
-  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-187.
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-190.
 - FUNC+TRACK toast pages (SETUP Proven mop172; USB miss mop175; TRACK
   re-probe miss mop185) — recipe tip MOP-171
   (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).
-- Published standalone Play Modes 0.1.1 `.mwrm` → owner-approved package
-  rebuild after tip-recipe `runtime.json` (MOP-183; still Detours on the
-  published image until rebuild / USB verify).
+- Published standalone Play Modes 0.1.1 `.mwrm` still Detours
+  (`lagsBehind` 0.2.1) after tip-recipe `runtime.json` land + USB dual
+  **Proven** (mop188 / mop189; recipe mop183).
 
 ## Open questions
 
