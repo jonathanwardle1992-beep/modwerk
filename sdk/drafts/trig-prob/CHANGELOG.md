@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-151)
+
+- Tip-only post-SPOS handoff: after SPOS Undo peeks/WAV + Undo `[]` + Jon
+  PC, next USB is queue #9 PROB (this tip / MOP-134 + **MOP-143**; alone
+  dest **30** OK). Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-151).
+  No USB twin / Accept / catalog pin; no invented audible claims; leave
+  mop98 twin alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-143)
 
 - Tip-only strengthen of the queue #9 PROB Keep-safe Undo sheet (MOP-134):

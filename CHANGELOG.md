@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-151): clear post-SPOS handoff — after SPOS Undo peeks/WAV +
+  Undo `[]` + Jon PC, **next USB = queue #9 PROB** (MOP-134 tip /
+  **MOP-143** strengthen; alone dest **30** OK). Hub one short section +
+  cross-links in `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` / HARDWARE_TRAPS /
+  seq-pos + trig-prob TESTING. Tip-docs only; no USB twin / Accept /
+  catalog force-list; no invented audible claims.
+
 - Docs (MOP-149): clear post-TSTR handoff — after TSTR Undo peeks/WAV +
   Undo `[]` + Jon PC, **next USB = queue #6 RST** (MOP-131 tip; coexist
   dest **31**). Hub one short section + cross-links in

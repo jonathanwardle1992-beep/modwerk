@@ -344,7 +344,11 @@ force-list. **Next USB after Jon PC:** queue #5 **TSTR** —
 queue #8 **SPOS** —
 [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) →
 [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) (coexist dest
-**37**). No invented audible claims.
+**37**). **After** that SPOS session (peeks/WAV + Undo `[]` + Jon PC):
+queue #9 **PROB** —
+[MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
+[MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143**
+strengthen; alone dest **30** OK). No invented audible claims.
 
 | # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |
 | -: | ----- | ------------------- | --------------------------- | --------------- |
@@ -355,8 +359,8 @@ queue #8 **SPOS** —
 | 5 | **TSTR** | MOP-72 TSTR mode | [MOP-84 TSTR](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md) | **tip-ready for USB** — stretch colour OFF vs NORM/BEAT; [MOP-107 fixture](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md); post-TLEN handoff [MOP-146](#post-tlen-handoff-to-queue-5-tstr-mop-146); executable [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130) (coexist dest **38**; Keep-safe Undo + ASK JON PC); claim [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; cite only — hub sync separate); post-TSTR handoff [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149) |
 | 6 | **RST** | MOP-72 rising-edge | [MOP-84 RST](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | **tip-ready for USB** — rising-edge playhead restart; [MOP-108 fixture](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md); post-TSTR handoff [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149); executable [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131) (coexist dest **31**; Keep-safe Undo + ASK JON PC; **no** audible claim yet); post-RST handoff [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | **PHAS** | MOP-74 bias counters | [MOP-83 PHAS](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md) | **tip-ready for USB** — bias energy; [MOP-109 fixture](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) (elevates [MOP-89](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop89-2026-11-24.md)); post-RST handoff [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144); executable [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) (coexist dest **36**; Keep-safe Undo + ASK JON PC; **no** audible claim yet); post-PHAS handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); **link only** [MOP-99 remapper relation](../sdk/drafts/track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md) (PHAS stays off `ev_audio_step`; consumes post-remap fire) |
-| 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | **tip-ready for USB** — address-mode energy; [MOP-110 fixture](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); post-PHAS handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); executable [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) (coexist dest **37**; remapper peeks; Keep-safe Undo + ASK JON PC; **no** audible claim yet); remapper lineage [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) + [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) |
-| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **tip-ready for USB** — fire-gate energy; [MOP-111 fixture](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) (consolidates [MOP-97 / #69 histogram](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) + [MOP-91 / #67 stuck-sample](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) + drop-preflight); executable [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143** strengthen: mop98 stick-abort honesty; alone dest **30** OK / coexist dial only if peers needed; Keep-safe Undo + ASK JON PC; **no** audible claim yet). No force-list |
+| 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | **tip-ready for USB** — address-mode energy; [MOP-110 fixture](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); post-PHAS handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); executable [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) (coexist dest **37**; remapper peeks; Keep-safe Undo + ASK JON PC; **no** audible claim yet); post-SPOS handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151); remapper lineage [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) + [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) |
+| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **tip-ready for USB** — fire-gate energy; [MOP-111 fixture](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) (consolidates [MOP-97 / #69 histogram](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) + [MOP-91 / #67 stuck-sample](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) + drop-preflight); post-SPOS handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151); executable [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143** strengthen: mop98 stick-abort honesty; alone dest **30** OK / coexist dial only if peers needed; Keep-safe Undo + ASK JON PC; **no** audible claim yet). No force-list |
 
 Field after_store peers (1–6) stay ahead of PHAS/SPOS hook energy and of
 PROB’s stuck-sample / histogram twin work so tip24 Keep restore stays the
@@ -438,8 +442,8 @@ checklist; draft ColdFire left alone.
 | 5 | TSTR | tip-ready — claim [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; cite only) | **SHUT** ([MOP-84](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md)) | [mop107](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md) + [MOP-146 handoff](#post-tlen-handoff-to-queue-5-tstr-mop-146) + [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130) + [MOP-149 handoff](#post-tstr-handoff-to-queue-6-rst-mop-149) |
 | 6 | RST | tip-ready — **not** audibleProven | **SHUT** ([MOP-84](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md)) | [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) + [MOP-149 handoff](#post-tstr-handoff-to-queue-6-rst-mop-149) + [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131) + [MOP-144 handoff](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | PHAS | tip-ready — **not** audibleProven | **SHUT** ([MOP-83](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md)) | [mop109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) + [MOP-144 handoff](#post-rst-handoff-to-queue-7-phas-mop-144) + [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) + [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) |
-| 8 | SPOS | tip-ready — **not** audibleProven | **SHUT** ([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) + [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) + [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) |
-| 9 | PROB | tip-ready — **not** audibleProven | **SHUT** ([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md)) | [mop111](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) + [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143** mop98 abort honesty; lineage [MOP-97](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) / [MOP-91](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) / [mop98](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md)) |
+| 8 | SPOS | tip-ready — **not** audibleProven | **SHUT** ([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) + [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) + [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) + [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) |
+| 9 | PROB | tip-ready — **not** audibleProven | **SHUT** ([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md)) | [mop111](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) + [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) + [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143** mop98 abort honesty; lineage [MOP-97](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) / [MOP-91](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) / [mop98](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md)) |
 
 A catalog pin still needs Keep-safe Undo audible proof **and**
 owner-reviewed `tests.qualification` + migration step 6 below. SWING,
@@ -502,7 +506,10 @@ stayed on RAM twin / inventory 0 — Project store note
    ([MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) →
    [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133), coexist dest
    **37**),
-   #9 **PROB** [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+   then after that SPOS session (peeks/WAV + Undo `[]` + Jon PC) #9 **PROB**
+   ([MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
+   [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134), **MOP-143**
+   strengthen; alone dest **30** OK)
    — #5–#9 **tip-ready for USB** in
    [MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100)
    ([status table](#ordered-remaining-audible-levers)). SWING/TSPD/SLIC/TLEN
@@ -543,8 +550,8 @@ inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
 | 5 | **TSTR** | **38** `TSTR` | `xs_on_store` → live SRC TSTR `0x80000830+72·t+4` (0..3); `xs_tstr_w` | [mop107 peeks](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-TLEN [MOP-146](#post-tlen-handoff-to-queue-5-tstr-mop-146); trial [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130); claim [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) ([#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119)); post-TSTR [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149) |
 | 6 | **RST** | **31** `RST` | `sr_on_store` / `sr_prev` rising-edge; step clear `0x800064d0[t]` / `0x800064f0[t]` | [mop108 peeks](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-TSTR [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149); **tip-ready** trial [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131); post-RST [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | **PHAS** | **36** `PHAS` | `po_fire` Detour `0x400a2e12`; bias `po_bias_last` / `po_pre` / `po_post` (−64..0); remapper site **not** claimed | [mop109 peeks](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-RST [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144); **tip-ready** trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132); post-PHAS [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) |
-| 8 | **SPOS** | **37** `SPOS` | `sp_on_store` / `sp_en`; remapper owner `0x400a2d6a` (`ev_audio_step`); `sp_pos_w` | [mop110 peeks](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-PHAS [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); **tip-ready** trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) |
-| 9 | **PROB** | **30** `PROB` | `tp_trig` @ `0x40006844`; toast words; FLEX drop/hit counters; histogram + stuck-sample preflight (mop98 abort honesty) | [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); **tip-ready** trial [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143**) |
+| 8 | **SPOS** | **37** `SPOS` | `sp_on_store` / `sp_en`; remapper owner `0x400a2d6a` (`ev_audio_step`); `sp_pos_w` | [mop110 peeks](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-PHAS [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); **tip-ready** trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); post-SPOS [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
+| 9 | **PROB** | **30** `PROB` | `tp_trig` @ `0x40006844`; toast words; FLEX drop/hit counters; histogram + stuck-sample preflight (mop98 abort honesty) | [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-SPOS [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151); **tip-ready** trial [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143**) |
 
 Every row still requires Keep preflight, base `mw_lfo_pmtr_store` at
 `0x4000d07a` (PROB uses the trig Detour instead of that store ownership
@@ -1463,7 +1470,8 @@ blocks dest **37**.
    groove lag, SLIC slice bytes, or MOP-73 `sp_pos_w` / `sp_en` peeks as
    audible address-mode energy.
 5. **Undo → inventory `[]`.** ASK JON power-cycle before the next lever
-   ([MOP-134 PROB](#queue-9-undo-trial-prob-after-spos-tip-mop-134) /
+   ([MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
+   [MOP-134 PROB](#queue-9-undo-trial-prob-after-spos-tip-mop-134) /
    mop111) **or** before judging Keep soft.
 
 **Sources (do not reorder):** resume [MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114);
@@ -1480,6 +1488,49 @@ PHAS tip [#103](https://github.com/jonathanwardle1992-beep/modwerk/pull/103) /
 coexist pattern [#95](https://github.com/jonathanwardle1992-beep/modwerk/pull/95);
 dial why [#96](https://github.com/jonathanwardle1992-beep/modwerk/pull/96);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
+
+### Post-SPOS handoff to queue #9 PROB (MOP-151)
+
+Tip-docs only. One short **handoff** so the USB operator cannot miss the
+next lever after queue #8 **SPOS**. Once SPOS Keep-safe Undo finishes —
+[MOP-133 peeks/WAV](#queue-8-undo-trial-spos-after-phas-tip-mop-133)
+(null delta allowed) → Undo → inventory `[]` → **ASK JON power-cycle** —
+the **next USB** is queue #9 **PROB**:
+[MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) tip
+(**MOP-143** strengthen); alone dest **30** OK (coexist dial only if peers
+must share SETUP PMTR —
+[MOP-122](#alone-dial-max-30-vs-dest-33-mop-122)). Peeks/WAV from
+[mop111](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
+(histogram + stuck-sample + mop98 abort honesty + drop-preflight). Do
+**not** invent SPOS address-mode or PROB fire-gate audible claims here.
+Catalog gates stay **SHUT**
+([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) /
+[MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) /
+[MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) /
+[MOP-113](#catalog-gate-checklist-mop-113)). No Accept / lifecycle /
+force-list `sdk/catalog.json`. Leave sibling drafts alone; do **not**
+re-run the mop98 twin slot.
+
+**Handoff (after SPOS session):**
+
+1. SPOS peeks done (pass or fail→stop; no WAV on fail) + WAV plan run
+   when peeks passed → Undo → inventory `[]`.
+2. ASK JON power-cycle → Keep tip24 + inventory **24** restored
+   ([MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114)).
+3. **Next USB = #9 PROB** — run
+   [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+   (**MOP-143**; alone dest **30**; mop111 peeks → WAV or honest stick
+   abort; Undo → ASK JON PC).
+
+**Sources:** SPOS tip [#105](https://github.com/jonathanwardle1992-beep/modwerk/pull/105) /
+[MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) /
+[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
+PROB tip [#104](https://github.com/jonathanwardle1992-beep/modwerk/pull/104) /
+[MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) /
+[#113](https://github.com/jonathanwardle1992-beep/modwerk/pull/113) /
+[MOP-143](#queue-9-undo-trial-prob-after-spos-tip-mop-134);
+queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100)
+([status](#ordered-remaining-audible-levers)).
 
 ### Queue #9 Undo trial — PROB after SPOS tip (MOP-134)
 
@@ -1516,7 +1567,10 @@ Alone dial is enough for dest **30**; coexist MWMS only if peers must share
 the dial ([MOP-122](#alone-dial-max-30-vs-dest-33-mop-122)).
 
 **When to use:** after Jon PC restores Keep tip24 **and** SPOS #8 is the
-prior queue tip sheet (mop110 / #78) — run levers 1–8 in
+prior queue tip sheet (mop110 / #78; executable
+[MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133)) —
+[MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) (peeks/WAV +
+Undo `[]` + Jon PC) — run levers 1–8 in
 [MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100) when those
 USB sessions are open, then Undo → PC → this PROB sheet. If Identify still
 shows a twin digest / inventory 0 → ASK JON power-cycle; stop. Alone
@@ -1572,6 +1626,7 @@ stick-abort honesty [mop98 / #92](../sdk/drafts/trig-prob/evidence/usb-audible-m
 SPOS tip fixture [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) /
 [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
 executable SPOS trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133);
+handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 
 ## Migration path
