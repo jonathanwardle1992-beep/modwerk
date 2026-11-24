@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.2.1-experimental",
+    "date": "2026-11-24",
+    "changes": [
+      "Runtime package only: on a Modwerk base that owns 0x400a2d6a (sdk/machines/octatrack/events.json), Play Modes subscribes to ev_audio_step (order 40) instead of Detouring the site. pm_ev_audio_step under MODWERK_EVENTS is the exact MOP-102 callWrappers step_ptr_track body via pm_step_entry; runtime.json replaces pm_audio_step. Native octabam builds without MODWERK_EVENTS stay byte-identical for the Detour path. MIDI, rebuild, LED and project Detours stay Play Modes' own.",
+      "Limits: needs a base built with site events; older bases refuse this package, and Undo keeps 0.1.1-experimental for them. Published standalone 0.1.1 .mwrm still Detours (lagsBehind). Emulator/host evidence only for this wire until USB Undo dual-install with Seq Pos; STEP REPEAT and the six earlier modes on this build remain unverified on a unit. Chip worst-case cycles and complete memory bounds stay unmeasured."
+    ]
+  },
+  {
     "version": "0.2.0-experimental",
     "date": "2026-10-19",
     "changes": [

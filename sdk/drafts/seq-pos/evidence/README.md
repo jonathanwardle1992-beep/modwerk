@@ -15,6 +15,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
 | `playmodes-runtime-mop183-2026-11-24.md` | MOP-183: Play Modes Detours → `runtime.json` tip recipe (honest stall — needs owner-approved version); published 0.1.1 `.mwrm` still Detours; no USB |
+| `playmodes-runtime-mop188-2026-11-24.md` | MOP-188: owner-authorized Play Modes 0.2.1 `runtime.json` tip land + approval; published 0.1.1 `.mwrm` still Detours; USB Undo verify follows tip |
 | `next-audible-fixture-mop110-2026-11-24.md` | MOP-110: Keep-safe Undo audible protocol (remapper peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-83 gate + MOP-92/101/102; tip-only. MOP-133: prefer coexist MWMS (alone dial-max 30 vs dest 37) |
 | `usb-audible-mop157-2026-11-24.md` | MOP-157: coexist Undo WAV A/B — mop73 620 B, PMTR 37, peeks moved, onset −254 → audibleProven; Detour-on-twin honesty (MOP-166); Undo `[]`; no Accept |
 | `dual-install-keep-proof-mop166-2026-11-24.md` | MOP-166: tip-only Play Modes order 40 + SPOS order 50 Keep proof protocol on tip-matched `ev_audio_step` (no private Detour); remaining gates noted |

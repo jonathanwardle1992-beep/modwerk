@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": "b8deefc88b2c3e5f3c6158e364eb741df1924e1d",
-  "sourceCommit": "97c23d5406e4d7a2a1200e9f9be88e687ad7e90b",
+  "sourceCommit": "692fd164d11123ebb0e3895ddac153ac2e8f25b9",
   "moduleVersions": {
     "spectrum": "0.1.1-experimental",
     "modulation": "0.1.1-experimental",
@@ -24,7 +24,7 @@
     "cc-map": "0.1.2-experimental",
     "sidechain-compressor": "0.1.2-experimental",
     "vector": "0.2.4-experimental",
-    "playmodes": "0.2.0-experimental",
+    "playmodes": "0.2.1-experimental",
     "mute-modes": "0.2.1-experimental",
     "recorder-loop-fix": "0.1.0-experimental",
     "poly8": "0.3.0-experimental",
@@ -489,7 +489,7 @@
     {
       "label": "playmodes",
       "moduleId": "playmodes",
-      "version": "0.2.0-experimental",
+      "version": "0.2.1-experimental",
       "key": "PLAY MODES",
       "author": "devilfish707",
       "nativeAuthor": "devilfish707",
@@ -498,7 +498,7 @@
       "caveAddress": null,
       "source": "modules/playmodes/playmodes.s",
       "sources": {
-        "modules/playmodes/playmodes.s": "261a9afb98c11ba6896ea06097db2c3d9bf974c545577274011048fcf9b3e99c",
+        "modules/playmodes/playmodes.s": "61ecd6b2b6f6611ad77824b62fdff21292f21e794cceb8870752428857b523f4",
         "modules/playmodes/manifest.py": "36c814b0157ca9a694ccd13cfe5ee871eb43379cbef7a9ad982010588956c0f1"
       },
       "bytes": 17892,

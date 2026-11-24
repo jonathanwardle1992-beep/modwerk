@@ -20,12 +20,12 @@
           "bytes": 576,
           "sha256": "cbf8ce918648f752731e22538ef4f88f7e3766bcc1f4f293f2697535ba824326",
           "exports": {
-            "__bss_start": 12864,
-            "_edata": 12864,
-            "_end": 12864,
             "attr_down": 4632,
             "attr_label": 4572,
             "attr_up": 4608,
+            "__bss_start": 12864,
+            "_edata": 12864,
+            "_end": 12864,
             "pitch_gate": 4366,
             "ptch_widget": 4510,
             "rate_gate": 4306,
@@ -40,12 +40,12 @@
           "bytes": 576,
           "sha256": "cbf8ce918648f752731e22538ef4f88f7e3766bcc1f4f293f2697535ba824326",
           "exports": {
-            "__bss_start": 1074611984,
-            "_edata": 1074611984,
-            "_end": 1074611984,
             "attr_down": 1074603752,
             "attr_label": 1074603692,
             "attr_up": 1074603728,
+            "__bss_start": 1074611984,
+            "_edata": 1074611984,
+            "_end": 1074611984,
             "pitch_gate": 1074603486,
             "ptch_widget": 1074603630,
             "rate_gate": 1074603426,
@@ -60,12 +60,12 @@
           "bytes": 576,
           "sha256": "cbf8ce918648f752731e22538ef4f88f7e3766bcc1f4f293f2697535ba824326",
           "exports": {
-            "__bss_start": 1074632512,
-            "_edata": 1074632512,
-            "_end": 1074632512,
             "attr_down": 1074624280,
             "attr_label": 1074624220,
             "attr_up": 1074624256,
+            "__bss_start": 1074632512,
+            "_edata": 1074632512,
+            "_end": 1074632512,
             "pitch_gate": 1074624014,
             "ptch_widget": 1074624158,
             "rate_gate": 1074623954,
@@ -80,12 +80,12 @@
           "bytes": 576,
           "sha256": "cbf8ce918648f752731e22538ef4f88f7e3766bcc1f4f293f2697535ba824326",
           "exports": {
-            "__bss_start": 1074633024,
-            "_edata": 1074633024,
-            "_end": 1074633024,
             "attr_down": 1074624792,
             "attr_label": 1074624732,
             "attr_up": 1074624768,
+            "__bss_start": 1074633024,
+            "_edata": 1074633024,
+            "_end": 1074633024,
             "pitch_gate": 1074624526,
             "ptch_widget": 1074624670,
             "rate_gate": 1074624466,
@@ -237,8 +237,8 @@
           "bytes": 89,
           "sha256": "787fa801a8233860f9a7dc8bcad9fd9d454132c61b59e279498e12c9bead6b34",
           "exports": {
-            "CLONE_SPECTRUM": 1074621216,
             "__bss_start": 12380,
+            "CLONE_SPECTRUM": 1074621216,
             "_edata": 12377,
             "_end": 12380
           },
@@ -251,8 +251,8 @@
           "bytes": 89,
           "sha256": "787fa801a8233860f9a7dc8bcad9fd9d454132c61b59e279498e12c9bead6b34",
           "exports": {
-            "CLONE_SPECTRUM": 1074621216,
             "__bss_start": 1074611500,
+            "CLONE_SPECTRUM": 1074621216,
             "_edata": 1074611497,
             "_end": 1074611500
           },
@@ -265,8 +265,8 @@
           "bytes": 89,
           "sha256": "787fa801a8233860f9a7dc8bcad9fd9d454132c61b59e279498e12c9bead6b34",
           "exports": {
-            "CLONE_SPECTRUM": 1074621216,
             "__bss_start": 1074632028,
+            "CLONE_SPECTRUM": 1074621216,
             "_edata": 1074632025,
             "_end": 1074632028
           },
@@ -279,8 +279,8 @@
           "bytes": 89,
           "sha256": "d573d2002824264876c175a904d0743cf3dd54f3d1f50100a671d2db4f56fd77",
           "exports": {
-            "CLONE_SPECTRUM": 1074621344,
             "__bss_start": 1074632540,
+            "CLONE_SPECTRUM": 1074621344,
             "_edata": 1074632537,
             "_end": 1074632540
           },
@@ -399,7 +399,7 @@
       "sha256": "fdba0ffd31b7932ceb1ded3bde9a976b6f148ae96fc73a4efc4fedf6fb692341"
     }
   ],
-  "sourceCommit": "97c23d5406e4d7a2a1200e9f9be88e687ad7e90b",
+  "sourceCommit": "692fd164d11123ebb0e3895ddac153ac2e8f25b9",
   "moduleVersions": {
     "spectrum": "0.1.1-experimental",
     "modulation": "0.1.1-experimental",
@@ -422,7 +422,7 @@
     "cc-map": "0.1.2-experimental",
     "sidechain-compressor": "0.1.2-experimental",
     "vector": "0.2.4-experimental",
-    "playmodes": "0.2.0-experimental",
+    "playmodes": "0.2.1-experimental",
     "mute-modes": "0.2.1-experimental",
     "recorder-loop-fix": "0.1.0-experimental",
     "poly8": "0.3.0-experimental",

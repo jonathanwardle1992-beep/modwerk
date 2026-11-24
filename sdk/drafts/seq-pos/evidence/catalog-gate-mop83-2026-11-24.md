@@ -33,7 +33,7 @@ lifecycle / `sdk/catalog.json` force-list from this note.
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152) / [mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK re-probe [mop185](usb-toasts-reprobe-mop185-2026-11-24.md); no publication toast PNGs) |
-| Standalone Play Modes `.mwrm` → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [mop183](playmodes-runtime-mop183-2026-11-24.md)); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
+| Standalone Play Modes `.mwrm` → `runtime.json` | **Tip landed** ([mop188](playmodes-runtime-mop188-2026-11-24.md) / MOP-188 — Play Modes 0.2.1 + owner approval); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); USB Undo verify follows tip; recipe [mop183](playmodes-runtime-mop183-2026-11-24.md) |
 | `tests.qualification` filled + owner review | **Partial stub** / **pending owner** — cycles filled in `qualification.example.json` ([mop186](qualification-fill-mop186-2026-11-24.md)); object still **absent**; memory null; hardware pending; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
@@ -92,8 +92,10 @@ Hub sync after toast re-probe miss + qual stub:
    [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP label
    already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not publish
    miss frames as toast evidence.
-4. Play Modes Detours → `runtime.json` — **Stalled**
-   [mop183](playmodes-runtime-mop183-2026-11-24.md) (owner-approved
+4. Play Modes Detours → `runtime.json` — **Tip landed**
+   [mop188](playmodes-runtime-mop188-2026-11-24.md) (0.2.1 + approval;
+   USB verify pending; 0.1.1 `.mwrm` still Detours; recipe
+   [mop183](playmodes-runtime-mop183-2026-11-24.md)) (owner-approved
    version + package rebuild).
 5. Catalog pin / migration step 6 — only after the gates above; never
    force-list.

@@ -1687,7 +1687,7 @@ Evidence:
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
-| Standalone Play Modes Detours → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [MOP-183](#spos-play-modes-detours-runtime-mop-183)) |
+| Standalone Play Modes Detours → `runtime.json` | **Tip landed** [MOP-188](#spos-play-modes-detours-runtime-mop-188) (0.2.1; USB verify pending; 0.1.1 `.mwrm` still Detours) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
@@ -2126,7 +2126,7 @@ checklist after mop185 toast re-probe miss + mop186 qual stub:
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); ≠ chip; static dig [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **Open** — waiting USB [MOP-175](#spos-functrack-toast-usb-miss-mop-175) (SRC/LEV / DISARM ALL; no publication toast PNGs) |
-| Standalone Play Modes Detours → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [MOP-183](#spos-play-modes-detours-runtime-mop-183)) |
+| Standalone Play Modes Detours → `runtime.json` | **Tip landed** [MOP-188](#spos-play-modes-detours-runtime-mop-188) (0.2.1; USB verify pending; 0.1.1 `.mwrm` still Detours) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** cycles dig
@@ -2168,11 +2168,13 @@ lifecycle / catalog force-list.**
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); ≠ chip |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) |
-| Standalone Play Modes Detours → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154)) — tip recipe [mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours. MIDI/rebuild/LED Detours stay Play Modes' own |
+| Standalone Play Modes Detours → `runtime.json` | **Tip landed** [MOP-188](#spos-play-modes-detours-runtime-mop-188) — 0.2.1 `runtime.json` + owner approval; published 0.1.1 `.mwrm` still Detours (`lagsBehind`); USB Undo verify follows tip. MIDI/rebuild/LED Detours stay Play Modes' own |
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** tip evidence
-[mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md);
+[mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md)
+(recipe) / [mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md)
+(land);
 prior remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) /
 [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) /
 [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md);
@@ -2220,7 +2222,7 @@ Accept / lifecycle / catalog force-list.** Evidence:
 | Measured cycles (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
-| Standalone Play Modes Detours → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [MOP-183](#spos-play-modes-detours-runtime-mop-183); needs owner Play Modes approval) |
+| Standalone Play Modes Detours → `runtime.json` | **Tip landed** [MOP-188](#spos-play-modes-detours-runtime-mop-188) (0.2.1; USB verify pending; 0.1.1 `.mwrm` still Detours) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 Historical stub-fill stamp; current checklist:
@@ -2254,7 +2256,7 @@ Leave PROB / sibling drafts alone. No USB this pass.
 | Measured cycles / stress ≥60 s (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); measured/load [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) + TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (AMP SETUP / RELOAD PAGE; no publication toast PNGs) |
-| Standalone Play Modes Detours → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [MOP-183](#spos-play-modes-detours-runtime-mop-183); needs owner Play Modes approval) |
+| Standalone Play Modes Detours → `runtime.json` | **Tip landed** [MOP-188](#spos-play-modes-detours-runtime-mop-188) (0.2.1 + owner approval); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); USB Undo verify follows tip |
 | `tests.qualification` + owner review | **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186) — cycles filled in example; object absent; memory null; hardware pending; no owner sign-off |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
@@ -2264,13 +2266,42 @@ prior miss
 [mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 qual stub
 [mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
-Detours stall [MOP-183](#spos-play-modes-detours-runtime-mop-183);
+Detours tip [MOP-188](#spos-play-modes-detours-runtime-mop-188) /
+stall recipe [MOP-183](#spos-play-modes-detours-runtime-mop-183);
 words-move [MOP-184](#spos-dual-install-words-move-mop-184);
 stress [MOP-181](#spos-coldfire-stress-reached-mop-181);
 SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172);
 prior stamp [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182);
 gate
 [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
+### SPOS Play Modes Detours → `runtime.json` land (MOP-188)
+
+Owner-authorized ("lets do it"). Applies mop183 Mute Modes / Repitch
+recipe: Play Modes **0.2.1-experimental** `runtime.json` (`ev_audio_step` →
+`pm_ev_audio_step` order 40), OT UI retained at 0.2.0, owner
+`sdk/playmodes-build-approval.json` bound to exact version/`sourceSha256`,
+machine-ports subscribe/callWrappers retired. **No Accept / lifecycle /
+catalog force-list.** Published standalone 0.1.1 `.mwrm` still Detours
+(`lagsBehind` 0.2.1). USB Undo dual-install verify follows tip (Keep tip24
+restored; Undo-only).
+
+| Gate | Status after mop188 |
+| --- | --- |
+| Tip-matched base remapper + dual-install inventory | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) |
+| Measured cycles / stress ≥60 s (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
+| FUNC+TRACK toast pages | **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) + [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) |
+| Play Modes Detours → `runtime.json` | **Tip landed** (0.2.1 + approval); USB Undo verify **pending**; published 0.1.1 `.mwrm` still Detours |
+| `tests.qualification` + owner review | **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186) |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+**Sources:** tip evidence
+[mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md);
+recipe [mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md);
+prior stamp [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### Queue #9 PROB Undo ran (MOP-160)
 

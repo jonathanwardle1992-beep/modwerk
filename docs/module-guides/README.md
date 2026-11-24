@@ -80,7 +80,7 @@ Every Octatrack module must install beside every other active module and the Mod
 The only exceptions are the reviewed entries in `sdk/machines/octatrack/compatibility.json`. Each names both modules, the exact addresses and a reason:
 
 - `group-owned`: one module's reviewed composition owns every listed site. None today: POLY8, VECTOR, FM Synth, Scale Quantizer and Analog BD are independent packages that share the machine chooser, the SEQUENCER page and the chromatic keyboard through the base's tables and take events.
-- `pending-migration`: two modules still patch the site of a planned event and may do so only `until` both subscribe. None today: Repitch, POLY8 and Mute Modes subscribe, and a detour a module's `runtime.json` (or `machine-ports.json`) names in `replaces` is not in its runtime package, so the gate no longer counts it. Play Modes' `ev_audio_step` subscribe is a machine port until an owner-approved standalone `runtime.json` version (MOP-102).
+- `pending-migration`: two modules still patch the site of a planned event and may do so only `until` both subscribe. None today: Repitch, POLY8, Mute Modes and Play Modes subscribe, and a detour a module's `runtime.json` (or `machine-ports.json`) names in `replaces` is not in its runtime package, so the gate no longer counts it. Play Modes 0.2.1 owns `ev_audio_step` order 40 via its own `runtime.json` (MOP-188; Mute Modes/Repitch pattern).
 
 An entry fails once a named module is no longer active or nothing meets at a listed site, so the file stays exact. A new entry needs owner review, and is the last resort: propose an event instead. The base's own exceptions are `BASE_OWNS` in `sdk/machines/octatrack/elekloader/build_core.py`.
 

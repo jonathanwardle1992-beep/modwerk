@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- Play Modes 0.2.1-experimental (MOP-188): runtime package only — on a
+  Modwerk base that owns `0x400a2d6a`, subscribe to `ev_audio_step` (order
+  40) instead of Detouring (`runtime.json` replaces `pm_audio_step`;
+  `pm_ev_audio_step` = MOP-102 `callWrappers` `step_ptr_track` via
+  `pm_step_entry` under `MODWERK_EVENTS`). Machine-ports
+  subscribe/callWrappers retired. Owner `sdk/playmodes-build-approval.json`
+  bound to exact version/`sourceSha256`; OT UI retained at 0.2.0. Published
+  standalone 0.1.1 `.mwrm` still Detours (`lagsBehind` 0.2.1). Hub remaining
+  gate: Detours **Tip landed** (USB Undo dual-install verify follows tip).
+  Catalog **SHUT**. Evidence
+  `sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md`.
+  No Accept / lifecycle / force-list.
+
 - Docs (MOP-187): hub sync SPOS publishability gates after mop185 FUNC+TRACK
   toast USB TRACK-held re-probe miss + mop186 qualification stub fill —
   remapper+words-move **Proven** (mop167/184); stress ≥60 s **Proven**
