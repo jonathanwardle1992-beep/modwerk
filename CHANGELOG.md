@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-148): hub ordered-queue sync — #1–#4 **SWING / TSPD / SLIC /
+  TLEN** **audibleProven** with PR refs (#97 / #101 / #114 / #116); #5–#9
+  tip-ready; **next USB after Jon PC = #5 TSTR**; catalog still **SHUT**.
+  Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS next-USB
+  pointer. Tip-docs only; no USB twin / Accept / catalog force-list; no
+  invented audible claims.
+
 - Docs (MOP-146): clear post-TLEN handoff — after TLEN Undo peeks/WAV +
   Undo `[]` + Jon PC, **next USB = queue #5 TSTR** (MOP-130 tip; coexist
   dest **38**). Hub one short section + cross-links in
