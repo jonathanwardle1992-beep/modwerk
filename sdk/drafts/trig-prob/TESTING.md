@@ -1,4 +1,4 @@
-# Trig Prob testing
+﻿# Trig Prob testing
 
 ## Publish ceiling (2026-11-22 / 23)
 
@@ -24,7 +24,7 @@ catalog pin.
 | Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
 | Audible PROB / LFO→PROB / panel key path | Panel toast **proven**. **MOP-74/75/78/80/87**: `tp_drops` 00%/100% gate **proven on FLEX**. **MOP-85 STATIC**: drops stayed 0. **MOP-87** drop-preflight passed (+14239→0) then WAV: T1/hot peaks still identical on FLEX/`RECORDING1` (non-recorder assign did not stick) — **audible not proven** (`evidence/usb-audible-mop87-2026-11-24.md`). No catalog pin. |
 | Coexist PMTR indexes with peers | **MOP-68** Undo MWMS of all nine tip-matched private packages on twin `b20f20f1…`: planned **30–38** reachable (count `0x27`); LCD **PROB** at 30. No Accept / catalog pin |
-| Catalog list / public packages / forge approvals | **Forbidden** (through MOP-87): drop gate on FLEX is not an audible proof. Need USB energy move with PROB (stuck non-`RECORDING1` assign, STATIC drop diagnosis, or PHAS bias) + owner review. Do **not** force-list `sdk/catalog.json`. Twin without Screen Off softs UP+NO (MOP-76). |
+| Catalog list / public packages / forge approvals | **Forbidden** (through MOP-90): MOP-87 drop proof is not audible. Next lever: stuck non-`RECORDING1` assign, STATIC drop diagnosis, or PHAS bias — not another FLEX/`RECORDING1` peak pass. Do **not** force-list `sdk/catalog.json`. See `evidence/catalog-gate-mop90-2026-11-24.md`. Twin softs UP+NO (MOP-76). |
 
 ### MOP-58 fire-gate wire (source)
 
@@ -156,3 +156,5 @@ Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `934ed0cee
 ### Catalogue blocker — SETUP PMTR=PROB label (Keep-safe)
 
 Mid-trial path (no Accept): TRIG PROB Undo trial → STOP T1 LFO → FUNC+LFO → LFO SETUP, then fine/coarse PMTR scroll (~48 fine + ~500 coarse). Observed **stock** destinations only (SRC PTCH → AMP… → LFO SPD… → DEL BASE). Extended label **PROB was not observed** on the twin LCD. Private package bytes contain ASCII `PROB`; display proof remains open. Media: `evidence/media/mop28-midtrial-*`. Do not treat MOP-28 as SETUP label evidence. Promotion still needs Keep-safe label proof (or a base-owned PMTR table that owns labels — see `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`).
+
+

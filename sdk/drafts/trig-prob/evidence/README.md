@@ -1,4 +1,4 @@
-# Trig Prob — evidence hooks
+﻿# Trig Prob — evidence hooks
 
 Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, audible destination, or SETUP labels.
 
@@ -23,6 +23,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop85-2026-11-24.md` | MOP-85: STATIC + `key gabout` + RTRG/RTIM off + LOOP OFF; toast/words yes; drop-counter gate not proven on STATIC; T1/hot peaks still identical — audible drop **not** proven |
 | `catalog-gate-mop86-2026-11-24.md` | MOP-86: honest catalog furtherance — pin still forbidden after STATIC miss; next = drop-counter preflight on exact candidate before WAV (warn Screen Off soft on twin) |
 | `usb-audible-mop87-2026-11-24.md` | MOP-87: FLEX drop-preflight **passed** (+14239→0); WAV peaks identical; non-`RECORDING1` assign did not stick — audible **not** proven |
+| `catalog-gate-mop90-2026-11-24.md` | MOP-90: honest catalog furtherance after mop87; next = stuck non-`RECORDING1` / STATIC drop diagnosis / PHAS bias |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
@@ -33,3 +34,4 @@ SETUP PMTR=PROB, panel toast (including 00%), and FLEX counter-level fire-gate
 MOP-78, MOP-80, and MOP-85 showed track energy without a PROB peak delta.
 **MOP-86:** do not force-list; next hardware gate is drop-counter preflight on
 the exact candidate (not another label-swap USB peak pass). No catalog force-list.
+
