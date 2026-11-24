@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-134): tip-only executable Keep-safe Undo trial sheet for queue
+  #9 PROB — next USB after the SPOS tip (mop110 / #78). Stitches mop111
+  fixture + MOP-97/#69 histogram + MOP-91/#67 stuck-sample + drop-preflight
+  + WAV plan; alone dest **30** OK (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` +
+  trig-prob fixture / TESTING / evidence README). No USB twin / Accept /
+  catalog force-list; leaves mop98 twin alone.
+
 - Docs (MOP-132): tip-only executable Keep-safe Undo trial sheet for queue
   #7 PHAS — after RST tip (#77 / mop108; not an RST audibleProven claim).
   Stitches mop109 peeks (`po_fire` / fire-time Detour `0x400a2e12`, bias
