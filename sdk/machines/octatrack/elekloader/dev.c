@@ -46,6 +46,10 @@ extern volatile uint32_t modwerk_dsp_missing;
 static uint32_t mem_high;
 static int ram(uint32_t at, uint32_t n)
 {
+    /* With --resident-on-demand, resident_engines.dev() widens the first span
+     * end 0x40d00000 → 0x46000000 so the runtime module pool (contribute words
+     * around 0x40d2xxxx) is peekable. Do not edit the stock cut here — the
+     * seam matcher requires this exact line. */
     static const uint32_t spans[4][2] = {{0x40000400u, 0x40d00000u}, {0x46000000u, 0x47000000u},
                                          {0x80000000u, 0x80010000u}, {0x100f0000u, 0x10100000u}};
     for (unsigned i = 0; i < 4u; ++i) if (at >= spans[i][0] && at + n <= spans[i][1] && at + n > at) return 1;

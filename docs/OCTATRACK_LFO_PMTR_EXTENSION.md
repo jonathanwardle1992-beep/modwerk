@@ -51,7 +51,8 @@ can own the lea. A plant at `0x4000d03c` alone is unsafe: stock `blt.s` at
 | Count | `own` at `0x400d38a8` | Publishes `30 + unique contributed indexes` on table change | Yes (source; needs base rebuild) |
 | Label formatter | `jmp` at `0x4003bf64` → `mw_lfo_pmtr_format` | On PMTR ≥30 with a record, print contributed label; else stock | Yes (source; needs base rebuild) |
 | SETUP encoder beq | `own` at `0x4003923c` length 2 | Nop stock `beq.s` so PMTR uses WAVE’s clamp | Yes (source; MOP-34 twin proved) |
-| Destination lea | `jmp` at `0x4000d042` length 8 → `mw_lfo_pmtr_dest` | On PMTR ≥30, `a1 = words[track]`; else stock lea+cmpi; rejoin `0x4000d04a` | Yes (source; MOP-39; needs base rebuild) |
+| Destination lea | `jmp` at `0x4000d042` length 8 → `mw_lfo_pmtr_dest` | On PMTR ≥30, `a1 = words[track]` (track from a4; MACSR/ACC1/ACC2 reloaded); else stock lea+cmpi; rejoin `0x4000d04a` | Yes (source; MOP-39/70; needs base rebuild) |
+| Destination store | `jmp` at `0x4000d07a` length 6 → `mw_lfo_pmtr_store` | Replay `move.w d0,(a1)` + `subq.l #1,4(sp)`; rejoin `0x4000d080` | Yes (source; MOP-70; needs tip-matched twin) |
 
 ### SETUP encoder clamp (MOP-34 twin live-patch)
 
@@ -164,9 +165,23 @@ records keep planned index (33/34/…) → `mw_lfo_pmtr_resolve(30,…)` misses.
 Coexist: dial hits 33/34/38, contribute `wordsPtr` live, LFO param window
 moves (engine alive; PMTR byte `0x21` at 33), yet `sw_swing_w` / peer words
 stayed `00…00`; track swing/scale bytes unchanged. Store site `0x4000d07a`
-still stock (`move.w d0,(a1)`); after_store publish still unwired. Next lever:
-audio-path diagnosis at dest lea → resolve → store, then wire store publish
-only once words actually receive writes. No Accept / catalog pin / elemod.
+still stock (`move.w d0,(a1)`). Diagnosis: dest resolve called C without
+restoring frame-builder MACSR/ACC1/ACC2; track from a5 was also weaker than
+a4 (LFO state). Module-pool addresses sat past the old `--dev` MEM cut at
+`0x40d00000`.
+
+MOP-70 (DESKTOP-JH92J0W, tip `461e9ccbd`): base claims store `0x4000d07a` →
+`mw_lfo_pmtr_store` (replay move.w + budget `subq`); dest resolve reloads
+EMAC state, takes track from a4, and writes bipolar centre `0x4000` into
+`words[track]` on every hit. Stock PMTR words live in the param page the
+engine keeps as the unmodulated base; contribute BSS is not refreshed, so
+in-place `mvs.w (a1)` + depth×lfo rails at `0`/`0x7f00` without that
+restore. Keep-safe Undo on RAM `--dev` twin `3d91faaa…` with tip-matched
+nine-draft MWMS: count `0x27`, SWING=33, `wordsPtr` `0x40d23b3c`, depth
+`0x7f00` → contribution words moved (16+ unique halfword samples under
+PLAY). Module after_store publish still unwired (base store claim is the
+engine write; peer publish hooks remain deferred). No Accept / catalog pin
+/ elemod.
 
 ### What this does **not** claim
 

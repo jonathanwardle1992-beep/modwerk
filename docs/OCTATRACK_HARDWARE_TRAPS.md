@@ -429,9 +429,17 @@ indexes **30–38** with count `0x27` (alone still dial-max 30). MOP-69: with
 PMTR equal to a contributed index and a moving LFO window, contributed
 destination words still stayed zero under Undo — do not treat SETUP dial
 proof as behavioural store proof; alone peers also mismatch dial 30 vs
-planned record index so `mw_lfo_pmtr_resolve(30,…)` misses. Do not claim
-function entry `0x40038e04` for the encoder fix, and do not jmp to
-`0x40039240` (skips `move.l d5,-(sp)`). Do not invent other addresses.
+planned record index so `mw_lfo_pmtr_resolve(30,…)` misses. MOP-70: dest
+resolve must reload frame-builder MACSR (`0x20`) and ACC1/ACC2 clamp
+constants after any C call; take track from a4 (LFO state at `0x80004858`),
+not a5−voice; claim store `0x4000d07a` length 6 → `mw_lfo_pmtr_store` and
+replay the budget `subq.l #1,4(sp)`; restore bipolar centre `0x4000` into
+contributed words each hit (stock param pages keep the unmodulated base;
+contribute BSS does not, so in-place MAC rails without it).
+(`--resident-on-demand` already widens `--dev` MEM through `0x46000000` for
+pool peeks.) Do not claim function entry `0x40038e04` for the encoder fix,
+and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent
+other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
 publication gates are met. See
 [OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
