@@ -90,6 +90,17 @@ Play Modes’ remapped step still run, then the offset delays or advances
 when that step sounds. Confirm register ABI and displace length with
 `fill_guards.py` / `ot_emu --pcwatch`.
 
+## Relation to base `ev_audio_step` (MOP-99)
+
+MOP-92 / #68 prefers a base-owned `ev_audio_step` remapper list for the
+Play Modes / Seq Pos clash on tick site `0x400a2d6a`. **PHAS does not join
+that remapper list** — it Detours a distinct fire-time store at
+`0x400a2e12` and consumes the post-remap schedule. Design note:
+`evidence/audio-step-remapper-relation-mop99-2026-11-24.md`. A future
+base-owned fire-time contrib (not the remapper list) is optional later
+hygiene; not required for PHAS to coexist with `ev_audio_step`. after_store
+hygiene remains MOP-89 / MOP-74 `po_on_store` (not NULL).
+
 ## Panel gesture
 
 | what | plan |
@@ -138,3 +149,5 @@ Manifest / verify / octamod summaries must say `after_store` → `po_on_store`
 - PLAY / STOP / pattern-change re-base policy for a live non-zero offset.
 - MIDI-track LFOs (v0.1 is audio tracks only).
 - Coexistence plan with the PMTR family via a base PMTR-extend event.
+- Optional owner PR for base `ev_fire_time` (or equivalent) so PHAS can drop
+  the private `0x400a2e12` Detour — separate from `ev_audio_step` remappers.

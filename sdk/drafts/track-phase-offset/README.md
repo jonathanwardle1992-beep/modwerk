@@ -71,7 +71,9 @@ the base byte and refreshes that word.
   stock-identical timing.
 - **Neighbouring flows.** Trig Prob cannot be chosen together (shared LFO
   destination lea / PMTR count). Micro Timing, Play Modes and Mute Modes
-  use different sites or gestures.
+  use different sites or gestures. Play Modes / Seq Pos remappers (MOP-92
+  `ev_audio_step` at `0x400a2d6a`) do not share PHAS’s fire-time Detour;
+  see [evidence/audio-step-remapper-relation-mop99-2026-11-24.md](evidence/audio-step-remapper-relation-mop99-2026-11-24.md).
 
 ## Compatibility and limitations
 

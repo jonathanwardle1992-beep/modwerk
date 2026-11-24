@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-99)
+
+- Parallel to #68 / MOP-92 `ev_audio_step` remapper design: PHAS stays off the
+  remapper list (fire-time site `0x400a2e12`, not tick remap `0x400a2d6a`).
+  Design note: `evidence/audio-step-remapper-relation-mop99-2026-11-24.md`.
+  Cross-links MOP-92 SPOS evidence + MOP-89 after_store hygiene. Tip docs
+  only — no USB twin / Accept / catalog pin. No audible claim.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-89)
 
 - Hygiene: `manifest.py` / `verify.py` / `octamod.module.json` no longer claim

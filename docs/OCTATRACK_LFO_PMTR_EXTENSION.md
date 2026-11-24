@@ -216,6 +216,13 @@ design under
 `verify.py` locks the shared hash. Tip-only — no twin / Accept / catalog pin;
 no audible address-mode claim.
 
+MOP-99 (tip after #68 / MOP-92): `track-phase-offset` records why PHAS does
+**not** join the `ev_audio_step` remapper list — fire-time Detour
+`0x400a2e12` → `po_fire` biases after remappers choose the step
+(`sdk/drafts/track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md`).
+Cross-links MOP-92 SPOS design + MOP-89 after_store hygiene. Tip-only — no
+twin / Accept / catalog pin; no audible bias-energy claim.
+
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
 `poff_w` tracks) plus probe fields `po_fire_hits` / `po_bias_last` /
