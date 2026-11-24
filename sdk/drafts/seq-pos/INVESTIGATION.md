@@ -103,6 +103,15 @@ Play Modes already takes TRACK + UP / DOWN (no FUNC).
 3. Confirm MIDI engine lea / step sites if audio-only is lifted.
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
 
+## Catalog / publish ceiling (MOP-83)
+
+MOP-73 proved `sp_on_store` arm + `sp_audio_step` Detour under Undo. That does
+**not** open `sdk/catalog.json`. Catalog stays closed while Keep Play Modes
+owns `0x400a2d6a` and audible address-mode is unproven. Prefer a base-owned
+`ev_audio_step` before coexistence. See
+`evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `SPOS` at 37.

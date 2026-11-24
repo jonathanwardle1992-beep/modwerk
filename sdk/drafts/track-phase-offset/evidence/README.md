@@ -6,6 +6,10 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83: honest catalog furtherance — bias counters proven (MOP-74); pin still forbidden; next = audible bias energy move (warn Screen Off soft on twin) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
-Catalogue still needs measured cycles, audible PHAS destination, SETUP PMTR=PHAS label proof, a filled `tests.qualification`, monochrome `media/` OT UI with provenance, and a **base-owned LFO PMTR extension table** before multi-module coexistence. No catalog force-list.
+Catalogue still needs measured cycles, an **audible** PHAS bias energy move
+(MOP-74 counters alone are not enough), a filled `tests.qualification`,
+monochrome `media/` OT UI with provenance, and publication review. No catalog
+force-list.

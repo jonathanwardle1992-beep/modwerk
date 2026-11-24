@@ -114,6 +114,14 @@ FUNC+TRACK+A is believed free on the main screen (not measured).
 3. Confirm MIDI engine lea offset if audio-only is lifted.
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
 
+## Catalog / publish ceiling (MOP-83)
+
+MOP-74 proved bias magnitude under Undo (broadcast + probe counters). That
+does **not** open `sdk/catalog.json`. Audible PHAS micro-timing / energy move
+with bias remains the publish gate. See
+`evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `PHAS` at index 36.

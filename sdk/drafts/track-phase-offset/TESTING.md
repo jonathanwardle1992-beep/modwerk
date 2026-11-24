@@ -1,5 +1,13 @@
 # Track Phase Offset testing
 
+### MOP-83 catalog gate (docs-only, no twin)
+
+Bias/counter proof (MOP-74) does **not** open `sdk/catalog.json`. Audible PHAS
+micro-timing still open. Next publish gate: Undo fixture where USB/MAIN energy
+moves with bias — do not invent that delta. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76). See
+`evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
+
 ### MOP-74 bias magnitude (docs note on 0.1.0-experimental)
 
 Tip after #46: `po_on_store` broadcasts the LFO halfword across all eight
