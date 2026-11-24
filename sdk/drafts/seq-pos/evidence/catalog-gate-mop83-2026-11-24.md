@@ -7,10 +7,11 @@ cycles / `performance.json` recipe + MOP-178 cycles USB dig (static **752**)
 + MOP-179 measured/load dig (measured **752**; load 287.8/287.8; stress
 Part ILLEGAL) + **MOP-181** ≥60 s stress **REACHED** (no Part) + MOP-171
 SETUP PMTR monochrome / `capture.json` recipe + MOP-172 SETUP hardware
-capture + MOP-175 FUNC+TRACK toast USB miss + MOP-174 hub sync + MOP-177
-hub sync after toast miss and qual recipe + MOP-180 hub sync after mop178
-cycles static **752** + MOP-182 hub sync after mop179 measured (stress
-then incomplete) + **MOP-183** Play Modes Detours → `runtime.json`
+capture + MOP-175 FUNC+TRACK toast USB miss + **MOP-185** TRACK-held
+toast re-probe miss + MOP-174 hub sync + MOP-177 hub sync after toast
+miss and qual recipe + MOP-180 hub sync after mop178 cycles static
+**752** + MOP-182 hub sync after mop179 measured (stress then
+incomplete) + **MOP-183** Play Modes Detours → `runtime.json`
 tip recipe (honest stall) + **MOP-184** words-move **Proven** +
 **MOP-186** qualification stub fill (cycles into example; object absent;
 pending owner). Docs refresh after #130 / #131 / #133 / #136 / #137 /
@@ -30,7 +31,7 @@ pending owner). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152) / [mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
-| FUNC+TRACK toast pages | **Open** — waiting USB ([mop175](usb-toasts-miss-mop175-2026-11-24.md); no publication toast PNGs) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK re-probe [mop185](usb-toasts-reprobe-mop185-2026-11-24.md); no publication toast PNGs) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [mop183](playmodes-runtime-mop183-2026-11-24.md)); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
 | `tests.qualification` filled + owner review | **Partial stub** / **pending owner** — cycles filled in `qualification.example.json` ([mop186](qualification-fill-mop186-2026-11-24.md)); object still **absent**; memory null; hardware pending; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
@@ -82,10 +83,12 @@ Qualification stub fill (cycles into example; object absent):
    **752**; load filled; stress **REACHED** ([mop181](usb-stress-mop181-2026-11-24.md);
    mop179 Part path ILLEGAL; static dig [mop178](usb-cycles-mop178-2026-11-24.md)).
 3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
-   still **Open** waiting USB [mop175](usb-toasts-miss-mop175-2026-11-24.md);
-   recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP
-   label already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not
-   publish miss frames as toast evidence.
+   USB **miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK
+   re-probe **miss** [mop185](usb-toasts-reprobe-mop185-2026-11-24.md)
+   (AMP SETUP / RELOAD PAGE); recipe
+   [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP label
+   already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not publish
+   miss frames as toast evidence.
 4. Play Modes Detours → `runtime.json` — **Stalled**
    [mop183](playmodes-runtime-mop183-2026-11-24.md) (owner-approved
    version + package rebuild).
@@ -100,7 +103,8 @@ Audible fixture retained:
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
 - Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-176 /
   MOP-170 / MOP-171 / MOP-172 / MOP-173 / MOP-174 / MOP-175 / MOP-177 /
-  MOP-178 / MOP-179 / MOP-180 / MOP-182 / MOP-183 / MOP-184 / **MOP-186**)
+  MOP-178 / MOP-179 / MOP-180 / MOP-182 / MOP-183 / MOP-184 / MOP-185 /
+  **MOP-186**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

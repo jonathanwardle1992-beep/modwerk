@@ -46,8 +46,8 @@ trig-prob.
 
 - Catalog pin / Accept / lifecycle — **none**.
 - Jump-colour / dual-install audibleProven — **not** this dig.
-- FUNC+TRACK toast glyphs — still USB miss (mop175); LEVEL hold moved
-  words without claiming toast publication.
+- FUNC+TRACK toast glyphs — still USB miss (mop175; mop185 TRACK
+  re-probe); LEVEL hold moved words without claiming toast publication.
 - Chip timing / qualification fill — separate gates.
 
 ## Leave

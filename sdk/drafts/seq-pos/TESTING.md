@@ -1,5 +1,15 @@
 # Seq Pos testing
 
+### MOP-185 FUNC+TRACK toast USB re-probe miss (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin `775d9322…` tip dual. Re-probe after mop175 miss with
+**TRACK held**: T1+FUNC+TRACK+LEVEL → **AMP SETUP** (no `Tn SPOS nn`);
++NO → **RELOAD PAGE** (no `Tn SPOS OFF`). mop175-shaped no-TRACK compare
+still SRC+FLEX/LEV +63 / DISARM ALL. Undo `[]`; **ASK JON PC**. No Accept.
+Evidence:
+[`evidence/usb-toasts-reprobe-mop185-2026-11-24.md`](evidence/usb-toasts-reprobe-mop185-2026-11-24.md).
+Catalog **SHUT**.
+
 ### MOP-186 qualification stub fill (tip — mop176 + measured)
 
 Tip filled `qualification.example.json` ColdFire cycles from
@@ -7,7 +17,7 @@ Tip filled `qualification.example.json` ColdFire cycles from
 budget **752** / **4790**; mop179 measured; mop181 stress **62 s
 REACHED**). `sourceSha256` computed; memory integers **null**; hardware
 **pending** (no owner sign-off); `tests.qualification` still **absent**.
-Toast still **Open** (USB); Detours **Stalled** (#154); words-move
+Toast USB **miss** (mop185); Detours **Stalled** (#154); words-move
 **Proven** (#153). Catalog **SHUT**. Evidence:
 [`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md).
 Hub:

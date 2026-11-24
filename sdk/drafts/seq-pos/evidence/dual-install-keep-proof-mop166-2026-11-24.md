@@ -111,7 +111,7 @@ relabel mop157 onset Δ as dual-install proof.
 | `tests.qualification` + owner review | **Not started** — outline [MOP-168](qualification-fill-path-mop168-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md)); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
-| FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK re-probe [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) (no publication toast PNGs) |
 | Standalone Play Modes Detours → `runtime.json` | **Stalled** — tip recipe [mop183](playmodes-runtime-mop183-2026-11-24.md); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
 | `sdk/catalog.json` | **Must stay absent** |
 

@@ -1667,7 +1667,7 @@ Evidence:
 | `tests.qualification` + owner review | **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186); outline [MOP-168](#spos-qualification-stub-fill-path-mop-168); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
-| FUNC+TRACK toast pages | **Open** — waiting USB [MOP-175](#spos-functrack-toast-usb-miss-mop-175) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
 | Standalone Play Modes Detours → `runtime.json` | **Stalled** ([#154](https://github.com/jonathanwardle1992-beep/modwerk/pull/154) / [MOP-183](#spos-play-modes-detours-runtime-mop-183)) |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -1834,12 +1834,13 @@ unproven). Catalog stays **SHUT**. Evidence:
 ### SPOS FUNC+TRACK toast USB miss (MOP-175)
 
 **MOP-175 attempted toast pages** on the same tip twin / tip dual path:
-FUNC+TRACK+LEVEL LCD stayed **SRC FLEX / LEV** (no `Tn SPOS nn`);
-FUNC+TRACK+NO showed stock **DISARM ALL** (no `Tn SPOS OFF`). FUNC-first
-retry unchanged for LEVEL. Undo `[]`; no Accept. Toast USB path remains
-**unproven** — do not publish miss frames as toast evidence. Catalog
-**SHUT**. Evidence:
+recorded gestures were **T1+FUNC** (+LEVEL / +NO) without TRACK — LCD
+**SRC FLEX / LEV** (no `Tn SPOS nn`); stock **DISARM ALL** (no `Tn SPOS
+OFF`). FUNC-first retry unchanged for LEVEL. Undo `[]`; no Accept. Toast
+USB path remains **unproven** — do not publish miss frames as toast
+evidence. Catalog **SHUT**. Evidence:
 [`usb-toasts-miss-mop175-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md).
+TRACK-held re-probe: [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185).
 
 **Sources:** parent outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
@@ -1847,6 +1848,22 @@ UI contract [MODULE_UI_CAPTURES.md](MODULE_UI_CAPTURES.md);
 qualification docs [MODULE_QUALIFICATION.md](MODULE_QUALIFICATION.md);
 hub [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166) /
 [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
+gates [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182).
+
+### SPOS FUNC+TRACK toast USB re-probe miss (MOP-185)
+
+**MOP-185 re-probed toast pages** after mop175 miss, holding **TRACK**:
+T1+FUNC+TRACK+LEVEL → **AMP SETUP** (no `Tn SPOS nn`);
+T1+FUNC+TRACK+NO → stock **RELOAD PAGE** (no `Tn SPOS OFF`). mop175-shaped
+no-TRACK compare still SRC+FLEX/LEV +63 / DISARM ALL. Undo `[]`; no Accept.
+Toast USB path remains **unproven** — do not publish miss frames as toast
+evidence. Catalog **SHUT**. Evidence:
+[`usb-toasts-reprobe-mop185-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md).
+
+**Sources:** prior miss [MOP-175](#spos-functrack-toast-usb-miss-mop-175);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+UI contract [MODULE_UI_CAPTURES.md](MODULE_UI_CAPTURES.md);
+recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
 gates [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182).
 
 ### SPOS ColdFire cycles USB dig (MOP-178)

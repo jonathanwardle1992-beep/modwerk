@@ -478,6 +478,8 @@ hub sync after SETUP capture
 [MOP-174](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174);
 FUNC+TRACK toast USB miss
 [MOP-175](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-miss-mop-175);
+TRACK-held toast re-probe miss
+[MOP-185](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-reprobe-miss-mop-185);
 hub sync after toast miss + qual recipe
 [MOP-177](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
 ColdFire cycles USB dig (static **752**)
