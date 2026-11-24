@@ -53,7 +53,7 @@ sites must declare `compatibility.conflicts`. Do not silently stack pokes.
 | --- | --- | --- |
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
 | destination lea+cmpi | `0x4000d042` (pad_to=8) | → **ts_dest_audio**; rejoin `0x4000d04a` (not `0x4000d046`) |
-| dest store | `0x4000d07a` (6 B) | `move.w d0,(a1)` + next → **ts_lfo_store**; rejoin `0x4000d080` (**fill** guard) |
+| dest store | `0x4000d07a` (6 B) | base `mw_lfo_pmtr_store` (MOP-70/71); package must **not** detour — use contribute `after_store` → `ts_on_store` |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → **35** when alone (guard filled) |
 | PMTR count (MIDI) | `0x400d4214` (inferred) | optional; v0.1 audio-only |
@@ -79,9 +79,10 @@ Ticks per step (stock `0x400aba50`, as Euclid): `{3,4,6,8,12,24,48}`.
 
 ## Publish without fighting Euclid
 
-Euclid’s post-LFO frame hook owns `0x4000d562`. Prefer wiring
-**ts_after_store** to the LFO destination store so publish runs only when
-PMTR=TSPD. A future base `ev_after_lfo` remains the right shared fix.
+Euclid’s post-LFO frame hook owns `0x4000d562`. MOP-71 wires contribute
+`after_store` → `ts_on_store` so publish runs only when the base store hits
+TSPD words — do not claim `0x4000d07a` from the package. A future base
+`ev_after_lfo` remains useful if more modules need a post-LFO pass.
 
 ## Panel / UI claims
 
@@ -101,7 +102,7 @@ UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Confirm `0x4000d07a` 6-byte store span stock_guard and wire **ts_lfo_store** (code ready; Seq Reset defers the same site until confirmed).
+- Audible TSPD / PER TRACK energy under Undo (MOP-84 gate); not another private store wire.
 - Whether indices past 29 need the scene-lock map extended.
 - MIDI-track LFOs / MIDI scale byte at +0x29 (v0.1 audio only).
 - Whether publishing should auto-switch SCALE mode to PER TRACK (deliberate stock-flow change; not done in 0.1.0).

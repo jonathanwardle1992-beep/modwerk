@@ -52,7 +52,7 @@ def main() -> int:
         print(f"# bytes {span.hex()} " + (f"u32={value} " if value is not None else "") + f"@ {addr:#x}")
         print(f'stock_guard({addr:#x}, {length}, "{sha}")')
         print()
-    print("# Wire sw_after_store only after confirming the 0x4000d07a span / 0x4000d080 rejoin.")
+    print("# Do not wire a private 0x4000d07a detour — base mw_lfo_pmtr_store + contribute after_store (MOP-71).")
     print("# Also locate: PMTR formatter/label table (descriptor A[6] @ 0x400d38d8)")
     print("# and append the SWING label for index 33.")
     print("# Draft PMTR map: 30=PROB, 31=RST, 32=SLIC, 33=SWING; next free ≥ 34.")

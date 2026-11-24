@@ -1,5 +1,11 @@
 # Swing LFO testing
 
+### MOP-92 store-claim hygiene (docs-only, no twin)
+
+Stale “wire private `0x4000d07a` / store deferred” tips corrected: base owns
+the dest store; MOP-71 `sw_on_store` is the publish path. Next gate remains
+audible swing (MOP-84). No Accept / catalog pin.
+
 ### MOP-84 catalog gate (docs-only, no twin)
 
 Byte publish (MOP-71) does **not** open `sdk/catalog.json`. Audible swing
@@ -144,6 +150,6 @@ Package no longer detours `0x4000d042`; base `mw_lfo_pmtr_dest` owns it after #2
 ### MOP-68 coexist (docs note)
 
 Tip-matched private package in MWMS whole-set with the other eight LFO drafts
-on RAM `--dev` twin `b20f20f1�` (default chunk). Planned PMTR index
+on RAM `--dev` twin `b20f20f1…` (default chunk). Planned PMTR index
 reachable under Undo (count `0x27`); alone still dial-max 30. No Accept /
 catalog pin / elemod flash. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.

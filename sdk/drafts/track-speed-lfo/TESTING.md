@@ -1,5 +1,11 @@
 # Track Speed LFO testing
 
+### MOP-92 store-claim hygiene (docs-only, no twin)
+
+Stale “wire `ts_lfo_store` / store deferred” tips corrected: base owns the
+dest store; MOP-71 `ts_on_store` is the publish path. Next gate remains
+audible TSPD / PER TRACK (MOP-84). No Accept / catalog pin.
+
 ### MOP-84 catalog gate (docs-only, no twin)
 
 Scale-byte publish (MOP-71) does **not** open `sdk/catalog.json`. Audible
@@ -53,7 +59,7 @@ Draft on branch `cursor/track-speed-lfo-fc33`. Linked `unit.s` is the
 
 ```sh
 python3 sdk/drafts/track-speed-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
-# paste any missing guards (especially 0x4000d07a for ts_lfo_store), then:
+# (do not paste a private 0x4000d07a detour — base owns store; MOP-71 after_store)
 npm run module:doctor -- track-speed-lfo
 npm run module:verify -- track-speed-lfo --os <your 1.40C update>
 npm run modules:compat -- track-speed-lfo
@@ -72,12 +78,14 @@ Self-hosted USB RAM trial of the **index-31** pad_to=8 stub on base
 
 ### Pending — production TSPD=34
 
-- Wire `ts_lfo_store` after confirming `0x4000d07a` stock_guard; private package.
+- Tip-matched private package rebuild when the twin host changes (publish
+  already via `ts_on_store`; do not private-detour the store).
 - Eight tracks with different SCALE bases in PER TRACK mode; isolation when
   modulating one track via PMTR=TSPD.
-- LFO → TSPD with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
+- LFO → TSPD with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP — audible
+  energy compare (null delta allowed).
 - NORMAL vs PER TRACK; Part save/reload.
-- Beside Euclid (dest-store publish, not Euclid’s frame site).
+- Beside Euclid (contribute after_store publish, not Euclid’s frame site).
 
 ## Stock flows
 
@@ -115,6 +123,6 @@ Package no longer detours `0x4000d042`; base `mw_lfo_pmtr_dest` owns it after #2
 ### MOP-68 coexist (docs note)
 
 Tip-matched private package in MWMS whole-set with the other eight LFO drafts
-on RAM `--dev` twin `b20f20f1�` (default chunk). Planned PMTR index
+on RAM `--dev` twin `b20f20f1…` (default chunk). Planned PMTR index
 reachable under Undo (count `0x27`); alone still dial-max 30. No Accept /
 catalog pin / elemod flash. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Draft `swing-lfo` / `track-speed-lfo` (MOP-92): tip hygiene — drop stale
+  “wire private `0x4000d07a` / store deferred” tips after MOP-71 contribute
+  `after_store`; next gate remains audible. Also fix corrupted twin-hash
+  ellipsis in peer TESTING.md. No USB twin / Accept / catalog pin.
 - Draft `track-phase-offset` (MOP-89): tip hygiene — drop stale `after_store
   NULL` claims (match MOP-74 `po_on_store`); add honest next-audible fixture
   plan under `evidence/`. No USB twin / Accept / catalog pin.

@@ -2,8 +2,11 @@
 
 **Status:** production unit is TSPD=**34** (linked `unit.s`). Private USB
 RAM **Undo** is reported only for a temporary index-31 stub (`unit.stub.s`).
-Audible TSPD=34, store publish, Keep and Part/reboot persistence are **not**
-claimed.
+Audible TSPD=34, Keep and Part/reboot persistence are **not** claimed.
+
+MOP-71: tip-matched contribute package publishes via `ts_on_store`
+(`after_store`); base owns `0x4000d07a` (`mw_lfo_pmtr_store`). Do **not**
+plan a private `ts_lfo_store` detour.
 
 ## Reported (stub, MOP-16)
 
@@ -24,14 +27,12 @@ uses `pad_to=8` / `0x4000d04a`.
 
 ## Production unit (source)
 
-Linked `unit.s`: TSPD **34**, count poke **35**, dest + formatter wired,
-`ts_lfo_store` coded at `0x4000d07a` but deferred in the manifest until its
-stock_guard is filled.
+Linked `unit.s`: TSPD **34**, contribute `ts_lfo_pmtr` with `after_store` →
+`ts_on_store` (MOP-71). Dest lea / store sites are base-owned after #25/#43.
 
 ## Still required before catalog list
 
-1. Confirm/wire `ts_lfo_store`; private TSPD=34 package.
-2. Audible SCALE / LFO→TSPD; NORMAL vs PER TRACK; Part save/reload.
-3. Keep only if requested.
-4. Measured ColdFire performance and OT UI captures.
-5. Only then list in `sdk/catalog.json` — **do not force-list**.
+1. Audible SCALE / LFO→TSPD under Undo (prefer PER TRACK); null delta allowed.
+2. Keep only if requested.
+3. Measured ColdFire performance and OT UI captures.
+4. Only then list in `sdk/catalog.json` — **do not force-list**.

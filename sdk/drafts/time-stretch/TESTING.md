@@ -121,6 +121,6 @@ Package no longer detours `0x4000d042`; base `mw_lfo_pmtr_dest` owns it after #2
 ### MOP-68 coexist (docs note)
 
 Tip-matched private package in MWMS whole-set with the other eight LFO drafts
-on RAM `--dev` twin `b20f20f1�` (default chunk). Planned PMTR index
+on RAM `--dev` twin `b20f20f1…` (default chunk). Planned PMTR index
 reachable under Undo (count `0x27`); alone still dial-max 30. No Accept /
 catalog pin / elemod flash. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.
