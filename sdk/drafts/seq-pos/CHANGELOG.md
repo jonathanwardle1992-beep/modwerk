@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-174)
+
+- Tip-docs hub sync after mop172 SETUP capture: catalog-gate + remaining-
+  gate tables now show SETUP PMTR=SPOS label **Proven** (toasts open);
+  words-move still **Open**; qualification / cycles **paths** only;
+  catalog still **SHUT**. Hub MOP-174; evidence
+  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
+  force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-173)
 
 - Tip-docs hub sync after mop167–171: catalog-gate + remaining-gate tables
@@ -10,7 +19,8 @@ added when the module is catalog-listed.
   (frozen tip remapper), and qualification / cycles / SETUP tip paths;
   catalog still **SHUT**. Hub MOP-173; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
-  force-list; no invented readiness. (SETUP hardware fill: mop172.)
+  force-list; no invented readiness. (SETUP hardware fill: mop172;
+  current stamp MOP-174.)
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-172)
 

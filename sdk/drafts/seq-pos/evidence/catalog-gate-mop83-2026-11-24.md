@@ -4,9 +4,10 @@ Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
 MOP-167 dual-install inventory/remapper + MOP-169 words dig + MOP-168
 qualification fill path + MOP-170 ColdFire cycles / `performance.json`
 recipe + MOP-171 SETUP PMTR monochrome / `capture.json` recipe +
-**MOP-173** hub sync. Docs refresh after #130 / #131 / #133 / #136 /
-#137 / #138 / #139 / #140 / #141; **no** twin / Accept / lifecycle /
-`sdk/catalog.json` force-list from this note.
+MOP-172 SETUP hardware capture + **MOP-174** hub sync. Docs refresh after
+#130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 / #141 / #142 /
+#143; **no** twin / Accept / lifecycle / `sdk/catalog.json` force-list from
+this note.
 
 ## Why catalog stays closed
 
@@ -19,19 +20,22 @@ recipe + MOP-171 SETUP PMTR monochrome / `capture.json` recipe +
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live on tip remapper) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Unmeasured** (all null; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md)) |
-| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Open** (load-safe PNGs; recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); label confirmation still gated) |
+| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); toasts still open) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
 | `tests.qualification` filled + owner review | Not started (example stub only; fill path MOP-168) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
 bytes ≠ tip-matched remapper proof (mop167 closed that half). Tip remapper
-words-move still open (mop169). Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+words-move still open (mop169). SETUP label Proven ≠ toast pages ≠
+qualification. Do not force-list. Hub checklist:
+[MOP-113 / MOP-162 / MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
 [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
+Hub sync after SETUP capture:
+[MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
 
 ## Shared session traps (still required)
 
@@ -55,9 +59,9 @@ Hub sync after tip fan-out:
    [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md).
    Measured ColdFire cycles — recipe tip:
    [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md).
-3. SETUP PMTR=SPOS monochrome capture + provenance (elevates `media/` past
-   load-safe-only) — recipe tip:
-   [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
+3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
+   recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP
+   label already [mop172](usb-setup-pmtr-mop172-2026-11-24.md).
 4. Catalog pin / migration step 6 — only after the gates above; never
    force-list.
 
@@ -68,7 +72,7 @@ Audible fixture retained:
 
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
 - Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-170 /
-  MOP-171 / **MOP-173**)
+  MOP-171 / MOP-172 / MOP-173 / **MOP-174**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

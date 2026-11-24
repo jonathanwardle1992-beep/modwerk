@@ -16,10 +16,10 @@ mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
 (`tests.qualification` + owner review + dual-install **words-move** +
-measured cycles + SETUP PMTR media; inventory+remapper half landed mop167);
-do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
-Checklist:
-[MOP-113 / MOP-162 / MOP-173](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+measured cycles; inventory+remapper Proven mop167; SETUP PMTR=SPOS label
+Proven mop172 / toasts open); do **not** force-list `sdk/catalog.json` and
+do **not** invent readiness. Checklist:
+[MOP-113 / MOP-162 / MOP-174](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -30,8 +30,10 @@ cycles recipe
 [MOP-170](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170);
 SETUP provenance
 [MOP-171](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
+SETUP hardware capture
+[MOP-172](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-hardware-capture-mop-172);
 hub sync
-[MOP-173](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
+[MOP-174](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

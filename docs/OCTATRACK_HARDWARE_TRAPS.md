@@ -464,14 +464,17 @@ mop157; tip strengthen
 [MOP-166](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
 — mop157 Detour-on-twin honesty; dual-install inventory+remapper
 **Proven** mop167 / words frozen tip remapper mop169; qualification /
-cycles / SETUP tip paths
+cycles tip paths
 [MOP-168](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168) /
-[MOP-170](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170) /
+[MOP-170](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170);
+SETUP recipe
 [MOP-171](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
 hardware SETUP label capture
 [MOP-172](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-hardware-capture-mop-172);
-hub sync
+hub sync after tip fan-out
 [MOP-173](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173);
+hub sync after SETUP capture
+[MOP-174](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

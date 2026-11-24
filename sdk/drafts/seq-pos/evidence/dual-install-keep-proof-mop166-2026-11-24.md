@@ -108,11 +108,12 @@ relabel mop157 onset Δ as dual-install proof.
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
-Hub sync: [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
+Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)
+(prior [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173)).
 
 ## Cross links
 
