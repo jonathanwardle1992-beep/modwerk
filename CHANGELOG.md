@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-184): SPOS Keep-safe dual-install words-move dig on tip remapper
+  — after mop169 freeze @ `0x4000`, alt DEP/SPD max + mid-PLAY wiggle → T1
+  unique **33** (**Proven**); FUNC+TRACK+LEVEL hold also wrote words; Undo
+  `[]`; ASK JON PC; no Accept. Hub + draft evidence
+  `usb-words-move-mop184-2026-11-24.md` / TESTING / CHANGELOG / catalog-gate.
+  Catalog stays **SHUT**.
+
 - Docs (MOP-181): SPOS Keep-safe ≥60 s stress re-run without Part
   `callAsMain` — ot_emu **170887 / 170887** frames (**62.0** s)
   **REACHED**; MIDI queue 0; hangs 0; dropped 0; Keep tip24; no twin /

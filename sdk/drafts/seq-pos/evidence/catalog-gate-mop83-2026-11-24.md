@@ -23,7 +23,7 @@ then incomplete). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 | `sp_on_store` arms enable; Detour `0x400a2d6a` → `sp_audio_step` | Proven (MOP-73 words move / after_store calls) |
 | Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); dual-install inventory + tip remapper **Proven** (mop167); **words-move** still open |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942` on twin `775d9322…`); mop157 Detour-on-twin honesty retained |
-| Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live on tip remapper) |
+| Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md) — T1 unique **33** under tip remapper alt DEP/SPD+wiggle; mop169 stall unique=1 @ `0x4000`) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s REACHED** ([mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
@@ -61,12 +61,8 @@ Hub sync after cycles measured:
 
 ## Honest next publication steps (tip / later USB — no invented claims)
 
-1. **Dual-install words-move** on tip-matched remapper (inventory + remapper
-   already Proven mop167; mop169: afterStore live / words frozen `0x4000`).
-   Protocol + USB notes:
-   [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md),
-   [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md),
-   [`usb-words-dig-mop169-2026-11-24.md`](usb-words-dig-mop169-2026-11-24.md).
+1. ~~**Dual-install words-move**~~ — **Proven** [mop184](usb-words-move-mop184-2026-11-24.md)
+   (mop169 stall cited; inventory+remapper mop167).
 2. Owner-reviewed `tests.qualification` bound to mop157 identity (no
    invented numbers) — outline tip:
    [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md);

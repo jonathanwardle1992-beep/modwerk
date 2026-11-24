@@ -20,7 +20,7 @@ Protocol root: [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-kee
 | Undo | inventory **`[]`** |
 | Accept / lifecycle / catalog | **none** |
 
-**Finding:** tip-matched remapper dual path fires `after_store` thousands of times while `sp_pos_w` stays a constant `0x4000`. Words-move evidence remains **Detour-path only** (mop157 on mop71 twin with private remapper `4ef940d2…`). Same twin cannot A/B Detour vs tip subscribe (refusal **9**). Catalog stays **SHUT**.
+**Finding:** tip-matched remapper dual path fires `after_store` thousands of times while `sp_pos_w` stays a constant `0x4000` under this fixture (DEP≈0 bipolar centre). Words-move later **Proven** under tip remapper with alt DEP/SPD+wiggle: [mop184](usb-words-move-mop184-2026-11-24.md). Same twin cannot A/B Detour vs tip subscribe (refusal **9**). Catalog stays **SHUT**.
 
 ## Passes
 

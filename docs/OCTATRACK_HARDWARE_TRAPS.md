@@ -486,6 +486,8 @@ measured/load dig
 [MOP-179](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-measured-load-stress-dig-mop-179);
 ≥60 s stress **REACHED** (no Part)
 [MOP-181](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-stress-reached-mop-181);
+words-move **Proven**
+[MOP-184](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dual-install-words-move-mop-184);
 hub sync after cycles static
 [MOP-180](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180);
 hub sync after cycles measured
