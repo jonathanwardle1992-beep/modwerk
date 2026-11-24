@@ -223,6 +223,13 @@ MOP-99 (tip after #68 / MOP-92): `track-phase-offset` records why PHAS does
 Cross-links MOP-92 SPOS design + MOP-89 after_store hygiene. Tip-only — no
 twin / Accept / catalog pin; no audible bias-energy claim.
 
+MOP-101 (tip after #71 / MOP-99): `seq-pos` pins the smallest base
+`ev_audio_step` change for **SPOS + Play Modes only** — `call` event at
+`0x400a2d6a` (rejoin `0x400a2d74`), ABI like `ev_play_increment`, orders 40
+then 50 (`sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`).
+Links MOP-99 (PHAS off list). Tip-only — no twin / Accept / catalog pin; no
+audible address-mode claim; no behaviour change.
+
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
 `poff_w` tracks) plus probe fields `po_fire_hits` / `po_bias_last` /

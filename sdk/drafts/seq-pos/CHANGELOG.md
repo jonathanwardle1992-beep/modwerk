@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-101)
+
+- Smallest base `ev_audio_step` remapper design for **SPOS + Play Modes**
+  after #71 / MOP-99 and #68 / MOP-92
+  (`evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`): `call`
+  event at `0x400a2d6a` (rejoin `0x400a2d74`), ABI like `ev_play_increment`,
+  Play Modes order 40 then SPOS 50. Links MOP-99 (PHAS off list). Tip-only —
+  no USB twin / Accept / catalog pin. No audible claim. No behaviour change.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-92)
 
 - Honest Play Modes `0x400a2d6a` conflict / coexistence design note

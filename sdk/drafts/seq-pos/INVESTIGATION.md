@@ -123,10 +123,20 @@ same stock_guard. Declared conflict remains; coexistence design (base
 is recorded in `evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`.
 `verify.py` locks the shared hash. No audible claim; no catalog pin.
 
+## Smallest base remapper (MOP-101)
+
+Concrete tip design for the owner-reviewed base PR (SPOS + Play Modes only):
+one **`call`** event `ev_audio_step` at `0x400a2d6a` (rejoin `0x400a2d74`),
+prototype `int f(unsigned *step, unsigned track)` mirroring
+`ev_play_increment`, Play Modes order 40 then SPOS order 50 (both return 0
+to chain). PHAS stays off the list (MOP-99 / #71; fire-time `0x400a2e12`).
+See `evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`. Docs only —
+no behaviour change in this tip.
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `SPOS` at 37.
 - Whether index 37 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
 - Reading exact track length from the pattern blob (`+0x50`) vs learning from the playhead.
 - MIDI-track LFOs and MIDI step remap (v0.1 is audio tracks only).
-- Owner order for Play Modes vs SPOS remappers once `ev_audio_step` exists.
+- Owner may still flip Play Modes vs SPOS remapper order from the MOP-101 default (40 then 50).

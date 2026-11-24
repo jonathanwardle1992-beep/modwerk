@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Draft `seq-pos` (MOP-101): tip design for smallest base `ev_audio_step`
+  remapper — SPOS + Play Modes only (`call` at `0x400a2d6a`, rejoin
+  `0x400a2d74`, orders 40/50); links MOP-92 + MOP-99 (PHAS off list). No USB
+  twin / Accept / catalog pin; no behaviour change; no audible claim.
 - Draft `track-phase-offset` (MOP-99): tip design note — PHAS stays off the
   base `ev_audio_step` remapper list (fire-time `0x400a2e12`, not tick remap
   `0x400a2d6a`); cross-links MOP-92 SPOS evidence + MOP-89 after_store
