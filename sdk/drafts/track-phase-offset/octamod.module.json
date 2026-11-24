@@ -115,7 +115,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (PHAS 36). Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "summary": "MOP-73: Detour 0x400a2e12 pad_to=10 po_fire biases 0x80001904[t]; after_store NULL. MOP-61 lea-free contribute PHAS 36. Draft under sdk/drafts/; audible / Keep open. Not catalog-listed.",
     "hardwareStatus": "untested",
     "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
     "gates": [

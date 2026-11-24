@@ -196,6 +196,13 @@ Undo twin proves published track swing/scale bytes under PLAY where
 observed — see Project store `internal/mop71-peer-after-store.md`. No
 Accept / catalog pin / elemod.
 
+MOP-73 (DESKTOP-JH92J0W, tip after #45): `seq-pos` arms enable via
+`after_store` and Detours `0x400a2d6a` → `sp_audio_step` (conflicts with
+playmodes). `track-phase-offset` Detours `0x400a2e12` pad_to=10 → `po_fire`
+(fire-time bias on `0x80001904[t]`); its `after_store` stays NULL. Keep-safe
+Undo twin — see Project store `internal/mop73-spos-phas.md`. No Accept /
+catalog pin / elemod.
+
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base

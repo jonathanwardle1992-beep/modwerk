@@ -23,7 +23,7 @@ BASE = 0x40000400
 SITES = (
     ("po_dest_audio lea+cmpi (USB keeps; base owns after MOP-39)", 0x4000D042, 8, "audio LFO dest lea+cmpi pad_to=8 → po_dest_audio (rejoin 0x4000d04a)"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
-    ("step handler landmark", 0x4009D1E8, 6, "step handler entry; locate fire-time write for po_fire"),
+    ("po_fire lea+store", 0x400A2E12, 10, "audio tick fire-time lea 0x80001904 + move.l → po_fire (pad_to=10; rejoin 0x400a2e1c)"),
 )
 
 

@@ -1,5 +1,11 @@
 # Seq Pos testing
 
+### MOP-73 audio_step + after_store arm (docs note on 0.1.0-experimental)
+
+Tip after #45: `sp_on_store` arms `sp_en`; Detour `0x400a2d6a` → `sp_audio_step`
+remaps the tick step when enabled. Conflicts with playmodes. Keep-safe Undo
+twin: see Project store `internal/mop73-spos-phas.md`. No catalog pin.
+
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink

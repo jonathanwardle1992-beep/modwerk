@@ -11,6 +11,12 @@ added when the module is catalog-listed.
 - Declared conflict with playmodes (tick audio step remap site). Peer LFO PMTR drafts and trig-prob / track-len UI-claim conflicts are listed in `compatibility.conflicts` until a base-owned PMTR table lands.
 - Parked under `sdk/drafts/seq-pos/` (not `sdk/octabam/modules/`) until stock_guard spans, packages and evidence exist. Not catalog-listed.
 
+## 0.1.0-experimental — 2026-11-24 (MOP-73 audio_step + after_store arm)
+
+- Contribute ABI 2: `sp_lfo_pmtr.after_store` → `sp_on_store` arms `sp_en[track]` when the LFO engine writes SPOS words (address mode on).
+- Detour `0x400a2d6a` → `sp_audio_step` remaps the tick audio step via `sp_map` when enabled (`step = (high * len) >> 7`). Same stock_guard as playmodes; **conflicts with playmodes**.
+- Keep-safe Undo twin prove records the installed jmp and enable arm / words move under PLAY. Audible address-mode and Keep still open. Still under `sdk/drafts/`; **not** catalog-listed.
+
 ## 0.1.0-experimental — 2026-11-23 (production index restored)
 
 - Left the MOP-16 USB evidence stub (temporary PMTR 31 / count 32). Production **SPOS = 37** with pad_to=8 dest rejoin at `0x4000d04a`; alone count poke 30→38; indices 30..36 sink.

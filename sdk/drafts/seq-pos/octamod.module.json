@@ -123,7 +123,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (SPOS 37). Draft under sdk/drafts/: pad_to=8 dest at SPOS=37 wired; private USB Undo load evidence exists for an earlier index-31 stub; address-mode/panel and Keep untested. Not catalog-listed.",
+    "summary": "MOP-73: after_store arms enable; Detour 0x400a2d6a sp_audio_step (conflicts playmodes). MOP-61 lea-free contribute SPOS 37. Draft under sdk/drafts/; audible address-mode / Keep open. Not catalog-listed.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [
