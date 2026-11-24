@@ -153,11 +153,13 @@ no behaviour change in this tip.
   protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
   force-list.
-- Keep-safe Undo dual-install of Play Modes + SPOS on tip-matched
-  `ev_audio_step` (orders 40 → 50; no private Detour) before dropping the
-  declared conflict — tip protocol MOP-166
-  (`evidence/dual-install-keep-proof-mop166-2026-11-24.md`); mop167 ran
-  inventory/remapper half (words-move still open).
+- Keep-safe Undo dual-install **words-move** of Play Modes + SPOS on
+  tip-matched `ev_audio_step` (orders 40 → 50; no private Detour) before
+  dropping the declared conflict — inventory + remapper **Proven**
+  (mop167); words still frozen on tip remapper (mop169). Protocol + USB:
+  `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
+  `evidence/usb-dual-install-mop167-2026-11-24.md`,
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-173.
 - SETUP PMTR=SPOS monochrome `media/` + provenance (load-safe PNGs only
   until label confirmation) — recipe tip MOP-171
   (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).

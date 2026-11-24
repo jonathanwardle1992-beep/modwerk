@@ -7,7 +7,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu; plan mop170) |
 | `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress); all nulls kept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven, words-move gap; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / **MOP-173**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop168/170/171 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
@@ -37,6 +37,8 @@ ColdFire cycles / `performance.json` recipe:
 [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170).
 SETUP PMTR monochrome / `capture.json` recipe:
 [MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
+Hub sync after tip fan-out:
+[MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)

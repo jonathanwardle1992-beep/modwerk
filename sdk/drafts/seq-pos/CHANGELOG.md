@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-173)
+
+- Tip-docs hub sync after mop167–171: catalog-gate + remaining-gate tables
+  now show dual-install inventory+remapper **Proven**, words-move **Open**
+  (frozen tip remapper), and qualification / cycles / SETUP tip paths;
+  catalog still **SHUT**. Hub MOP-173; evidence
+  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
+  force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-171)
 
 - Tip-docs: SETUP PMTR=SPOS monochrome `media/` + `capture.json`
@@ -61,11 +70,11 @@ added when the module is catalog-listed.
   Detour-on-twin ≠ tip-matched base `ev_audio_step`; jump-colour
   unverified; peeks ≠ audible; audibleProven ≠ catalog pin) + dual-install
   Keep proof protocol tip for Play Modes order 40 + SPOS order 50 on
-  tip-matched remapper (no private Detour) — protocol only, **not** run.
-  Remaining gates noted (qualification, cycles, SETUP PMTR media, Play
-  Modes Detours). Hub MOP-166; evidence
-  `dual-install-keep-proof-mop166-2026-11-24.md`. No USB / Accept /
-  force-list; no invented dual-install claims.
+  tip-matched remapper (no private Detour) — later **ran** as mop167
+  (inventory+remapper Proven; words-move open). Remaining gates noted
+  (qualification, cycles, SETUP PMTR media, Play Modes Detours). Hub
+  MOP-166; evidence `dual-install-keep-proof-mop166-2026-11-24.md`. No
+  Accept / force-list; no invented dual-install words-move claims.
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-162)
 

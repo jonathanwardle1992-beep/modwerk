@@ -156,8 +156,9 @@ honest until the session exists.
 | Gate | Status after this tip |
 | --- | --- |
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
-| Tip-matched base remapper (no private Detour) | **Proven** inventory/remapper (mop167); words-move still **open** |
-| Dual-install Keep proof (PM + SPOS) | **Open** — [mop166](dual-install-keep-proof-mop166-2026-11-24.md) / [mop167](usb-dual-install-mop167-2026-11-24.md); [mop169](usb-words-dig-mop169-2026-11-24.md) after_store live / words frozen `0x4000` |
+| Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
+| Dual-install words-move peek | **Open** — [mop167](usb-dual-install-mop167-2026-11-24.md) / [mop169](usb-words-dig-mop169-2026-11-24.md) afterStore live / words frozen `0x4000` |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) fill path |
 | Measured cycles (`performance.json`) | **Unmeasured** — [mop170](cycles-performance-plan-mop170-2026-11-24.md) recipe |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — recipe documented (this sheet); load-safe PNGs only |

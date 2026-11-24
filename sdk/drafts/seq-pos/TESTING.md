@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-173 hub sync after tip fan-out (pointer, tip-only)
+
+After mop167–171: consolidate SPOS publishability gates — dual-install
+inventory+remapper **Proven**; words-move still **Open** / frozen tip
+remapper; qualification / cycles / SETUP **paths** only; catalog **SHUT**.
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-171 SETUP PMTR provenance plan (pointer, tip-only)
 
 After MOP-168 §3 / MOP-170: PROB-shaped recipe for later SETUP PMTR=SPOS
@@ -19,7 +30,8 @@ remapper tip-matched; PMTR **37**; enArmed; afterStore Δ **7543**; words
 frozen at `0x4000`. Tip alone dial-max **30**. mop157 Detour on tip twin
 refusal **9**. Undo `[]`; no Accept. Evidence:
 [`evidence/usb-words-dig-mop169-2026-11-24.md`](evidence/usb-words-dig-mop169-2026-11-24.md).
-Hub MOP-166 remaining gate. Catalog stays **SHUT**.
+Hub remaining words-move gate ([MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only)).
+Catalog stays **SHUT**.
 
 ### MOP-168 qualification stub fill path (pointer, tip-only)
 
@@ -40,14 +52,16 @@ claims.
 mop157 honesty: remapper Detour-on-twin ≠ tip-matched base `ev_audio_step`;
 jump-colour unverified; peeks ≠ audible; audibleProven ≠ catalog pin.
 Dual-install Keep proof protocol (Play Modes order 40 + SPOS order 50 on
-tip-matched remapper; no private Detour) — tip sheet only, **not** run.
-Remaining gates noted (qualification, cycles, SETUP PMTR media, Play Modes
-Detours); fill path [MOP-168](#mop-168-qualification-stub-fill-path-pointer-tip-only).
+tip-matched remapper; no private Detour) — **ran** as mop167 (inventory +
+remapper Proven; words-move open / mop169). Remaining gates:
+qualification, cycles, SETUP PMTR media, Play Modes Detours, words-move;
+fill path [MOP-168](#mop-168-qualification-stub-fill-path-pointer-tip-only);
+hub sync [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Evidence:
 [`evidence/dual-install-keep-proof-mop166-2026-11-24.md`](evidence/dual-install-keep-proof-mop166-2026-11-24.md).
-**No twin / Accept / force-list**; no invented dual-install claims.
+**No Accept / force-list**; no invented dual-install words-move claims.
 
 ### MOP-157 USB audible coexist Undo (docs note on 0.1.0-experimental)
 
@@ -143,12 +157,12 @@ moveq). Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Keep-safe
 Undo coexist WAV is **audibleProven** (MOP-157 / mop157 — onset Δ −254;
 peaks near-null; jump-colour gap; Detour-on-twin honesty); catalog pin
-still **SHUT** (MOP-162 / MOP-113). Base `ev_audio_step` landed (MOP-102);
-Play Modes dual-install Keep proof still open (MOP-166 tip protocol).
-Also open: `tests.qualification`, measured cycles, SETUP PMTR media
-provenance, standalone Play Modes Detours — fill path tip MOP-168
-(`evidence/qualification-fill-path-mop168-2026-11-24.md`). Twin without
-Screen Off softs UP+NO until Keep returns (MOP-76). See
+still **SHUT** (MOP-162 / MOP-113 / **MOP-173**). Base `ev_audio_step`
+landed (MOP-102); dual-install inventory + tip remapper **Proven**
+(mop167); **words-move** still open (mop169). Also open:
+`tests.qualification`, measured cycles, SETUP PMTR media provenance,
+standalone Play Modes Detours — paths MOP-168 / MOP-170 / MOP-171. Twin
+without Screen Off softs UP+NO until Keep returns (MOP-76). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-73 audio_step + after_store arm (docs note on 0.1.0-experimental)
