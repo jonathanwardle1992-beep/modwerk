@@ -276,19 +276,42 @@ Run **one** lever per twin session. Prefer this order so Keep tip24
 5. **ASK JON power-cycle** before the next twin **or** before judging Keep
    soft — restore tip24 Screen Off / Mute Modes first.
 
-**Twin trap (MOP-76):** a RAM twin without Screen Off makes `UP+NO` look soft
-until Keep returns. Soft chord on twin is expected residue, not a Keep /
-Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md)
-(MOP-76 chord trap + MOP-118 tip24 inventory;
-[MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114);
-[MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117); MOP-116 Screen Off
-operator sibling when present).
+### Screen Off soft after RAM twins (MOP-76)
 
-**Tip24 inventory (MOP-118):** Keep tip24 includes Mute Modes `73bab3b1` +
-Screen Off `66166c56`. RAM `--dev` twins boot empty inventory, so **both**
-are soft until power-cycle restores Keep — see the Mute Modes / tip24 trap
-in [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md) (MOP-76 Screen
-Off chord; MOP-116 Screen Off operator sibling when present;
+Tip-docs only (MOP-116). **Why `UP+NO` goes soft:** a RAM `--dev` twin that
+does not carry Screen Off leaves the chord without its hooks — USB / panel
+`UP+NO` leaves the LCD lit. That is expected twin residue, **not** a
+Keep-resident Screen Off / Mute Modes clash and **not** the blank flag
+forgetting itself (blank is RAM-only by design; the module stays Kept). Full
+trap: [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md) (MOP-76 chord
++ [MOP-118 tip24 inventory](#tip24-inventory-mop-118);
+[MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117)).
+
+**Restore:** a physical power-cycle clears the twin and returns Keep
+`eb667962` tip24 (inventory **24**, Screen Off + Mute Modes). Do not call
+Keep soft while Identify still shows a twin digest or inventory lacks
+`screen-off`.
+
+**Next steps (no USB from this note):**
+
+- Resume after PC —
+  [Keep-safe twin resume (MOP-114)](#keep-safe-twin-resume-after-power-cycle-mop-114)
+- Blocked hour-push context (store) — Project
+  `internal/mop98-blocked-keep.md` (poll media
+  `media/mop91-stuck-sample/00-keep-poll-hour-end.json`)
+- Peeks cheat-sheet —
+  [Keep-safe Undo peeks (MOP-117)](#keep-safe-undo-peeks-sheet-mop-117)
+
+No Accept / lifecycle / catalog force-list from this note.
+
+### Tip24 inventory (MOP-118)
+
+Keep tip24 includes Mute Modes `73bab3b1` + Screen Off `66166c56`. RAM
+`--dev` twins boot empty inventory, so **both** are soft until power-cycle
+restores Keep — see the Mute Modes / tip24 trap in
+[OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md) (MOP-76 Screen Off
+chord;
+[MOP-116 Screen Off operator](#screen-off-soft-after-ram-twins-mop-76);
 [MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114);
 [MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117)).
 
@@ -358,7 +381,10 @@ still applies.
 Tip-docs only. Use this **after Jon power-cycles** clears a RAM twin and
 restores Keep. Do **not** boot twin, Accept, lifecycle, or force-list
 `sdk/catalog.json` from this note. Do **not** invent audible claims —
-fixture paths below are protocols only.
+fixture paths below are protocols only. Soft `UP+NO` while a twin is still
+in RAM is the
+[MOP-76 Screen Off note](#screen-off-soft-after-ram-twins-mop-76),
+not a Keep fault.
 
 **Blocked context (store):** hour-push twin never started while the unit
 stayed on RAM twin / inventory 0 — Project store note
@@ -372,6 +398,7 @@ stayed on RAM twin / inventory 0 — Project store note
    present, nothing missing. If still twin digest / inventory 0 → ask Jon
    for another power-cycle; do not boot. Twin-trap / tip24 inventory:
    [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
+   [MOP-116 Screen Off operator](#screen-off-soft-after-ram-twins-mop-76);
    peeks sheet [MOP-117](#keep-safe-undo-peeks-sheet-mop-117).
 2. **MOP-98 stuck-sample twin Undo** — follow the landed [#67](https://github.com/jonathanwardle1992-beep/modwerk/pull/67)
    protocol
@@ -406,8 +433,8 @@ Off / Mute Modes → one RAM `--dev` Undo twin → peeks → Undo → ASK JON
 power-cycle. Resume order after PC:
 [MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114). Fixture index:
 [MOP-112](#landed-audible-tip-fixtures-mop-112-index). Twin-trap / tip24
-inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118
-(MOP-116 Screen Off operator sibling when present).
+inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
+[MOP-116 Screen Off operator](#screen-off-soft-after-ram-twins-mop-76).
 
 | # | Lever | Coexist PMTR | Distinctive peeks (summary) | Fixture peeks |
 | -: | ----- | ------------ | --------------------------- | ------------- |

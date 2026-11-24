@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-116): short operator note for the MOP-76 RAM-twin Screen Off
+  trap (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + traps cross-link) — why
+  `UP+NO` goes soft after `--dev` twins without Screen Off, that a physical
+  power-cycle restores Keep `eb667962` tip24, and links to the MOP-114
+  resume checklist plus Project store `mop98-blocked-keep.md`. Fills the
+  MOP-119 “sibling when present” placeholders. No USB twin / Accept /
+  catalog force-list; leaves draft CHANGELOGs alone.
+
 - Docs (MOP-119): consistent twin-trap cross-links after tip24 notes —
   `docs/OCTATRACK_HARDWARE_TRAPS.md` MOP-76 / MOP-118 and the LFO PMTR
   Keep-safe twin-trap / resume / peeks sections now each point at
