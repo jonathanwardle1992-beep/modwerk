@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Draft `trig-prob` (MOP-111): tip-only Keep-safe Undo audible protocol for
+  queue lever #9 PROB — `evidence/next-audible-fixture-mop111-…` consolidates
+  MOP-91/#67 stuck-sample + MOP-97/#69 histogram + MOP-86/87 drop-preflight
+  (preflight peeks, WAV A/B compare plan, MOP-76 twin trap). Links MOP-100
+  queue + MOP-81/86/90 catalog gates; fills the MOP-112 PROB TODO and MOP-113
+  checklist fixture cell. No USB twin / Accept / catalog pin; leaves mop98
+  twin alone.
+
 - Docs (MOP-113): short honest catalog-gate checklist after the MOP-100 queue
   + landed tip fixtures / MOP-112 index
   (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — every gate stays SHUT until

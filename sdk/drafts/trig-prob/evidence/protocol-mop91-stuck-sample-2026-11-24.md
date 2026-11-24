@@ -4,6 +4,10 @@ Host tip: `e62bab59e` (main after MOP-90 / later hygiene). **Docs prep only** wh
 unit waits Keep restore. **No twin in this commit.** No Accept, no lifecycle,
 **no** `sdk/catalog.json` force-list.
 
+Later Keep-safe Undo protocol (consolidates this + histogram + drop-preflight):
+[`next-audible-fixture-mop111-2026-11-24.md`](next-audible-fixture-mop111-2026-11-24.md)
+(MOP-111; queue lever #9 after MOP-100). Leave mop98 twin alone.
+
 ## Why this lever
 
 MOP-87 proved FLEX `tp_drops` 00%/100% (+14239→0) under Undo, then ran WAV on a

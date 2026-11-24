@@ -5,6 +5,10 @@ lifecycle, no `sdk/catalog.json` force-list. Do **not** invent histogram
 numbers or a WAV / USB peak delta here. This note is the executable recipe
 for the next DESKTOP Undo twin so it does not re-derive MOP-88.
 
+Later Keep-safe Undo protocol (consolidates this + stuck-sample + drop-preflight):
+[`next-audible-fixture-mop111-2026-11-24.md`](next-audible-fixture-mop111-2026-11-24.md)
+(MOP-111; queue lever #9 after MOP-100). Leave mop98 twin alone.
+
 ## Why this probe
 
 MOP-85 STATIC @00%: toast `T1 PROB 00%`, words T1=`0000`, aggregate

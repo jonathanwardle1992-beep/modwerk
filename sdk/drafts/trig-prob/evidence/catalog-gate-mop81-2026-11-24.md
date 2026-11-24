@@ -23,10 +23,12 @@ SRC stills). Forcing a catalog pin would contradict the draft publish ceiling.
 Need a **different** approach than another sparse/`RECORDING1` pass — e.g.
 disable RTRG/RTIM on SRC SETUP, load a short one-shot sample that is **not**
 sustaining `RECORDING1` (or a non-FLEX path), and re-check USB energy at PROB
-00% vs 100% under Undo. Do **not** invent an audible claim until that delta is
-measured. Warn Jon first: a RAM twin without Screen Off makes UP+NO look soft
-until Keep returns (MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only;
-never lifecycle.
+00% vs 100% under Undo. Consolidated Keep-safe protocol:
+[`next-audible-fixture-mop111-2026-11-24.md`](next-audible-fixture-mop111-2026-11-24.md)
+(MOP-111; ordered as lever #9 in the MOP-100 audible USB queue). Do **not**
+invent an audible claim until that delta is measured. Warn Jon first: a RAM
+twin without Screen Off makes UP+NO look soft until Keep returns (MOP-76 /
+`docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only; never lifecycle.
 
 ## Docs touched this pass
 

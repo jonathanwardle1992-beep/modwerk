@@ -1,11 +1,22 @@
 ﻿# Trig Prob testing
 
+### MOP-111 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#9 PROB**: consolidates
+MOP-91/#67 stuck-sample + MOP-97/#69 histogram + MOP-86/87 drop-preflight into
+one executable fixture (preflight peeks, WAV A/B compare plan, twin-trap /
+Screen Off notes). See
+[`evidence/next-audible-fixture-mop111-2026-11-24.md`](evidence/next-audible-fixture-mop111-2026-11-24.md).
+Links MOP-100 queue + MOP-81/86/90 catalog gates. **No twin / Accept /
+force-list** in this tip; leaves mop98 twin alone (blocked on Keep).
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **PROB is lever #9** (last —
-histogram + stuck-sample). **Link only:** [MOP-97 / #69 histogram](evidence/tp-trig-histogram-plan-mop97-2026-11-24.md)
-(leave #69 alone); [MOP-91 / #67 stuck-sample](evidence/protocol-mop91-stuck-sample-2026-11-24.md)
-→ MOP-98. Catalog gates MOP-81/86/90 stay closed. Shared note:
+histogram + stuck-sample). Concrete fixture: [MOP-111](evidence/next-audible-fixture-mop111-2026-11-24.md).
+**Link only (lineage):** [MOP-97 / #69 histogram](evidence/tp-trig-histogram-plan-mop97-2026-11-24.md);
+[MOP-91 / #67 stuck-sample](evidence/protocol-mop91-stuck-sample-2026-11-24.md)
+→ MOP-98 (leave twin alone). Catalog gates MOP-81/86/90 stay closed. Shared note:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
 No twin / Accept / force-list in this tip pass.
 
@@ -33,7 +44,7 @@ catalog pin.
 | Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
 | Audible PROB / LFO→PROB / panel key path | Panel toast **proven**. **MOP-74/75/78/80/87**: `tp_drops` 00%/100% gate **proven on FLEX**. **MOP-85 STATIC**: drops stayed 0. **MOP-87** drop-preflight passed (+14239→0) then WAV: T1/hot peaks still identical on FLEX/`RECORDING1` (non-recorder assign did not stick) — **audible not proven** (`evidence/usb-audible-mop87-2026-11-24.md`). **MOP-88**: STATIC miss is site coverage (T1 never entered `tp_trig`), not a roll/toast bug — see `evidence/static-drop-mop88-2026-11-24.md`. No catalog pin. |
 | Coexist PMTR indexes with peers | **MOP-68** Undo MWMS of all nine tip-matched private packages on twin `b20f20f1…`: planned **30–38** reachable (count `0x27`); LCD **PROB** at 30. No Accept / catalog pin |
-| Catalog list / public packages / forge approvals | **Forbidden** (through MOP-90/88/91/97): MOP-87 drop proof is not audible; MOP-88 closes the STATIC keeps≈hits code question (T1 never at site). **Next Undo probe (MOP-97):** per-track `tp_trig` hit histogram (`d1&7` → `tp_hits_t[8]` @ `wordsPtr+28`) — expect T1≈0 on STATIC @00%, T1≈`Δdrops` on FLEX; recipe in `evidence/tp-trig-histogram-plan-mop97-2026-11-24.md`. Prefer non-`RECORDING1` FLEX only **after** histogram + MOP-86 preflight (MOP-91 stuck-sample protocol: `evidence/protocol-mop91-stuck-sample-2026-11-24.md`). Do **not** force-list `sdk/catalog.json`. Twin softs UP+NO (MOP-76). |
+| Catalog list / public packages / forge approvals | **Forbidden** (through MOP-90/88/91/97/111): MOP-87 drop proof is not audible; MOP-88 closes the STATIC keeps≈hits code question (T1 never at site). **Next Undo fixture (MOP-111):** consolidates histogram (MOP-97) + stuck non-`RECORDING1` (MOP-91) + drop-preflight (MOP-86/87) — `evidence/next-audible-fixture-mop111-2026-11-24.md`. Lineage recipes remain; leave mop98 twin alone. Do **not** force-list `sdk/catalog.json`. Twin softs UP+NO (MOP-76). |
 
 ### MOP-58 fire-gate wire (source)
 
