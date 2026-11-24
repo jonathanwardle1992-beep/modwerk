@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-129)
+
+- Tip-only executable Keep-safe Undo trial sheet for queue #4 TLEN — next
+  USB after SLIC #3 peeks (mop105; leave SLIC sibling tip alone). Prefer
+  tip-matched coexist MWMS when dial needs peers (alone dial-max 30 vs
+  dest **35**; #95/#96), mop106 peeks + WAV plan. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-129). Fixture envelope
+  updated to prefer coexist. No USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-106)
 
 - Tip-only Keep-safe Undo audible protocol for lever #4 TLEN:
