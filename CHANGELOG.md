@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-132): tip-only executable Keep-safe Undo trial sheet for queue
+  #7 PHAS — after RST tip (#77 / mop108; not an RST audibleProven claim).
+  Stitches mop109 peeks (`po_fire` / fire-time Detour `0x400a2e12`, bias
+  probes) + two-track WAV plan; prefer tip-matched coexist MWMS when dial
+  needs peers (alone dial-max 30 vs dest **36**). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + track-phase-offset fixture /
+  TESTING / evidence README. No USB twin / Accept / catalog force-list;
+  leaves siblings alone.
+
 - Docs (MOP-129): tip-only executable Keep-safe Undo trial sheet for queue
   #4 TLEN — next USB after SLIC #3 tip (#99 / MOP-128; mop105 peeks). Prefer
   tip-matched coexist MWMS when dial needs peers (alone dial-max 30 vs

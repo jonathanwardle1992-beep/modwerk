@@ -40,14 +40,19 @@ Peer tip style (SWING lever #1):
 
 ## Keep-safe Undo envelope (every PHAS audible session)
 
-Run **one** lever per twin session. Prefer PHAS alone (or a tip-matched
-MWMS that still leaves PHAS as the only exercised destination / fire-time
-tenant).
+Run **one** lever per twin session. **Prefer tip-matched coexist MWMS**
+(nine-draft mop71 set) so SETUP dial can reach PMTR **36** — alone
+`track-phase-offset` dial-maxes at **30** while the record stays at **36**
+(same count = 30+N ABI that blocked SWING dest 33 / TSPD dest 34;
+[`../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md`](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md)).
+Executable after-RST-tip sheet:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132).
+Still exercise **only** the PHAS destination / fire-time tenant under PLAY.
 
 1. **Confirm Keep before twin:** Identify base is Keep (not a twin digest),
    inventory **24**, Screen Off + Mute Modes present, nothing missing.
-2. RAM `--dev` Undo twin of the tip-matched private `track-phase-offset`
-   package (or coexist MWMS) only.
+2. RAM `--dev` Undo twin of the tip-matched coexist MWMS (or alone package
+   only if dial already reaches 36).
 3. **Never** Accept / lifecycle / `device lifecycle` on the twin
    (accidental Accept wiped Keep — MOP-67, MOP-74).
 4. Complete peeks + captures (below), then Undo → inventory `[]`.
@@ -67,7 +72,7 @@ Sites match MOP-73 / MOP-74 Undo publish; do not treat them as audible proof.
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **36** (`PHAS` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Coexist hits **36** (`PHAS` glyph); alone may still dial-max 30 ([MOP-122 why](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md); [MOP-132 trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132)) |
 | Fire-time Detour | `0x400a2e12` pad_to=10 | jmp → `po_fire` installed (MOP-73) |
 | after_store | `po_lfo_pmtr.after_store` | non-NULL → `po_on_store` (MOP-74 broadcast) |
 | Words live | `poff_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-73: 11+) |
