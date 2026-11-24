@@ -70,10 +70,10 @@ the base byte and refreshes that word.
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
 - `--dev` twin Undo (MOP-43 / MOP-49 / MOP-52): SETUP PMTR scrolls to **PROB**.
-  USB MAIN capture works (WDM-KS); panel toast proven (incl. 00%); audible
-  fire-gate drop still **unproven** after MOP-63/64 probes (trig counter
-  frozen on STATIC/FLEX, LOOP OFF, A–D subsample, live TRIG; see
-  evidence/usb-audible-mop64-2026-11-23.md).
+  USB MAIN capture works (WDM-KS); panel toast proven (incl. 00%). **MOP-74**:
+  package hit/keep/drop counters prove `tp_trig` traffic and gate (T1 00% →
+  drops; 100% → no new drops). Voice `+0x90` still frozen; audible MAIN WAV
+  compare still open (see evidence/usb-fire-gate-mop74-2026-11-24.md).
   `cycles.static` / `cycles.measured` **640** (MOP-55 ot_emu); cfmeter load
   ISR **154.3→155.4 µs** and 62 s stress OK (MOP-57 ot_emu).
 

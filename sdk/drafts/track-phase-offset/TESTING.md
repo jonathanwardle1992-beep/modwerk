@@ -1,11 +1,17 @@
 # Track Phase Offset testing
 
+### MOP-74 bias magnitude (docs note on 0.1.0-experimental)
+
+Tip after #46: `po_on_store` broadcasts the LFO halfword across all eight
+tracks; probe fields isolate bias magnitude under PLAY (unique −64..0,
+`delta === bias_last`, broadcastOk). Keep-safe Undo twin: Project store
+`internal/mop74-prob-or-phas.md`. No catalog pin.
+
 ### MOP-73 fire-time bias (docs note on 0.1.0-experimental)
 
 Tip after #45: Detour `0x400a2e12` pad_to=10 → `po_fire` biases
-`0x80001904[t]` after stock schedules fire time. `after_store` stays NULL.
-Keep-safe Undo twin: see Project store `internal/mop73-spos-phas.md`. No
-catalog pin.
+`0x80001904[t]` after stock schedules fire time. Keep-safe Undo twin: see
+Project store `internal/mop73-spos-phas.md`. No catalog pin.
 
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 

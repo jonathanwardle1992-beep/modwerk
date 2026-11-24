@@ -22,7 +22,7 @@ catalog pin.
 | USB RAM trial + Undo | Done on base `6d23e888…` (10 s + 50 s; see Hardware) |
 | Publication-tree CI / PR mergeability | Green on `7ea91317f` (rebased onto main `#12` / `356762794`); mergeable `CLEAN` |
 | Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
-| Audible PROB / LFO→PROB / panel key path | Panel toast **proven** (MOP-59/60/63, incl. `T1 PROB 00%`). **Audible drop blocked**: MOP-63/64 probes (STATIC/FLEX, LOOP OFF, A–D subsample, live TRIG) still show frozen voice trig counter; no honest `tp_trig` MAIN compare (see `evidence/usb-audible-mop64-2026-11-23.md`) |
+| Audible PROB / LFO→PROB / panel key path | Panel toast **proven** (MOP-59/60/63). **MOP-74**: package `tp_hits`/`tp_keeps`/`tp_drops` counters prove `tp_trig` traffic under PLAY + live TRIG + A–D scan; T1 PROB 00% → drops appear, 100% → `deltaDrops=0` (gate proven at counter level). Voice `+0x90` still frozen. **Audible MAIN WAV compare still open** (see `evidence/usb-fire-gate-mop74-2026-11-24.md`) |
 | Coexist PMTR indexes with peers | **MOP-68** Undo MWMS of all nine tip-matched private packages on twin `b20f20f1…`: planned **30–38** reachable (count `0x27`); LCD **PROB** at 30. No Accept / catalog pin |
 | Catalog list / public packages / forge approvals | **Forbidden** until audible/panel evidence + owner review |
 
