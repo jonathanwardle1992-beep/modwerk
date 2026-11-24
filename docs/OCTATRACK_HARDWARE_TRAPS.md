@@ -543,9 +543,9 @@ audible claims, force-list `sdk/catalog.json`, or treat this note as USB
 authorization. Hub after Jon PC: coexist dial-max for dest **31–38**
 (alone dial-max stays **30** —
 [MOP-122](OCTATRACK_LFO_PMTR_EXTENSION.md#alone-dial-max-30-vs-dest-33-mop-122);
-[ordered queue / MOP-158](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
-canonicalizes [MOP-156](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
-/ [MOP-155](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
+[ordered queue / MOP-159](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
+extends [MOP-158](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
+seven-proven))
 and **next USB = #8 SPOS**
 ([MOP-150 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150) →
 [MOP-133](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133),
@@ -559,11 +559,12 @@ coexist dest **37**; tip-ready only — no invented audible). #1–#7
 [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) /
 [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126)); catalog
 still **SHUT**. **After** that SPOS session (peeks/WAV + Undo `[]` + Jon
-PC): **next USB = #9 PROB**
-([MOP-151 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) →
+PC): **last lever = #9 PROB**
+([MOP-159](OCTATRACK_LFO_PMTR_EXTENSION.md#final-prob-undo-tip-ready-mop-159) /
+[MOP-151 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) →
 [MOP-134](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134),
-**MOP-143** strengthen; alone dest **30** OK; tip-ready only — no invented
-audible). Operator /
+**MOP-143** stuck-sample abort honesty; alone dest **30** OK; tip-ready
+only — no invented audible). Operator /
 resume / peeks:
 [Screen Off soft after RAM twins (MOP-116)](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
 [MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#tip24-inventory-mop-118),
