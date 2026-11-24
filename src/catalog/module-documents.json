@@ -6288,7 +6288,7 @@
       "id": "playmodes",
       "key": "PLAY MODES",
       "name": "Play Modes",
-      "version": "0.2.0-experimental",
+      "version": "0.2.1-experimental",
       "category": "machines",
       "source": {
         "repository": "https://github.com/pgstath/Octaplay",
@@ -6405,7 +6405,7 @@
       },
       "tests": {
         "report": "TESTING.md",
-        "summary": "Host suites for the engine and firmware glue pass, including STEP REPEAT's; instruction counts in octabam's ColdFire core for 0.2.0 bound one track step at 4,746 instructions (1,969 measured); STEP REPEAT ran under the ColdFire port on a real project (GRID REC, LIVE REC, CHROMATIC, stopped and a MIDI track left stock). The author's MKII report covers 0.1.1's build 24 and is historical for 0.2.0; 0.2.0 has not been played on a unit. No stress run, no chip timing.",
+        "summary": "0.2.1 runtime package only: ev_audio_step order 40 via runtime.json (MOP-188). Host suites for the engine and firmware glue pass, including STEP REPEAT's; instruction counts in octabam's ColdFire core for 0.2.0 bound one track step at 4,746 instructions (1,969 measured) and are retained; STEP REPEAT ran under the ColdFire port on a real project. The author's MKII report covers 0.1.1's build 24 and is historical for 0.2.1; 0.2.1 has not been played on a unit in this tip. No stress run, no chip timing.",
         "hardwareStatus": "historical",
         "evidenceRevision": "41dbdaaaf18ddea0bc18f72bc88cc1a0926b84f0",
         "gates": [
