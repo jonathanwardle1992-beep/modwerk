@@ -1,5 +1,11 @@
 # Seq Reset testing
 
+### MOP-96 store-claim hygiene (docs-only, no twin)
+
+Manifest docstring leftover “Deferred store… not wired” corrected to match
+MOP-72 `sr_on_store` / base-owned `0x4000d07a`. Next gate remains audible RST
+(MOP-84). No Accept / catalog pin.
+
 ### MOP-84 catalog gate (docs-only, no twin)
 
 Rising-edge after_store (MOP-72) does **not** open `sdk/catalog.json`. Audible

@@ -148,13 +148,10 @@ sn_dest_audio:
         lea     (0,%a0,%d4.l*2),%a1
         jmp     (0x4000d046).l
 
-| ---- after LFO destination store ---------------------------------------
-| Wired to the halfword store that follows the lea (fill_guards.py measures
-| the exact site). If a1 falls inside sn_slic_w[], mark dirty and publish
-| that track's live SLIC immediately so playback follows without waiting
-| for a later frame hook.
-|
-| Provisional until fill_guards wires the store displace/rejoin.
+| ---- after LFO destination store (archive helper) ----------------------
+| Linked unit.s uses contribute after_store → sn_on_store; do not Detour
+| 0x4000d07a. Archive path: if a1 falls inside sn_slic_w[], mark dirty and
+| publish that track's live SLIC.
 sn_after_store:
         lea     -12(%sp),%sp
         movem.l %d0-%d1/%a0,(%sp)

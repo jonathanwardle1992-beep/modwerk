@@ -18,12 +18,13 @@
 | the shared base-table need for multi-module PMTR growth and
 | destination-lea multiplexing.
 |
-| Symbols the manifest detours (once fill_guards.py has stock SHA-256s):
+| Archive symbols (linked unit.s is lea-free contribute + after_store):
 |   tl_dest_audio  PMTR==35 -> a1 = &tl_len_w[track]; else stock lea
-|   tl_lfo_store   after LFO store: if a1 in tl_len_w[], apply length
+|   tl_lfo_store   legacy site-shaped helper (unused; do not Detour 0x4000d07a)
 |   tl_level       FUNC+TRACK+LEVEL edits length / enables / toasts
 |   tl_off         FUNC+TRACK+NO restores saved length and disables
 |
+| Linked publish path: contribute after_store → tl_on_store (MOP-72).
 | Site plan: INVESTIGATION.md. Addresses from octabam LFO.md and
 | playmodes/adapter.c (OS 1.40C).
 

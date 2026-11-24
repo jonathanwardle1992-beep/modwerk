@@ -58,7 +58,7 @@ owner-reviewed PR; modules then contribute rows instead of patching stock.
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **tl_dest_audio** |
 | stock next | `0x4000d046` | stock `cmpi.w #0x7f00,d0` (do **not** rejoin here alone) |
 | ColdFire rejoin | `0x4000d04a` | after lea+cmpi; **pad_to=8** detour required |
-| LFO store | `0x4000d07a` | provisional; → **tl_lfo_store** (**fill**) |
+| dest store | `0x4000d07a` (6 bytes; rejoin `0x4000d080`) | base `mw_lfo_pmtr_store` (MOP-70/72); package must **not** detour — use contribute `after_store` → `tl_on_store` |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → 36 alone; evidence stub used 32 |
 | PMTR formatter | pointer at descriptor `A[6]` = `0x400d38d8` | grow/label TLEN (**fill**) |
@@ -103,12 +103,12 @@ conflicts once those modules are in-tree. Play Modes takes TRACK+UP/DOWN
 1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
 2. Print `stock_guard` for:
    - `0x4000d042` length 4 (the lea) or 6 if padded
-   - `0x4000d07a` length 2 or 4 (LFO store; confirm opcode)
+   - do **not** plan a private `0x4000d07a` jmp — base store + `tl_on_store` (MOP-72)
    - `0x400d38a8` length 4 (count word `30`)
    - PMTR formatter entry / label table span once located
    - LEVEL and NO handlers once located
 3. Confirm MIDI engine lea if audio-only is lifted.
-4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
+4. Contribute `ot_lfo_pmtr_dest` + `after_store` (no private store Detour).
 
 ## Catalog / publish ceiling (MOP-84)
 

@@ -182,12 +182,10 @@ xs_dest_audio:
         cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
 
-| ---- after LFO destination store ---------------------------------------
-| Wired to the halfword store that follows the lea (fill_guards.py measures
-| the exact site). If a1 falls inside xs_tstr_w[], mark dirty and publish
-| that track's live TSTR immediately.
-|
-| Provisional until fill_guards wires the store displace/rejoin.
+| ---- after LFO destination store (archive helper) ----------------------
+| Linked unit.s uses contribute after_store → xs_on_store; do not Detour
+| 0x4000d07a. Archive path: if a1 falls inside xs_tstr_w[], mark dirty and
+| publish that track's live TSTR.
 xs_after_store:
         lea     -12(%sp),%sp
         movem.l %d0-%d1/%a0,(%sp)

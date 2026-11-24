@@ -10,8 +10,8 @@
 |
 | Detour symbols (OS 1.40C; pad_to=8 dest proven on hardware):
 |   sw_dest_audio  PMTR==33 -> &sw_swing_w[track]; 30..32 -> sink; else stock
-|   sw_after_store after LFO store: if a1 in sw_swing_w[], publish (callable;
-|                  store-site detour deferred until 0x4000d07a span confirmed)
+|   sw_after_store archive helper; linked unit uses contribute after_store
+|                  → sw_on_store (do not Detour 0x4000d07a)
 |   sw_publish / sw_sync  pattern track byte tr+0x52 <-> shadow
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,

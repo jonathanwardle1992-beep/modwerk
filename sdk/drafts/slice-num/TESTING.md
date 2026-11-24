@@ -1,5 +1,11 @@
 # Slice Num testing
 
+### MOP-96 store-claim hygiene (docs-only, no twin)
+
+Stale “fill/plan `0x4000d07a` → sn_after_store” / “until store sites guarded”
+tips corrected: base owns the dest store; MOP-72 `sn_on_store` is the publish
+path. Next gate remains audible SLIC (MOP-84). No Accept / catalog pin.
+
 ### MOP-82 archive ColdFire assemble (docs note on 0.1.0-experimental)
 
 Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`
