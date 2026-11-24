@@ -22,7 +22,7 @@ BASE = 0x40000400
 # Count / formatter / beq are base-owned after #21/#23 — not in this package.
 SITES = (
     ("tl_dest_audio lea (USB keeps; base owns after MOP-39)", 0x4000D042, 4, "audio LFO destination lea → tl_dest_audio"),
-    ("tl_lfo_store", 0x4000D07A, 2, "LFO store halfword → tl_lfo_store (confirm length/opcode)"),
+    ("tl_after_store span (hash only; do not Detour)", 0x4000D07A, 2, "stock store halfword — base mw_lfo_pmtr_store + contribute after_store → tl_on_store"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 
@@ -55,6 +55,7 @@ def main() -> int:
     print("# and FUNC+TRACK+LEVEL / FUNC+TRACK+NO handlers; add their spans the same way.")
     print("# PMTR index for this module is 35 (TLEN).")
     print("# Family map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD, 35 TLEN.")
+    print("# Do not wire a private 0x4000d07a detour — base mw_lfo_pmtr_store + contribute after_store (MOP-71/72).")
     return 0
 
 

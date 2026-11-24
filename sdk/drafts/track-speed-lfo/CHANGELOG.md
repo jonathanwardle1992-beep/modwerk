@@ -4,6 +4,12 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-93)
+
+- Hygiene follow-up: `fill_guards.py` still printed “Wire `ts_lfo_store`…”;
+  now hashes the store span only and says do **not** private-detour
+  `0x4000d07a` (MOP-71/92). Tip docs only — no USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-92)
 
 - Hygiene: drop stale “wire `ts_lfo_store` / store deferred” tips in

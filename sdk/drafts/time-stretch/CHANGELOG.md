@@ -3,6 +3,12 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-93)
+
+- `fill_guards.py`: store span is hash-only; footer says do **not** private-detour
+  `0x4000d07a` (contribute `xs_on_store`). Tip docs only — no twin / Accept /
+  catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-82)
 
 - Archive `unit.full.s` ColdFire assemble: dbra→subq/bpl, movem lea-frame,
