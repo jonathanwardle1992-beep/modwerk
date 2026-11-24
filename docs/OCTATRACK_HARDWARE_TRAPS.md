@@ -482,12 +482,13 @@ pool peeks.) Do not claim function entry `0x40038e04` for the encoder fix,
 and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent
 other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
-publication gates are met. Honest catalog-eligibility (MOP-113 / MOP-152
-after mop148): **SWING / TSPD / SLIC / TLEN** Keep-safe Undo
-**audibleProven** only; #5–#9 LFO peers are tip-ready **not** proven;
-every catalog pin stays **SHUT** — coexist dial-max for dest 31–38,
-Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under empty twin
-inventory all still apply. Do **not** force-list `sdk/catalog.json`. See
+publication gates are met. Honest catalog-eligibility (MOP-113 / MOP-152 /
+MOP-155): SWING / TSPD / SLIC / TLEN / TSTR / RST Keep-safe Undo
+**audibleProven**; remaining LFO peers (#7–#9 PHAS…PROB) are tip-ready
+**not** proven; every catalog pin stays **SHUT** — coexist dial-max for
+dest 31–38, Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft
+under empty twin inventory all still apply. Do **not** force-list
+`sdk/catalog.json`. See
 [Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
 Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
@@ -542,26 +543,20 @@ audible claims, force-list `sdk/catalog.json`, or treat this note as USB
 authorization. Hub after Jon PC: coexist dial-max for dest **31–38**
 (alone dial-max stays **30** —
 [MOP-122](OCTATRACK_LFO_PMTR_EXTENSION.md#alone-dial-max-30-vs-dest-33-mop-122);
-[ordered queue / MOP-148](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
-and **next USB = #5 TSTR**
-([MOP-146 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-tlen-handoff-to-queue-5-tstr-mop-146) →
-[MOP-130](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130),
-coexist dest **38**; tip-ready only — no invented audible). #1–#4
-**SWING / TSPD / SLIC / TLEN** already **audibleProven**
+[ordered queue / MOP-155](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
+and **next USB = #7 PHAS**
+([MOP-144 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144) →
+[MOP-132](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132),
+coexist dest **36**; tip-ready only — no invented audible). #1–#6
+**SWING / TSPD / SLIC / TLEN / TSTR / RST** already **audibleProven**
 ([#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) /
 [#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) /
 [#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114) /
-[#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116)); catalog
-still **SHUT**. **After** that TSTR session (peeks/WAV + Undo `[]` + Jon
-PC): **next USB = #6 RST**
-([MOP-149 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149) →
-[MOP-131](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131),
-coexist dest **31**; tip-ready only — no invented audible). **After** that
-RST session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #7 PHAS**
-([MOP-144 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144) →
-[MOP-132](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132),
-coexist dest **36**; tip-ready only — no invented audible). **After** that
-PHAS session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #8 SPOS**
+[#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116) /
+[#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) /
+[#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123)); catalog
+still **SHUT**. **After** that PHAS session (peeks/WAV + Undo `[]` + Jon
+PC): **next USB = #8 SPOS**
 ([MOP-150 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150) →
 [MOP-133](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133),
 coexist dest **37**; tip-ready only — no invented audible). **After** that
