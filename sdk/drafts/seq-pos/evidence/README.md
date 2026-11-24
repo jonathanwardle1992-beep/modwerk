@@ -10,11 +10,19 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
-| `next-audible-fixture-mop110-2026-11-24.md` | MOP-110: Keep-safe Undo audible protocol (remapper peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-83 gate + MOP-92/101/102; tip-only |
+| `next-audible-fixture-mop110-2026-11-24.md` | MOP-110: Keep-safe Undo audible protocol (remapper peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-83 gate + MOP-92/101/102; tip-only. MOP-133: prefer coexist MWMS (alone dial-max 30 vs dest 37) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
+
+Executable next-USB trial sheet after the PHAS tip (#103 / MOP-132; hub,
+tip-only; mop109 peeks; remapper + WAV from mop110):
+[MOP-133](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)
+— coexist MWMS if dial needs peers; remapper peeks at `0x400a2d6a`; no USB /
+Accept / catalog force-list in that tip. Leave PHAS / TLEN / TSTR / RST /
+PROB siblings alone.
 
 Catalogue still needs measured cycles, audible address-mode proof, a filled
 `tests.qualification`, monochrome `media/` OT UI with provenance, and Keep-safe
-Undo dual-install of Play Modes + SPOS on `ev_audio_step` before pin. Base
+Undo dual-install of Play Modes + SPOS on `ev_audio_step` before pin (alone
+dial-max blocks dest **37** until coexist — MOP-68 / MOP-122 ABI). Base
 event landed (MOP-102); standalone Play Modes `.mwrm` still Detours until an
 owner-approved `runtime.json` version. No catalog force-list.

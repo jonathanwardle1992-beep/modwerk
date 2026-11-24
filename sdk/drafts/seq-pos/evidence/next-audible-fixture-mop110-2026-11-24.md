@@ -38,14 +38,21 @@ Peer tip style (SWING lever #1):
 
 ## Keep-safe Undo envelope (every SPOS audible session)
 
-Run **one** lever per twin session. Prefer SPOS alone **or** a tip-matched
-coexist MWMS that still leaves SPOS as the only exercised destination
-(Play Modes may be present for remapper coexistence peeks — see below).
+Run **one** lever per twin session. **Prefer tip-matched coexist MWMS**
+(nine-draft mop71 set) so SETUP dial can reach PMTR **37** — alone
+`seq-pos` dial-maxes at **30** while the record stays at **37**
+(same count = 30+N ABI that blocked SWING dest 33 / TSPD dest 34 /
+SLIC dest 32;
+[`../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md`](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md);
+MOP-68). Executable after-PHAS sheet:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
+Still exercise **only** the SPOS destination under PLAY (Play Modes may be
+present for remapper coexistence peeks — see below).
 
 1. **Confirm Keep before twin:** Identify base is Keep (not a twin digest),
    inventory **24**, Screen Off + Mute Modes present, nothing missing.
-2. RAM `--dev` Undo twin of the tip-matched private `seq-pos` package
-   (or coexist MWMS) only — tip-matched base that already owns
+2. RAM `--dev` Undo twin of the tip-matched coexist MWMS (or alone package
+   only if dial already reaches 37) — tip-matched base that already owns
    `ev_audio_step` (after #75 / MOP-102).
 3. **Never** Accept / lifecycle / `device lifecycle` on the twin
    (accidental Accept wiped Keep — MOP-67, MOP-74).
@@ -67,7 +74,7 @@ them as audible proof.
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **37** (`SPOS` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Coexist hits **37** (`SPOS` glyph); alone may still dial-max 30 ([MOP-122 why](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md); MOP-68; [MOP-133 trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)) |
 | after_store | `sp_lfo_pmtr.after_store` | non-NULL → `sp_on_store` |
 | Words live | `sp_pos_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-73: **11**) |
 | Enable arm | `sp_en[track]` | non-zero while LFO targets that track’s SPOS (MOP-73: track 0 armed) |

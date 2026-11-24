@@ -11,6 +11,16 @@ Links MOP-100 queue + MOP-83 catalog gate + MOP-92/101/102 remapper lineage.
 **No twin / Accept / force-list** in this tip; leave other audible-prep
 siblings alone.
 
+### MOP-133 queue #8 Undo trial (pointer, tip-only)
+
+Executable Keep-safe Undo sheet for SPOS — **next USB after the PHAS tip**
+(#103 / MOP-132; mop109 peeks). Prefer tip-matched **coexist MWMS** when
+dial needs peers (alone dial-max 30 vs dest **37**; same ABI as SWING
+MOP-122 / #95/#96), mop110 remapper peeks + WAV plan. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
+**No twin / Accept / force-list** in this tip; leave PHAS / TLEN / TSTR /
+RST / PROB siblings alone.
+
 ### MOP-102 base `ev_audio_step` implementation (tip assemble, no twin)
 
 After #72 / MOP-101: base owns `0x400a2d6a` as `ev_audio_step`. Draft
