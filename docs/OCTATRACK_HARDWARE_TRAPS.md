@@ -538,20 +538,21 @@ audible claims, force-list `sdk/catalog.json`, or treat this note as USB
 authorization. Hub after Jon PC: coexist dial-max for dest **31–38**
 (alone dial-max stays **30** —
 [MOP-122](OCTATRACK_LFO_PMTR_EXTENSION.md#alone-dial-max-30-vs-dest-33-mop-122);
-[ordered queue / MOP-136](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
-and **next USB = #3 SLIC**
-([MOP-141 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-slic-coexist-peeks-cheat-mop-141) →
-[MOP-128](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128);
-SWING+TSPD already **audibleProven**, SLIC tip-ready only). **After** that
-SLIC session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #4 TLEN**
-([MOP-142 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-slic-handoff-to-queue-4-tlen-mop-142) →
-[MOP-129](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129),
-coexist dest **35**; tip-ready only — no invented audible). **After** that
-TLEN session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #5 TSTR**
+[ordered queue / MOP-148](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
+and **next USB = #5 TSTR**
 ([MOP-146 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-tlen-handoff-to-queue-5-tstr-mop-146) →
 [MOP-130](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130),
-coexist dest **38**; tip-ready only — no invented audible). **After** queue
-#6 **RST** session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #7 PHAS**
+coexist dest **38**; tip-ready only — no invented audible). #1–#4
+**SWING / TSPD / SLIC / TLEN** already **audibleProven**
+([#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) /
+[#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) /
+[#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114) /
+[#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116)); catalog
+still **SHUT**. **After** that TSTR session (peeks/WAV + Undo `[]` + Jon
+PC): **next USB = #6 RST**
+([MOP-131](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131);
+tip-ready only). **After** queue #6 **RST** session (peeks/WAV + Undo `[]`
++ Jon PC): **next USB = #7 PHAS**
 ([MOP-144 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144) →
 [MOP-132](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132),
 coexist dest **36**; tip-ready only — no invented audible). Operator /
