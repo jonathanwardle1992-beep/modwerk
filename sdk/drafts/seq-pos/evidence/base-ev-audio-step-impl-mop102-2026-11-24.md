@@ -35,8 +35,13 @@ Generated: `runtime_events.s` / `.h`, `modwerk_events.h`, `EVENTS.md`, `site-eve
 
 ## Limits
 
-- No USB twin / Undo dual-install proof (Play Modes + SPOS).
-- No audible address-mode claim.
+- No USB twin / Undo dual-install proof (Play Modes + SPOS) — tip protocol
+  only: [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md)
+  (MOP-166; **not** run). mop157 audible claim used package Detour bytes,
+  not tip-matched remapper coexistence.
+- Audible address-mode coexist Undo later landed separately
+  ([mop157](usb-audible-mop157-2026-11-24.md) / #130) — jump-colour gap;
+  not dual-install Keep proof.
 - Published Play Modes standalone package still Detours until a follow-up owner-approved version; on a base that owns the site, that Detour package is refused (loader rule 4) — tip24 / Mute Modes / Screen Off unchanged.
 - No Accept / catalog pin / force-list.
 - No MOP-100 / MOP-98 work.

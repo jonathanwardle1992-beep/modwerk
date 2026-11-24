@@ -3,6 +3,18 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-166)
+
+- Tip-docs strengthen for publishability: mop157 honesty (remapper
+  Detour-on-twin ≠ tip-matched base `ev_audio_step`; jump-colour
+  unverified; peeks ≠ audible; audibleProven ≠ catalog pin) + dual-install
+  Keep proof protocol tip for Play Modes order 40 + SPOS order 50 on
+  tip-matched remapper (no private Detour) — protocol only, **not** run.
+  Remaining gates noted (qualification, cycles, SETUP PMTR media, Play
+  Modes Detours). Hub MOP-166; evidence
+  `dual-install-keep-proof-mop166-2026-11-24.md`. No USB / Accept /
+  force-list; no invented dual-install claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-162)
 
 - Tip-docs honesty: USB-audibleProven under coexist Keep-safe Undo (#130 /

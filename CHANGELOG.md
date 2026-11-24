@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Docs (MOP-166): SPOS tip strengthen for publishability — mop157 honesty
+  (remapper Detour-on-twin ≠ tip-matched base `ev_audio_step`; jump-colour
+  unverified; peeks ≠ audible) + dual-install Keep proof protocol tip
+  (Play Modes order 40 + SPOS order 50 on tip-matched remapper; no private
+  Detour) — protocol only, **not** run; remaining gates noted
+  (qualification, cycles, SETUP PMTR media, Play Modes Detours); catalog
+  still **SHUT**. Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS
+  pointer + draft seq-pos evidence/README/TESTING/CHANGELOG. Tip-docs only;
+  no USB twin / Accept / catalog force-list; no invented dual-install claims.
+
 - Docs (MOP-162): honest **catalog-gate checklist** refresh after SPOS
   audible [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130),
   hub sync [#131](https://github.com/jonathanwardle1992-beep/modwerk/pull/131),
