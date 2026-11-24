@@ -66,8 +66,9 @@ that word and sets enable.
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
 - **Conflicts with Play Modes** while both would claim the tick audio
-  step remap site (`0x400a2d6a`). A future base-owned step-map event
-  should replace that conflict.
+  step remap site (`0x400a2d6a`, identical stock_guard). Prefer a
+  base-owned `ev_audio_step` remapper list — see
+  [evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md](evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md).
 - **PMTR index 37** (SPOS). Coordinated lock: PROB=30, RST=31, SLIC=32,
   SWING=33, TSPD=34, TLEN=35, PHAS=36; next free 38.
 - **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared
