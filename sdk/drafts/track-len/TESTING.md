@@ -1,5 +1,11 @@
 # Track Len testing
 
+### MOP-96 store-claim hygiene (docs-only, no twin)
+
+Stale “provisional → tl_lfo_store fill” / “until store sites guarded” tips
+corrected: base owns the dest store; MOP-72 `tl_on_store` is the publish path.
+Next gate remains audible TLEN (MOP-84). No Accept / catalog pin.
+
 ### MOP-82 archive ColdFire assemble (docs note on 0.1.0-experimental)
 
 Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`

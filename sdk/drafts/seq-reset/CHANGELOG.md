@@ -3,6 +3,12 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-96)
+
+- Hygiene follow-up: manifest docstring still said “Deferred store… not wired”;
+  now matches MOP-72 `sr_on_store` / base-owned store. Tip docs only — no twin /
+  Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-94)
 
 - Hygiene: drop stale “wire `sr_lfo_store` / store deferred” tips in TESTING,

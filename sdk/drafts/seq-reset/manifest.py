@@ -15,8 +15,9 @@ USB (MOP-48 / MOP-61): runtime.json contributes sr_lfo_pmtr to ot_lfo_pmtr_dest
 (order 20). Alone-sink count/formatter/beq/lea are base-owned after #21/#23/#25;
 packages that still poke them verify-reject (MOP-37 / MOP-43 twins).
 
-Base owns 0x4000d042 (mw_lfo_pmtr_dest) and resolves contributed words.
-Deferred store/fire symbols stay in unit.s until guarded; not wired.
+Base owns 0x4000d042 (mw_lfo_pmtr_dest) and 0x4000d07a (mw_lfo_pmtr_store).
+MOP-72: after_store → sr_on_store; do not claim the store. Legacy
+sr_lfo_store / panel helpers remain in unit.s unused. Key path still open.
 
 Not listed in sdk/catalog.json until packages and evidence exist.
 """

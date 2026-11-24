@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Draft LFO peers (MOP-96): tip hygiene scan after #64/#65/#66 — drop leftover
+  “fill/plan `0x4000d07a` / store deferred / until store sites guarded” prose
+  in `slice-num` / `track-len` / `time-stretch` / `seq-reset` (plus swing
+  archive header). Contribute `after_store` is the publish path; next gates
+  remain audible. No USB twin / Accept / catalog pin.
 - Draft `seq-pos` (MOP-92 SPOS tip): honest Play Modes `0x400a2d6a` conflict /
   coexistence design note (`evidence/playmodes-audio-step-conflict-…`);
   `verify.py` locks shared stock_guard with `pm_audio_step`. No USB twin /

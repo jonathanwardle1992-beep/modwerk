@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-96)
+
+- Hygiene: drop stale “provisional → tl_lfo_store fill” / “until store sites
+  guarded” tips in INVESTIGATION, manifest, archive `unit.full.s`. MOP-72
+  `tl_on_store` is the publish path. Tip docs only — no twin / Accept /
+  catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-93)
 
 - `fill_guards.py`: rename stale `tl_lfo_store` site label; footer says do **not**
