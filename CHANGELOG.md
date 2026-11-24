@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Docs (MOP-161): hub ordered-queue sync — #1–#8 **SWING / TSPD / SLIC /
+  TLEN / TSTR / RST / PHAS / SPOS** **audibleProven** with PR refs (#97 /
+  #101 / #114 / #116 / #119 / #123 / #126 / #130); #9 **PROB** tip-ready;
+  **next USB after Jon PC = #9 PROB**; catalog still **SHUT**. Adds SPOS
+  [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
+  mop157 (onset Δ −254). Canonicalizes [MOP-159](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#final-prob-undo-tip-ready-mop-159) /
+  supersedes MOP-158 seven-proven checklist. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS next-USB pointer.
+  Tip-docs only; no USB twin / Accept / catalog force-list; no invented
+  audible claims.
+
 - Docs (MOP-159): short hub stamp — after #8 **SPOS** USB + Jon PC, **last
   lever = #9 PROB** ([MOP-151](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) /
   [MOP-134](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134) /
