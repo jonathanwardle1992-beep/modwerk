@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-176)
+
+- Tip-docs: QLR-shaped `tests.qualification` fill recipe after MOP-168 §1
+  — anti-patterns (no DSP-shaped example copy), identity command, one
+  coldfire cycles record → mop170, memory region names, hardware
+  functional shape, docs write-back. Leave object absent; no invented
+  numbers; catalog still **SHUT**. Hub MOP-176; evidence
+  `qualification-fill-recipe-mop176-2026-11-24.md`. No USB / Accept /
+  force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-174)
 
 - Tip-docs hub sync after mop172 SETUP capture: catalog-gate + remaining-

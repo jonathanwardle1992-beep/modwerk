@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-176 qualification stub fill recipe (pointer, tip-only)
+
+After MOP-168 §1 / MOP-174: QLR-shaped ordered fill recipe for later
+`tests.qualification` (anti-patterns, identity command, one coldfire
+cycles record → mop170, memory region names, hardware functional shape,
+docs write-back). Leave object absent; no invented numbers; catalog still
+**SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176).
+Evidence:
+[`evidence/qualification-fill-recipe-mop176-2026-11-24.md`](evidence/qualification-fill-recipe-mop176-2026-11-24.md).
+**No twin / Accept / force-list**; no invented cycle / memory / pass marks.
+
 ### MOP-174 hub sync after SETUP capture (pointer, tip-only)
 
 After mop172 SETUP PMTR=SPOS hardware label: consolidate remaining gates —
@@ -9,6 +21,8 @@ cycles **paths** only; catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
 Prior stamp:
 [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
+Qualification recipe:
+[MOP-176](#mop-176-qualification-stub-fill-recipe-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -63,8 +77,10 @@ After MOP-166: document owner-reviewable `tests.qualification` fill path
 bound to mop157 identity (no invented numbers) + ColdFire cycles /
 `performance.json` plan + SETUP PMTR=SPOS monochrome `media/` /
 `capture.json` provenance path (SETUP recipe expanded in
-[MOP-171](#mop-171-setup-pmtr-provenance-plan-pointer-tip-only)). Gates
-stay open; catalog still **SHUT**. Hub:
+[MOP-171](#mop-171-setup-pmtr-provenance-plan-pointer-tip-only); §1 fill
+recipe expanded in
+[MOP-176](#mop-176-qualification-stub-fill-recipe-pointer-tip-only)).
+Gates stay open; catalog still **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
 Evidence:
 [`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md).
@@ -263,9 +279,12 @@ PMTR=SPOS. ColdFire frame 362.8 µs. Never invent numbers.
 Draft has `qualification.example.json` only — **no**
 `tests.qualification` in the manifest until measured. Fill path tip
 MOP-168 binds identity to mop157 lineage and keeps nulls/placeholders
-until owner-reviewed results exist. See
+until owner-reviewed results exist; MOP-176 expands §1 into a QLR-shaped
+ordered recipe (cite structure only — never copy QLR numbers). See
 [`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
-§1 and [`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
+§1,
+[`evidence/qualification-fill-recipe-mop176-2026-11-24.md`](evidence/qualification-fill-recipe-mop176-2026-11-24.md),
+and [`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
 
 ## Resources
 
