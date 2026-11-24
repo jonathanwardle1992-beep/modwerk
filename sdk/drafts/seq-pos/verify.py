@@ -51,4 +51,9 @@ print(
     f"matches playmodes pm_audio_step ({sp_hash[:12]}…); "
     "coexistence still needs base-owned ev_audio_step (not catalog-listed)"
 )
+print(
+    "seq-pos: MOP-101 — smallest base ev_audio_step design for SPOS + "
+    "Play Modes only (call ABI / rejoin 0x400a2d74 / orders 40 then 50); "
+    "PHAS off list (MOP-99); see evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md"
+)
 sys.exit(0)

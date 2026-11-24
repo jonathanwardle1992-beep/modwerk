@@ -78,5 +78,8 @@ Warn Jon first: a RAM twin without Screen Off softs UP+NO until Keep returns
 - Structural Undo proof: Project store `internal/mop73-spos-phas.md`
 - Soft UP+NO: MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`
 - LFO PMTR peers: `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`
+- Smallest base change for SPOS + Play Modes (call ABI / rejoin / orders):
+  `base-ev-audio-step-remapper-mop101-2026-11-24.md` (MOP-101)
 - PHAS parallel (does **not** join remapper list; fire-time `0x400a2e12`):
   `../../track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md`
+  (MOP-99 / #71)

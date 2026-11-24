@@ -1,13 +1,22 @@
 # Seq Pos testing
 
+### MOP-101 smallest base `ev_audio_step` remapper (docs-only, no twin)
+
+After #71 / MOP-99 and #68 / MOP-92: tip design pins the smallest base change
+for **SPOS + Play Modes only** — `call` event at `0x400a2d6a` (rejoin
+`0x400a2d74`), ABI like `ev_play_increment`, Play Modes order 40 then SPOS
+50. PHAS stays off (MOP-99 evidence). Design note:
+`evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`. No
+implementation / USB twin / Accept / force-list. No audible claim.
+
 ### MOP-92 Play Modes `0x400a2d6a` conflict (docs + verify hygiene)
 
 Honest coexistence design note:
 `evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`. Same
 stock_guard as Keep Play Modes `pm_audio_step`; `verify.py` fails if the
-draft hash drifts. Prefer base-owned `ev_audio_step` before catalog.
-Audible address-mode still open. Tip-only — no USB twin / Accept /
-force-list.
+draft hash drifts. Prefer base-owned `ev_audio_step` before catalog
+(concrete ABI: MOP-101). Audible address-mode still open. Tip-only — no
+USB twin / Accept / force-list.
 
 ### MOP-82 archive ColdFire assemble (docs note on 0.1.0-experimental)
 

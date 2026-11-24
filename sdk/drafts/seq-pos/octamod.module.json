@@ -123,7 +123,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-73/92: after_store arms enable; Detour 0x400a2d6a sp_audio_step conflicts Keep Play Modes (same stock_guard; verify locks hash; base ev_audio_step needed). MOP-61 lea-free contribute SPOS 37. Draft under sdk/drafts/; audible address-mode open. Not catalog-listed.",
+    "summary": "MOP-73/92/101: after_store arms enable; Detour 0x400a2d6a sp_audio_step conflicts Keep Play Modes (same stock_guard; verify locks hash; base ev_audio_step call design in evidence mop101 — SPOS+Play Modes only; PHAS off per MOP-99). MOP-61 lea-free contribute SPOS 37. Draft under sdk/drafts/; audible address-mode open. Not catalog-listed.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [
