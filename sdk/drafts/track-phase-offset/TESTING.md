@@ -1,5 +1,14 @@
 # Track Phase Offset testing
 
+### MOP-154 USB audible coexist Undo (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip-matched coexist MWMS (mop74 PHAS **564 B**) → SETUP PMTR
+**36**; peeks moved (fire Δ +119; biases −64..0; broadcastOk); WAV A/B
+onset Δ **+707** samples → **audibleProven** (peaks near-null). Undo →
+`[]`. **No Accept.** Evidence:
+[`evidence/usb-audible-mop154-2026-11-24.md`](evidence/usb-audible-mop154-2026-11-24.md).
+Next: queue #8 SPOS after Jon PC / Keep restore.
+
 ### MOP-109 next audible fixture (pointer, tip-only)
 
 Concrete Keep-safe Undo audible protocol for lever **#7 PHAS**: preflight
