@@ -28,8 +28,14 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `protocol-mop91-stuck-sample-2026-11-24.md` | MOP-91: tip-only protocol prep — Keep tip24 → stuck non-`RECORDING1` SRC check → drop preflight → WAV; elevated by MOP-111 / MOP-114 |
 | `usb-audible-mop98-2026-11-24.md` | MOP-98: Undo twin — STATIC assign stuck `key gabout`; FLEX select reset to `RECORDING1`; stick abort; drop/WAV skipped — audible **not** proven |
 | `tp-trig-histogram-plan-mop97-2026-11-24.md` | MOP-97: tip-only Undo recipe — private `tp_hits_t[8]` from `d1&7` @ `wordsPtr+28`; STATIC @00% expect T1≈0; FLEX expect T1≈`Δdrops`; no twin / catalog; elevated by MOP-111 |
-| `next-audible-fixture-mop111-2026-11-24.md` | MOP-111: Keep-safe Undo audible protocol consolidating #67 stuck-sample + #69 histogram + drop-preflight (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-81/86/90 gates; tip-only; leaves mop98 alone. MOP-114: last MOP-100 queue tip path after Keep restore |
+| `next-audible-fixture-mop111-2026-11-24.md` | MOP-111: Keep-safe Undo audible protocol consolidating #67 stuck-sample + #69 histogram + drop-preflight (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-81/86/90 gates; tip-only; leaves mop98 alone. MOP-114: last MOP-100 queue tip path after Keep restore. MOP-134: executable after-SPOS trial (alone dest 30 OK) |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
+
+Executable next-USB trial sheet after the SPOS tip (hub, tip-only; mop110 /
+#78 prior queue tip; alone dest **30** OK):
+[MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+— mop111 peeks + histogram + stuck-sample + WAV plan; no USB / Accept /
+catalog force-list in that tip; leave mop98 alone.
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
 isolated track), a filled `tests.qualification`, and publication OT UI.
@@ -37,8 +43,8 @@ Measured cycles (MOP-55) and cfmeter load/stress (MOP-57, emulator) filled.
 SETUP PMTR=PROB, panel toast (including 00%), and FLEX counter-level fire-gate
 (MOP-74/75/78/80) are proven on `--dev` twins. USB capture works (WDM-KS); MOP-75,
 MOP-78, MOP-80, and MOP-85 showed track energy without a PROB peak delta.
-**MOP-86/88/90/91/97/98/111:** do not force-list; STATIC toast≠T1 site traffic
+**MOP-86/88/90/91/97/98/111/134:** do not force-list; STATIC toast≠T1 site traffic
 (MOP-88); FLEX drop proof ≠ audible (MOP-87/90). **MOP-98:** STATIC sample can
 stick (`key gabout`) but FLEX machine select resets to `RECORDING1` — stick
-abort. Next lever: **MOP-111** (histogram + stuck-on-FLEX + drop-preflight →
-WAV). No catalog force-list.
+abort. Next Undo trial sheet: **MOP-134** (after SPOS tip; runs mop111
+histogram + stuck-on-FLEX + drop-preflight → WAV). No catalog force-list.

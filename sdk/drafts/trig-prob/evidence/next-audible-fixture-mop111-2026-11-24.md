@@ -51,7 +51,11 @@ Peer tip style (TSTR lever #5):
 ## Keep-safe Undo envelope (every PROB audible session)
 
 Run **one** lever per twin session. Prefer TRIG PROB alone (or a tip-matched
-MWMS that still leaves PROB as the only exercised destination).
+MWMS that still leaves PROB as the only exercised destination). Alone dest
+**30** matches alone dial-max **30** (peers 32–38 still need coexist —
+[MOP-122](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md)).
+Executable after-SPOS sheet:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
 
 1. **Confirm Keep before twin:** Identify base is Keep (not a twin digest),
    inventory **24**, Screen Off + Mute Modes present, nothing missing.
@@ -82,7 +86,7 @@ Counters / histogram / stuck SRC prove site traffic and fixture honesty —
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **30** (`PROB` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Hits **30** (`PROB` glyph); alone dial-max 30 is OK ([MOP-134 trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)) |
 | Trig detour | `0x40006844` | jmp → `tp_trig` (Mute Modes conflict cleared for trial as usual) |
 | Toast / words | TRACK→FUNC→LEVEL | `T1 PROB 00%` → words T1 `0000`; `100%` → `7f00` |
 | Aggregate counters | `wordsPtr+16/+20/+24` | FLEX-class: 00% `Δdrops ≫ 0` (target >100) + `Δhits > 0`; 100% `Δdrops === 0` (MOP-86/87) |

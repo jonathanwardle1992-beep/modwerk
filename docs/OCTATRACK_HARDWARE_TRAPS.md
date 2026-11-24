@@ -443,6 +443,9 @@ prefers coexist MWMS —
 [MOP-129 TLEN trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129).
 Same for alone `track-phase-offset` dest **36**; queue #7 prefers coexist —
 [MOP-132 PHAS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132).
+Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
+may run alone (histogram + stuck-sample + WAV) —
+[MOP-134 PROB trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
 MOP-70: dest
 resolve must reload frame-builder MACSR (`0x20`) and ACC1/ACC2 clamp
 constants after any C call; take track from a4 (LFO state at `0x80004858`),

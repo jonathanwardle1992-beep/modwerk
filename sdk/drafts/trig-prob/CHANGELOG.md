@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-134)
+
+- Tip-only executable Keep-safe Undo trial sheet for queue #9 PROB — next
+  USB after the SPOS tip (mop110 / #78). Stitches mop111 fixture +
+  MOP-97/#69 histogram + MOP-91/#67 stuck-sample + drop-preflight + WAV
+  plan; alone dest **30** OK. Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`
+  (MOP-134). No USB twin / Accept / catalog pin; leaves mop98 twin alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-111)
 
 - Tip-only Keep-safe Undo audible protocol for lever #9 PROB:

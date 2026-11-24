@@ -327,7 +327,7 @@ chord;
 | 6 | **RST** | MOP-72 rising-edge | [MOP-84 RST](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | Rising-edge playhead restart heard — [MOP-108 fixture](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 7 | **PHAS** | MOP-74 bias counters | [MOP-83 PHAS](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md) | Bias energy — [MOP-109 fixture](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) (elevates [MOP-89](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop89-2026-11-24.md)); executable after-RST-tip trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) (mop109 peeks + fire-time Detour + WAV plan; coexist MWMS if dial needs peers; tip-only); **link only** [MOP-99 remapper relation](../sdk/drafts/track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md) (PHAS stays off `ev_audio_step`; consumes post-remap fire) |
 | 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | Address-mode energy — [MOP-110 fixture](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) (Keep-safe remapper peeks + WAV plan; tip-only); remapper lineage [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) + [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) |
-| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | Fire-gate energy — [MOP-111 fixture](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only; consolidates [MOP-97 / #69 histogram](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) + [MOP-91 / #67 stuck-sample](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) + drop-preflight); leave mop98 twin alone. No force-list |
+| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | Fire-gate energy — [MOP-111 fixture](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only; consolidates [MOP-97 / #69 histogram](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) + [MOP-91 / #67 stuck-sample](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) + drop-preflight); executable after-SPOS tip [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (alone dest **30** OK; tip-only); leave mop98 twin alone. No force-list |
 
 Field after_store peers (1–6) stay ahead of PHAS/SPOS hook energy and of
 PROB’s stuck-sample / histogram twin work so tip24 Keep restore stays the
@@ -426,7 +426,10 @@ stayed on RAM twin / inventory 0 — Project store note
    [MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100)
    through last tip path queue #9 **PROB**
    [`next-audible-fixture-mop111-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
-   ([#85](https://github.com/jonathanwardle1992-beep/modwerk/pull/85)).
+   ([#85](https://github.com/jonathanwardle1992-beep/modwerk/pull/85));
+   executable after-SPOS tip sheet
+   [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+   (histogram + stuck-sample + WAV; tip-only).
    Landed fixture index is
    [MOP-112](#landed-audible-tip-fixtures-mop-112-index); catalog gates stay
    SHUT per [MOP-113](#catalog-gate-checklist-mop-113); peeks cheat-sheet
@@ -460,7 +463,7 @@ inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
 | 6 | **RST** | **31** `RST` | `sr_on_store` / `sr_prev` rising-edge; step clear `0x800064d0[t]` / `0x800064f0[t]` | [mop108 peeks](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
 | 7 | **PHAS** | **36** `PHAS` | `po_fire` Detour `0x400a2e12`; bias `po_bias_last` / `po_pre` / `po_post` (−64..0); remapper site **not** claimed | [mop109 peeks](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); executable trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) |
 | 8 | **SPOS** | **37** `SPOS` | `sp_on_store` / `sp_en`; remapper owner `0x400a2d6a` (`ev_audio_step`); `sp_pos_w` | [mop110 peeks](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
-| 9 | **PROB** | **30** `PROB` | `tp_trig` @ `0x40006844`; toast words; FLEX drop/hit counters; histogram + stuck-sample preflight | [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 9 | **PROB** | **30** `PROB` | `tp_trig` @ `0x40006844`; toast words; FLEX drop/hit counters; histogram + stuck-sample preflight | [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); executable trial [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) |
 
 Every row still requires Keep preflight, base `mw_lfo_pmtr_store` at
 `0x4000d07a` (PROB uses the trig Detour instead of that store ownership
@@ -846,6 +849,82 @@ peeks [MOP-117](#keep-safe-undo-peeks-sheet-mop-117) #7; full protocol
 RST tip [#77](https://github.com/jonathanwardle1992-beep/modwerk/pull/77) /
 [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md);
 dial why [MOP-122](#alone-dial-max-30-vs-dest-33-mop-122);
+queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
+
+### Queue #9 Undo trial — PROB after SPOS tip (MOP-134)
+
+Tip-docs only. **Executable** one-page checklist so the next USB pass
+**after the SPOS tip** can run queue #9 **PROB** (last MOP-100 lever).
+SPOS queue #8 tip fixture already landed
+([#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) /
+[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md));
+do **not** invent a SPOS audible claim here. Stitches
+[MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117) row #9 +
+[mop111 fixture](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
++ [MOP-97 / #69 histogram](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md)
++ [MOP-91 / #67 stuck-sample](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md)
++ drop-preflight + WAV plan. Do **not** invent WAV / fire-gate energy
+deltas here. Catalog gates stay **SHUT**
+([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) /
+[MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) /
+[MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) /
+[MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
+lifecycle, or force-list `sdk/catalog.json` from this tip. Leave mop98 twin
+alone.
+
+**When to use:** after Jon PC restores Keep tip24 **and** SPOS #8 is the
+prior queue tip sheet (mop110 / #78) — run levers 1–8 in
+[MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100) when those
+USB sessions are open, then Undo → PC → this PROB sheet. If Identify still
+shows a twin digest / inventory 0 → ASK JON power-cycle; stop. Alone
+`trig-prob` is OK for dial (dest **30** matches alone dial-max **30**);
+peers 32–38 still need coexist ([MOP-122](#alone-dial-max-30-vs-dest-33-mop-122)).
+
+**Executable order (one twin session):**
+
+1. **Keep gate (MOP-114 §1)** — Identify Keep `eb667962`, inventory **24**,
+   Screen Off + Mute Modes present, nothing missing. Twin-trap / tip24:
+   [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118.
+2. **Prefer alone tip-matched `trig-prob`** (or a tip-matched MWMS that
+   still leaves PROB as the only exercised destination). Clear Mute Modes
+   on `0x40006844` temporarily if needed; restore after Undo. **Never**
+   Accept / lifecycle / `device lifecycle`.
+3. **Preflight peeks (must pass before WAV)** — MOP-117 PROB row + mop111
+   peeks table (histogram → stuck SRC → drop-preflight):
+
+   | Check | Pass rule |
+   | --- | --- |
+   | Contribute index | SETUP PMTR **30** (`PROB`); alone dial-max 30 is OK |
+   | Trig detour | `0x40006844` jmp → `tp_trig` |
+   | Toast / words | `T1 PROB 00%` → words T1 `0000`; `100%` → `7f00` |
+   | Aggregate counters | FLEX-class: 00% `Δdrops ≫ 0` + `Δhits > 0`; 100% `Δdrops === 0` |
+   | Histogram (MOP-97) | `wordsPtr+28` → `tp_hits_t[8]`; STATIC@00% T1≈0; FLEX@00% T1≈`Δdrops` |
+   | Stuck sample (MOP-91) | SRC still after YES **must not** be `RECORDING1` |
+   | Playback params | RTRG/RTIM floor, LOOP OFF, short LEN, sparse trigs |
+
+   Full table:
+   [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim).
+   Fail → stop; do not compare WAV. Histogram-only windows may still run
+   on FLEX/`RECORDING1` for counter diagnosis; **WAV requires** stuck
+   non-`RECORDING1` + FLEX histogram pass + drop-preflight.
+4. **Fixture + WAV plan** — follow mop111 ordered steps (histogram A/B →
+   stuck-sample gate → drop-preflight → WAV A/B under matched PLAY /
+   LEVEL / tempo). Prefer a trig-gated one-shot where PROB 00% vs 100% is
+   heard as missing vs present hits — not continuous FLEX/`RECORDING1`
+   sustain and not STATIC toast-only. A null / near-null audible delta is
+   valid — write it; do not invent movement. Toast / drops / histogram ≠
+   audible claim. Do not relabel SWING groove lag, SPOS remapper peeks, or
+   aggregate `tp_drops` alone as fire-gate energy.
+5. **Undo → inventory `[]`.** ASK JON power-cycle before judging Keep soft
+   (or before any later twin). Leave mop98 alone.
+
+**Sources (do not reorder):** resume [MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114);
+peeks [MOP-117](#keep-safe-undo-peeks-sheet-mop-117) #9; full protocol
+[mop111](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md);
+histogram [MOP-97 / #69](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md);
+stuck-sample [MOP-91 / #67](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md);
+SPOS tip fixture [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) /
+[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 
 ## Migration path

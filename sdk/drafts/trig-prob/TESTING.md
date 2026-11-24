@@ -10,6 +10,14 @@ Screen Off notes). See
 Links MOP-100 queue + MOP-81/86/90 catalog gates. **No twin / Accept /
 force-list** in this tip; leaves mop98 twin alone (blocked on Keep).
 
+### MOP-134 queue #9 Undo trial (pointer, tip-only)
+
+Executable Keep-safe Undo sheet for PROB — **next USB after the SPOS tip**
+(mop110 / #78). Stitches mop111 peeks + MOP-97 histogram + MOP-91
+stuck-sample + drop-preflight + WAV plan; alone dest **30** OK. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
+**No twin / Accept / force-list** in this tip; leaves mop98 twin alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **PROB is lever #9** (last —
