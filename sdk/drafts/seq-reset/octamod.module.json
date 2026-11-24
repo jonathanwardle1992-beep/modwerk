@@ -68,7 +68,7 @@
       "Draft in sdk/drafts/: do not force-list without audible RST and store-detour evidence.",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Edge state is DRAM-only and does not survive reboot (expected for a transient trigger).",
-      "Load-safe USB Undo observed for pad_to=8 package 0667c69f; audible rising-edge RST and FUNC+TRACK+YES not observed. sr_lfo_store still deferred. Retired package 25d68eb5 reboots — do not load."
+      "Load-safe USB Undo observed for pad_to=8 package 0667c69f; audible rising-edge RST and FUNC+TRACK+YES not observed. MOP-72 after_store sr_on_store (do not private-detour 0x4000d07a). Retired package 25d68eb5 reboots — do not load."
     ]
   },
   "resources": {
@@ -115,7 +115,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (RST 31). Draft: pad_to=8 package 0667c69f USB Undo OK; audible RST and sr_lfo_store still open. Not catalog-listed.",
+    "summary": "MOP-61: lea-free contribute. MOP-48/72: ot_lfo_pmtr_dest + after_store sr_on_store (RST 31). Draft: pad_to=8 package 0667c69f USB Undo OK; audible RST still open. Not catalog-listed.",
     "hardwareStatus": "untested",
     "evidenceRevision": "973b8734e200316a2ca96de9da1dc76020ed67e7",
     "gates": [

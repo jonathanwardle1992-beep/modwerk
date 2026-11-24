@@ -40,7 +40,8 @@ MODULE = Module(
                "(Trig Prob pattern). MOP-61: lea-free contribute (base owns dest lea after #25). MOP-48: USB contributes ot_lfo_pmtr_dest (RST 31); "
                "count alone-sink dropped. Prior private package 0667c69f… USB Undo OK on "
                "base 6d23e888… (23 Nov 2026). Retired 25d68eb5… reboots — do not "
-               "retry. sr_lfo_store deferred; audible RST / Keep / catalog not done.",
+               "retry. MOP-72 after_store sr_on_store (no private 0x4000d07a detour); "
+               "audible RST / Keep / catalog not done.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),

@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-94)
+
+- Hygiene: drop stale “wire `sr_lfo_store` / store deferred” tips in TESTING,
+  fill_guards, manifest, INVESTIGATION, octamod, verify. MOP-72 `sr_on_store`
+  is the publish path; next gate is audible RST (MOP-84). Tip docs only — no
+  USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-72)
 
 - Contribute ABI 2: `sr_lfo_pmtr.after_store` → `sr_on_store` rising-edge

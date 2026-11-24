@@ -32,9 +32,9 @@ packages, forge audible RST, or Keep without behavioural evidence.
 | Dest lea `pad_to=8` → `0x4000d04a` | Done (`9d8f37ea5`) |
 | Private package + USB Undo (load-safe) | Done — `0667c69f…` 606 B Undo OK (`973b8734e`) |
 | Retired package `25d68eb5…` (4-byte lea) | **Do not load** (reboots) |
-| `sr_lfo_store` detour | Deferred (needs OS span confirm + re-trial) |
+| Store publish | **MOP-72** `after_store` → `sr_on_store` (do **not** private-detour `0x4000d07a` / `sr_lfo_store`) |
 | Audible rising-edge RST / panel one-shot | **Not observed** |
-| Catalog list / public packages / Keep | **Blocked** until audible RST (+ store) |
+| Catalog list / public packages / Keep | **Blocked** until audible RST (MOP-84) |
 
 Cloud cannot advance past this line: no local 1.40C OS, no USB sock.
 
@@ -45,9 +45,8 @@ Cloud cannot advance past this line: no local 1.40C OS, no USB sock.
 
 ## Next (self-hosted)
 
-1. Confirm store insn span at `0x4000d07a`; wire `sr_lfo_store`; rebuild.
-2. Observe audible RST (and panel if `--dev` base available).
-3. Only then: promote to `sdk/octabam/modules/`, restore changelog, catalog list.
+1. Observe audible RST under Undo (rising-edge LFO → playhead restart); panel if `--dev` base available. Do **not** wire a private `sr_lfo_store` detour — contribute `sr_on_store` is the publish path (MOP-72/94).
+2. Only then: promote to `sdk/octabam/modules/`, restore changelog, catalog list.
 
 ## MOP-22 / MOP-23 evidence (23 Nov 2026)
 

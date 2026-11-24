@@ -52,7 +52,7 @@ From `docs/firmware/LFO.md` (octabam):
 | destination lea | `0x4000d042` | `lea (0,a0,d4.l*2),a1` → **sr_dest_audio** |
 | next stock insn | `0x4000d046` | `cmpi.w #0x7f00,d0` (must be in the displace) |
 | continue | `0x4000d04a` | after lea+cmpi (`pad_to=8`; **not** `0x4000d046`) |
-| destination store | `0x4000d07a` | `movew d0,a1@` → **sr_lfo_store** watch |
+| destination store | `0x4000d07a` | base `mw_lfo_pmtr_store` (MOP-70/72); package must **not** detour — contribute `after_store` → `sr_on_store` |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → **32** (**fill** expect) |
 | PMTR count (MIDI) | `0x400d4214` (inferred beside WAVE `0x400d4218`) | optional; v0.1 audio-only |
@@ -99,7 +99,7 @@ FUNC+TRACK+YES is believed free (not measured).
 1. Assert OS SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`.
 2. Print `stock_guard` for:
    - `0x4000d042` length **8** (lea + `cmpi.w #0x7f00,d0`; `pad_to=8`)
-   - `0x4000d07a` length enough for a 6-byte jmp displace (confirm insn span)
+   - do **not** plan a private `0x4000d07a` jmp — base store + `sr_on_store` (MOP-72)
    - `0x400d38a8` length 4 (count word `30`)
    - PMTR formatter entry / label table span once located
    - YES handler displace once located

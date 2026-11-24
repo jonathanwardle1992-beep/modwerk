@@ -22,7 +22,7 @@ BASE = 0x40000400
 # Count / formatter / beq are base-owned after #21/#23 — not in this package.
 SITES = (
     ("sr_dest_audio lea+cmpi (USB keeps; base owns after MOP-39)", 0x4000D042, 8, "audio LFO destination lea+cmpi → sr_dest_audio (pad_to=8)"),
-    ("sr_lfo_store", 0x4000D07A, 6, "audio LFO store + next insn → sr_lfo_store (confirm span)"),
+    ("sr_after_store span (hash only; do not Detour)", 0x4000D07A, 6, "stock store span — base mw_lfo_pmtr_store + contribute after_store → sr_on_store"),
     ("PMTR count midi?", 0x400D4214, 4, "MIDI LFO PMTR count (confirm beside WAVE 0x400d4218)"),
 )
 
@@ -53,6 +53,7 @@ def main() -> int:
         print()
     print("# Also locate: PMTR formatter/label table (descriptor A[6] @ 0x400d38d8)")
     print("# and FUNC+TRACK+YES handler; add their spans the same way.")
+    print("# Do not wire a private 0x4000d07a / sr_lfo_store detour — base mw_lfo_pmtr_store + contribute after_store (MOP-71/72).")
     return 0
 
 
