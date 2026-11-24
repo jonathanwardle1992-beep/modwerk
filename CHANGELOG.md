@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-136): hub sync after Keep-safe Undo tip fan-out (#99–#106) +
+  TSPD audible #101 — ordered queue in
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` now shows **SWING+TSPD
+  audibleProven**, levers **3–9 tip-ready for USB**, coexist dial-max note
+  (MOP-122), and Keep-safe Undo + ASK JON PC. No invented audible claims
+  for #3–#9; no USB / Accept / catalog force-list; draft sibling evidence
+  left alone.
+
 - Docs (MOP-131): tip-only executable Keep-safe Undo trial sheet for queue
   #6 RST — after TSTR tip (#102 / MOP-130). Prefer tip-matched coexist MWMS
   when dial needs peers (alone dial-max 30 vs dest **31**; #95/#96), mop108
