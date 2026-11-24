@@ -1,10 +1,19 @@
 # Seq Pos testing
 
+### MOP-102 base `ev_audio_step` implementation (tip assemble, no twin)
+
+After #72 / MOP-101: base owns `0x400a2d6a` as `ev_audio_step`. Draft
+`runtime.json` subscribes order 50 (`sp_ev_audio_step`, replaces
+`sp_audio_step`). Play Modes order 40 via `machine-ports.json`. Tip assemble
+(`m68k-linux-gnu-as`, `drafts:park-check`, `modules:compat`) — no USB twin /
+Accept / force-list. No audible claim. Evidence:
+`evidence/base-ev-audio-step-impl-mop102-2026-11-24.md`.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **SPOS is lever #8**. Address-mode
-energy still open; Play Modes coexistence / base remapper design after
-MOP-92 + MOP-101. Shared note:
+energy still open; Play Modes coexistence / base remapper after MOP-102.
+Shared note:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
 No twin / Accept / force-list in this tip pass.
 
@@ -14,8 +23,8 @@ After #71 / MOP-99 and #68 / MOP-92: tip design pins the smallest base change
 for **SPOS + Play Modes only** — `call` event at `0x400a2d6a` (rejoin
 `0x400a2d74`), ABI like `ev_play_increment`, Play Modes order 40 then SPOS
 50. PHAS stays off (MOP-99 evidence). Design note:
-`evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`. No
-implementation / USB twin / Accept / force-list. No audible claim.
+`evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`. Implementation:
+MOP-102. No USB twin / Accept / force-list. No audible claim.
 
 ### MOP-92 Play Modes `0x400a2d6a` conflict (docs + verify hygiene)
 

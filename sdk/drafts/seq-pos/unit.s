@@ -82,7 +82,7 @@ sp_map:
 
 | ---- tick audio pass: remap the step argument --------------------------
 | Detour 0x400a2d6a length 6 (playmodes pm_audio_step class). Track in d5.
-| Rejoin 0x400a2d74 past stock mvzb.
+| Rejoin 0x400a2d74 past stock mvzb. Card / pre-event path.
 sp_audio_step:
         lea     PLAYHEAD,%a0
         mvz.b   %a0@(0,%d5:l),%d0
@@ -90,6 +90,21 @@ sp_audio_step:
         move.l  %d5,%d0
         bsr.w   sp_map
         jmp     (0x400a2d74).l
+
+        .ifdef  MODWERK_EVENTS
+| ev_audio_step order 50: int f(unsigned *step, unsigned track).
+| When sp_en[t], address-remap via sp_map; else leave *step. Return 0 to chain.
+        .global sp_ev_audio_step
+sp_ev_audio_step:
+        movea.l 4(%sp),%a0
+        move.l  (%a0),%d1
+        move.l  8(%sp),%d0
+        bsr.w   sp_map
+        movea.l 4(%sp),%a0
+        move.l  %d0,(%a0)
+        moveq   #0,%d0
+        rts
+        .endif
 
 | ---- contribute after_store: arm address mode for that track ----------
 | C ABI: word pointer on stack; rts. Do not claim 0x4000d07a.

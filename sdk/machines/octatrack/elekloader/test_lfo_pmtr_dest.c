@@ -36,10 +36,10 @@ static uintptr_t volatile *const host_rows[RUNTIME_SITE_EVENTS] = {
 static uint16_t words_a[8], words_b[8];
 static const char lbl_prob[] = "PROB";
 static const char lbl_rst[] = "RST";
-static struct modwerk_lfo_pmtr_dest a = {30, MODWERK_LFO_PMTR_AUDIO, lbl_prob, words_a};
-static struct modwerk_lfo_pmtr_dest b = {31, MODWERK_LFO_PMTR_AUDIO, lbl_rst, words_b};
+static struct modwerk_lfo_pmtr_dest a = {30, MODWERK_LFO_PMTR_AUDIO, lbl_prob, words_a, 0};
+static struct modwerk_lfo_pmtr_dest b = {31, MODWERK_LFO_PMTR_AUDIO, lbl_rst, words_b, 0};
 static const char lbl_dup[] = "XX";
-static struct modwerk_lfo_pmtr_dest dup = {30, MODWERK_LFO_PMTR_AUDIO, lbl_dup, words_b};
+static struct modwerk_lfo_pmtr_dest dup = {30, MODWERK_LFO_PMTR_AUDIO, lbl_dup, words_b, 0};
 
 static void set_rows(const struct modwerk_lfo_pmtr_dest *const *rows, unsigned n)
 {
