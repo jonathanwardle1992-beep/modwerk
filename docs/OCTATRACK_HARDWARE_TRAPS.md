@@ -483,12 +483,12 @@ and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent
 other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
 publication gates are met. Honest catalog-eligibility (MOP-113 / MOP-152 /
-MOP-155 / MOP-156): SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS
-Keep-safe Undo **audibleProven**; remaining LFO peers (#8–#9 SPOS…PROB)
-are tip-ready **not** proven; every catalog pin stays **SHUT** — coexist
-dial-max for dest 31–38, Keep-safe Undo + power-cycle, and Screen Off
-`UP+NO` soft under empty twin inventory all still apply. Do **not**
-force-list `sdk/catalog.json`. See
+MOP-155 / MOP-156 / MOP-158): SWING / TSPD / SLIC / TLEN / TSTR / RST /
+PHAS Keep-safe Undo **audibleProven**; remaining LFO peers (#8–#9
+SPOS…PROB) are tip-ready **not** proven; every catalog pin stays **SHUT**
+— coexist dial-max for dest 31–38, Keep-safe Undo + power-cycle, and
+Screen Off `UP+NO` soft under empty twin inventory all still apply. Do
+**not** force-list `sdk/catalog.json`. See
 [Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
 Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
@@ -543,8 +543,9 @@ audible claims, force-list `sdk/catalog.json`, or treat this note as USB
 authorization. Hub after Jon PC: coexist dial-max for dest **31–38**
 (alone dial-max stays **30** —
 [MOP-122](OCTATRACK_LFO_PMTR_EXTENSION.md#alone-dial-max-30-vs-dest-33-mop-122);
-[ordered queue / MOP-156](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
-extends [MOP-155](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
+[ordered queue / MOP-158](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
+canonicalizes [MOP-156](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
+/ [MOP-155](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
 and **next USB = #8 SPOS**
 ([MOP-150 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150) →
 [MOP-133](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133),
