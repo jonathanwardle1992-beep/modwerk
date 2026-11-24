@@ -107,9 +107,11 @@ that word and sets enable.
 
 See [TESTING.md](TESTING.md). No performance record or hardware report
 yet; add `evidence/performance.json` from the coldfire perf:audit
-template when measurements exist. Qualification stub fill path + cycles /
-SETUP PMTR provenance plan (tip-only, no invented numbers):
+template when measurements exist. Qualification stub fill path + SETUP
+PMTR provenance plan (tip-only, no invented numbers):
 [evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md).
+ColdFire cycles / `performance.json` recipe (still unmeasured):
+[evidence/cycles-performance-plan-mop170-2026-11-24.md](evidence/cycles-performance-plan-mop170-2026-11-24.md).
 
 ## Authorship and licences
 

@@ -187,15 +187,16 @@ by omitting the module or pressing FUNC+TRACK+NO per track.
 
 ## Performance
 
-Not run. Concrete plan (MOP-168 tip):
-[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
-§2. When measuring, start from
+Not run. Concrete recipe (MOP-170 tip, expands MOP-168 §2):
+[`evidence/cycles-performance-plan-mop170-2026-11-24.md`](evidence/cycles-performance-plan-mop170-2026-11-24.md)
+— compose unblock, static ×16 on `sp_map` (+ wrapper), ot_emu PC-watch,
+cfmeter stock-vs-module flood, ≥60 s stress (PROB mop55/mop57 shape; cite
+only). When measuring, start from
 `npm run perf:audit -- template coldfire`, write
 `evidence/performance.json` for `seq-pos@0.1.0-experimental`, and
 `npm run perf:audit -- check` it. Worst case should be one map per
 enabled audio track step plus the redirected lea per LFO frame when
-PMTR=SPOS. Compare against stock under `cfmeter` / `ot_emu` (ColdFire
-frame 362.8 µs; stress ≥60 s planned). Never invent numbers.
+PMTR=SPOS. ColdFire frame 362.8 µs. Never invent numbers.
 
 ## Qualification stub
 

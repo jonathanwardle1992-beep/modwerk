@@ -116,9 +116,11 @@ That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
 (MOP-162 / MOP-113). Base `ev_audio_step` landed (MOP-102); Play Modes
 dual-install Keep proof remains a coexistence publication gap (tip protocol:
 `evidence/dual-install-keep-proof-mop166-2026-11-24.md`). Also open:
-`tests.qualification`, measured cycles, SETUP PMTR media provenance,
-standalone Play Modes Detours — fill path tip MOP-168
-(`evidence/qualification-fill-path-mop168-2026-11-24.md`). See
+`tests.qualification`, SETUP PMTR media provenance, standalone Play Modes
+Detours — fill path tip MOP-168
+(`evidence/qualification-fill-path-mop168-2026-11-24.md`); measured
+ColdFire cycles — recipe tip MOP-170
+(`evidence/cycles-performance-plan-mop170-2026-11-24.md`). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
@@ -143,9 +145,11 @@ no behaviour change in this tip.
 ## Still to measure (**fill**)
 
 - Owner-reviewed `tests.qualification` + measured cycles before any catalog
-  pin (audible half already landed: mop157); fill path tip MOP-168
-  (`evidence/qualification-fill-path-mop168-2026-11-24.md`); audible
-  protocol tip retained in
+  pin (audible half already landed: mop157); qualification / SETUP fill
+  path tip MOP-168
+  (`evidence/qualification-fill-path-mop168-2026-11-24.md`); cycles recipe
+  tip MOP-170 (`evidence/cycles-performance-plan-mop170-2026-11-24.md`);
+  audible protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
   force-list.
 - Keep-safe Undo dual-install of Play Modes + SPOS on tip-matched

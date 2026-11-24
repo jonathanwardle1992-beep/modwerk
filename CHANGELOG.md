@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Docs (MOP-170): SPOS tip-docs for ColdFire cycles /
+  `evidence/performance.json` plan after MOP-168 — PROB-shaped recipe
+  (compose unblock, static ×16 on `sp_map` + wrapper, ot_emu PC-watch,
+  cfmeter stock-vs-module flood, ≥60 s stress); all numeric fields stay
+  **null**; catalog still **SHUT**. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS pointer + draft
+  seq-pos evidence
+  (`cycles-performance-plan-mop170-2026-11-24.md`) / README / TESTING /
+  CHANGELOG. Tip-docs only; no USB twin / Accept / catalog force-list; no
+  invented cycle counts. (`performance.json` method still cites mop168 §2,
+  which points at this recipe.)
+
 - Docs (MOP-168): SPOS tip-docs for `tests.qualification` stub fill path
   (owner-reviewable structure bound to mop157 identity; no invented
   numbers) + remaining eligibility notes — ColdFire cycles /
