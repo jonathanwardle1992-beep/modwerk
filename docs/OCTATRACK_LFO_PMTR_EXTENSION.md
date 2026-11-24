@@ -280,6 +280,13 @@ Run **one** lever per twin session. Prefer this order so Keep tip24
 until Keep returns. Soft chord on twin is expected residue, not a Keep /
 Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md).
 
+**Tip24 inventory (MOP-118):** Keep tip24 includes Mute Modes `73bab3b1` +
+Screen Off `66166c56`. RAM `--dev` twins boot empty inventory, so **both**
+are soft until power-cycle restores Keep — see the Mute Modes / tip24 trap
+in [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md) (MOP-76 Screen
+Off chord; MOP-116 Screen Off operator sibling when present;
+[MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114)).
+
 ### Ordered remaining audible levers
 
 | # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |

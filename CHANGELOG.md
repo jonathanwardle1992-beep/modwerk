@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-118): short Keep tip24 inventory note — Mute Modes + Screen Off
+  live together on Keep `eb667962` inventory 24; RAM `--dev` twins boot
+  empty so both are soft until power-cycle
+  (`docs/OCTATRACK_HARDWARE_TRAPS.md`, pointer in
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`). Cross-links MOP-76 / MOP-114 /
+  MOP-116 sibling. No USB twin / Accept / catalog force-list.
+
 - Docs (MOP-117): one thin Keep-safe Undo peeks cheat-sheet for all nine
   MOP-100 levers in queue order (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) —
   SWING…PROB each point at landed `next-audible-fixture-mop*` peeks
