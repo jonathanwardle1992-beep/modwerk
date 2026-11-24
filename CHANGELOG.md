@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-120): executable first-lever Keep-safe Undo trial sheet for
+  queue #1 SWING after Keep restore
+  (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — stitches MOP-114 resume order,
+  MOP-117 SWING peeks, and mop103 fixture so the next USB pass can run
+  SWING immediately after mop98. Tip-docs only; no USB twin / Accept /
+  catalog force-list; leaves mop98 twin alone.
+
 - Docs (MOP-116): short operator note for the MOP-76 RAM-twin Screen Off
   trap (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + traps cross-link) — why
   `UP+NO` goes soft after `--dev` twins without Screen Off, that a physical
