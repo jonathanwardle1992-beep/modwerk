@@ -33,5 +33,7 @@ unreachable). Audible **not** proven. Catalog stays closed (MOP-84). Undo →
 `[]`. Twin left on RAM → **ASK JON power-cycle**.
 
 Next: coexist MWMS so PMTR hits **33**, then re-run peeks before WAV claim.
+Why alone after_store looked OK but dial stopped at 30:
+[`dial-max-diagnosis-mop122-2026-11-24.md`](dial-max-diagnosis-mop122-2026-11-24.md).
 
 Media: store `media/mop121-swing-undo/`.
