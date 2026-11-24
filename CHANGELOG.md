@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Draft `trig-prob` (MOP-97): tip-only Undo recipe for per-track `tp_trig`
+  hit histogram (`d1&7` → `tp_hits_t[8]` @ `wordsPtr+28`) after MOP-88 STATIC
+  site-miss diagnosis — expect T1≈0 on STATIC @00%, T1≈`Δdrops` on FLEX;
+  audible only after histogram + drop-preflight. No USB twin / Accept /
+  catalog pin. Linked `unit.s` unchanged.
 - Draft LFO peers (MOP-96): tip hygiene scan after #64/#65/#66 — drop leftover
   “fill/plan `0x4000d07a` / store deferred / until store sites guarded” prose
   in `slice-num` / `track-len` / `time-stretch` / `seq-reset` (plus swing
