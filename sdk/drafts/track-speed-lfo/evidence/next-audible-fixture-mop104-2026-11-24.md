@@ -29,13 +29,19 @@ Peer lever #1 protocol (do not run in the same twin session):
 
 ## Keep-safe Undo envelope (every TSPD audible session)
 
-Run **one** lever per twin session. Prefer TSPD alone (or a tip-matched
-MWMS that still leaves TSPD as the only exercised destination).
+Run **one** lever per twin session. **Prefer tip-matched coexist MWMS**
+(nine-draft mop71 set) so SETUP dial can reach PMTR **34** — alone
+`track-speed-lfo` dial-maxes at **30** while the record stays at **34**
+(same count = 30+N ABI that blocked SWING dest 33;
+[`../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md`](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md);
+MOP-67 / MOP-69). Executable after-SWING sheet:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
+Still exercise **only** the TSPD destination under PLAY.
 
 1. **Confirm Keep before twin:** Identify base is Keep (not a twin digest),
    inventory **24**, Screen Off + Mute Modes present, nothing missing.
-2. RAM `--dev` Undo twin of the tip-matched private `track-speed-lfo`
-   package (or coexist MWMS) only.
+2. RAM `--dev` Undo twin of the tip-matched coexist MWMS (or alone package
+   only if dial already reaches 34).
 3. **Never** Accept / lifecycle / `device lifecycle` on the twin
    (accidental Accept wiped Keep — MOP-67, MOP-74).
 4. Complete peeks + captures (below), then Undo → inventory `[]`.
@@ -55,7 +61,7 @@ Sites match MOP-71 Undo publish; do not treat them as audible proof.
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **34** (`TSPD` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Coexist hits **34** (`TSPD` glyph); alone may still dial-max 30 ([MOP-122 why](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md); MOP-67/69; [MOP-126 trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126)) |
 | after_store | `ts_lfo_pmtr.after_store` | non-NULL → `ts_on_store` |
 | Words live | `ts_spd_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-71: 10+) |
 | Publish byte | pattern track `tr+0x51` | under PLAY, unique samples in **0..6** (MOP-71: `0,1,2,3`) |
