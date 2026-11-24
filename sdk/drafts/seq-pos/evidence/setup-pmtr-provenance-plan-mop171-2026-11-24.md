@@ -34,12 +34,12 @@ qualification ≠ dual-install Keep proof ≠ measured cycles.
 | --- | --- |
 | [`../media/LICENSE.md`](../media/LICENSE.md) | Placeholder — no publication captures yet |
 | [`media/`](media/) under evidence | Load-safe twin/unit PNGs only (`mop18-SPOS37-lfo.png`, `mop22-lfo-page-empty.png`) — **not** SETUP label proof |
-| Draft `media/capture.json` | **Absent** (do not invent) |
-| Manifest `access.screenshots` / `media[].otUi` | Empty |
-| Qualification `documentation.screenshots` | Empty until captures land ([mop168 §1](qualification-fill-path-mop168-2026-11-24.md#1-testsqualification-stub-path)) |
-| Label confirmation | Still gated (MOP-22/28; alone dial-max **30**; coexist needed for dest **37**) |
+| Draft `media/capture.json` | **Filled by [mop172](usb-setup-pmtr-mop172-2026-11-24.md)** (hardware SETUP) |
+| Manifest `access.screenshots` / `media[].otUi` | **Filled by mop172** for SETUP; toasts still empty |
+| Qualification `documentation.screenshots` | Still empty until qualification object lands ([mop168 §1](qualification-fill-path-mop168-2026-11-24.md#1-testsqualification-stub-path)) |
+| Label confirmation | **SETUP PMTR=SPOS proven** (mop172); toast pages still open |
 
-This tip does **not** add PNGs or a `capture.json`.
+This tip did **not** add PNGs; mop172 ran the recipe.
 
 ## A. Dial path (coexist MWMS — later USB / emulator)
 

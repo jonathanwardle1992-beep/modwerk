@@ -11,6 +11,14 @@
   gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
   Accept / catalog force-list; no invented readiness.
 
+- Docs (MOP-172): SPOS Keep-safe USB SETUP PMTR=SPOS monochrome capture on tip
+  twin `775d9322…` — tip dual coexist dial-max / PMTR **37**; LCD
+  `media/ot-setup-pmtr-spos.png` + `media/capture.json` (hardware; OS
+  `34695b60…`; PNG `247cdd2b…`); Undo `[]`; no Accept. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS + draft seq-pos
+  evidence (`usb-setup-pmtr-mop172-2026-11-24.md`) / README / TESTING /
+  CHANGELOG / `octamod.module.json` `otUi`. Catalog stays **SHUT**.
+
 - Docs (MOP-171): SPOS tip-docs for SETUP PMTR=SPOS monochrome `media/` +
   `capture.json` provenance plan after MOP-168 / MOP-170 — PROB-shaped
   recipe (coexist dial for dest **37**, Keep-safe hardware / ot_emu

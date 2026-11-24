@@ -37,7 +37,9 @@
       "Hold FUNC and press LFO; set PMTR to SPOS and adjust DEP / WAVE / TRIG.",
       "Hold FUNC + TRACK and press NO to return that track to the stock playhead."
     ],
-    "screenshots": []
+    "screenshots": [
+      "media/ot-setup-pmtr-spos.png"
+    ]
   },
   "controls": [
     {
@@ -135,5 +137,23 @@
     "file": "LICENSE",
     "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
   },
-  "media": []
+  "media": [
+    {
+      "path": "media/ot-setup-pmtr-spos.png",
+      "captureType": "hardware",
+      "caption": "LFO SETUP PMTR = SPOS on a tip-matched --dev twin mid-trial (Undo-only). Hardware USB LCD.",
+      "alt": "Octatrack LFO SETUP page with PMTR set to SPOS.",
+      "credit": "Modwerk contributors; Elektron Octatrack UI",
+      "license": "LicenseRef-OT-UI-Documentation",
+      "source": "original",
+      "otUi": {
+        "page": "LFO SETUP",
+        "shows": "controls",
+        "firmware": "1.40C",
+        "moduleVersion": "0.1.0-experimental",
+        "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
+        "setup": "Hardware USB --dev twin (configHash 775d9322…) tip-matched ev_audio_step; tip dual coexist MWMS under Undo; transport stopped; 128×64 LCD over development screen request, scale 2, monochrome. FUNC+TRACK toast pages not captured (key path unproven)."
+      }
+    }
+  ]
 }

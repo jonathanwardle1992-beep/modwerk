@@ -122,8 +122,10 @@ template when measurements exist. Qualification stub fill path (tip-only, no inv
 [evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md).
 ColdFire cycles / `performance.json` recipe (still unmeasured):
 [evidence/cycles-performance-plan-mop170-2026-11-24.md](evidence/cycles-performance-plan-mop170-2026-11-24.md).
-SETUP PMTR monochrome / `capture.json` recipe (still open):
-[evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md).
+SETUP PMTR monochrome / `capture.json` recipe:
+[evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md);
+hardware SETUP capture (MOP-172):
+[evidence/usb-setup-pmtr-mop172-2026-11-24.md](evidence/usb-setup-pmtr-mop172-2026-11-24.md).
 
 ## Authorship and licences
 
@@ -134,7 +136,9 @@ bytes). No Elektron firmware or extracted tables are included.
 
 ## Screens and audio
 
-UI captures of FUNC+TRACK+LEVEL, FUNC+TRACK+NO and LFO SETUP with
-PMTR=SPOS are not made yet (provenance recipe tip: MOP-171). They must be
-real black-and-white LCD pixels
-(emulator framebuffer or hardware). The module makes no sound of its own.
+LFO SETUP with PMTR=SPOS is captured on hardware
+([`media/ot-setup-pmtr-spos.png`](media/ot-setup-pmtr-spos.png) /
+[`media/capture.json`](media/capture.json); MOP-172). FUNC+TRACK+LEVEL /
+FUNC+TRACK+NO toast pages remain open. Captures must be real
+black-and-white LCD pixels (emulator framebuffer or hardware). The module
+makes no sound of its own.
