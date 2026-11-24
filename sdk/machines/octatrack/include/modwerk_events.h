@@ -138,15 +138,17 @@ struct modwerk_sequencer_rows { uint32_t count; struct modwerk_sequencer_row row
 #define MODWERK_EV_TAIL_KILL 30
 typedef void modwerk_ev_tail_kill(uint8_t *record, unsigned track);
 
-/* ot_lfo_pmtr_dest (table, contribute {"to": "ot_lfo_pmtr_dest", "order", "data"}): audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter, the PMTR beq that skipped WAVE's descriptor-count clamp, dest lea and dest store; modules contribute one record each. The UI task (SETUP) and the audio LFO engine (destination resolve): short, no firmware call that can block. Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea own/jmp at 0x4000d042 length 8 (lea + cmpi.w #0x7f00,d0; pad_to=8; rejoin 0x4000d04a; OS 1.40C). Dest store own/jmp at 0x4000d07a length 6 (move.w d0,(a1) + subq.l #1,4(sp); rejoin 0x4000d080) -> mw_lfo_pmtr_store (MOP-70). Resolve reloads MACSR/ACC1/ACC2 and takes track from a4. FM Synth po_lfo3b migrated to 0x4000d03a pad 8 so it no longer overlaps. SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses. */
+/* ot_lfo_pmtr_dest (table, contribute {"to": "ot_lfo_pmtr_dest", "order", "data"}): audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter, the PMTR beq that skipped WAVE's descriptor-count clamp, dest lea and dest store; modules contribute one record each. The UI task (SETUP) and the audio LFO engine (destination resolve): short, no firmware call that can block. Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Optional after_store runs on the audio path after mw_lfo_pmtr_store writes *word (NULL = engine write only; peers must not claim 0x4000d07a). Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea own/jmp at 0x4000d042 length 8 (lea + cmpi.w #0x7f00,d0; pad_to=8; rejoin 0x4000d04a; OS 1.40C). Dest store own/jmp at 0x4000d07a length 6 (move.w d0,(a1) + subq.l #1,4(sp); rejoin 0x4000d080) -> mw_lfo_pmtr_store (MOP-70/71). Resolve reloads MACSR/ACC1/ACC2 and takes track from a4. FM Synth po_lfo3b migrated to 0x4000d03a pad 8 so it no longer overlaps. SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses. */
 #define MODWERK_OT_LFO_PMTR_DEST 31
+typedef void modwerk_lfo_pmtr_after_store(uint16_t *word); /* audio path; publish live state from *word */
 struct modwerk_lfo_pmtr_dest {
     uint16_t index;                  /* destination index; 30-38 reserved for parked drafts */
     uint16_t flags;                  /* MODWERK_LFO_PMTR_* */
     const char *label;               /* SETUP string (PROB, RST, …), NUL-padded short name */
     uint16_t *words;                 /* 8 live halfwords, one per audio track (LFO store form) */
+    modwerk_lfo_pmtr_after_store *after_store; /* optional; NULL = no peer publish */
 };
-#define MODWERK_LFO_PMTR_ABI 1u
+#define MODWERK_LFO_PMTR_ABI 2u
 #define MODWERK_LFO_PMTR_AUDIO 1u     /* audio LFO page only (MIDI twin later) */
 
 #endif

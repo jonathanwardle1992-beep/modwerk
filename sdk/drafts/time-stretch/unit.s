@@ -44,6 +44,7 @@ xs_lfo_pmtr:
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   xs_lbl_tstr
         .long   xs_dest_audio_w
+        .long   0                       | after_store (full publish in unit.full.s)
 
         .bss
         .align 2

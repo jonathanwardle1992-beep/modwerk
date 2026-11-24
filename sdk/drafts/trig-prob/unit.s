@@ -259,5 +259,6 @@ tp_lfo_pmtr:
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   tp_lbl_prob
         .long   tp_prob_w
+        .long   0                       | after_store (fire gate owns live use)
 tp_toast:
         .space  16

@@ -3,9 +3,10 @@
  * stock 0–29, the page PMTR count poke, the PMTR beq nop so SETUP uses WAVE's
  * descriptor-count clamp, destination resolve for the lea stub, and the store
  * stub in lfo_pmtr_dest.s. Owned sites: dest lea 0x4000d042 (pad_to=8), dest
- * store 0x4000d07a (MOP-70), formatter 0x4003bf64, count 0x400d38a8, encoder
- * beq 0x4003923c (MOP-34 twin: 6734→4e71). FM Synth po_lfo3b migrated to
- * 0x4000d03a pad 8 (MOP-39) so the lea claim fits. */
+ * store 0x4000d07a (MOP-70/71; optional contribute after_store), formatter
+ * 0x4003bf64, count 0x400d38a8, encoder beq 0x4003923c (MOP-34 twin:
+ * 6734→4e71). FM Synth po_lfo3b migrated to 0x4000d03a pad 8 (MOP-39) so the
+ * lea claim fits. */
 #include <stdint.h>
 #include "loader.h"
 #include "modwerk_events.h"
@@ -24,6 +25,9 @@ extern uint8_t *modwerk_machine_code(uint32_t at);
 extern void modwerk_machine_invalidate_code(void);
 
 static unsigned published;
+
+/* Stashed by resolve for the matching contrib words; store calls it once. */
+modwerk_lfo_pmtr_after_store *mw_lfo_pmtr_after;
 
 /* Caller must already hold the machine mask (tables_changed) or take it (resolve/label). */
 static unsigned collect(const Dest **out, unsigned max)
@@ -83,16 +87,22 @@ void modwerk_lfo_pmtr_tables_changed(void)
     published = n | 1u << 16;
 }
 
-/* Halfword the LFO engine should store into for this PMTR index and track, or 0 for stock. */
+/* Halfword the LFO engine should store into for this PMTR index and track, or 0 for stock.
+ * Also stashes the record's optional after_store for mw_lfo_pmtr_store (MOP-71). */
 uint16_t *mw_lfo_pmtr_resolve(unsigned index, unsigned track)
 {
+    mw_lfo_pmtr_after = 0;
     if (index < STOCK_COUNT || track >= 8u) return 0;
     const Dest *d[ROOM];
     uint32_t mask = modwerk_machine_mask();
     unsigned n = collect(d, ROOM);
     uint16_t *word = 0;
     for (unsigned i = 0; i < n; ++i)
-        if (d[i]->index == index) { word = d[i]->words + track; break; }
+        if (d[i]->index == index) {
+            word = d[i]->words + track;
+            mw_lfo_pmtr_after = d[i]->after_store;
+            break;
+        }
     modwerk_machine_unmask(mask);
     return word;
 }

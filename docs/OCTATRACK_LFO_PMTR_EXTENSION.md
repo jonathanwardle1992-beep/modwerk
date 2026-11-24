@@ -52,7 +52,7 @@ can own the lea. A plant at `0x4000d03c` alone is unsafe: stock `blt.s` at
 | Label formatter | `jmp` at `0x4003bf64` → `mw_lfo_pmtr_format` | On PMTR ≥30 with a record, print contributed label; else stock | Yes (source; needs base rebuild) |
 | SETUP encoder beq | `own` at `0x4003923c` length 2 | Nop stock `beq.s` so PMTR uses WAVE’s clamp | Yes (source; MOP-34 twin proved) |
 | Destination lea | `jmp` at `0x4000d042` length 8 → `mw_lfo_pmtr_dest` | On PMTR ≥30, `a1 = words[track]` (track from a4; MACSR/ACC1/ACC2 reloaded); else stock lea+cmpi; rejoin `0x4000d04a` | Yes (source; MOP-39/70; needs base rebuild) |
-| Destination store | `jmp` at `0x4000d07a` length 6 → `mw_lfo_pmtr_store` | Replay `move.w d0,(a1)` + `subq.l #1,4(sp)`; rejoin `0x4000d080` | Yes (source; MOP-70; needs tip-matched twin) |
+| Destination store | `jmp` at `0x4000d07a` length 6 → `mw_lfo_pmtr_store` | Replay `move.w d0,(a1)` + `subq.l #1,4(sp)`; call optional contribute `after_store(word)`; rejoin `0x4000d080` | Yes (source; MOP-70/71; needs tip-matched twin) |
 
 ### SETUP encoder clamp (MOP-34 twin live-patch)
 
@@ -87,13 +87,19 @@ whole page-2 encoder prologue — do not claim it for this fix.
 ### Record (ABI sketch in `modwerk_events.h`)
 
 ```c
+typedef void modwerk_lfo_pmtr_after_store(uint16_t *word);
 struct modwerk_lfo_pmtr_dest {
     uint16_t index;
     uint16_t flags;       /* MODWERK_LFO_PMTR_AUDIO, … */
     const char *label;
     uint16_t *words;      /* 8 halfwords, track-indexed */
+    modwerk_lfo_pmtr_after_store *after_store; /* optional; NULL ok (ABI 2) */
 };
 ```
+
+Peers must **not** claim store `0x4000d07a` (base-owned). Publish live
+pattern/state from `after_store` instead (MOP-71: `swing-lfo` → `tr+0x52`,
+`track-speed-lfo` → `tr+0x51`).
 
 Loader room refuses a 17th contributor. Duplicate indexes: first contribution
 wins. Guards for owned sites match trig-prob / MOP-34 / MOP-39 filled 1.40C hashes.
@@ -179,9 +185,16 @@ in-place `mvs.w (a1)` + depth×lfo rails at `0`/`0x7f00` without that
 restore. Keep-safe Undo on RAM `--dev` twin `3d91faaa…` with tip-matched
 nine-draft MWMS: count `0x27`, SWING=33, `wordsPtr` `0x40d23b3c`, depth
 `0x7f00` → contribution words moved (16+ unique halfword samples under
-PLAY). Module after_store publish still unwired (base store claim is the
-engine write; peer publish hooks remain deferred). No Accept / catalog pin
-/ elemod.
+PLAY). Module after_store publish still unwired in that pass (base store
+claim is the engine write).
+
+MOP-71 (DESKTOP-JH92J0W, tip after #43): contribute ABI 2 adds optional
+`after_store`; `mw_lfo_pmtr_store` calls the hook stashed by resolve when
+`a1` matches contrib words. `swing-lfo` / `track-speed-lfo` wire
+`sw_on_store` / `ts_on_store`; other parked drafts carry NULL. Keep-safe
+Undo twin proves published track swing/scale bytes under PLAY where
+observed — see Project store `internal/mop71-peer-after-store.md`. No
+Accept / catalog pin / elemod.
 
 ### What this does **not** claim
 
@@ -199,8 +212,8 @@ engine write; peer publish hooks remain deferred). No Accept / catalog pin
    MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after
    #38/#39 assemble. Contiguous coexist 30–38 Undo on MOP-68.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
-   (MOP-68 captured coexist SETUP labels under Undo; MOP-69: words still dry —
-   dest-lea audio store path + after_store wire still open; audible still open.)
+   (MOP-68 coexist labels; MOP-70 words move; MOP-71 peer after_store publishes
+   swing/scale track bytes under Undo; audible destination still open.)
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.
 
