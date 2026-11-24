@@ -449,7 +449,9 @@ Alone `time-stretch` dest **38** is the same count miss (MOP-63/68); queue
 Same for alone `seq-reset` dest **31** (MOP-63/68); queue #6 prefers
 coexist —
 [MOP-131 RST trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131).
-Same for alone `track-phase-offset` dest **36**; queue #7 prefers coexist —
+Same for alone `track-phase-offset` dest **36**; queue #7 Keep-safe Undo
+prefers coexist MWMS — after RST
+[MOP-144 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144) →
 [MOP-132 PHAS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132).
 Same for alone `seq-pos` dest **37**; queue #8 prefers coexist —
 [MOP-133 SPOS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
@@ -543,7 +545,11 @@ SWING+TSPD already **audibleProven**, SLIC tip-ready only). **After** that
 SLIC session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #4 TLEN**
 ([MOP-142 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-slic-handoff-to-queue-4-tlen-mop-142) →
 [MOP-129](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129),
-coexist dest **35**; tip-ready only — no invented audible). Operator /
+coexist dest **35**; tip-ready only — no invented audible). **After** queue
+#6 **RST** session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #7 PHAS**
+([MOP-144 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144) →
+[MOP-132](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132),
+coexist dest **36**; tip-ready only — no invented audible). Operator /
 resume / peeks:
 [Screen Off soft after RAM twins (MOP-116)](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
 [MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#tip24-inventory-mop-118),

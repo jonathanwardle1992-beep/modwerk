@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-144): clear post-RST handoff — after RST Undo peeks/WAV +
+  Undo `[]` + Jon PC, **next USB = queue #7 PHAS** (MOP-132 tip; coexist
+  dest **36**). Hub one short section + cross-links in
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` / HARDWARE_TRAPS / seq-reset +
+  track-phase-offset TESTING. Tip-docs only; no USB twin / Accept / catalog
+  force-list; no invented audible claims.
+
 - Docs (MOP-143): strengthen queue #9 PROB Keep-safe Undo tip (MOP-134) —
   mop91/mop98 stuck-sample **abort honesty** (STATIC stick then FLEX reset
   → skip drop/WAV), MOP-97 histogram plan, alone dest **30** / coexist dial

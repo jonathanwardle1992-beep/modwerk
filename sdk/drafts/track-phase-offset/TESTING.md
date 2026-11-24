@@ -11,12 +11,22 @@ Links MOP-100 queue + MOP-89 fixture + MOP-99 remapper relation + MOP-83
 catalog gate. **No twin / Accept / force-list** in this tip; leaves other
 audible-prep siblings alone.
 
+### MOP-144 post-RST handoff (pointer, tip-only)
+
+After RST Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #7 PHAS**
+(this tip; coexist dest **36**). Hub handoff:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144).
+Executable trial remains MOP-132. **No twin / Accept / force-list**; no
+invented audible claims.
+
 ### MOP-132 queue #7 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for PHAS — after RST tip (#77 / mop108;
 not an RST audibleProven claim). Prefer tip-matched **coexist MWMS** when
 dial needs peers (alone dial-max 30 vs dest **36**; same ABI as SWING /
-TSPD dial-max), mop109 peeks + fire-time Detour + two-track WAV plan. Hub:
+TSPD dial-max), mop109 peeks + fire-time Detour + two-track WAV plan.
+Handoff [MOP-144](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144);
+trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132).
 **No twin / Accept / force-list** in this tip; leaves siblings alone.
 

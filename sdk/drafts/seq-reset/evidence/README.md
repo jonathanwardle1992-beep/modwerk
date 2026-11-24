@@ -14,7 +14,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 Executable next-USB trial sheet after TSTR in queue order (hub, tip-only):
 [MOP-131](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131)
 — coexist MWMS if dial needs peers; peeks from mop108; WAV plan; no USB /
-Accept / catalog force-list in that tip.
+Accept / catalog force-list in that tip. Post-RST handoff (tip-only): after
+RST peeks/WAV + Undo `[]` + Jon PC, next USB is #7 PHAS —
+[MOP-144](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144).
 
 Catalogue still needs measured cycles, an **audible** RST playhead restart
 (MOP-72 rising-edge hook alone is not enough; alone dial-max blocks dest
