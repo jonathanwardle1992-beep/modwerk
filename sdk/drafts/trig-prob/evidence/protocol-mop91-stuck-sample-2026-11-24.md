@@ -20,6 +20,12 @@ Do **not** repeat another FLEX/`RECORDING1` peak compare.
 
 ## Keep gate (before any twin)
 
+**Resume order after power-cycle:** see
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` Keep-safe twin resume (MOP-114)](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114)
+— confirm Keep first, run this stuck-sample Undo next, then MOP-100 queue
+#1 SWING (mop103). Blocked hour-push context: Project store
+`internal/mop98-blocked-keep.md`.
+
 Confirm over USB:
 
 | Check | Required |

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-114): short Keep-safe twin resume checklist after Jon
+  power-cycles (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — confirm Keep
+  `eb667962` tip24 + Screen Off / inventory 24, then MOP-98 stuck-sample
+  Undo path (#67 / mop91 protocol), then first MOP-100 audible lever
+  (SWING mop103); last queue tip path is PROB mop111 (#85). Points at
+  Project store `mop98-blocked-keep.md` and landed fixtures (MOP-112 /
+  MOP-113). No USB twin / Accept / catalog force-list; leaves draft
+  CHANGELOGs alone.
+
 - Draft `trig-prob` (MOP-111): tip-only Keep-safe Undo audible protocol for
   queue lever #9 PROB — `evidence/next-audible-fixture-mop111-…` consolidates
   MOP-91/#67 stuck-sample + MOP-97/#69 histogram + MOP-86/87 drop-preflight
