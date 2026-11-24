@@ -11,9 +11,12 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-publish-mop72-2026-11-24.md` | MOP-72: coexist after_store rising-edge install — PMTR 31, `sr_on_store`; Undo; no Accept |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
+Post-TSTR handoff (tip-only): after TSTR peeks/WAV + Undo `[]` + Jon PC,
+next USB is #6 RST —
+[MOP-149](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149).
 Executable next-USB trial sheet after TSTR in queue order (hub, tip-only):
 [MOP-131](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131)
-— coexist MWMS if dial needs peers; peeks from mop108; WAV plan; no USB /
+— coexist MWMS dest **31**; peeks from mop108; WAV plan; no USB /
 Accept / catalog force-list in that tip. Post-RST handoff (tip-only): after
 RST peeks/WAV + Undo `[]` + Jon PC, next USB is #7 PHAS —
 [MOP-144](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144).

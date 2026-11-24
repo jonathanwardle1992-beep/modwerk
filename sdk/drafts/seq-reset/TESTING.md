@@ -9,12 +9,22 @@ sites), WAV A/B compare plan, twin-trap / Screen Off notes. See
 Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
 in this tip; leaves TSPD / TLEN / TSTR siblings alone.
 
+### MOP-149 post-TSTR handoff (pointer, tip-only)
+
+After TSTR Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #6 RST**
+(this tip; coexist dest **31**). Hub handoff:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149).
+Executable trial remains MOP-131. **No twin / Accept / force-list**; no
+invented audible claims.
+
 ### MOP-131 queue #6 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for RST — after TSTR in MOP-100 order.
 Prefer tip-matched **coexist MWMS** when dial needs peers (alone dial-max
 30 vs dest **31**; same ABI as SWING MOP-122 / #95/#96), mop108 peeks + WAV
-plan. Hub:
+plan. Handoff
+[MOP-149](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149);
+trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131).
 **After** this RST session (peeks/WAV + Undo `[]` + Jon PC): next USB is
 #7 PHAS —

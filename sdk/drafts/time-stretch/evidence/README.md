@@ -19,7 +19,9 @@ Executable next-USB trial sheet after TLEN tip / Keep restore (hub,
 tip-only):
 [MOP-130](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130)
 — coexist MWMS dest **38**; peeks from mop107; WAV plan; no USB /
-Accept / catalog force-list in that tip.
+Accept / catalog force-list in that tip. Post-TSTR handoff (tip-only):
+after TSTR peeks/WAV + Undo `[]` + Jon PC, next USB is #6 RST —
+[MOP-149](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149).
 
 Catalogue still needs measured cycles, an **audible** TSTR mode move
 (MOP-72 mode-byte publish alone is not enough; alone dial-max blocks dest

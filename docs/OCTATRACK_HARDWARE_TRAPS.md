@@ -448,7 +448,8 @@ Alone `time-stretch` dest **38** is the same count miss (MOP-63/68); queue
 [MOP-146 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-tlen-handoff-to-queue-5-tstr-mop-146) →
 [MOP-130 TSTR trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130).
 Same for alone `seq-reset` dest **31** (MOP-63/68); queue #6 prefers
-coexist —
+coexist MWMS — after TSTR
+[MOP-149 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149) →
 [MOP-131 RST trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131).
 Same for alone `track-phase-offset` dest **36**; queue #7 Keep-safe Undo
 prefers coexist MWMS — after RST
@@ -552,9 +553,10 @@ coexist dest **38**; tip-ready only — no invented audible). #1–#4
 [#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116)); catalog
 still **SHUT**. **After** that TSTR session (peeks/WAV + Undo `[]` + Jon
 PC): **next USB = #6 RST**
-([MOP-131](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131);
-tip-ready only). **After** queue #6 **RST** session (peeks/WAV + Undo `[]`
-+ Jon PC): **next USB = #7 PHAS**
+([MOP-149 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149) →
+[MOP-131](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131),
+coexist dest **31**; tip-ready only — no invented audible). **After** that
+RST session (peeks/WAV + Undo `[]` + Jon PC): **next USB = #7 PHAS**
 ([MOP-144 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144) →
 [MOP-132](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132),
 coexist dest **36**; tip-ready only — no invented audible). **After** that
