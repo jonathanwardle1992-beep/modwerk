@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-142)
+
+- Tip-only post-SLIC handoff: after SLIC Undo peeks/WAV + Undo `[]` + Jon
+  PC, next USB is queue #4 TLEN (MOP-129 tip; coexist dest **35**). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-142). No USB twin / Accept /
+  catalog pin; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-129)
 
 - Tip-only executable Keep-safe Undo trial sheet for queue #4 TLEN — next
