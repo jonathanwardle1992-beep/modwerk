@@ -468,6 +468,16 @@ twins when the card set must be preserved; restore Keep separately on
 production when needed. Live-panel Accept on a twin is only safe when the
 card impact is understood or the Keep set is reinventoried first.
 
+**A RAM twin without Screen Off makes UP+NO look soft until Keep returns.**
+Observed 24 November 2026 (MOP-76): on twin `5dc7059c…` with inventory
+TRIG PROB only, USB `UP+NO` left the LCD lit; after power-cycle to Keep
+`eb667962…` (24 modules including Screen Off `66166c56` beside Mute Modes
+`73bab3b1`), the physical chord worked again. Mute Modes does not claim
+`key:UP+NO`, and Screen Off's blank flag is RAM-only by design (forgotten at
+power-on while the module stays Kept). Before calling Screen Off soft after
+a reboot, confirm Identify base and that inventory still names `screen-off`;
+do not diagnose Keep soft while a twin is still in RAM.
+
 **MWMS whole-set baseline is the MWS1 journal digest, not the base hash.**
 On an empty `--dev` twin, `status` / Identify may show `active` equal to the
 base identity, but `encodeModuleSet` baseline must be
