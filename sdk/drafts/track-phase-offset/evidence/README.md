@@ -12,10 +12,13 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `audio-step-remapper-relation-mop99-2026-11-24.md` | MOP-99: PHAS stays off `ev_audio_step` remapper list (fire-time `0x400a2e12`); cross-links MOP-92 SPOS design + MOP-89 after_store hygiene (no audible claim) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
+Post-RST handoff (tip-only): after RST peeks/WAV + Undo `[]` + Jon PC,
+next USB is #7 PHAS —
+[MOP-144](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144).
 Executable Keep-safe trial sheet after RST tip (hub, tip-only; mop108 tip
 protocol landed on #77 — not an RST audibleProven claim):
 [MOP-132](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132)
-— coexist MWMS if dial needs peers; peeks from mop109 (`po_fire` /
+— coexist MWMS dest **36**; peeks from mop109 (`po_fire` /
 fire-time Detour); two-track WAV plan; no USB / Accept / catalog
 force-list in that tip.
 

@@ -16,8 +16,11 @@ Prefer tip-matched **coexist MWMS** when dial needs peers (alone dial-max
 30 vs dest **31**; same ABI as SWING MOP-122 / #95/#96), mop108 peeks + WAV
 plan. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131).
-**No twin / Accept / force-list** in this tip; leaves TSPD / SLIC / TLEN /
-TSTR / PHAS siblings alone.
+**After** this RST session (peeks/WAV + Undo `[]` + Jon PC): next USB is
+#7 PHAS —
+[MOP-144 handoff](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-rst-handoff-to-queue-7-phas-mop-144)
+→ MOP-132 (coexist dest **36**). **No twin / Accept / force-list** in this
+tip; leaves TSPD / SLIC / TLEN / TSTR / PHAS siblings alone.
 
 ### MOP-100 audible USB queue (pointer)
 
