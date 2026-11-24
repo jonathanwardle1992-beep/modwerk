@@ -97,3 +97,10 @@ Host DESKTOP-JH92J0W. Twin `a7227df2…` Undo-only of private package `e8d00ee04
 ## MOP-61 park (lea-free)
 
 Package no longer detours `0x4000d042`; base `mw_lfo_pmtr_dest` owns it after #25. Source-only park — rebuild private `.mwrm` and `--dev` twin Undo on a tip-matched base that includes the lea claim **before** claiming SETUP labels or audible destination. No catalog pin; no Accept from cloud.
+
+### MOP-68 coexist (docs note)
+
+Tip-matched private package in MWMS whole-set with the other eight LFO drafts
+on RAM `--dev` twin `b20f20f1�` (default chunk). Planned PMTR index
+reachable under Undo (count `0x27`); alone still dial-max 30. No Accept /
+catalog pin / elemod flash. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.

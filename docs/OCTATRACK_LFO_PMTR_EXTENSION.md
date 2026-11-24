@@ -146,6 +146,17 @@ for `swing-lfo` (`daf3bfbd…` / 696 B) and `track-speed-lfo` (`d0999f63…` /
 Undo → `[]`. No Accept / catalog pin / elemod flash. LCD at 30 matches mop63
 peer glyph pattern (not clear SWING/TSPD words like PROB).
 
+MOP-68 (DESKTOP-JH92J0W): tip-matched private packages for all nine drafts
+(trig-prob + peers) as one MWMS whole-set Undo on the same twin. Count
+`0x27` (39 = 30+9); SETUP dial hits planned indexes **30–38** (not all at
+30). LCD: clear **PROB** at 30, **SWIN** at 33, **TSTR** at 38. Undo →
+`[]`. No Accept / catalog pin / elemod flash. MWMS baseline must be
+`transport.setIdentity()` (empty MWS1 journal digest), not
+`status.active`/base hash when the twin inventory is empty. Peer
+`compatibility.conflicts` and catalog pin still wait on
+`modules:compat` + owner first-release; audible destination and measured
+cycles remain open.
+
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base
@@ -160,8 +171,9 @@ peer glyph pattern (not clear SWING/TSPD words like PROB).
 3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
    (`trig-prob` is MOP-40/49 lea-free; peers 31–32 + 35–38 Undo alone→30 on
    MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after
-   #38/#39 assemble. Clear LCD words beyond PROB still open.)
+   #38/#39 assemble. Contiguous coexist 30–38 Undo on MOP-68.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
+   (MOP-68 captured coexist SETUP labels under Undo; audible still open.)
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.
 
