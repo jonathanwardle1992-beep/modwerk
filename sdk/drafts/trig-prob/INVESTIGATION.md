@@ -69,7 +69,7 @@ overlaps.
 | LEVEL enc | `0x4004eb24` → **tp_level_enc** (pad_to=8; rejoin `0x4004eb2c`) |
 | FUNC flag | stock `0x46c7dd26` (nonzero while FUNCTION held) |
 | USB order | Hold **TRACK first**, then FUNC, then LEVEL (MOP-59: FUNC-first often skips TRACK into the site) |
-| Audible proof | Voice `+0x90` stays frozen on this card (MOP-60/63/64). **MOP-74** package `tp_hits`/`tp_keeps`/`tp_drops` prove `tp_trig` traffic and 00%/100% gate without that counter; audible MAIN WAV compare still open (`evidence/usb-fire-gate-mop74-2026-11-24.md`) |
+| Audible proof | Voice `+0x90` stays frozen on this card (MOP-60/63/64). **MOP-74/75** package `tp_hits`/`tp_keeps`/`tp_drops` prove `tp_trig` traffic and 00%/100% gate. **MOP-75** MAIN silent; T1/hot USB peaks identical at PROB 00% vs 100% on A01 FLEX/`RECORDING1` (likely continuous loop energy) — audible drop **not** proven (`evidence/usb-audible-mop75-2026-11-24.md`). Catalog pin stays blocked until a fixture shows USB energy moving with PROB (prefer LOOP OFF / trig-gated sample). |
 
 ### MOP-58 LEVEL site (DESKTOP stock_guard, OS 1.40C)
 

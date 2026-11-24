@@ -15,6 +15,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop64-2026-11-23.md` | MOP-64: Keep `eb667962…`/24; FLEX+LOOP OFF+bank subsample; counter still frozen; audible not claimed |
 | `usb-fire-gate-mop74-2026-11-24.md` | MOP-74: package hit/keep/drop counters prove `tp_trig` traffic + 00%/100% gate; voice +0x90 still frozen; audible WAV still open |
 | `usb-audible-mop75-2026-11-24.md` | MOP-75: toast + counter gate reconfirmed; MAIN silent; T1/hot USB peaks identical 00% vs 100% — audible drop **not** proven |
+| `catalog-gate-mop77-2026-11-24.md` | MOP-77: honest catalog furtherance — pin still forbidden; next fixture = LOOP OFF / trig-gated (warn Screen Off soft on twin) |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
