@@ -157,6 +157,17 @@ MOP-68 (DESKTOP-JH92J0W): tip-matched private packages for all nine drafts
 `modules:compat` + owner first-release; audible destination and measured
 cycles remain open.
 
+MOP-69 (DESKTOP-JH92J0W, tip `44414405e`): Keep-safe Undo behavioural pass on
+the same twin. Tip-matched packages byte-identical to MOP-68. **Contribution
+words did not move** under LFO (alone or coexist). Alone: dial max 30 but peer
+records keep planned index (33/34/…) → `mw_lfo_pmtr_resolve(30,…)` misses.
+Coexist: dial hits 33/34/38, contribute `wordsPtr` live, LFO param window
+moves (engine alive; PMTR byte `0x21` at 33), yet `sw_swing_w` / peer words
+stayed `00…00`; track swing/scale bytes unchanged. Store site `0x4000d07a`
+still stock (`move.w d0,(a1)`); after_store publish still unwired. Next lever:
+audio-path diagnosis at dest lea → resolve → store, then wire store publish
+only once words actually receive writes. No Accept / catalog pin / elemod.
+
 ### What this does **not** claim
 
 - No forged Keep, audible destination, or measured cycles on a rebuilt base
@@ -173,7 +184,8 @@ cycles remain open.
    MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after
    #38/#39 assemble. Contiguous coexist 30–38 Undo on MOP-68.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
-   (MOP-68 captured coexist SETUP labels under Undo; audible still open.)
+   (MOP-68 captured coexist SETUP labels under Undo; MOP-69: words still dry —
+   dest-lea audio store path + after_store wire still open; audible still open.)
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.
 
