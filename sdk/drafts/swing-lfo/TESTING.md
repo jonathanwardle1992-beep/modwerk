@@ -6,8 +6,10 @@ Concrete Keep-safe Undo audible protocol for lever **#1 SWING**: preflight
 peeks (`after_store`, `sw_swing_w`, `tr+0x52`, dirty), WAV A/B compare plan,
 twin-trap / Screen Off notes. See
 [`evidence/next-audible-fixture-mop103-2026-11-24.md`](evidence/next-audible-fixture-mop103-2026-11-24.md).
-Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
-in this tip; leaves mop102 remapper and mop98 twin alone.
+Links MOP-100 queue + MOP-84 catalog gate. **MOP-121** first Undo run:
+alone package dial-maxed PMTR at **30** (not 33); words/track unmoved; WAV
+captured but **not** claimable — `evidence/usb-audible-mop121-2026-11-24.md`.
+Next: coexist MWMS for PMTR 33. No Accept / catalog force-list.
 
 ### MOP-100 audible USB queue (pointer)
 
