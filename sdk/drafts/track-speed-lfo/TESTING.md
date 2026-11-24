@@ -1,5 +1,14 @@
 # Track Speed LFO testing
 
+### MOP-104 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#2 TSPD**: preflight
+peeks (`after_store` → `ts_on_store`, `ts_spd_w`, `tr+0x51`, dirty), WAV A/B
+compare plan, twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop104-2026-11-24.md`](evidence/next-audible-fixture-mop104-2026-11-24.md).
+Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
+in this tip; leaves mop102 remapper and mop98 twin alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **TSPD is lever #2**. Shared note:

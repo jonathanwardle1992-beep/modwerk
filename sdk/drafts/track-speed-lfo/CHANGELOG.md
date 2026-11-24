@@ -4,6 +4,14 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-104)
+
+- Tip-only Keep-safe Undo audible protocol for lever #2 TSPD:
+  `evidence/next-audible-fixture-mop104-2026-11-24.md` (preflight peeks,
+  WAV A/B compare plan, MOP-76 twin trap). Links MOP-100 queue + MOP-84
+  catalog gate. Mirrors mop103 SWING structure. No USB twin / Accept /
+  catalog pin; leaves mop102 / mop98 alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-93)
 
 - Hygiene follow-up: `fill_guards.py` still printed “Wire `ts_lfo_store`…”;

@@ -19,7 +19,10 @@ Scale-byte publish is not an audible claim. Do not force-list.
 ## Honest next hardware step (when twin is allowed)
 
 Undo-only fixture under SCALE PER TRACK where TSPD moves audible rate vs
-stock. Warn: RAM twin without Screen Off softs UP+NO (MOP-76). Never lifecycle.
+stock. Warn: RAM twin without Screen Off softs UP+NO (MOP-76). Never
+lifecycle. Concrete Keep-safe protocol (peeks + WAV plan, tip-only):
+[`next-audible-fixture-mop104-2026-11-24.md`](next-audible-fixture-mop104-2026-11-24.md)
+(MOP-104; ordered as lever #2 in the MOP-100 audible USB queue).
 
 ## Docs touched
 
