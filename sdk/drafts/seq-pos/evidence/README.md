@@ -8,7 +8,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress) |
 | `usb-cycles-mop178-2026-11-24.md` | MOP-178: Keep-safe USB dig — tip remapper + static **752**; measured/cfmeter/stress open; Undo `[]`; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / MOP-173 / MOP-174 / **MOP-177**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop172 SETUP label Proven; mop175 toast USB miss; mop168/176/170 paths; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / MOP-173 / MOP-174 / MOP-177 / **MOP-180**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop172 SETUP label Proven; mop175 toast USB miss; mop178 static **752** Partial; mop168/176/170 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
@@ -49,6 +49,8 @@ Hub sync after SETUP capture:
 [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
 Hub sync after toast miss + qual recipe:
 [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
+Hub sync after cycles static:
+[MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)

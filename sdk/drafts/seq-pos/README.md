@@ -16,10 +16,11 @@ mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
 (`tests.qualification` + owner review + dual-install **words-move** +
-measured cycles; inventory+remapper Proven mop167; SETUP PMTR=SPOS label
-Proven mop172; toast USB miss mop175); do **not** force-list `sdk/catalog.json` and
+measured/load/stress cycles; static **752** Partial mop178;
+inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
+toast USB miss mop175); do **not** force-list `sdk/catalog.json` and
 do **not** invent readiness. Checklist:
-[MOP-113 / MOP-162 / MOP-177](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-180](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -36,7 +37,9 @@ SETUP hardware capture
 [MOP-172](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-hardware-capture-mop-172);
 hub sync
 [MOP-174](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174);
-current [MOP-177](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
+after toast/qual
+[MOP-177](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
+current [MOP-180](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -118,7 +121,8 @@ that word and sets enable.
   measured (expected: stock clamps or draws an empty label).
 - USB Keep-safe Undo audible coexist: **proven** (mop157); tip-matched
   remapper dual-install inventory+remapper: **proven** (mop167);
-  words-move / chip timing / cycles / owner qualification: **not** yet.
+  words-move / chip timing / cycles measured·load·stress / owner
+  qualification: **not** yet (`cycles.static=752` Partial mop178).
 ## Tests and measurements
 
 See [TESTING.md](TESTING.md). No performance record or hardware report
