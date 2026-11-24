@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-106)
+
+- Tip-only Keep-safe Undo audible protocol for lever #4 TLEN:
+  `evidence/next-audible-fixture-mop106-2026-11-24.md` (preflight peeks on
+  `tr+0x50` / `after_store`, WAV A/B compare plan, MOP-76 twin trap).
+  Links MOP-100 queue + MOP-84 catalog gate. No USB twin / Accept / catalog
+  pin; leaves mop104 TSPD and mop98 twin alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-96)
 
 - Hygiene: drop stale “provisional → tl_lfo_store fill” / “until store sites

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Draft `track-len` (MOP-106): tip-only Keep-safe Undo audible protocol for
+  queue lever #4 TLEN — `evidence/next-audible-fixture-mop106-…` (preflight
+  peeks on `after_store` / `tl_len_w` / `tr+0x50`, WAV A/B compare plan,
+  MOP-76 twin trap). Links MOP-100 queue + MOP-84 catalog gate. No USB twin /
+  Accept / catalog pin; leaves mop104 TSPD and mop98 twin alone.
+
 - Draft `track-phase-offset` (MOP-109): tip-only Keep-safe Undo audible
   protocol for queue lever #7 PHAS — `evidence/next-audible-fixture-mop109-…`
   (preflight peeks on `po_fire` / fire-time Detour / `after_store` →

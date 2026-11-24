@@ -1,5 +1,14 @@
 # Track Len testing
 
+### MOP-106 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#4 TLEN**: preflight
+peeks (`after_store`, `tl_len_w`, `tr+0x50`, dirty), WAV A/B compare plan,
+twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop106-2026-11-24.md`](evidence/next-audible-fixture-mop106-2026-11-24.md).
+Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
+in this tip; leaves mop104 TSPD and mop98 twin alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **TLEN is lever #4**. Shared note:

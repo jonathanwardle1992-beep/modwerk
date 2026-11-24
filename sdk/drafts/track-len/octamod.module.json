@@ -120,7 +120,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TLEN 35). Production TLEN=35 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible TLEN / Keep / ot_emu not observed; hardwareStatus remains untested.",
+    "summary": "MOP-72: after_store tl_on_store → tr+0x50 (base owns store). MOP-106 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TLEN 35. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "4b78d8cc0c993fb8611b82d7f7da24c5c7c111a9",
     "gates": [
