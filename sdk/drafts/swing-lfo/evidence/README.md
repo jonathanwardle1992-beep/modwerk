@@ -10,9 +10,10 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `next-audible-fixture-mop103-2026-11-24.md` | MOP-103: Keep-safe Undo audible protocol (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-84 gate; tip-only. MOP-114: first audible after Keep restore + mop98 stuck-sample Undo |
 | `usb-audible-mop121-2026-11-24.md` | MOP-121: first MOP-100 SWING Undo — alone package dial-max PMTR 30 (not 33); words/track unmoved; WAV captured but **not** claimable; catalog closed |
 | `usb-dial-mop122-2026-11-24.md` | MOP-122: alone dial-max 30 vs coexist PMTR 33 + peeks moved; next audible WAV on coexist |
+| `usb-coexist-mop124-2026-11-24.md` | MOP-124: Keep-safe Undo coexist after Jon PC — PMTR 33 + peeks moved; WAV still open |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
 Catalogue still needs measured cycles, an **audible** SWING timing move
 (MOP-71 byte publish alone is not enough; MOP-121 alone dial-max blocked
-PMTR 33; MOP-122 coexist peeks pass — WAV still open), a filled
-`tests.qualification`, and publication review. No catalog force-list.
+PMTR 33; MOP-122/#94 and MOP-124 coexist peeks pass — WAV still open), a
+filled `tests.qualification`, and publication review. No catalog force-list.

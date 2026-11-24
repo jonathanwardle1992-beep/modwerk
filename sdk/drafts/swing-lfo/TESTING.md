@@ -11,8 +11,10 @@ alone package dial-maxed PMTR at **30** (not 33); words/track unmoved; WAV
 captured but **not** claimable — `evidence/usb-audible-mop121-2026-11-24.md`.
 **MOP-122** Undo probe: alone dial-max **30** / count `0x1f`; coexist MWMS
 dial-max **38**, PMTR **33** hit, peeks moved (`tr+0x52` samples in 0..30) —
-`evidence/usb-dial-mop122-2026-11-24.md`. Next audible WAV on coexist. No
-Accept / catalog force-list.
+`evidence/usb-dial-mop122-2026-11-24.md`. **MOP-124** Keep-safe Undo on
+coexist after Jon PC: dial-max **38**, PMTR **33**, peeks moved
+(`tr+0x52` `0,3,16,29,30`) — `evidence/usb-coexist-mop124-2026-11-24.md`.
+Next audible WAV on coexist. No Accept / catalog force-list.
 
 ### MOP-100 audible USB queue (pointer)
 
