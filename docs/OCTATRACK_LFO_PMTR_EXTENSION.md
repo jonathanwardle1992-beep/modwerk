@@ -319,7 +319,7 @@ chord;
 
 | # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |
 | -: | ----- | ------------------- | --------------------------- | --------------- |
-| 1 | **SWING** | MOP-71 `tr+0x52` | [MOP-84 swing](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Timing / swing energy vs stock — [MOP-103 fixture](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md); executable after-Keep trial [MOP-120](#first-lever-undo-trial-swing-after-keep-mop-120) |
+| 1 | **SWING** | MOP-71 `tr+0x52` | [MOP-84 swing](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Timing / swing energy vs stock — [MOP-103 fixture](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md); executable after-Keep trial [MOP-120](#first-lever-undo-trial-swing-after-keep-mop-120); alone dial-max miss [MOP-122](#alone-dial-max-30-vs-dest-33-mop-122) |
 | 2 | **TSPD** | MOP-71 `tr+0x51` | [MOP-84 TSPD](../sdk/drafts/track-speed-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Rate / PER TRACK energy vs stock — [MOP-104 fixture](../sdk/drafts/track-speed-lfo/evidence/next-audible-fixture-mop104-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 3 | **SLIC** | MOP-72 live SLIC | [MOP-84 SLIC](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md) | Multi-slice addressing heard — [MOP-105 fixture](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 4 | **TLEN** | MOP-72 `tr+0x50` | [MOP-84 TLEN](../sdk/drafts/track-len/evidence/catalog-gate-mop84-2026-11-24.md) | Loop-length colour vs stock — [MOP-106 fixture](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
@@ -513,6 +513,32 @@ inventory 0 → ASK JON power-cycle; stop.
 peeks [MOP-117](#keep-safe-undo-peeks-sheet-mop-117) #1; full protocol
 [mop103](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
+
+### Alone dial-max 30 vs dest 33 (MOP-122)
+
+Tip-docs ABI/UI why after [#93](https://github.com/jonathanwardle1992-beep/modwerk/pull/93)
+/ MOP-121 honest peek miss. USB confirm already merged in
+[#94](https://github.com/jonathanwardle1992-beep/modwerk/pull/94)
+([usb-dial-mop122](../sdk/drafts/swing-lfo/evidence/usb-dial-mop122-2026-11-24.md)):
+alone dial-max **30** idle; coexist dial-max **38**, PMTR **33**, peeks
+move. **No Accept / catalog force-list** from this tip.
+
+Alone `swing-lfo` can show a non-NULL contribute `after_store` (package
+inventory / ABI 2 wiring OK) while SETUP never reaches PMTR **33**. The
+base `ot_lfo_pmtr_dest` publishes count as **30 + N unique contributed
+indexes**: one module → count `0x1f` → dial **0..30**. SWING’s record stays
+at planned index **33**, so `mw_lfo_pmtr_resolve(30,…)` misses and words /
+`tr+0x52` stay idle. Tip-matched nine-draft MWMS (count `0x27`) is what
+lets the dial hit **33** (MOP-68 / MOP-71 / #94).
+
+Full diagnosis:
+[dial-max-diagnosis-mop122](../sdk/drafts/swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md).
+MOP-121 trial:
+[usb-audible-mop121](../sdk/drafts/swing-lfo/evidence/usb-audible-mop121-2026-11-24.md).
+
+**Next Keep-safe step:** audible WAV on tip-matched coexist (peeks already
+pass). Prefer that over another alone dial-max session. Catalog stays
+**SHUT**.
 
 ## Migration path
 

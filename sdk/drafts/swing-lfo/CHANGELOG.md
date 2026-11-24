@@ -4,6 +4,15 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-122)
+
+- Tip-only ABI/UI diagnosis after MOP-121 / #94 USB dial probe: alone
+  package `after_store` wired, but base SETUP count = 30 + N unique indexes
+  so dial max stays **30** while SWING registers at **33** (resolve miss).
+  USB coexist peeks already on main (`usb-dial-mop122-…`). See
+  `evidence/dial-max-diagnosis-mop122-2026-11-24.md`. Next = audible WAV on
+  coexist. No USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-96)
 
 - Archive `unit.full.s` header: drop “store-site detour deferred” tip; linked

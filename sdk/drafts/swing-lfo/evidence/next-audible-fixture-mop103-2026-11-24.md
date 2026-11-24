@@ -60,7 +60,7 @@ Sites match MOP-71 Undo publish; do not treat them as audible proof.
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **33** (`SWIN` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Coexist hits **33** (`SWIN` glyph); alone may still dial-max 30 ([MOP-122 why](dial-max-diagnosis-mop122-2026-11-24.md); MOP-121 miss) |
 | after_store | `sw_lfo_pmtr.after_store` | non-NULL → `sw_on_store` |
 | Words live | `sw_swing_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-71: 12+) |
 | Publish byte | pattern track `tr+0x52` | under PLAY, unique samples in **0..30** (MOP-71: `0,2,6,16,20,30`) |
