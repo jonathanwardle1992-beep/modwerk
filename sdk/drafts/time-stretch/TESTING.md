@@ -1,5 +1,14 @@
 # Time Stretch testing
 
+### MOP-147 USB audible coexist Undo (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip-matched coexist MWMS → SETUP PMTR **38**; peeks moved
+(live SRC TSTR `0,1,2`); WAV A/B onset Δ **+1903** samples →
+**audibleProven** (peaks/ZC near-null; stretch grain not separately
+verified). Undo → `[]`. **No Accept.** Evidence:
+[`evidence/usb-audible-mop147-2026-11-24.md`](evidence/usb-audible-mop147-2026-11-24.md).
+Next: queue #6 RST after Jon PC / Keep restore.
+
 ### MOP-107 next audible fixture (pointer, tip-only)
 
 Concrete Keep-safe Undo audible protocol for lever **#5 TSTR**: preflight
