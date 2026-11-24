@@ -8,10 +8,11 @@ cycles / `performance.json` recipe + MOP-178 cycles USB dig (static **752**)
 stress ILLEGAL ~30.8 s) + MOP-171 SETUP PMTR monochrome / `capture.json`
 recipe + MOP-172 SETUP hardware capture + MOP-175 FUNC+TRACK toast USB miss
 + MOP-174 hub sync + MOP-177 hub sync after toast miss and qual recipe +
-**MOP-180** hub sync after mop178 cycles static **752**. Docs refresh after
-#130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 / #141 / #142 / #143 /
-#144 / #145 / #146 / #147 / #148; **no** Accept / lifecycle / `sdk/catalog.json`
-force-list from this note.
+MOP-180 hub sync after mop178 cycles static **752** + **MOP-182** hub sync
+after mop179 cycles measured **752** / load 287.8 / stress incomplete. Docs
+refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 / #141 /
+#142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150; **no** Accept /
+lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
 
@@ -34,7 +35,7 @@ AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
 bytes ≠ tip-matched remapper proof (mop167 closed that half). Tip remapper
 words-move still open (mop169). SETUP label Proven ≠ toast USB miss ≠
 qualification recipe ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -45,6 +46,8 @@ Hub sync after toast miss + qual recipe:
 [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
 Hub sync after cycles static:
 [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
+Hub sync after cycles measured:
+[MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
 
 ## Shared session traps (still required)
 
@@ -88,7 +91,7 @@ Audible fixture retained:
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
 - Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-176 /
   MOP-170 / MOP-171 / MOP-172 / MOP-173 / MOP-174 / MOP-175 / MOP-177 /
-  MOP-178 / **MOP-180**)
+  MOP-178 / MOP-179 / MOP-180 / **MOP-182**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

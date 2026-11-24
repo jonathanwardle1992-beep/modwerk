@@ -246,7 +246,7 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — outline this sheet; full recipe [mop176](qualification-fill-recipe-mop176-2026-11-24.md) |
-| Measured cycles (`performance.json`) | **Partial** — `static=752` object dump [mop178](usb-cycles-mop178-2026-11-24.md); measured/load/stress still null (recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md)) |
+| Measured cycles (`performance.json`) | **Partial** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **incomplete** ILLEGAL ~30.8 s (not ≥60 s REACHED); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
@@ -260,7 +260,7 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 - Dual-install words-move, jump colour, or a catalog pin.
 - Any `sdk/catalog.json` force-list.
 
-Hub sync: [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180)
+Hub sync: [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182)
 (prior [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177)).
 Qualification fill recipe after this tip:
 [MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176).
