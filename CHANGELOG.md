@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-113): short honest catalog-gate checklist after the MOP-100 queue
+  + landed tip fixtures / MOP-112 index
+  (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — every gate stays SHUT until
+  Keep-safe Undo audible proof; points at each draft catalog-gate + fixture;
+  PROB notes mop111 fixture not yet on main. No USB twin / Accept / catalog
+  force-list; leaves mop98 twin and draft CHANGELOGs alone.
+
 - Docs (MOP-112): index landed audible USB tip fixtures on the MOP-100 queue
   (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`) — links mop103…mop110 paths for
   SWING/TSPD/SLIC/TLEN/TSTR/RST/PHAS/SPOS; PROB row keeps a MOP-111 TODO.
