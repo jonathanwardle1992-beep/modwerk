@@ -23,9 +23,11 @@ Do **not** repeat another FLEX/`RECORDING1` peak compare. Pick one:
 
 1. **Stuck non-`RECORDING1` assign under FLEX** — prove sample name on SRC
    still before play; drop-preflight then WAV only if assign stuck.
-2. **STATIC keeps≈hits diagnosis** — docs/package note: STATIC path did not
-   advance `tp_drops` at 00% despite toast/words; investigate whether
-   `tp_trig` sees STATIC fires (code/site) before more STATIC WAV.
+2. **STATIC keeps≈hits diagnosis** — **answered by MOP-88**
+   (`evidence/static-drop-mop88-2026-11-24.md`): with T1 word `0000`, drops+0
+   means T1 never entered `tp_trig` (not a roll/toast bug). Optional next =
+   per-track hit histogram under Undo; do not schedule more STATIC WAV until
+   T1 shows at the site.
 3. **PHAS bias audible** — separate LFO-peer lever if PROB WAV stays blocked.
 
 Warn: twin without Screen Off softs UP+NO until Keep returns (MOP-76).
