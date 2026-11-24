@@ -480,8 +480,12 @@ FUNC+TRACK toast USB miss
 [MOP-175](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-miss-mop-175);
 hub sync after toast miss + qual recipe
 [MOP-177](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
-ColdFire cycles USB dig (static **752**; measured still open)
+ColdFire cycles USB dig (static **752**)
 [MOP-178](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-usb-dig-mop-178);
+measured/load dig
+[MOP-179](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-measured-load-stress-dig-mop-179);
+≥60 s stress **REACHED** (no Part)
+[MOP-181](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-stress-reached-mop-181);
 hub sync after cycles static
 [MOP-180](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180);
 catalog still **SHUT**).

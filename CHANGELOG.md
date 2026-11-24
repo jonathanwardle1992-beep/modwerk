@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-181): SPOS Keep-safe ≥60 s stress re-run without Part
+  `callAsMain` — ot_emu **170887 / 170887** frames (**62.0** s)
+  **REACHED**; MIDI queue 0; hangs 0; dropped 0; Keep tip24; no twin /
+  Accept. Hub + draft evidence `usb-stress-mop181-2026-11-24.md` /
+  `performance.json` / TESTING / CHANGELOG / catalog-gate. Catalog stays
+  **SHUT**.
+
 - Docs (MOP-180): hub sync SPOS publishability gates after mop178 ColdFire
   cycles static **752** — cycles **Partial** (static only; measured /
   load / stress still **null**); words-move / qualification / toast pages

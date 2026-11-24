@@ -1,5 +1,13 @@
 # Seq Pos testing
 
+### MOP-181 ColdFire ≥60 s stress REACHED (docs note on 0.1.0-experimental)
+
+Keep tip24 (no twin). ot_emu mop57-shaped flood on cfmeter-seq-pos **without**
+Part `callAsMain`: **170887 / 170887** frames (**62.0** s) **REACHED**;
+MIDI queue 0; hangs 0; dropped 0. No Accept. Evidence:
+[`evidence/usb-stress-mop181-2026-11-24.md`](evidence/usb-stress-mop181-2026-11-24.md);
+[`evidence/performance.json`](evidence/performance.json). Catalog **SHUT**.
+
 ### MOP-180 hub sync after cycles static (pointer, tip-only)
 
 After mop178 ColdFire cycles static **752**: consolidate remaining gates —
@@ -331,14 +339,16 @@ by omitting the module or pressing FUNC+TRACK+NO per track.
 | `load.stockLongestUs` | **287.8** | mop179 page-2 watch-mem (4 cycles) |
 | `load.moduleLongestUs` | **287.8** | same flood; Δ 0 with address mode off |
 | `load.*IdlePercent` | **0.0** / **0.0** | no CF METER IDLE |
-| stress ≥60 s | **incomplete** | ILLEGAL at Part call ~30.8 s (mop179) |
+| stress ≥60 s | **REACHED** | mop181 — 170887 frames / 62.0 s; no Part call; hangs 0; dropped 0 |
 
 Recipe:
 [`evidence/cycles-performance-plan-mop170-2026-11-24.md`](evidence/cycles-performance-plan-mop170-2026-11-24.md).
-Dig:
-[`evidence/usb-cycles-mop179-2026-11-24.md`](evidence/usb-cycles-mop179-2026-11-24.md).
+Digs:
+[`evidence/usb-cycles-mop179-2026-11-24.md`](evidence/usb-cycles-mop179-2026-11-24.md)
+/
+[`evidence/usb-stress-mop181-2026-11-24.md`](evidence/usb-stress-mop181-2026-11-24.md).
 Record: [`evidence/performance.json`](evidence/performance.json). Emulator
-≠ chip. Full stress REACHED still open.
+≠ chip.
 
 ## Qualification stub
 

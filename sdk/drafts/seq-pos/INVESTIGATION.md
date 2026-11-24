@@ -121,8 +121,8 @@ Modes dual-install **words-move** remains a coexistence publication gap
 MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
 QLR-shaped fill recipe tip MOP-176
 (`evidence/qualification-fill-recipe-mop176-2026-11-24.md`);
-ColdFire cycles **Partial** (`static=752` mop178; measured/load/stress
-still null) — recipe tip MOP-170
+ColdFire cycles **Filled (emulator)** (`static`/`measured` **752** mop178/
+mop179; load 287.8/287.8; stress **REACHED** mop181) — recipe tip MOP-170
 (`evidence/cycles-performance-plan-mop170-2026-11-24.md`). SETUP PMTR=SPOS
 label **Proven** mop172 (`evidence/usb-setup-pmtr-mop172-2026-11-24.md`;
 toast USB miss mop175 — still open). See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin

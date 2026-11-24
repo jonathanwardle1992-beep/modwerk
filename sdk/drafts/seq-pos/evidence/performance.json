@@ -21,10 +21,10 @@
   "stress": {
     "floodMessagesPerSecond": 3000,
     "clockBpm": 240,
-    "seconds": 30.8,
+    "seconds": 62,
     "stuckNotes": 0,
-    "hangs": 1,
-    "dropped": null,
-    "droppedExplanation": "Emulator, not hardware (MOP-179): attempted mop57-shaped 62 s / 170,887 frames on cfmeter-seq-pos + CF METER card with ~3,000 three-byte/s + clock 240 BPM and STOP/START holds at 7/22/37/52 s. Part callAsMain 0x4004a8a4 at frame 85000 ended ILLEGAL (unimplemented opcode 4ac8 at 0x4003b108). Observed 85,002 frames (~30.8 s); MIDI IN still queued (283,453 bytes); MIDI OUT 3 bytes; watch-pc total 95,483 on note/CC/clock sites. Not a completed ≥60 s soak — hangs=1 (ILLEGAL abort). Stuck notes: nothing meaningful on MIDI OUT after transport. Re-run without Part call (or with a port-safe Part path) still open for a full REACHED soak."
+    "hangs": 0,
+    "dropped": 0,
+    "droppedExplanation": "Emulator, not hardware (MOP-181, DESKTOP, 24 Nov 2026 Europe/London): mop57-shaped 62 s / 170,887 frames on cfmeter-seq-pos BUILD=95 + CF METER card with ~3,000 three-byte/s + clock 240 BPM and STOP/START holds at 7/22/37/52 s. No Part callAsMain (mop179's --step 85000:call:0x4004a8a4 omitted — that path ILLEGAL on this ot_emu). Ended REACHED; MIDI IN queued 0; MIDI OUT 3 bytes (0 after transport); watch-pc total 191,960 on note/CC/clock sites (= flood three-byte + clocks). hangs=0; stuckNotes=0; dropped=0. Keep tip24; no twin/Accept. Prior mop179 incomplete stress cited in usb-cycles-mop179 / usb-stress-mop181."
   }
 }
