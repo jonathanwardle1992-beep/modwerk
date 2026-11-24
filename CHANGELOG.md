@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-119): consistent twin-trap cross-links after tip24 notes —
+  `docs/OCTATRACK_HARDWARE_TRAPS.md` MOP-76 / MOP-118 and the LFO PMTR
+  Keep-safe twin-trap / resume / peeks sections now each point at
+  MOP-76, MOP-114, MOP-117 peeks, and MOP-118 (MOP-116 Screen Off sibling
+  when present). Tip-docs only; no USB twin / Accept / catalog force-list.
+
 - Docs (MOP-118): short Keep tip24 inventory note — Mute Modes + Screen Off
   live together on Keep `eb667962` inventory 24; RAM `--dev` twins boot
   empty so both are soft until power-cycle

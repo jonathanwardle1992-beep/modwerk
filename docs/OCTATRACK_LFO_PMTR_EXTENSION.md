@@ -278,14 +278,19 @@ Run **one** lever per twin session. Prefer this order so Keep tip24
 
 **Twin trap (MOP-76):** a RAM twin without Screen Off makes `UP+NO` look soft
 until Keep returns. Soft chord on twin is expected residue, not a Keep /
-Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md).
+Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md)
+(MOP-76 chord trap + MOP-118 tip24 inventory;
+[MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114);
+[MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117); MOP-116 Screen Off
+operator sibling when present).
 
 **Tip24 inventory (MOP-118):** Keep tip24 includes Mute Modes `73bab3b1` +
 Screen Off `66166c56`. RAM `--dev` twins boot empty inventory, so **both**
 are soft until power-cycle restores Keep — see the Mute Modes / tip24 trap
 in [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md) (MOP-76 Screen
 Off chord; MOP-116 Screen Off operator sibling when present;
-[MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114)).
+[MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114);
+[MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117)).
 
 ### Ordered remaining audible levers
 
@@ -365,7 +370,9 @@ stayed on RAM twin / inventory 0 — Project store note
 1. **Confirm Keep / inventory** over USB before any twin: Identify base
    starts with Keep `eb667962`, inventory **24**, Screen Off + Mute Modes
    present, nothing missing. If still twin digest / inventory 0 → ask Jon
-   for another power-cycle; do not boot.
+   for another power-cycle; do not boot. Twin-trap / tip24 inventory:
+   [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
+   peeks sheet [MOP-117](#keep-safe-undo-peeks-sheet-mop-117).
 2. **MOP-98 stuck-sample twin Undo** — follow the landed [#67](https://github.com/jonathanwardle1992-beep/modwerk/pull/67)
    protocol
    [`protocol-mop91-stuck-sample-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md)
@@ -398,7 +405,9 @@ from this note. Leave mop98 twin alone.
 Off / Mute Modes → one RAM `--dev` Undo twin → peeks → Undo → ASK JON
 power-cycle. Resume order after PC:
 [MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114). Fixture index:
-[MOP-112](#landed-audible-tip-fixtures-mop-112-index).
+[MOP-112](#landed-audible-tip-fixtures-mop-112-index). Twin-trap / tip24
+inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118
+(MOP-116 Screen Off operator sibling when present).
 
 | # | Lever | Coexist PMTR | Distinctive peeks (summary) | Fixture peeks |
 | -: | ----- | ------------ | --------------------------- | ------------- |

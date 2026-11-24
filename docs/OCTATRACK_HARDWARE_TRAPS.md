@@ -476,7 +476,12 @@ TRIG PROB only, USB `UP+NO` left the LCD lit; after power-cycle to Keep
 `key:UP+NO`, and Screen Off's blank flag is RAM-only by design (forgotten at
 power-on while the module stays Kept). Before calling Screen Off soft after
 a reboot, confirm Identify base and that inventory still names `screen-off`;
-do not diagnose Keep soft while a twin is still in RAM.
+do not diagnose Keep soft while a twin is still in RAM. Cross-links:
+[MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-order-protect-tip24-screen-off-mute-modes)
+(Mute Modes half),
+[MOP-114 resume](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114),
+[MOP-117 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117);
+MOP-116 Screen Off operator sibling when present.
 
 **Keep tip24 carries Mute Modes + Screen Off; empty `--dev` twins make both
 soft until power-cycle.** Observed across MOP-21 Keep restore and later
@@ -484,8 +489,10 @@ twin sessions (MOP-118): healthy Keep `eb667962…` inventory **24** names
 Mute Modes `73bab3b1` and Screen Off `66166c56` together. A fresh RAM
 `--dev` twin boots with empty live inventory, so Mute Modes mute behaviour
 and the Screen Off chord are both absent (soft) until Jon power-cycles
-back to Keep — same restore path as the MOP-76 Screen Off trap and the
-[Keep-safe twin resume checklist (MOP-114)](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114).
+back to Keep — same restore path as the MOP-76 Screen Off trap,
+[MOP-114 resume](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114),
+and
+[MOP-117 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117).
 Screen Off operator wording for the twin trap is the MOP-116 sibling when
 present; this note is the Mute Modes / tip24 inventory half. No Accept /
 lifecycle / catalog force-list from the note alone.
