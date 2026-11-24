@@ -66,7 +66,7 @@ def effective_modules(selected):
 def module_signature(m):
  value={kind:[claim(kind,r) for r in getattr(m,field)] for kind,field in [('detours','detours'),('refs','symbol_refs'),('pokes','pokes')]}
  value['tables']=[dict(label=t.label,old=t.old,count=t.count,symbols=t.symbols,refs=t.refs,insertAt=t.insert_at) for t in m.tables]
- value['units']=[dict(label=u.label,source="modules/"+u.source.split("modules/",1)[1],dram=u.dram,cave=u.cave_addr) for u in m.linked]
+ value['units']=[dict(label=u.label,source="modules/"+u.source.replace('\\','/').split('modules/',1)[1],dram=u.dram,cave=u.cave_addr) for u in m.linked]
  return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 
 def compose_map(known,keys):
