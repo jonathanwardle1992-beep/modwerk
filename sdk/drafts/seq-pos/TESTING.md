@@ -1,5 +1,14 @@
 # Seq Pos testing
 
+### MOP-169 words dig on tip remapper twin (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin `775d9322…` → tip dual (PM + SPOS + LFO peers):
+remapper tip-matched; PMTR **37**; enArmed; afterStore Δ **7543**; words
+frozen at `0x4000`. Tip alone dial-max **30**. mop157 Detour on tip twin
+refusal **9**. Undo `[]`; no Accept. Evidence:
+[`evidence/usb-words-dig-mop169-2026-11-24.md`](evidence/usb-words-dig-mop169-2026-11-24.md).
+Hub MOP-166 remaining gate. Catalog stays **SHUT**.
+
 ### MOP-168 qualification stub fill path (pointer, tip-only)
 
 After MOP-166: document owner-reviewable `tests.qualification` fill path

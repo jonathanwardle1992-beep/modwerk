@@ -553,6 +553,14 @@ exports `modwerk_site_400a2d6a` (e.g. `775d9322…`) before dual-install
 subscribe peeks. Detour packages can still load on the old twin — that is
 **not** tip-matched remapper proof (mop157 honesty / MOP-166).
 
+**Tip-matched remapper twin refuses Detour SPOS packages (refusal 9) and
+tip-subscribe dual can fire `after_store` while `sp_pos_w` stays `0x4000`.**
+Observed MOP-169 (24 November 2026) on twin `775d9322…`: mop157 Detour
+620 B verify-rejected (owned remapper site); tip dual remapper
+`4ef940ac7942`, PMTR **37**, enArmed, afterStore Δ **7543**, words unique=1
+at `0x4000`. Do not treat mop157 Detour words-move as tip-matched remapper
+proof; same twin cannot A/B the two paths.
+
 **Keep-safe twin leave (MOP-76 / MOP-116 / MOP-118).** After any RAM
 `--dev` twin session: **Undo → inventory `[]`**, leave the unit on that
 empty twin, then **ASK JON power-cycle** before the next twin **or**
