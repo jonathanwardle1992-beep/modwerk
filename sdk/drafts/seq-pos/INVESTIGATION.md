@@ -133,6 +133,14 @@ to chain). PHAS stays off the list (MOP-99 / #71; fire-time `0x400a2e12`).
 See `evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`. Docs only —
 no behaviour change in this tip.
 
+## Still to measure (**fill**)
+
+- Audible LFO→SPOS address-mode under Undo (MOP-83 gate); protocol tip in
+  `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — remapper
+  coexistence peeks after MOP-102; no force-list.
+- Keep-safe Undo dual-install of Play Modes + SPOS on `ev_audio_step`
+  (orders 40 → 50) before dropping the declared conflict.
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `SPOS` at 37.

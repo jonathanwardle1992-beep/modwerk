@@ -20,14 +20,18 @@ catalog pin would contradict the draft publish ceiling.
 
 ## Honest next hardware step (when twin is allowed)
 
-Either (1) land a base-owned `ev_audio_step` (or equivalent) in an
-owner-reviewed PR so SPOS and Play Modes can coexist, then re-prove Undo
-behaviour, or (2) prove audible address-mode under Undo **without** Play Modes
-on Keep (declared conflict only). Coexistence design detail:
-`playmodes-audio-step-conflict-mop92-2026-11-24.md`. Do **not** invent audible
-claims. Warn Jon first: a RAM twin without Screen Off makes UP+NO look soft
-until Keep returns (MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only;
-never lifecycle.
+Base `ev_audio_step` landed (MOP-102 / #75). Remaining: (1) Keep-safe Undo
+dual-install of Play Modes + SPOS on the remapper, and/or (2) prove audible
+address-mode under Undo (alone or coexist). Coexistence lineage:
+`playmodes-audio-step-conflict-mop92-2026-11-24.md` ·
+`base-ev-audio-step-remapper-mop101-2026-11-24.md` ·
+`base-ev-audio-step-impl-mop102-2026-11-24.md`. Do **not** invent audible
+claims. Concrete Keep-safe protocol (peeks + WAV plan, tip-only):
+[`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
+(MOP-110; ordered as lever #8 in the MOP-100 audible USB queue). Warn Jon
+first: a RAM twin without Screen Off makes UP+NO look soft until Keep
+returns (MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only; never
+lifecycle.
 
 ## Docs touched this pass
 
