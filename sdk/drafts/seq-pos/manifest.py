@@ -1,20 +1,17 @@
 """SEQ POS -- sequencer position as LFO PMTR destination SPOS (index 37).
 
-Production PMTR index restored after the MOP-16 USB evidence stub (which
-used a temporary index 31). Destination detour uses the measured
-pad_to=8 lea+cmpi pattern rejoining at 0x4000d04a.
-
 USB (MOP-48 / MOP-61): runtime.json contributes sp_lfo_pmtr to ot_lfo_pmtr_dest
 (order 80). Alone-sink count/formatter/beq/lea are base-owned after #21/#23/#25.
 
-Kept in the package: dest lea 0x4000d042. Address-mode step remap and
-FUNC+TRACK panel paths stay in unit.full.s until guarded. Parked under
-sdk/drafts/; not catalog-listed (no force-list).
+MOP-73: after_store arms address mode; Detour sp_audio_step at 0x400a2d6a
+(playmodes class) remaps the tick audio step. Conflicts with playmodes.
+Parked under sdk/drafts/; not catalog-listed (no force-list).
 """
 
 import os
 
-from remix.schema import Category, Proof, Gate, Kind, Linked, Module
+from remix.schema import Category, Detour, Proof, Gate, Kind, Linked, Module
+from remix.stock_guard import stock_guard
 
 _HERE = os.path.relpath(os.path.dirname(os.path.realpath(__file__))).replace("\\", "/")
 
@@ -22,19 +19,26 @@ MODULE = Module(
     name="seq-pos",
     key="SEQ POS",
     kind=Kind.CF_PATCH,
-    doc="Sequencer position as LFO PMTR destination SPOS (index 37, pad_to=8).",
+    doc="Sequencer position as LFO PMTR destination SPOS (index 37); audio_step remap.",
     category=Category.MACHINES,
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
     proof=Proof.UNTESTED,
     proof_note=(
-        "Guards filled from local 1.40C. MOP-61: lea-free contribute (base owns dest lea after #25). MOP-48: USB contributes ot_lfo_pmtr_dest "
-        "(SPOS 37); count alone-sink dropped. Prior private USB RAM trial+Undo on "
-        "base 6d23e888… (22 Nov 2026) used a temporary index-31 pad_to=8 stub. "
-        "Audible address-mode / Keep untested. Not catalog-listed."
+        "Guards filled from local 1.40C. MOP-73: sp_on_store arms enable; "
+        "Detour 0x400a2d6a → sp_audio_step (same stock_guard as playmodes). "
+        "MOP-61 lea-free contribute (SPOS 37). Conflicts: playmodes. "
+        "Not catalog-listed."
     ),
     linked=(Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),),
-    detours=(),
-
+    detours=(
+        Detour(
+            0x400A2D6A,
+            stock_guard(0x400A2D6A, 6, "1cb5e6a4478a2248b033baac126f63d4930860b767556518139cf5f717c08433"),
+            "unit",
+            "sp_audio_step",
+            "tick audio step load → address remap when SPOS enabled (playmodes class)",
+        ),
+    ),
     gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
 )

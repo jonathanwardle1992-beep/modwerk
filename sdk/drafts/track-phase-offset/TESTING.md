@@ -1,5 +1,12 @@
 # Track Phase Offset testing
 
+### MOP-73 fire-time bias (docs note on 0.1.0-experimental)
+
+Tip after #45: Detour `0x400a2e12` pad_to=10 → `po_fire` biases
+`0x80001904[t]` after stock schedules fire time. `after_store` stays NULL.
+Keep-safe Undo twin: see Project store `internal/mop73-spos-phas.md`. No
+catalog pin.
+
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink
