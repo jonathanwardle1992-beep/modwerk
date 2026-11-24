@@ -374,7 +374,42 @@ stayed on RAM twin / inventory 0 — Project store note
    ([#85](https://github.com/jonathanwardle1992-beep/modwerk/pull/85)).
    Landed fixture index is
    [MOP-112](#landed-audible-tip-fixtures-mop-112-index); catalog gates stay
-   SHUT per [MOP-113](#catalog-gate-checklist-mop-113).
+   SHUT per [MOP-113](#catalog-gate-checklist-mop-113); peeks cheat-sheet
+   [MOP-117](#keep-safe-undo-peeks-sheet-mop-117).
+
+### Keep-safe Undo peeks sheet (MOP-117)
+
+Tip-docs only. One thin cheat-sheet of **preflight peeks** for Keep-safe
+Undo trials across the nine [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100)
+levers **in queue order**. Each row points at that lever’s landed
+`next-audible-fixture-mop*` peeks table — do **not** invent WAV / energy /
+timing deltas here. Catalog gates stay **SHUT** ([MOP-113](#catalog-gate-checklist-mop-113)).
+Do **not** boot twin, Accept, lifecycle, or force-list `sdk/catalog.json`
+from this note. Leave mop98 twin alone.
+
+**Shared envelope (every lever):** Keep tip24 + inventory **24** + Screen
+Off / Mute Modes → one RAM `--dev` Undo twin → peeks → Undo → ASK JON
+power-cycle. Resume order after PC:
+[MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114). Fixture index:
+[MOP-112](#landed-audible-tip-fixtures-mop-112-index).
+
+| # | Lever | Coexist PMTR | Distinctive peeks (summary) | Fixture peeks |
+| -: | ----- | ------------ | --------------------------- | ------------- |
+| 1 | **SWING** | **33** `SWIN` | `sw_on_store` → `tr+0x52` (0..30); `sw_swing_w` / `sw_dirty` | [mop103 peeks](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 2 | **TSPD** | **34** `TSPD` | `ts_on_store` → `tr+0x51` (0..6); `ts_spd_w` / `ts_dirty` | [mop104 peeks](../sdk/drafts/track-speed-lfo/evidence/next-audible-fixture-mop104-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 3 | **SLIC** | **32** `SLIC` | `sn_on_store` → live SRC SLIC `0x80000830+72·t+1` (0..63); `sn_slic_w` | [mop105 peeks](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 4 | **TLEN** | **35** `TLEN` | `tl_on_store` → `tr+0x50` (1..64); `tl_len_w` / `tl_dirty` | [mop106 peeks](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 5 | **TSTR** | **38** `TSTR` | `xs_on_store` → live SRC TSTR `0x80000830+72·t+4` (0..3); `xs_tstr_w` | [mop107 peeks](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 6 | **RST** | **31** `RST` | `sr_on_store` / `sr_prev` rising-edge; step clear `0x800064d0[t]` / `0x800064f0[t]` | [mop108 peeks](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 7 | **PHAS** | **36** `PHAS` | `po_fire` Detour `0x400a2e12`; bias `po_bias_last` / `po_pre` / `po_post` (−64..0); remapper site **not** claimed | [mop109 peeks](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 8 | **SPOS** | **37** `SPOS` | `sp_on_store` / `sp_en`; remapper owner `0x400a2d6a` (`ev_audio_step`); `sp_pos_w` | [mop110 peeks](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 9 | **PROB** | **30** `PROB` | `tp_trig` @ `0x40006844`; toast words; FLEX drop/hit counters; histogram + stuck-sample preflight | [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+
+Every row still requires Keep preflight, base `mw_lfo_pmtr_store` at
+`0x4000d07a` (PROB uses the trig Detour instead of that store ownership
+row), and the MOP-76 Screen Off twin-trap warning — see the linked peeks
+tables. Peeks pass ≠ audible claim; WAV only after peeks pass, per each
+fixture.
 
 ## Migration path
 
