@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Docs (MOP-171): SPOS tip-docs for SETUP PMTR=SPOS monochrome `media/` +
+  `capture.json` provenance plan after MOP-168 / MOP-170 — PROB-shaped
+  recipe (coexist dial for dest **37**, Keep-safe hardware / ot_emu
+  capture, palette, minimum SETUP + toast pages, capture.json field set,
+  manifest `otUi` / qualification screenshots write-back); no PNGs or
+  invented hashes; catalog still **SHUT**. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS pointer + draft
+  seq-pos evidence
+  (`setup-pmtr-provenance-plan-mop171-2026-11-24.md`) / README / TESTING /
+  CHANGELOG. Tip-docs only; no USB twin / Accept / catalog force-list; no
+  SETUP label claims.
+
 - Docs (MOP-170): SPOS tip-docs for ColdFire cycles /
   `evidence/performance.json` plan after MOP-168 — PROB-shaped recipe
   (compose unblock, static ×16 on `sp_map` + wrapper, ot_emu PC-watch,

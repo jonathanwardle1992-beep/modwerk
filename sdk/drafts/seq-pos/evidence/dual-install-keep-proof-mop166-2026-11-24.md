@@ -107,7 +107,7 @@ relabel mop157 onset Δ as dual-install proof.
 | Dual-install Keep proof (this sheet) | **Open** — protocol only |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -116,9 +116,12 @@ relabel mop157 onset Δ as dual-install proof.
 - Claim honesty: [`usb-audible-mop157-2026-11-24.md`](usb-audible-mop157-2026-11-24.md)
 - Catalog ceiling: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Audible fixture: [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
-- Qualification / cycles / SETUP path: [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md)
+- Qualification path: [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md)
+- Cycles recipe: [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md)
+- SETUP provenance recipe: [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](setup-pmtr-provenance-plan-mop171-2026-11-24.md)
 - Remapper lineage: MOP-92 · MOP-101 · MOP-102
 - Hub trial: [MOP-133](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)
 - Hub strengthen: [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
 - Hub fill path: [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168)
+- Hub SETUP tip: [MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171)
 - Soft UP+NO: MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`

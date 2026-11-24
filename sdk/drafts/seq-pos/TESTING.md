@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-171 SETUP PMTR provenance plan (pointer, tip-only)
+
+After MOP-168 §3 / MOP-170: PROB-shaped recipe for later SETUP PMTR=SPOS
+monochrome `media/` + `capture.json` fill (coexist dial dest **37**,
+Keep-safe hardware / ot_emu, palette, minimum SETUP + toast pages,
+manifest `otUi` write-back). No PNGs / invented hashes; catalog still
+**SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
+Evidence:
+[`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md).
+**No twin / Accept / force-list**; no SETUP label claims.
+
 ### MOP-169 words dig on tip remapper twin (docs note on 0.1.0-experimental)
 
 Keep tip24 → tip twin `775d9322…` → tip dual (PM + SPOS + LFO peers):
@@ -14,8 +26,9 @@ Hub MOP-166 remaining gate. Catalog stays **SHUT**.
 After MOP-166: document owner-reviewable `tests.qualification` fill path
 bound to mop157 identity (no invented numbers) + ColdFire cycles /
 `performance.json` plan + SETUP PMTR=SPOS monochrome `media/` /
-`capture.json` provenance path. Gates stay open; catalog still **SHUT**.
-Hub:
+`capture.json` provenance path (SETUP recipe expanded in
+[MOP-171](#mop-171-setup-pmtr-provenance-plan-pointer-tip-only)). Gates
+stay open; catalog still **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
 Evidence:
 [`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md).
@@ -231,10 +244,11 @@ frontend MCP once packages exist — **do not Keep / do not force-list**.
 ## OT UI capture evidence
 
 Pending: FUNC+TRACK+LEVEL toast, FUNC+TRACK+NO toast, and LFO SETUP with
-PMTR=SPOS. Provenance path (monochrome + `media/capture.json`; coexist
-dial for dest **37**; no PNGs in this tip): MOP-168
-[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
-§3.
+PMTR=SPOS. Concrete recipe (MOP-171 tip, expands MOP-168 §3):
+[`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md)
+— coexist dial dest **37**, Keep-safe hardware / ot_emu, monochrome
+palette, `media/capture.json` field set, manifest `otUi` write-back (PROB
+mop49 shape; cite only). No PNGs / invented hashes in this tip.
 
 ## MOP-16 (22 Nov 2026)
 - fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).
