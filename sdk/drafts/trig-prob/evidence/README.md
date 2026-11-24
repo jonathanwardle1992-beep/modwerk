@@ -25,6 +25,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop87-2026-11-24.md` | MOP-87: FLEX drop-preflight **passed** (+14239→0); WAV peaks identical; non-`RECORDING1` assign did not stick — audible **not** proven |
 | `static-drop-mop88-2026-11-24.md` | MOP-88: tip diagnosis — STATIC drops+0 at 00% means T1 never entered `tp_trig` (not a roll/toast bug); next = per-track hit histogram / stuck non-`RECORDING1` |
 | `catalog-gate-mop90-2026-11-24.md` | MOP-90: honest catalog furtherance after mop87; next = stuck non-`RECORDING1` / STATIC drop diagnosis / PHAS bias |
+| `protocol-mop91-stuck-sample-2026-11-24.md` | MOP-91: tip-only protocol prep — Keep tip24 → stuck non-`RECORDING1` SRC check → drop preflight → WAV; no twin in prep; no catalog force-list |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
@@ -34,6 +35,7 @@ SETUP PMTR=PROB, panel toast (including 00%), and FLEX counter-level fire-gate
 (MOP-74/75/78/80) are proven on `--dev` twins. USB capture works (WDM-KS); MOP-75,
 MOP-78, MOP-80, and MOP-85 showed track energy without a PROB peak delta.
 **MOP-86/88/90:** do not force-list; STATIC toast≠T1 site traffic (MOP-88);
-FLEX drop proof ≠ audible (MOP-87/90). Next hardware lever: stuck
-non-`RECORDING1` assign, per-track hit histogram, or PHAS bias — not another
+FLEX drop proof ≠ audible (MOP-87/90). Next hardware lever: MOP-91 stuck
+non-`RECORDING1` assign (see protocol prep), per-track hit histogram, or PHAS
+bias — not another
 FLEX/`RECORDING1` peak pass. No catalog force-list.
