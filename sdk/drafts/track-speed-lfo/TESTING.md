@@ -18,6 +18,13 @@ as SWING MOP-122 / #95/#96), mop104 peeks + WAV plan. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
 **No twin / Accept / force-list** in this tip.
 
+### MOP-127 coexist USB Undo (pointer)
+
+Keep-safe Undo after Jon PC / mop126 tip: coexist dial-max **38**, PMTR
+**34**, peeks moved (`tr+0x51` `0,1,2,3`), WAV onset Δ **+574** samples
+(audibleProven; peaks/ZC near-null) —
+`evidence/usb-audible-mop127-2026-11-24.md`. No Accept / catalog force-list.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **TSPD is lever #2**. Shared note:

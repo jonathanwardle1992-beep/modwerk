@@ -4,6 +4,13 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-127)
+
+- Keep-safe Undo coexist WAV A/B after mop126 tip: PMTR **34**, peeks
+  moved (`tr+0x51` `0,1,2,3`), onset Δ **+574** samples → audibleProven
+  (peaks/ZC near-null). `evidence/usb-audible-mop127-2026-11-24.md`.
+  No Accept / catalog pin. Next queue lever: SLIC.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-126)
 
 - Tip-only executable Keep-safe Undo trial sheet for queue #2 TSPD — next
