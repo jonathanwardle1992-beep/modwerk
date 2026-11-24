@@ -10,10 +10,11 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
 | `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … MOP-182 / MOP-181 / **MOP-184**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop184 words-move **Proven**; mop172 SETUP label Proven; mop175 toast USB miss; mop178/179/181 emulator cycles filled; mop168/176/170 paths; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … MOP-182 / **MOP-181** / **MOP-184** / **MOP-183**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop184 words-move **Proven**; mop172 SETUP label Proven; mop175 toast USB miss; mop178/179/181 emulator cycles filled (stress Proven REACHED); mop183 Play Modes `runtime.json` tip recipe (stalled on owner approval); mop168/176/170 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
+| `playmodes-runtime-mop183-2026-11-24.md` | MOP-183: Play Modes Detours → `runtime.json` tip recipe (honest stall — needs owner-approved version); published 0.1.1 `.mwrm` still Detours; no USB |
 | `next-audible-fixture-mop110-2026-11-24.md` | MOP-110: Keep-safe Undo audible protocol (remapper peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-83 gate + MOP-92/101/102; tip-only. MOP-133: prefer coexist MWMS (alone dial-max 30 vs dest 37) |
 | `usb-audible-mop157-2026-11-24.md` | MOP-157: coexist Undo WAV A/B — mop73 620 B, PMTR 37, peeks moved, onset −254 → audibleProven; Detour-on-twin honesty (MOP-166); Undo `[]`; no Accept |
 | `dual-install-keep-proof-mop166-2026-11-24.md` | MOP-166: tip-only Play Modes order 40 + SPOS order 50 Keep proof protocol on tip-matched `ev_audio_step` (no private Detour); remaining gates noted |
@@ -58,7 +59,8 @@ Hub sync after toast miss + qual recipe:
 [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
 Hub sync after cycles static:
 [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180);
-current [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
+prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182);
+current [MOP-183](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)
@@ -68,8 +70,9 @@ next USB is #9 PROB —
 Catalogue still needs measured cycles, tip-matched **words-move** under
 dual-install (mop167 inventory/remapper half landed; mop169: after_store
 live / words still `0x4000`), a filled `tests.qualification`, and
-owner-approved Play Modes `runtime.json` before pin (alone dial-max blocks
-dest **37** until coexist — MOP-68 / MOP-122 ABI). SETUP PMTR=SPOS label
-Proven (mop172); toast USB miss (mop175). Base event landed (MOP-102); standalone Play
-Modes `.mwrm` still Detours until an owner-approved `runtime.json`
-version. Audible half landed (mop157). No catalog force-list.
+owner-approved Play Modes version + **package rebuild** after tip recipe
+`runtime.json` (mop183; stalled) before pin (alone dial-max blocks dest
+**37** until coexist — MOP-68 / MOP-122 ABI). SETUP PMTR=SPOS label Proven
+(mop172); toast USB miss (mop175). Base event landed (MOP-102); tip
+`runtime.json` recipe ready (mop183); published 0.1.1 `.mwrm` still
+Detours. Audible half landed (mop157). No catalog force-list.

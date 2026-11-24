@@ -42,7 +42,8 @@ after toast/qual
 [MOP-177](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
 after cycles static
 [MOP-180](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180);
-current [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
+prior [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182);
+current [MOP-183](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -96,9 +97,12 @@ that word and sets enable.
   stock_guard spans, packages and evidence exist. **Not** catalog-listed.
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
-- **Conflicts with Play Modes** while a standalone Play Modes package still
-  Detours the tick audio step remap site (`0x400a2d6a`). Base owns
-  `ev_audio_step` after MOP-102 — see
+- **Conflicts with Play Modes** while the **published** standalone 0.1.1
+  `.mwrm` still Detours the tick audio step remap site (`0x400a2d6a`).
+  MOP-183 tip recipe (stalled on owner-approved Play Modes version) would
+  drop that Detour for event packages; base owns `ev_audio_step` after
+  MOP-102 — see
+  [evidence/playmodes-runtime-mop183-2026-11-24.md](evidence/playmodes-runtime-mop183-2026-11-24.md),
   [evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md](evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md),
   [evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md](evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md),
   [evidence/base-ev-audio-step-impl-mop102-2026-11-24.md](evidence/base-ev-audio-step-impl-mop102-2026-11-24.md).

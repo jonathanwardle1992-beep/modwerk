@@ -1,5 +1,20 @@
 # Seq Pos testing
 
+### MOP-183 Play Modes Detours → `runtime.json` (tip — honest stall)
+
+Tip recipe for Play Modes audio-step Detour → module `runtime.json`
+(`ev_audio_step` → `pm_ev_audio_step` order 40, replaces `pm_audio_step`;
+`MODWERK_EVENTS` handler; retire machine-port subscribe). Tip probe then
+reverted: needs owner-approved Play Modes version +
+`playmodes-build-approval.json` (cannot invent). Gate **Stalled**;
+published standalone 0.1.1 `.mwrm` still Detours. mop181 stress stays
+**Proven REACHED**; mop184 words-move **Proven**. Catalog **SHUT**.
+Evidence:
+[`evidence/playmodes-runtime-mop183-2026-11-24.md`](evidence/playmodes-runtime-mop183-2026-11-24.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
+**No twin / Accept / force-list**.
+
 ### MOP-184 dual-install words-move Proven (docs note on 0.1.0-experimental)
 
 Keep tip24 → tip twin `775d9322…` tip dual remapper `4ef940ac7942`. Alt
@@ -46,7 +61,7 @@ catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
 Current stamp:
-[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
+[MOP-183](#mop-183-play-modes-detours--runtimejson-tip).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -63,7 +78,7 @@ started** (recipe tip only); cycles **Unmeasured** at that stamp; catalog
 Prior stamp:
 [MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
 Current stamp:
-[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
+[MOP-183](#mop-183-play-modes-detours--runtimejson-tip).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -115,7 +130,7 @@ qualification / cycles **paths** only; catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
 Current stamp:
-[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
+[MOP-183](#mop-183-play-modes-detours--runtimejson-tip).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -128,7 +143,7 @@ remapper; qualification / cycles / SETUP **paths** only (historical —
 SETUP label filled by mop172). Catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Current stamp:
-[MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
+[MOP-183](#mop-183-play-modes-detours--runtimejson-tip).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
