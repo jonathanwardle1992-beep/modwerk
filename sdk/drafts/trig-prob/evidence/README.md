@@ -20,14 +20,14 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `catalog-gate-mop79-2026-11-24.md` | MOP-79: honest catalog furtherance — pin still forbidden after LOOP OFF miss; next = different one-shot / sparse-trig fixture (warn Screen Off soft on twin) |
 | `usb-audible-mop80-2026-11-24.md` | MOP-80: sparse grid + LOOP OFF re-verify + live TRIG1; toast + counter gate reconfirmed; T1/hot peaks still identical — audible drop **not** proven |
 | `catalog-gate-mop81-2026-11-24.md` | MOP-81: honest catalog furtherance — pin still forbidden after sparse miss; next = disable RTRG/RTIM + short non-`RECORDING1` one-shot / non-FLEX (warn Screen Off soft on twin) |
+| `usb-audible-mop85-2026-11-24.md` | MOP-85: STATIC + `key gabout` + RTRG/RTIM off + LOOP OFF; toast/words yes; drop-counter gate not proven on STATIC; T1/hot peaks still identical — audible drop **not** proven |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
 isolated track), a filled `tests.qualification`, and publication OT UI.
 Measured cycles (MOP-55) and cfmeter load/stress (MOP-57, emulator) filled.
-SETUP PMTR=PROB, panel toast (including 00%), and counter-level fire-gate
+SETUP PMTR=PROB, panel toast (including 00%), and FLEX counter-level fire-gate
 (MOP-74/75/78/80) are proven on `--dev` twins. USB capture works (WDM-KS); MOP-75,
-MOP-78, and MOP-80 showed track energy without a PROB peak delta on
-FLEX/`RECORDING1` (LOOP OFF + sparse/live attempts). Next publish gate is a
-**different** approach (disable RTRG/RTIM + short non-`RECORDING1` one-shot /
-non-FLEX), not another sparse/`RECORDING1` pass. No catalog force-list.
+MOP-78, MOP-80, and **MOP-85** showed track energy without a PROB peak delta
+(MOP-85 used STATIC/non-`RECORDING1`/RTRG-off; drop counters did not separate
+there). No catalog force-list.
