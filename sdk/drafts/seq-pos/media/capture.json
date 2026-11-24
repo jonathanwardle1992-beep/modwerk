@@ -1,0 +1,87 @@
+{
+  "firmware": "1.40C",
+  "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
+  "captureType": "hardware",
+  "setup": "Hardware USB --dev twin 775d9322d45235d5… (configHash 775d9322…; tip-matched ev_audio_step). Tip dual coexist MWMS (Play Modes + SEQ POS + LFO peers; no trig-prob) under Undo-only mid-trial (no Accept). MKII panel via USB key/encoder; transport stopped; 128×64 LCD over development screen request, scaled ×2, monochrome on=255 off=24. Inventory during capture: [\"Play Modes\",\"Seq Reset\",\"Slice Num\",\"Swing LFO\",\"Track Speed LFO\",\"Track Len\",\"Track Phase Off\",\"SEQ POS\",\"Time Stretch\"]; rolled back to []. Keep tip24 (eb667962…) restored by Jon power-cycle after the pass — not during capture.",
+  "palette": {
+    "on": [
+      255,
+      255,
+      255
+    ],
+    "off": [
+      24,
+      24,
+      24
+    ]
+  },
+  "plan": [
+    {
+      "press": [
+        "STOP"
+      ]
+    },
+    {
+      "press": [
+        "T1"
+      ]
+    },
+    {
+      "press": [
+        "LFO"
+      ]
+    },
+    {
+      "press": [
+        "FUNC",
+        "LFO"
+      ]
+    },
+    {
+      "press": [
+        "UP"
+      ]
+    },
+    {
+      "press": [
+        "UP"
+      ]
+    },
+    {
+      "press": [
+        "UP"
+      ]
+    },
+    {
+      "press": [
+        "UP"
+      ]
+    },
+    {
+      "press": [
+        "RIGHT"
+      ]
+    },
+    {
+      "encoder": "A",
+      "note": "scroll PMTR to index 37 (coexist dial-max 37)"
+    },
+    {
+      "capture": "ot-setup-pmtr-spos.png"
+    }
+  ],
+  "screenshots": {
+    "ot-setup-pmtr-spos.png": {
+      "sha256": "247cdd2b1f8ba017df30a4f5d3b7cf2e443937518caa8ea0f2034cec8df11e77",
+      "page": "LFO SETUP",
+      "shows": "controls",
+      "note": "PMTR = SPOS (index 37); dial-max 37; tip remapper 4ef940ac7942"
+    }
+  },
+  "limits": [
+    "FUNC+TRACK+LEVEL / FUNC+TRACK+NO toast pages not captured this pass (panel toast path unproven under USB keys; same honesty as PROB mop49).",
+    "No ot_emu framebuffer session this pass — hardware USB LCD only.",
+    "Words-move under tip remapper still open (mop169); this capture is SETUP label provenance only.",
+    "Not a catalogue force-list; draft evidence only."
+  ]
+}

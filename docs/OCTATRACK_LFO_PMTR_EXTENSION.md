@@ -1620,7 +1620,7 @@ Evidence:
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; after_store live) |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) (toasts still open) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -1650,7 +1650,7 @@ alone. No USB this pass.
 | --- | --- |
 | `tests.qualification` | **Not started** — owner-reviewable stub fill path bound to mop157 identity (no invented hashes/numbers); leave draft without the object until measured |
 | Measured cycles (`performance.json`) | **Unmeasured** — outline here; full recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — outline here; full recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); load-safe PNGs only until label confirmation |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172); recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); toasts still open |
 
 Full sheet:
 [`qualification-fill-path-mop168-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-fill-path-mop168-2026-11-24.md).
@@ -1726,7 +1726,7 @@ alone. No USB this pass.
 | Minimum pages (SETUP PMTR=SPOS; FUNC+TRACK toasts when live) | Named — load-safe evidence ≠ label proof |
 | `media/capture.json` field set | Documented — leave absent until a real session |
 | Manifest `otUi` / qualification screenshots write-back | Documented — after pixels exist |
-| Draft `media/capture.json` / publication PNGs | **Absent** — do not invent hashes |
+| Draft `media/capture.json` / publication PNGs | **Absent** in this tip — filled by [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 
 Full sheet:
 [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md).
@@ -1734,6 +1734,16 @@ Cite PROB [`capture.json`](../sdk/drafts/trig-prob/media/capture.json) /
 [mop49](../sdk/drafts/trig-prob/evidence/usb-undo-mop49-2026-11-23.md)
 pattern only — never copy PROB hashes into Seq Pos. Label confirmation ≠
 qualification ≠ catalog pin.
+
+### SPOS SETUP PMTR hardware capture (MOP-172)
+
+**MOP-172 ran the mop171 recipe** on tip twin `775d9322…`: tip dual
+coexist → dial-max / PMTR **37**; hardware LCD
+[`ot-setup-pmtr-spos.png`](../sdk/drafts/seq-pos/media/ot-setup-pmtr-spos.png)
+shows **PMTR = SPOS**; [`capture.json`](../sdk/drafts/seq-pos/media/capture.json)
+written; Undo `[]`; no Accept. Toast pages still open (USB key path
+unproven). Catalog stays **SHUT**. Evidence:
+[`usb-setup-pmtr-mop172-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md).
 
 **Sources:** parent outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);

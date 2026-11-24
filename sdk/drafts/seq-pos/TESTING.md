@@ -9,7 +9,17 @@ Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
-**No twin / Accept / force-list**; no invented readiness.
+**No twin / Accept / force-list**; no invented readiness. SETUP hardware
+fill landed in [MOP-172](#mop-172-setup-pmtr-hardware-capture-docs-note-on-010-experimental).
+
+### MOP-172 SETUP PMTR hardware capture (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin `775d9322…` → tip dual coexist → LFO SETUP PMTR
+**37** = **SPOS**; hardware LCD `media/ot-setup-pmtr-spos.png` +
+`media/capture.json`. Undo `[]`; no Accept. Toast pages not captured.
+Evidence:
+[`evidence/usb-setup-pmtr-mop172-2026-11-24.md`](evidence/usb-setup-pmtr-mop172-2026-11-24.md).
+Catalog stays **SHUT**.
 
 ### MOP-171 SETUP PMTR provenance plan (pointer, tip-only)
 

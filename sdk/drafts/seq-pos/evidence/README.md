@@ -18,6 +18,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-words-dig-mop169-2026-11-24.md` | MOP-169: tip dual afterStore Δ 7543 / words frozen `0x4000`; tip alone dial-max 30; Detour on tip twin refusal 9; Undo `[]`; no Accept |
 | `qualification-fill-path-mop168-2026-11-24.md` | MOP-168: tip-only `tests.qualification` stub fill path (mop157-bound identity; no invented numbers) + ColdFire cycles plan + SETUP PMTR monochrome / `capture.json` provenance outline; gates stay open |
 | `setup-pmtr-provenance-plan-mop171-2026-11-24.md` | MOP-171: tip-only SETUP PMTR=SPOS monochrome / `capture.json` recipe (coexist dial, Keep-safe hardware / ot_emu, palette, minimum pages, manifest `otUi`); no PNGs / invented hashes |
+| `usb-setup-pmtr-mop172-2026-11-24.md` | MOP-172: ran mop171 — tip dual PMTR **37**; hardware `ot-setup-pmtr-spos.png` + `capture.json`; Undo `[]`; no Accept |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,

@@ -10,7 +10,15 @@ added when the module is catalog-listed.
   (frozen tip remapper), and qualification / cycles / SETUP tip paths;
   catalog still **SHUT**. Hub MOP-173; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
-  force-list; no invented readiness.
+  force-list; no invented readiness. (SETUP hardware fill: mop172.)
+
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-172)
+
+- Keep-safe USB SETUP PMTR=SPOS monochrome capture on tip twin `775d9322…`:
+  tip dual coexist dial-max / PMTR **37**; `media/ot-setup-pmtr-spos.png`
+  + `media/capture.json` (hardware; PNG sha `247cdd2b…`); Undo `[]`; no
+  Accept. Toast pages open. Evidence `usb-setup-pmtr-mop172-2026-11-24.md`.
+  Catalog SHUT.
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-171)
 

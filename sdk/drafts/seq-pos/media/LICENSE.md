@@ -1,6 +1,7 @@
-# Media licence
+# Media
 
-No captures yet. When LCD screenshots are added they will be original
-captures of this module on an Octatrack or its emulator framebuffer,
-released under the same MIT terms as the module source
-([../LICENSE](../LICENSE)).
+`ot-setup-pmtr-spos.png` is a documentary black-and-white Octatrack LCD
+capture (hardware USB screen read). Underlying Elektron UI rights remain
+with Music Machines MAV AB; the capture is filed under
+`LicenseRef-OT-UI-Documentation` for documentation only. The thumbnail in
+`presentation/thumbnail.svg` is original signal art, MIT with the module.
