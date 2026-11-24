@@ -26,6 +26,14 @@ After TLEN Undo peeks/WAV + Undo `[]` + Jon PC, **next USB = #5 TSTR**
 Executable trial remains MOP-130. **No twin / Accept / force-list**; no
 invented audible claims.
 
+### MOP-149 post-TSTR handoff (pointer, tip-only)
+
+**After** this TSTR session (peeks/WAV + Undo `[]` + Jon PC): next USB is
+#6 RST —
+[MOP-149 handoff](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149)
+→ MOP-131 (coexist dest **31**). **No twin / Accept / force-list**; no
+invented audible claims.
+
 ### MOP-130 queue #5 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for TSTR — after TLEN tip (#100 / MOP-129 /
@@ -36,6 +44,8 @@ TLEN), mop107 peeks + WAV plan. Handoff
 [MOP-146](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tlen-handoff-to-queue-5-tstr-mop-146);
 trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130).
+**After** this TSTR session: next USB is #6 RST —
+[MOP-149](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tstr-handoff-to-queue-6-rst-mop-149).
 **No twin / Accept / force-list** in this tip.
 
 ### MOP-100 audible USB queue (pointer)

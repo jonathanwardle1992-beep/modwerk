@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-149)
+
+- Tip-only post-TSTR handoff: after TSTR Undo peeks/WAV + Undo `[]` + Jon
+  PC, next USB is queue #6 RST (MOP-131 tip; coexist dest **31**). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-149). No USB twin / Accept /
+  catalog pin; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-144)
 
 - Tip-only post-RST handoff pointer: after RST Undo peeks/WAV + Undo `[]`
