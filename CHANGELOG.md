@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-178): SPOS Keep-safe USB ColdFire cycles dig per mop170 on tip
+  twin `775d9322…` — tip remapper `4ef940ac7942`; host object dump
+  `sp_map` 39 + `sp_ev_audio_step` 8 → **`cycles.static = 752`** (×16);
+  measured / cfmeter / stress still **null**; Undo `[]`; no Accept.
+  Hub + draft evidence `usb-cycles-mop178-2026-11-24.md` /
+  `performance.json` / README / TESTING / CHANGELOG / catalog-gate.
+  Catalog stays **SHUT**.
+
 - Docs (MOP-177): hub sync SPOS publishability gates after mop175 FUNC+TRACK
   toast USB miss + mop176 qualification fill recipe — SETUP label
   **Proven**; toast pages **USB miss** / still **Open**; qualification
