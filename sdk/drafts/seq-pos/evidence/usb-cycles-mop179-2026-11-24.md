@@ -75,7 +75,7 @@ committed).
 - Recipe: [cycles-performance-plan-mop170-2026-11-24.md](cycles-performance-plan-mop170-2026-11-24.md)
 - Prior static dig: [usb-cycles-mop178-2026-11-24.md](usb-cycles-mop178-2026-11-24.md)
 - Record: [performance.json](performance.json)
-- Hub sync after this dig: [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182)
+- Hub sync after this dig: [MOP-187](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187)
 - Gate: [catalog-gate-mop83-2026-11-24.md](catalog-gate-mop83-2026-11-24.md)
 - PROB cite-only: [otemu-cycles-mop55](../../trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md) /
   [cfmeter-load-stress-mop57](../../trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md)

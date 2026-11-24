@@ -260,7 +260,7 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 - Dual-install words-move, jump colour, or a catalog pin.
 - Any `sdk/catalog.json` force-list.
 
-Hub sync: [MOP-183](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183)
+Hub sync: [MOP-187](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187)
 (prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182)).
 Qualification fill recipe after this tip:
 [MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176).
