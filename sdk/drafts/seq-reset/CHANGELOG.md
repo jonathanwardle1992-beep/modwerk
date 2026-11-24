@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-153)
+
+- USB Keep-safe Undo audible claim for queue #6 RST: tip-matched coexist
+  MWMS hit PMTR **31**; peeks moved (high `0…64`; step saw 0); WAV onset Δ
+  **+571** samples → audibleProven (peaks/edges near-null disclosed). Undo
+  → `[]`. No Accept / lifecycle / catalog pin. Evidence
+  `evidence/usb-audible-mop153-2026-11-24.md`. Next: #7 PHAS after Jon PC.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-149)
 
 - Tip-only post-TSTR handoff: after TSTR Undo peeks/WAV + Undo `[]` + Jon
