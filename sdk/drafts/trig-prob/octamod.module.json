@@ -76,7 +76,7 @@
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
       "FM Synth po_lfo3b sits at 0x4000d03a pad 8; base owns dest lea 0x4000d042 (mw_lfo_pmtr_dest).",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
-      "MOP-58 wires FUNC+TRACK+LEVEL. Toast proven. FLEX tp_drops 00%/100% gate proven (MOP-74/75/78/80/87); STATIC mop85 drops stayed 0. MOP-87 drop-preflight passed then WAV peaks identical on FLEX/RECORDING1 (non-recorder assign failed) — audible not proven; no sdk/catalog.json pin (see evidence/usb-audible-mop87-2026-11-24.md)."
+      "MOP-58 wires FUNC+TRACK+LEVEL. Toast proven. FLEX tp_drops 00%/100% gate proven (MOP-74/75/78/80/87); STATIC mop85 drops stayed 0 (MOP-88: T1 never at tp_trig). MOP-87 drop-preflight passed then WAV peaks identical on FLEX/RECORDING1 — audible not proven. Next Undo probe: per-track tp_trig histogram (evidence/tp-trig-histogram-plan-mop97-2026-11-24.md). No sdk/catalog.json pin."
 
     ]
   },

@@ -46,11 +46,15 @@ Mute Modes coexistence + Undo twin proof — not a silent `unit.s` tweak.
 
 ## Next hardware probe
 
-1. Add or temporarily peek **per-track** `tp_trig` hits (`d1&7`) under Undo.
-   STATIC @00%: expect T1 site hits ≈ 0; FLEX @00%: T1 site hits ≈ deltaDrops.
+Expanded executable recipe (ABI offsets, twin steps, pass/fail):
+`tp-trig-histogram-plan-mop97-2026-11-24.md` (MOP-97).
+
+1. Add private `tp_hits_t[8]` bumped from `d1&7` in `tp_trig` before the roll;
+   USB peek `wordsPtr+28`. STATIC @00%: expect T1 ≈ 0; FLEX @00%: T1 ≈
+   deltaDrops.
 2. Keep MOP-86 drop-counter preflight before any WAV claim.
-3. Prefer FLEX + short non-`RECORDING1` one-shot for audible energy; do not
-   treat STATIC toast as counter-gate proof.
+3. Prefer FLEX + short non-`RECORDING1` one-shot for audible energy **after**
+   histogram; do not treat STATIC toast as counter-gate proof.
 4. Screen Off soft warning on twin (MOP-76). Undo-only.
 
 ## Cross
@@ -58,4 +62,5 @@ Mute Modes coexistence + Undo twin proof — not a silent `unit.s` tweak.
 - `usb-audible-mop85-2026-11-24.md`, `catalog-gate-mop86-2026-11-24.md`
 - FLEX contrast: `usb-audible-mop87-2026-11-24.md` (drops separate; WAV still flat)
 - Catalog: `catalog-gate-mop90-2026-11-24.md` (asked for this STATIC diagnosis)
+- Histogram plan: `tp-trig-histogram-plan-mop97-2026-11-24.md`
 - Store: `internal/mop88-static-drop-diagnosis.md`
