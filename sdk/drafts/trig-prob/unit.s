@@ -5,6 +5,9 @@
 |
 | Live state in DRAM (.data so defaults load; not .bss zeros):
 |   tp_prob_w[8]  halfwords LFO writes (knob in bits 8-15, stock LFO store form)
+|   tp_hits       tp_trig entries (MOP-74 traffic probe; wordsPtr+16)
+|   tp_keeps      rolls that continued stock (wordsPtr+20)
+|   tp_drops      rolls that suppressed (wordsPtr+24)
 |   tp_base[8]    panel bases 0..127 (default 127 = always fire)
 |   tp_rng        xorshift32 for the fire roll
 |   tp_held_track TRACK key held as track+1 (0 = none); playmodes pattern
@@ -24,7 +27,7 @@
 
         .text
         .global tp_trig, tp_level, tp_level_enc, tp_track_key, tp_init, tp_roll
-        .global tp_prob_w, tp_base, tp_lfo_pmtr, tp_held_track
+        .global tp_prob_w, tp_hits, tp_keeps, tp_drops, tp_base, tp_lfo_pmtr, tp_held_track
 
         .equ    VOICE_BASE,  0x80000110
         .equ    PROB_PMTR,   30
@@ -93,16 +96,21 @@ tp_roll:
 | ---- new-trig gate @ 0x40006844 (mute-modes mt_trig class) -------------
 | Track is d1. Displaced: movew sr,d2; movew #0x2700,sr.
 | Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
+| MOP-74: bump tp_hits / tp_keeps / tp_drops so USB can prove traffic without
+| relying on the mute-modes voice +0x90 counter (frozen on this card project).
 tp_trig:
         move.l  %d3,-(%sp)
+        addq.l  #1,tp_hits
         move.l  %d1,%d0
         bsr.w   tp_roll
         bne.s   .suppress
+        addq.l  #1,tp_keeps
         move.l  (%sp)+,%d3
         move.w  %sr,%d2
         move.w  #0x2700,%sr
         jmp     (TRIG_BACK).l
 .suppress:
+        addq.l  #1,tp_drops
         move.l  (%sp)+,%d3
         move.l  (%sp)+,%d2
         movea.l (%sp)+,%a2
@@ -243,6 +251,13 @@ tp_level:
         .align 2
 tp_prob_w:
         .short  0x7f00, 0x7f00, 0x7f00, 0x7f00, 0x7f00, 0x7f00, 0x7f00, 0x7f00
+| MOP-74 traffic probe (immediately after words so USB peeks wordsPtr+16..)
+tp_hits:
+        .long   0
+tp_keeps:
+        .long   0
+tp_drops:
+        .long   0
 tp_base:
         .byte   127, 127, 127, 127, 127, 127, 127, 127
         .align 2
@@ -253,12 +268,12 @@ tp_held_track:
 tp_lbl_prob:
         .asciz  "PROB"
         .align 2
-| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; void *after_store }
 tp_lfo_pmtr:
         .word   PROB_PMTR
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   tp_lbl_prob
         .long   tp_prob_w
-        .long   0                       | after_store NULL: fire gate owns live use (still blocked separately)
+        .long   0                       | after_store NULL: fire gate owns live use (traffic counters prove or block)
 tp_toast:
         .space  16
