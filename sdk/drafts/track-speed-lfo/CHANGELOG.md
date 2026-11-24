@@ -4,6 +4,14 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-140)
+
+- Tip-docs honesty: USB-audibleProven under coexist Keep-safe Undo (#101 /
+  mop127), but catalog listing remains SHUT until publishability criteria
+  elsewhere are met — do not invent readiness; never force-list. README +
+  TESTING restated; cross-link MOP-137 / MOP-113 checklist. No USB twin /
+  Accept / draft code change.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-137)
 
 - Tip-docs: refresh MOP-84 catalog-gate + MOP-113 hub checklist — mop127

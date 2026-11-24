@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-140): honest SWING + TSPD catalog status — USB-audibleProven
+  under coexist Keep-safe Undo (#97 / mop125, #101 / mop127), but catalog
+  listing stays **SHUT** until publishability criteria elsewhere are met;
+  cross-link MOP-137 / MOP-113 checklist; draft README + TESTING pointers
+  corrected (no “until audible lands” readiness invent). Tip-docs only; no
+  USB twin / Accept / catalog force-list; draft code left alone.
+
 - Docs (MOP-138): refresh HARDWARE_TRAPS twin-inventory note (MOP-76 /
   MOP-116 / MOP-118 lineage) — RAM `--dev` empty inventory softens Screen
   Off `UP+NO`; tip24 Mute Modes / Screen Off restore only after physical

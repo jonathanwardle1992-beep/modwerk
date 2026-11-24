@@ -14,8 +14,13 @@ MOP-71 publish uses contribute `after_store` → `ts_on_store` (base owns
 the dest store; do not private-detour `ts_lfo_store`). A prior private USB
 RAM **Undo** of an index-31 stub is retained as `unit.stub.s`
 ([evidence/usb-ram-trial-2026-11-22.md](evidence/usb-ram-trial-2026-11-22.md)).
-**Not** listed in `sdk/catalog.json` (no force-list) until audible
-TSPD=34, measured performance and Keep/persistence evidence land.
+Keep-safe Undo coexist WAV is **USB-audibleProven**
+([#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) /
+mop127) — catalog listing stays **SHUT** until publishability criteria
+elsewhere are met (`tests.qualification` + measured cycles / stronger
+PER-TRACK evidence if required + owner review); do **not** force-list
+`sdk/catalog.json` and do **not** invent readiness. Checklist:
+[MOP-113 / MOP-137](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 Keep-safe audible protocol tip: [MOP-104 fixture](evidence/next-audible-fixture-mop104-2026-11-24.md)
 (queue lever #2 after MOP-100; catalog gate MOP-84). Release notes:
 [CHANGELOG.md](CHANGELOG.md). See

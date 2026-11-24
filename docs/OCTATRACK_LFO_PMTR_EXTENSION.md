@@ -385,6 +385,12 @@ sheets are protocols only. Do **not** force-list. Leave mop98 twin alone.
 Cross-link: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) (Screen Off /
 empty-twin inventory + LFO drafts stay parked).
 
+**MOP-140 honesty (tip-docs):** SWING (#97 / mop125) and TSPD (#101 /
+mop127) are **USB-audibleProven** under coexist Keep-safe Undo, but
+catalog listing remains **SHUT** until publishability criteria elsewhere
+are met — do not invent readiness. Draft README / TESTING pointers
+restated to match this checklist; draft ColdFire left alone.
+
 **Shared requirements (every lever, every session):**
 
 1. **Coexist dial-max** when planned dest is **31–38** — alone dial-max stays
