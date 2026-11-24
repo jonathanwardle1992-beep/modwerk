@@ -9,16 +9,15 @@
 |   ts_sink       halfword sink for reserved indices 30..33 when alone
 |
 | Detours (OS 1.40C; pad_to=8 dest matches Trig Prob / Seq Reset):
-|   ts_dest_audio  PMTR==34 -> a1 = &ts_spd_w[track]; 30..33 -> ts_sink
-|   ts_lfo_store   after LFO store: publish mapped scale into tr+0x51
-|                  (symbol present; manifest wires once stock_guard filled)
+|   ts_on_store    contribute after_store: map/publish into tr+0x51
+|                  (base mw_lfo_pmtr_store calls this; do not claim 0x4000d07a)
+|   ts_lfo_store   legacy site-shaped helper (move.w + jmp STORE_BACK); unused
 |   ts_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |
-| USB runtime.json contributes ts_lfo_pmtr. Count / formatter / SETUP beq are
-| Count / formatter / SETUP beq / dest lea are base-owned after
-| #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
-| contributed words.
-| base-owned after #21/#23 — do not poke them from this package.
+| USB runtime.json contributes ts_lfo_pmtr. Count / formatter / SETUP beq /
+| dest lea / dest store are base-owned after #21/#23/#25/#43 — do not poke
+| them. Base mw_lfo_pmtr_dest resolves contributed words; optional
+| after_store publishes into the live track scale byte (MOP-71).
 |
 | Coordinated map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD.
 |
@@ -27,7 +26,7 @@
 | Do not rejoin at 0x4000d046 (4-byte lea-only) — reboots; use DEST_BACK.
 
         .text
-        .global ts_lfo_store, ts_init
+        .global ts_on_store, ts_lfo_store, ts_init
         .global ts_publish, ts_sync, ts_spd_w, ts_dirty, ts_sink, ts_lfo_pmtr
 
         .equ    VOICE_BASE,     0x80000110
@@ -148,39 +147,46 @@ ts_publish:
         lea     16(%sp),%sp
         rts
 
-| Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
-| (MOP-61 dropped ts_dest_audio.)
+| Dest lea 0x4000d042 / store 0x4000d07a are base-owned; not package sites.
+| (MOP-61 dropped ts_dest_audio; MOP-71 publishes via contribute after_store.)
 
-
-| ---- after LFO store @ 0x4000d07a (displace move.w d0,(a1) + next) -----
-| Stock rejoin STORE_BACK. Confirm 6-byte span stock_guard before wiring.
-ts_lfo_store:
-        move.w  %d0,(%a1)
-        lea     -12(%sp),%sp
-        movem.l %d0-%d1/%a0,(%sp)
-        lea     ts_spd_w,%a0
-        cmpa.l  %a0,%a1
-        blo.s   .done
-        lea     16(%a0),%a0
-        cmpa.l  %a0,%a1
-        bhs.s   .done
-        lea     ts_spd_w,%a0
-        move.l  %a1,%d0
-        sub.l   %a0,%d0
+| ---- contribute after_store (C ABI: word pointer on stack; rts)
+| Base already wrote *word. Map high byte onto scale 0..6 and publish.
+ts_on_store:
+        lea     -16(%sp),%sp
+        movem.l %d0-%d1/%a0-%a1,(%sp)
+        move.l  20(%sp),%a0             | word (4 frame + 16 saved)
+        lea     ts_spd_w,%a1
+        cmpa.l  %a1,%a0
+        blo.s   .ts_done
+        lea     16(%a1),%a1
+        cmpa.l  %a1,%a0
+        bhs.s   .ts_done
+        lea     ts_spd_w,%a1
+        move.l  %a0,%d0
+        sub.l   %a1,%d0
         asr.l   #1,%d0
         andi.l  #7,%d0
-        lea     ts_dirty,%a0
+        lea     ts_dirty,%a1
         moveq   #1,%d1
-        move.b  %d1,(%a0,%d0.l)
-        lea     ts_spd_w,%a0
-        move.w  (%a0,%d0.l*2),%d1
+        move.b  %d1,(%a1,%d0.l)
+        move.w  (%a0),%d1
         lsr.l   #8,%d1
         andi.l  #0xff,%d1
         bsr.w   ts_map_scale
         bsr.w   ts_track_ptr
         move.b  %d1,TRACK_SCALE(%a0)
-.done:  movem.l (%sp),%d0-%d1/%a0
-        lea     12(%sp),%sp
+.ts_done:
+        movem.l (%sp),%d0-%d1/%a0-%a1
+        lea     16(%sp),%sp
+        rts
+
+| ---- legacy site-shaped helper (unused; store site is base-owned)
+ts_lfo_store:
+        move.w  %d0,(%a1)
+        move.l  %a1,-(%sp)
+        bsr.w   ts_on_store
+        addq.l  #4,%sp
         jmp     (STORE_BACK).l
 
         .data
@@ -188,12 +194,13 @@ ts_lfo_store:
 ts_lbl_tspd:
         .asciz  "TSPD"
         .align 2
-| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+| struct modwerk_lfo_pmtr_dest { index, flags, label, words, after_store }
 ts_lfo_pmtr:
         .word   TSPD_PMTR
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   ts_lbl_tspd
         .long   ts_spd_w
+        .long   ts_on_store
 
         .bss
         .align 2

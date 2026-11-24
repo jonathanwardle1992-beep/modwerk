@@ -1,5 +1,13 @@
 # Track Speed LFO testing
 
+### MOP-71 peer after_store publish (docs note on 0.1.0-experimental)
+
+Tip after #43: contribute ABI 2 wires `ts_on_store` as `after_store`. Keep-safe
+Undo coexist on RAM `--dev` twin `5dc7059c…`: PMTR **34**, contribution words
+moved, pattern track scale byte (`tr+0x51`) samples `0,1,2,3`; Undo → `[]`.
+No Accept / catalog pin. Details: Project store
+`internal/mop71-peer-after-store.md` / `evidence/usb-publish-mop71-2026-11-24.md`.
+
 ### MOP-69 behavioural words (docs note on 0.1.0-experimental)
 
 Tip `44414405e` twin Undo: alone dial 30 ≠ record 34. Coexist hits PMTR

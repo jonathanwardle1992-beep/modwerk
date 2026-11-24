@@ -4,6 +4,14 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-71)
+
+- Contribute ABI 2: `sw_lfo_pmtr.after_store` → `sw_on_store` publishes the
+  high byte into pattern track swing (`tr+0x52`). Base `mw_lfo_pmtr_store`
+  calls it; this package does not claim `0x4000d07a`. Keep-safe Undo twin
+  evidence in Project store `mop71-peer-after-store`. No Accept / catalog
+  pin / elemod flash.
+
 ## 0.1.0-experimental — docs note 2026-11-23 (MOP-67)
 
 - Tip-matched private `.mwrm` Undo-only SETUP contribute on RAM `--dev`

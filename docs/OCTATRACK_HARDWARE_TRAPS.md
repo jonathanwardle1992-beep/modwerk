@@ -435,7 +435,11 @@ constants after any C call; take track from a4 (LFO state at `0x80004858`),
 not a5−voice; claim store `0x4000d07a` length 6 → `mw_lfo_pmtr_store` and
 replay the budget `subq.l #1,4(sp)`; restore bipolar centre `0x4000` into
 contributed words each hit (stock param pages keep the unmodulated base;
-contribute BSS does not, so in-place MAC rails without it).
+contribute BSS does not, so in-place MAC rails without it). MOP-71: peers
+must not claim store `0x4000d07a`; publish via contribute ABI 2
+`after_store(word)` that `mw_lfo_pmtr_store` calls when `a1` matches the
+resolved contrib words (swing → `tr+0x52`, track-speed → `tr+0x51` proven
+under Keep-safe Undo).
 (`--resident-on-demand` already widens `--dev` MEM through `0x46000000` for
 pool peeks.) Do not claim function entry `0x40038e04` for the encoder fix,
 and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent

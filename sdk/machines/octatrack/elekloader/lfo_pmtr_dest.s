@@ -4,10 +4,12 @@
 | jumps here. FM Synth po_lfo3b sits at 0x4000d03a pad 8 and rejoins at this lea.
 | Store at 0x4000d07a (move.w d0,(a1) + subq.l #1,4(sp); rejoin 0x4000d080) jumps
 | to mw_lfo_pmtr_store so contributed words keep the stock write once dest lea has
-| pointed a1 at words[track] (MOP-70). SETUP encoder clamp is an own/poke at
-| 0x4003923c (MOP-34 twin: stock beq 6734 → nop 4e71; fall-through 0x4003923e).
-| Displaced stock bytes are zero placeholders the base build fills from the
-| user's own OS: no stock byte is carried.
+| pointed a1 at words[track] (MOP-70). When a1 matches the last resolved contrib
+| words ptr and resolve stashed mw_lfo_pmtr_after, call that peer publish hook
+| with the word pointer (MOP-71; peers must not claim this site). SETUP encoder
+| clamp is an own/poke at 0x4003923c (MOP-34 twin: stock beq 6734 → nop 4e71;
+| fall-through 0x4003923e). Displaced stock bytes are zero placeholders the base
+| build fills from the user's own OS: no stock byte is carried.
 |
 | Frame-builder LFO loop (OS 1.40C 0x4000cf40): a4 = per-track LFO state
 | (0x80004858 + 8·t), MACSR = 0x20, ACC1/ACC2 hold clamp constants set once
@@ -19,6 +21,7 @@
         .text
         .global mw_lfo_pmtr_format, mw_lfo_pmtr_dest, mw_lfo_pmtr_store
         .global mw_lfo_dbg
+        .extern mw_lfo_pmtr_after
         .equ    SPRINTF, 0x40013a08
         .equ    LFO_STATE, 0x80004858
 
@@ -84,12 +87,12 @@ modwerk_stock_4000d042_8:
 
 | ---- destination store @ 0x4000d07a (6 B; rejoin 0x4000d080) ---------------
 | Replay both displaced insns (move.w d0,(a1) + subq.l #1,4(sp)).
-| When a1 matches the last resolved words ptr, also keep contrib-only
-| lastVal/d1 so stock LFO stores do not bury the proof in dbg.
+| When a1 matches the last resolved words ptr, keep contrib-only dbg and
+| call the optional after_store stashed by resolve (peer publish; MOP-71).
 mw_lfo_pmtr_store:
         move.w  %d0,(%a1)
-        lea     -12(%sp),%sp
-        movem.l %d0/%d1/%a0,(%sp)
+        lea     -16(%sp),%sp
+        movem.l %d0/%d1/%a0/%a1,(%sp)
         lea     mw_lfo_dbg,%a0
         addq.l  #1,16(%a0)              | store calls
         move.l  %a1,20(%a0)             | last store a1
@@ -98,14 +101,22 @@ mw_lfo_pmtr_store:
         bne.s   2f
         move.w  %d0,26(%a0)             | contrib lastVal
         move.l  4(%sp),32(%a0)          | d1 at contrib store (saved)
-2:      movem.l (%sp),%d0/%d1/%a0
-        lea     12(%sp),%sp
+        move.l  mw_lfo_pmtr_after,%d1
+        beq.s   2f
+        addq.l  #1,36(%a0)              | after_store calls
+        move.l  %a1,-(%sp)
+        move.l  %d1,%a0
+        jsr     (%a0)
+        addq.l  #4,%sp
+2:      movem.l (%sp),%d0/%d1/%a0/%a1
+        lea     16(%sp),%sp
         subq.l  #1,4(%sp)
         jmp     0x4000d080
 
         .bss
         .align  4
 mw_lfo_dbg:
-        .space  40                      | 0 calls, 4 lastIndex, 8 hits, 12 wordsPtr,
+        .space  44                      | 0 calls, 4 lastIndex, 8 hits, 12 wordsPtr,
                                         | 16 stores, 20 lastA1, 24 lastVal,
-                                        | 26 contribVal, 28 depth, 32 a3_8
+                                        | 26 contribVal, 28 depth, 32 a3_8,
+                                        | 36 after_store calls

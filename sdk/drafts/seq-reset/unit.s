@@ -153,6 +153,7 @@ sr_lfo_pmtr:
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   sr_lbl_rst
         .long   sr_rst_w
+        .long   0                       | after_store (ABI 2; fire path separate)
 
         .bss
         .align 2

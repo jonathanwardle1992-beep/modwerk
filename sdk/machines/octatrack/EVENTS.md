@@ -183,7 +183,7 @@ The base patches these for its table readers; no package may patch them: contrib
 |---|---|---|---|---|---|
 | 0x40002318 | 8 | `ot_machines` | jmp mw_validate_hook | `3d25d06bf11f3a7bccef894d0016b52adbb4ae468a0f475dd497d7b5966e2694` | the Part validator: machines with PROTECT keep their 12 FLEX bytes, a machine's validate wraps stock's |
 | 0x4000d042 | 8 | `ot_lfo_pmtr_dest` | jmp mw_lfo_pmtr_dest | `412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e` | audio LFO destination lea+cmpi (pad_to=8); contributed indexes resolve to words[track] (track from a4; MACSR/ACC reloaded); rejoin 0x4000d04a (OS 1.40C; MOP-16/39/70) |
-| 0x4000d07a | 6 | `ot_lfo_pmtr_dest` | jmp mw_lfo_pmtr_store | `05513c90a3f4765378f011e125ede9c6eb20d8fdd856ecc65c5f8a7f8bcfb4ee` | audio LFO destination store (move.w d0,(a1) + subq.l #1,4(sp)); rejoin 0x4000d080 (OS 1.40C; MOP-70) |
+| 0x4000d07a | 6 | `ot_lfo_pmtr_dest` | jmp mw_lfo_pmtr_store | `05513c90a3f4765378f011e125ede9c6eb20d8fdd856ecc65c5f8a7f8bcfb4ee` | audio LFO destination store (move.w d0,(a1) + subq.l #1,4(sp)); optional contribute after_store; rejoin 0x4000d080 (OS 1.40C; MOP-70/71) |
 | 0x40031e74 | 10 | `ot_machines` | jmp mw_resolve_pb | `d880dea0093da506649a37047bede3bd7c472f757b8a1d143e62338ccc8dfff9` | the page resolver: a machine track's parameter page |
 | 0x400334d8 | 6 | `ot_machines` | jmp mw_machine_name | `d6c9f1f60272197a17511f496fc19dd21ddd7df5f1f1ec0cab7a16cad60b0609` | machine names by chooser row |
 | 0x4003923c | 2 | `ot_lfo_pmtr_dest` | own | `c874bc29e99f2e67290d6cdb1caa2a67a4d8ec079434fef4eaa0715e902f4ac1` | LFO page-2 encoder: nop PMTR beq (stock 6734) so SETUP uses WAVE's descriptor-count clamp; fall-through 0x4003923e (MOP-34 twin, OS 1.40C) |

@@ -9,24 +9,23 @@
 |   sw_sink        sink halfword for unowned PMTR 30..32 when alone
 |
 | Detour symbols (OS 1.40C; pad_to=8 dest proven on hardware):
-|   sw_dest_audio  PMTR==33 -> &sw_swing_w[track]; 30..32 -> sink; else stock
-|   sw_after_store after LFO store: if a1 in sw_swing_w[], publish (callable;
-|                  store-site detour deferred until 0x4000d07a span confirmed)
+|   sw_on_store    contribute after_store: publish high byte into tr+0x52
+|                  (base mw_lfo_pmtr_store calls this; do not claim 0x4000d07a)
+|   sw_after_store legacy site-shaped helper (move.w + jmp STORE_BACK); unused
 |   sw_publish / sw_sync  pattern track byte tr+0x52 <-> shadow
 |   sw_lfo_pmtr    USB contribute record for base table ot_lfo_pmtr_dest
 |
-| USB runtime.json contributes sw_lfo_pmtr. Count / formatter / SETUP beq are
-| Count / formatter / SETUP beq / dest lea are base-owned after
-| #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
-| contributed words.
-| base-owned after #21/#23 — do not poke them from this package.
+| USB runtime.json contributes sw_lfo_pmtr. Count / formatter / SETUP beq /
+| dest lea / dest store are base-owned after #21/#23/#25/#43 — do not poke
+| them. Base mw_lfo_pmtr_dest resolves contributed words; optional
+| after_store publishes into the live track swing byte (MOP-71).
 |
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
 | no immediate-to-indexed memory (move.b #imm,(%a0,%d0.l) → moveq + move.b Dn).
 | Dest rejoin is 0x4000d04a (4-byte lea-only rejoin at 0x4000d046 reboots).
 
         .text
-        .global sw_after_store, sw_publish, sw_sync, sw_init
+        .global sw_on_store, sw_after_store, sw_publish, sw_sync, sw_init
         .global sw_swing_w, sw_dirty, sw_sink, sw_lfo_pmtr
 
         .equ    VOICE_BASE,     0x80000110
@@ -144,22 +143,21 @@ sw_publish:
         lea     20(%sp),%sp
         rts
 
-| Dest lea 0x4000d042 is base-owned (mw_lfo_pmtr_dest); not a package site.
-| (MOP-61 dropped sw_dest_audio.)
+| Dest lea 0x4000d042 / store 0x4000d07a are base-owned; not package sites.
+| (MOP-61 dropped sw_dest_audio; MOP-71 publishes via contribute after_store.)
 
-
-| ---- after LFO store (callable; wire at 0x4000d07a when span confirmed)
-| Stock pattern (seq-reset): move.w d0,(a1) then rejoin 0x4000d080.
-sw_after_store:
-        move.w  %d0,(%a1)
+| ---- contribute after_store (C ABI: word pointer on stack; rts)
+| Base already wrote *word. Publish high byte into that track's swing byte.
+sw_on_store:
         lea     -16(%sp),%sp
         movem.l %d0-%d1/%a0-%a1,(%sp)
+        move.l  20(%sp),%a1             | word (4 frame + 16 saved)
         lea     sw_swing_w,%a0
         cmpa.l  %a0,%a1
-        blo.s   .notours
+        blo.s   .sw_done
         lea     16(%a0),%a0
         cmpa.l  %a0,%a1
-        bhs.s   .notours
+        bhs.s   .sw_done
         lea     sw_swing_w,%a0
         move.l  %a1,%d0
         sub.l   %a0,%d0
@@ -168,8 +166,7 @@ sw_after_store:
         lea     sw_dirty,%a0
         moveq   #1,%d1
         move.b  %d1,(%a0,%d0.l)
-        lea     sw_swing_w,%a0
-        move.w  (%a0,%d0.l*2),%d1
+        move.w  (%a1),%d1
         lsr.l   #8,%d1
         andi.l  #0xff,%d1
         cmpi.l  #30,%d1
@@ -177,9 +174,17 @@ sw_after_store:
         moveq   #30,%d1
 1:      bsr.w   sw_track_ptr
         move.b  %d1,TRACK_SWING(%a0)
-.notours:
+.sw_done:
         movem.l (%sp),%d0-%d1/%a0-%a1
         lea     16(%sp),%sp
+        rts
+
+| ---- legacy site-shaped helper (unused; store site is base-owned)
+sw_after_store:
+        move.w  %d0,(%a1)
+        move.l  %a1,-(%sp)
+        bsr.w   sw_on_store
+        addq.l  #4,%sp
         jmp     (STORE_BACK).l
 
         .data
@@ -187,12 +192,13 @@ sw_after_store:
 sw_lbl_swing:
         .asciz  "SWING"
         .align 2
-| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+| struct modwerk_lfo_pmtr_dest { index, flags, label, words, after_store }
 sw_lfo_pmtr:
         .word   SWING_PMTR
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   sw_lbl_swing
         .long   sw_swing_w
+        .long   sw_on_store
 
         .bss
         .align 2
