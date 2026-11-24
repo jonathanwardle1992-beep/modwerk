@@ -2,9 +2,11 @@
 
 Host tip after #73 / MOP-100 and #82 / MOP-107. **Docs only** — no twin
 boot, no Accept, no lifecycle, no `sdk/catalog.json` force-list. Do **not**
-invent a WAV / USB peak or fire-gate delta here. Leave mop98 twin alone
-(blocked on Keep). Do **not** rewrite MOP-91 / MOP-97 recipes — this note
-**consolidates** them into one executable fixture.
+invent a WAV / USB peak or fire-gate delta here. Cite mop98 stick-abort
+honesty ([usb-audible-mop98](usb-audible-mop98-2026-11-24.md)); do **not**
+re-run that twin slot. Do **not** rewrite MOP-91 / MOP-97 recipes — this
+note **consolidates** them into one executable fixture (MOP-143 strengthens
+abort honesty on the MOP-134 trial sheet).
 
 ## Why this note
 
@@ -20,7 +22,8 @@ audible queue, linking:
 
 - [MOP-97 / #69 histogram](tp-trig-histogram-plan-mop97-2026-11-24.md)
 - [MOP-91 / #67 stuck-sample](protocol-mop91-stuck-sample-2026-11-24.md)
-  → mop98 twin (still blocked; leave alone)
+  → [mop98 / #92 stick abort](usb-audible-mop98-2026-11-24.md) (STATIC stuck
+  `key gabout`; FLEX select reset to `RECORDING1` — drop/WAV skipped)
 - Drop-preflight (MOP-86 gate / MOP-87 FLEX proof)
 
 This note is the concrete first-audible protocol for that lever — one
@@ -73,9 +76,12 @@ soft until Keep returns. Soft chord on twin is expected residue, not a
 Keep / Mute Modes clash. See
 [`docs/OCTATRACK_HARDWARE_TRAPS.md`](../../../../docs/OCTATRACK_HARDWARE_TRAPS.md).
 
-**mop98:** Leave the stuck-sample twin alone this tip. When Keep restores,
-a later worker may run this consolidated fixture; mop98 remains the named
-blocked twin slot, not a second parallel protocol.
+**mop98 abort honesty (MOP-143):** [#92](https://github.com/jonathanwardle1992-beep/modwerk/pull/92)
+already ran Keep-safe Undo — STATIC assign stuck `key gabout`, then FLEX
+machine select reset SRC to `RECORDING1` → stick abort (no drop-preflight,
+no WAV). Cite that result; do **not** re-boot the mop98 twin. Next PROB USB
+assigns **while already on FLEX** and aborts honestly if SRC still shows
+`RECORDING1`. Stick abort → Undo → ASK JON PC.
 
 ## Preflight peeks (must pass before any energy claim)
 
@@ -91,7 +97,7 @@ Counters / histogram / stuck SRC prove site traffic and fixture honesty —
 | Toast / words | TRACK→FUNC→LEVEL | `T1 PROB 00%` → words T1 `0000`; `100%` → `7f00` |
 | Aggregate counters | `wordsPtr+16/+20/+24` | FLEX-class: 00% `Δdrops ≫ 0` (target >100) + `Δhits > 0`; 100% `Δdrops === 0` (MOP-86/87) |
 | Histogram (MOP-97) | `wordsPtr+28` → `tp_hits_t[8]` | STATIC @00%: `Δtp_hits_t[0] ≈ 0`; FLEX @00%: `Δtp_hits_t[0] ≈ Δtp_drops` (other tracks @100%) |
-| Stuck sample (MOP-91) | SRC still after YES | FLEX name **must not** be `RECORDING1`; abort WAV if assign fails |
+| Stuck sample (MOP-91 / mop98) | SRC still after YES | FLEX name **must not** be `RECORDING1`; assign while already on FLEX (STATIC→FLEX resets — mop98); stick fail → abort drop/WAV |
 | Playback params | SRC SETUP | RTRG/RTIM floor, LOOP OFF, short LEN, sparse trigs (MOP-81/91) |
 | Screen Off | warn Jon | twin without Screen Off softs UP+NO until Keep returns (MOP-76) |
 
@@ -120,9 +126,10 @@ Ordered executable steps (consolidates #67 / #69 / drop-preflight):
 3. **Histogram window B (FLEX @00%)** — SRC FLEX on T1; PROB 00%; same
    length. Expect `Δtp_hits_t[0] ≈ Δtp_drops`. Prefer starting the stuck
    assign now so the same machine carries into WAV.
-4. **Stuck-sample gate** — browser YES a short **non-`RECORDING1`**
-   one-shot; re-open SRC still — name must stick. If still `RECORDING1`,
-   stop (record stills; no WAV claim).
+4. **Stuck-sample gate** — already on **FLEX**, browser YES a short
+   **non-`RECORDING1`** one-shot; re-open SRC still — name must stick. Do
+   **not** assign under STATIC then switch to FLEX (mop98 reset). If still
+   `RECORDING1`, **stick abort**: record stills; skip drop-preflight + WAV.
 5. **Drop-preflight on the stuck fixture** — 00% vs 100% on the same
    assign: `Δdrops` separates as in the preflight table. Abort WAV if not.
 6. **WAV A/B** — only after steps 3–5 pass. Capture under matched PLAY
@@ -160,8 +167,8 @@ energy.
 - Emulator-only fire-gate audio.
 - Catalog pin / elemod / Accept / lifecycle.
 - Forcing `sdk/catalog.json` (MOP-81/86/90 still closed).
-- Running mop98 twin, or rewriting other audible-prep sibling tips, in
-  this pass.
+- Re-running the mop98 twin slot, or rewriting other audible-prep sibling
+  tips, in this pass (cite mop98 abort; leave siblings alone).
 
 ## Cross links
 
@@ -169,8 +176,10 @@ energy.
 - Catalog ceilings: `catalog-gate-mop81-…` / `mop86-…` / `mop90-…`
 - Histogram recipe: `tp-trig-histogram-plan-mop97-2026-11-24.md` (#69)
 - Stuck-sample protocol: `protocol-mop91-stuck-sample-2026-11-24.md` (#67)
+- Stick-abort honesty: `usb-audible-mop98-2026-11-24.md` (#92)
 - STATIC diagnosis: `static-drop-mop88-2026-11-24.md`
 - FLEX drop (not audible): `usb-audible-mop87-2026-11-24.md`
 - Soft UP+NO: MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`
 - Peer fixture style: `time-stretch` MOP-107 next-audible plan
-- Out of scope this tip: mop98 twin (blocked on Keep)
+- Executable trial: hub MOP-134 (**MOP-143** strengthen)
+- Out of scope this tip: re-running mop98 twin; sibling draft tips

@@ -454,8 +454,11 @@ Same for alone `track-phase-offset` dest **36**; queue #7 prefers coexist —
 Same for alone `seq-pos` dest **37**; queue #8 prefers coexist —
 [MOP-133 SPOS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
-may run alone (histogram + stuck-sample + WAV) —
-[MOP-134 PROB trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
+may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
+needed) —
+[MOP-134 PROB trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+(**MOP-143** stick-abort honesty from mop91/mop98; Keep-safe Undo + ASK JON
+PC; no invented audible claims).
 MOP-70: dest
 resolve must reload frame-builder MACSR (`0x20`) and ACC1/ACC2 clamp
 constants after any C call; take track from a4 (LFO state at `0x80004858`),

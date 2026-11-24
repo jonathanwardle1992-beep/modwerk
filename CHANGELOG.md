@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-143): strengthen queue #9 PROB Keep-safe Undo tip (MOP-134) —
+  mop91/mop98 stuck-sample **abort honesty** (STATIC stick then FLEX reset
+  → skip drop/WAV), MOP-97 histogram plan, alone dest **30** / coexist dial
+  only if peers needed, Keep-safe Undo + ASK JON PC. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + mop111 / trig-prob TESTING /
+  evidence README + HARDWARE_TRAPS pointer. Tip-docs only; no USB twin /
+  Accept / catalog force-list; leave siblings alone; no invented audible
+  claims.
+
 - Docs (MOP-142): clear post-SLIC handoff — after SLIC Undo peeks/WAV +
   Undo `[]` + Jon PC, **next USB = queue #4 TLEN** (MOP-129 tip; coexist
   dest **35**). Hub one short section + cross-links in
