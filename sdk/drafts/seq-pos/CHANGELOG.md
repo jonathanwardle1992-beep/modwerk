@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-184)
+
+- Keep-safe dual-install words-move dig (alt after mop169 freeze): tip twin
+  `775d9322…` remapper `4ef940ac7942`; DEP/SPD max + mid-PLAY wiggle → T1
+  unique **33** (PASS); FUNC+TRACK+LEVEL hold also wrote words; Undo `[]`;
+  ASK JON PC; no Accept. Evidence `usb-words-move-mop184-2026-11-24.md`.
+  Catalog SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-181)
 
 - Keep-safe ≥60 s stress re-run (no Part `callAsMain`): ot_emu

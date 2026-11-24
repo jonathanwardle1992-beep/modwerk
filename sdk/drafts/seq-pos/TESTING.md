@@ -1,5 +1,14 @@
 # Seq Pos testing
 
+### MOP-184 dual-install words-move Proven (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin `775d9322…` tip dual remapper `4ef940ac7942`. Alt
+fixture after mop169 freeze @ `0x4000`: max LFO A–F + mid-PLAY wiggle →
+T1 unique **33** (words-move **PASS**); FUNC+TRACK+LEVEL hold also wrote
+T1. Undo `[]`; **ASK JON PC**. No Accept. Evidence:
+[`evidence/usb-words-move-mop184-2026-11-24.md`](evidence/usb-words-move-mop184-2026-11-24.md).
+Catalog **SHUT**.
+
 ### MOP-181 ColdFire ≥60 s stress REACHED (docs note on 0.1.0-experimental)
 
 Keep tip24 (no twin). ot_emu mop57-shaped flood on cfmeter-seq-pos **without**

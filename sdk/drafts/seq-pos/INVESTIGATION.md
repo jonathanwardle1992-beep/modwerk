@@ -114,9 +114,9 @@ near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
 (MOP-162 / MOP-113 / MOP-182). Base `ev_audio_step` landed (MOP-102); Play
-Modes dual-install **words-move** remains a coexistence publication gap
-(inventory+remapper Proven mop167; tip protocol:
-`evidence/dual-install-keep-proof-mop166-2026-11-24.md`). Also open:
+Modes dual-install inventory+remapper **Proven** mop167; words-move
+**Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
+`evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
 `tests.qualification`, standalone Play Modes Detours — fill path tip
 MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
 QLR-shaped fill recipe tip MOP-176
@@ -163,7 +163,8 @@ no behaviour change in this tip.
 - Keep-safe Undo dual-install **words-move** of Play Modes + SPOS on
   tip-matched `ev_audio_step` (orders 40 → 50; no private Detour) before
   dropping the declared conflict — inventory + remapper **Proven**
-  (mop167); words still frozen on tip remapper (mop169). Protocol + USB:
+  (mop167); words-move **Proven** tip remapper (mop184; mop169 stall
+@ `0x4000`). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
   `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-182.

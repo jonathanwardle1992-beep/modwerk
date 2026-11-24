@@ -10,7 +10,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
 | `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / MOP-173 / MOP-174 / MOP-177 / MOP-180 / MOP-179 / MOP-182 / **MOP-181**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop172 SETUP label Proven; mop175 toast USB miss; mop178/179/181 emulator cycles filled (stress REACHED); mop168/176/170 paths; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … MOP-182 / MOP-181 / **MOP-184**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop184 words-move **Proven**; mop172 SETUP label Proven; mop175 toast USB miss; mop178/179/181 emulator cycles filled; mop168/176/170 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
@@ -19,6 +19,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `dual-install-keep-proof-mop166-2026-11-24.md` | MOP-166: tip-only Play Modes order 40 + SPOS order 50 Keep proof protocol on tip-matched `ev_audio_step` (no private Detour); remaining gates noted |
 | `usb-dual-install-mop167-2026-11-24.md` | MOP-167: ran mop166 sheet — inventory dual + tip remapper `4ef940ac7942`; dial-max 37; enArmed; words **not** moved; Undo `[]`; no Accept |
 | `usb-words-dig-mop169-2026-11-24.md` | MOP-169: tip dual afterStore Δ 7543 / words frozen `0x4000`; tip alone dial-max 30; Detour on tip twin refusal 9; Undo `[]`; no Accept |
+| `usb-words-move-mop184-2026-11-24.md` | MOP-184: tip remapper dual words-move **Proven** (T1 unique 33; alt DEP/SPD+wiggle); Undo `[]`; ASK JON PC; no Accept |
 | `qualification-fill-path-mop168-2026-11-24.md` | MOP-168: tip-only `tests.qualification` stub fill path (mop157-bound identity; no invented numbers) + ColdFire cycles plan + SETUP PMTR monochrome / `capture.json` provenance outline; gates stay open |
 | `qualification-fill-recipe-mop176-2026-11-24.md` | MOP-176: tip-only QLR-shaped fill recipe for mop168 §1 (anti-patterns, identity command, coldfire cycles / memory / hardware / docs); leave object absent; no invented numbers |
 | `setup-pmtr-provenance-plan-mop171-2026-11-24.md` | MOP-171: tip-only SETUP PMTR=SPOS monochrome / `capture.json` recipe (coexist dial, Keep-safe hardware / ot_emu, palette, minimum pages, manifest `otUi`); no PNGs / invented hashes |

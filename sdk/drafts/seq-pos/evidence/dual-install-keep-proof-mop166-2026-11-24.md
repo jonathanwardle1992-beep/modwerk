@@ -10,7 +10,9 @@ Host tip after #134 (`ffbdad23e`; main later may move). Hub already lists
 **MOP-167 ran this sheet:** [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md)
 (inventory dual + tip remapper proven; words-move open).  
 **MOP-169 dug words:** [`usb-words-dig-mop169-2026-11-24.md`](usb-words-dig-mop169-2026-11-24.md)
-(after_store Δ 7543; words frozen `0x4000`; Detour control refusal 9).
+(after_store Δ 7543; words frozen `0x4000`; Detour control refusal 9).  
+**MOP-184 closed words-move:** [`usb-words-move-mop184-2026-11-24.md`](usb-words-move-mop184-2026-11-24.md)
+(alt DEP/SPD+wiggle; T1 unique **33**; tip remapper).
 
 ## Why this note
 
@@ -105,7 +107,7 @@ relabel mop157 onset Δ as dual-install proof.
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
-| Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
+| Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md); mop169 stall unique=1 @ `0x4000`) |
 | `tests.qualification` + owner review | **Not started** — outline [MOP-168](qualification-fill-path-mop168-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Partial** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **incomplete** ILLEGAL ~30.8 s (not ≥60 s REACHED); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
