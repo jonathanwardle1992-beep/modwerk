@@ -19,6 +19,12 @@ and Screen Off / twin-trap notes — ready for a later USB worker.
 Shared queue (do not reorder this tip):
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
 
+**After Jon power-cycle** (clear RAM twin → Keep tip24): follow
+[MOP-114 resume](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114)
+— confirm Keep, then MOP-98 stuck-sample Undo (#67 / mop91), **then** this
+SWING lever as the first MOP-100 audible. Blocked context: Project store
+`internal/mop98-blocked-keep.md`.
+
 Catalog ceiling (still closed):
 [`catalog-gate-mop84-2026-11-24.md`](catalog-gate-mop84-2026-11-24.md).
 

@@ -25,9 +25,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop87-2026-11-24.md` | MOP-87: FLEX drop-preflight **passed** (+14239→0); WAV peaks identical; non-`RECORDING1` assign did not stick — audible **not** proven |
 | `static-drop-mop88-2026-11-24.md` | MOP-88: tip diagnosis — STATIC drops+0 at 00% means T1 never entered `tp_trig` (not a roll/toast bug); next = per-track hit histogram / stuck non-`RECORDING1` |
 | `catalog-gate-mop90-2026-11-24.md` | MOP-90: honest catalog furtherance after mop87; next = stuck non-`RECORDING1` / STATIC drop diagnosis / PHAS bias |
-| `protocol-mop91-stuck-sample-2026-11-24.md` | MOP-91: tip-only protocol prep — Keep tip24 → stuck non-`RECORDING1` SRC check → drop preflight → WAV; no twin in prep; no catalog force-list; elevated by MOP-111 |
+| `protocol-mop91-stuck-sample-2026-11-24.md` | MOP-91: tip-only protocol prep — Keep tip24 → stuck non-`RECORDING1` SRC check → drop preflight → WAV; no twin in prep; no catalog force-list; elevated by MOP-111. MOP-114 resume: after PC, run this Undo before MOP-100 SWING (see `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`; store `mop98-blocked-keep.md`) |
 | `tp-trig-histogram-plan-mop97-2026-11-24.md` | MOP-97: tip-only Undo recipe — private `tp_hits_t[8]` from `d1&7` @ `wordsPtr+28`; STATIC @00% expect T1≈0; FLEX expect T1≈`Δdrops`; no twin / catalog; elevated by MOP-111 |
-| `next-audible-fixture-mop111-2026-11-24.md` | MOP-111: Keep-safe Undo audible protocol consolidating #67 stuck-sample + #69 histogram + drop-preflight (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-81/86/90 gates; tip-only; leaves mop98 alone |
+| `next-audible-fixture-mop111-2026-11-24.md` | MOP-111: Keep-safe Undo audible protocol consolidating #67 stuck-sample + #69 histogram + drop-preflight (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-81/86/90 gates; tip-only; leaves mop98 alone. MOP-114: last MOP-100 queue tip path after Keep restore |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or

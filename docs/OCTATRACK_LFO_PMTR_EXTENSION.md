@@ -341,6 +341,41 @@ Open a gate only after Keep-safe Undo audible proof for that lever, then
 owner-reviewed `tests.qualification` + catalog pin. Migration step 6 below
 still applies.
 
+### Keep-safe twin resume after power-cycle (MOP-114)
+
+Tip-docs only. Use this **after Jon power-cycles** clears a RAM twin and
+restores Keep. Do **not** boot twin, Accept, lifecycle, or force-list
+`sdk/catalog.json` from this note. Do **not** invent audible claims —
+fixture paths below are protocols only.
+
+**Blocked context (store):** hour-push twin never started while the unit
+stayed on RAM twin / inventory 0 — Project store note
+`internal/mop98-blocked-keep.md` (poll media
+`media/mop91-stuck-sample/00-keep-poll-hour-end.json`).
+
+**Resume order (one twin session at a time):**
+
+1. **Confirm Keep / inventory** over USB before any twin: Identify base
+   starts with Keep `eb667962`, inventory **24**, Screen Off + Mute Modes
+   present, nothing missing. If still twin digest / inventory 0 → ask Jon
+   for another power-cycle; do not boot.
+2. **MOP-98 stuck-sample twin Undo** — follow the landed [#67](https://github.com/jonathanwardle1992-beep/modwerk/pull/67)
+   protocol
+   [`protocol-mop91-stuck-sample-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md)
+   (Keep-before → RAM mop71 Undo twin → SRC still non-`RECORDING1` → drop
+   preflight → WAV only if both pass → Undo → ASK JON PC). **No Accept.**
+3. **First audible USB lever from the MOP-100 queue** — queue #1 **SWING**
+   via
+   [`next-audible-fixture-mop103-2026-11-24.md`](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md)
+   (Keep-safe peeks + WAV plan; tip-only). Remaining levers stay in the
+   [MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100)
+   through last tip path queue #9 **PROB**
+   [`next-audible-fixture-mop111-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
+   ([#85](https://github.com/jonathanwardle1992-beep/modwerk/pull/85)).
+   Landed fixture index is
+   [MOP-112](#landed-audible-tip-fixtures-mop-112-index); catalog gates stay
+   SHUT per [MOP-113](#catalog-gate-checklist-mop-113).
+
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
