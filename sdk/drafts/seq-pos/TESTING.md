@@ -1,5 +1,22 @@
 # Seq Pos testing
 
+### MOP-190 hub sync after Play Modes tip + USB prove (pointer, tip-only)
+
+After mop188 Play Modes Detours → `runtime.json` tip (#158) + mop189 USB
+dual-install **Proven** (#159): consolidate remaining gates — dual-install
+remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
+(mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours → runtime
+**Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still Detours /
+`lagsBehind`); toast FUNC+TRACK **Open/miss** (mop175 + mop185);
+qualification **Partial stub** / `tests.qualification` **pending owner**
+(mop186); catalog **SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190).
+Prior stamp:
+[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-189 Play Modes 0.2.1 dual-install USB verify (docs note on 0.1.0-experimental)
 
 Keep tip24 → tip twin `775d9322…` tip dual after mop188 tip (#158 /
@@ -16,13 +33,14 @@ After mop185 FUNC+TRACK toast USB TRACK-held re-probe miss + mop186
 qualification stub fill: consolidate remaining gates — dual-install
 remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
 (mop181); SETUP PMTR **Proven** (mop172); toast FUNC+TRACK **Open/miss**
-(mop175 + mop185); Detours → `runtime.json` **Tip landed** (mop188) /
-USB **Proven** (mop189; published 0.1.1 `.mwrm` still Detours);
-qualification **Partial stub** / `tests.qualification` **pending owner**
-(mop186); catalog **SHUT**. Hub:
+(mop175 + mop185); Detours → `runtime.json` **Stalled** at that stamp
+(mop183; later tip #158 / USB #159); qualification **Partial stub** /
+`tests.qualification` **pending owner** (mop186); catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187).
 Prior stamp:
 [MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
+Current stamp:
+[MOP-190](#mop-190-hub-sync-after-play-modes-tip--usb-prove-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -105,7 +123,7 @@ catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
 Current stamp:
-[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+[MOP-190](#mop-190-hub-sync-after-play-modes-tip--usb-prove-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -123,7 +141,7 @@ catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
 Current stamp:
-[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+[MOP-190](#mop-190-hub-sync-after-play-modes-tip--usb-prove-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -140,7 +158,7 @@ started** (recipe tip only); cycles **Unmeasured** at that stamp; catalog
 Prior stamp:
 [MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
 Current stamp:
-[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+[MOP-190](#mop-190-hub-sync-after-play-modes-tip--usb-prove-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -164,7 +182,7 @@ Catalog stays **SHUT**.
 
 ### MOP-176 qualification stub fill recipe (pointer, tip-only)
 
-After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182 / MOP-187: QLR-shaped ordered fill recipe for later
+After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182 / MOP-187 / MOP-190: QLR-shaped ordered fill recipe for later
 `tests.qualification` (anti-patterns, identity command, one coldfire
 cycles record → mop170, memory region names, hardware functional shape,
 docs write-back). Leave object absent; no invented numbers; catalog still
@@ -192,7 +210,7 @@ qualification / cycles **paths** only; catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
 Current stamp:
-[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+[MOP-190](#mop-190-hub-sync-after-play-modes-tip--usb-prove-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -205,7 +223,7 @@ remapper; qualification / cycles / SETUP **paths** only (historical —
 SETUP label filled by mop172). Catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Current stamp:
-[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+[MOP-190](#mop-190-hub-sync-after-play-modes-tip--usb-prove-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -368,7 +386,7 @@ moveq). Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Keep-safe
 Undo coexist WAV is **audibleProven** (MOP-157 / mop157 — onset Δ −254;
 peaks near-null; jump-colour gap; Detour-on-twin honesty); catalog pin
-still **SHUT** (MOP-162 / MOP-113 / **MOP-187**). Base `ev_audio_step`
+still **SHUT** (MOP-162 / MOP-113 / **MOP-190**). Base `ev_audio_step`
 landed (MOP-102); dual-install inventory + tip remapper **Proven**
 (mop167); **words-move** still open (mop169); SETUP PMTR=SPOS label
 **Proven** (mop172); toast USB **miss** mop175. Also open:
