@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-141)
+
+- Tip-only one-page Keep-safe Undo **peeks** cheat for queue #3 SLIC under
+  coexist MWMS (dest **32**) — mop117-style; USB operator path after Jon
+  PC unmistakable. Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-141)
+  cross-links mop105 peeks + MOP-117 #3 + MOP-128 WAV trial. No USB twin /
+  Accept / catalog pin; leave siblings alone; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-128)
 
 - Tip-only executable Keep-safe Undo trial sheet for queue #3 SLIC — next

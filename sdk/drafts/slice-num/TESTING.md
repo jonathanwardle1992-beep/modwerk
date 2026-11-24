@@ -9,13 +9,22 @@ WAV A/B compare plan, twin-trap / Screen Off notes. See
 Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
 in this tip; leaves mop102 remapper, mop98 twin, and mop104 TSPD alone.
 
+### MOP-141 SLIC coexist peeks cheat (pointer, tip-only)
+
+One-page Keep-safe Undo **peeks** cheat for queue #3 SLIC under coexist
+MWMS (dest **32**) — mop117-style; USB operator path after Jon PC
+unmistakable. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-slic-coexist-peeks-cheat-mop-141).
+Points at mop105 peeks + MOP-117 #3; continues to MOP-128 for WAV. **No
+twin / Accept / force-list** in this tip; leave siblings alone.
+
 ### MOP-128 queue #3 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for SLIC — **next USB after the TSPD
 session** once SWING #1 is audibleProven (#97) and the TSPD tip landed
 (#98 / MOP-126). Prefer tip-matched **coexist MWMS** when dial needs peers
 (alone dial-max 30 vs dest **32**; same ABI as SWING MOP-122 / #95/#96),
-mop105 peeks + WAV plan. Hub:
+mop105 peeks + WAV plan. Start peeks from MOP-141; full trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
 **No twin / Accept / force-list** in this tip.
 
