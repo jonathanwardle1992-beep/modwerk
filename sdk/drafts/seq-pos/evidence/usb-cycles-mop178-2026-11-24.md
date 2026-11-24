@@ -53,4 +53,5 @@ Private JSON: `modwerk-builds/mop178-spos-cycles/cycles-usb.json` /
 - Stub: [`performance.json`](performance.json)
 - Tip remapper Proven: [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md)
 - PROB pattern (cite only): [`../trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md`](../../trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md)
-- Hub: [MOP-178](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-usb-dig-mop-178)
+- Hub: [MOP-178](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-usb-dig-mop-178);
+  gates [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180)

@@ -184,14 +184,14 @@ On the **module** image under ot_emu:
 
 ## What this tip does **not** claim
 
-- That ColdFire cycles / cfmeter / stress numbers exist for Seq Pos.
+- That ColdFire measured / cfmeter / stress numbers exist for Seq Pos (static **752** Partial mop178).
 - That `perf:audit -- check` passes on filled measurements.
 - That a private remix compose was run on this tip host.
 - Dual-install words-move, qualification fill, or toast-page captures.
 - Any `sdk/catalog.json` pin / force-list.
 
-Hub sync: [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177)
-(prior [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173)).
+Hub sync: [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180)
+(prior [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177)).
 
 ## Cross links
 

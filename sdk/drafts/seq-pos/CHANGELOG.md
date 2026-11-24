@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-180)
+
+- Tip-docs hub sync after mop178 cycles static **752**: catalog-gate +
+  remaining-gate tables now show cycles **Partial** (`static=752`;
+  measured/load/stress still null); words-move / qualification / toast
+  pages still open; catalog still **SHUT**. Hub MOP-180; evidence
+  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
+  force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-178)
 
 - Keep-safe USB cycles dig (mop170): tip twin `775d9322…` tip dual;
@@ -19,7 +28,7 @@ added when the module is catalog-listed.
   `tests.qualification` still **Not started** (recipe tip only); words-move
   / cycles still open; catalog still **SHUT**. Hub MOP-177; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
-  force-list; no invented readiness.
+  force-list; no invented readiness. (Current stamp MOP-180 after mop178.)
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-176)
 
@@ -56,7 +65,7 @@ added when the module is catalog-listed.
   catalog still **SHUT**. Hub MOP-173; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
   force-list; no invented readiness. (SETUP hardware fill: mop172;
-  current stamp MOP-177.)
+  current stamp MOP-180.)
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-172)
 
