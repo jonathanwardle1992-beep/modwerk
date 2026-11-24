@@ -2,7 +2,11 @@
 
 **Status:** USB RAM Undo observed only on a temporary evidence stub
 (index 31 / count 32). Production **SWING = 33** / count ≥ 34 has not been
-re-trialed. No Keep. No force-list.
+re-trialed for audible swing. No Keep. No force-list.
+
+MOP-71: tip-matched contribute package publishes via `sw_on_store`
+(`after_store`); base owns `0x4000d07a` (`mw_lfo_pmtr_store`). Do **not**
+plan a private store detour.
 
 ## Observed (MOP-16, 22 Nov 2026)
 
@@ -13,10 +17,12 @@ package `b20cbeb6…`, pad_to=8 dest lea, 10 s `device try` + Undo on base
 
 ## Production tip still needs
 
-1. Native rebuild of production `unit.s` (SWING=33, count poke 34, 30..32 sunk).
-2. Confirm / wire `sw_after_store` at `0x4000d07a` (deferred like seq-reset).
-3. Fresh USB RAM trial + Undo on that tip; optional audible swing check.
-4. PMTR label formatter for index 33; UI captures; then promote + catalog list.
+1. Tip-matched private rebuild of contribute `unit.s` (SWING=33) when the
+   twin host changes.
+2. Audible swing energy move under Undo (null delta allowed; do not invent).
+3. PMTR label formatter / UI captures for index 33; then promote + catalog
+   list after owner review.
+4. Keep only if separately authorized.
 
-Do not invent production-index results from the stub trial. Do not Keep or
-force-list without owner authorization and matching evidence.
+Do not invent production-index audible results from the stub trial. Do not
+Keep or force-list without owner authorization and matching evidence.

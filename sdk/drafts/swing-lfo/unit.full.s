@@ -172,7 +172,7 @@ sw_dest_audio:
         cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
 
-| ---- after LFO store (callable; wire at 0x4000d07a when span confirmed)
+| ---- after LFO store (archive helper; linked unit uses contribute after_store)
 | Stock pattern (seq-reset): move.w d0,(a1) then rejoin 0x4000d080.
 sw_after_store:
         move.w  %d0,(%a1)

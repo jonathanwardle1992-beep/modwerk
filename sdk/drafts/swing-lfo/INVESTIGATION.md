@@ -49,7 +49,7 @@ stock LFO stores into destination words. Values above 30 clamp on publish.
 | PMTR load | `0x4000d032` | `mvsb a2@(0x1e,d2),d4` |
 | destination lea+cmpi | `0x4000d042` | 8 bytes; pad_to=8 → **sw_dest_audio** |
 | continue | `0x4000d04a` | after displaced `cmpi.w #0x7f00,d0` (4-byte lea-only rejoin at `0x4000d046` **reboots**) |
-| dest store | `0x4000d07a` (6 bytes; rejoin `0x4000d080`) | halfword store via `a1` → **sw_after_store** (**deferred** until span confirmed) |
+| dest store | `0x4000d07a` (6 bytes; rejoin `0x4000d080`) | base `mw_lfo_pmtr_store` (MOP-70/71); package must **not** detour — use contribute `after_store` → `sw_on_store` |
 | voice record | `a5 = 0x80000110 + 64·t` | track from a5 |
 | PMTR count (audio) | `0x400d38a8` | poke 30 → **≥ 34** for index 33 (**fill**) |
 | PMTR count (MIDI) | `0x400d4214` (inferred) | optional; v0.1 audio-only |
@@ -74,10 +74,10 @@ From Euclid `control.c` / EXTERNAL.md §9.3:
 
 ## Publish without fighting Euclid
 
-Euclid’s post-LFO frame hook owns `0x4000d562`. Prefer wiring **sw_after_store**
-to the LFO destination store so publish runs only when PMTR=SWING and does not
-collide with that site. A future base `ev_after_lfo` (or similar) remains the
-right shared fix if more modules need a post-LFO pass.
+Euclid’s post-LFO frame hook owns `0x4000d562`. MOP-71 wires contribute
+`after_store` → `sw_on_store` so publish runs only when the base store hits
+SWING words — do not claim `0x4000d07a` from the package. A future base
+`ev_after_lfo` remains useful if more modules need a post-LFO pass.
 
 ## Panel / UI claims
 
@@ -96,7 +96,7 @@ UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Exact halfword store after `0x4000d046` (opcode, length, rejoin).
+- Audible swing energy under Undo (MOP-84 gate); not another private store wire.
 - PMTR name table / formatter for appending `SWING` at index 33.
 - Whether indices ≥ 30 need the scene-lock map extended.
 - MIDI-track LFOs (v0.1 is audio tracks only).

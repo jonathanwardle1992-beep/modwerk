@@ -5,8 +5,8 @@ contributes ts_lfo_pmtr to ot_lfo_pmtr_dest (order 50). Alone-sink count
 poke and formatter detour are gone — the base owns count/formatter/beq
 after #21/#23.
 
-Base owns 0x4000d042 (mw_lfo_pmtr_dest) and resolves contributed words.
-Deferred store/fire symbols stay in unit.s until guarded; not wired.
+Base owns 0x4000d042 (mw_lfo_pmtr_dest) and 0x4000d07a (mw_lfo_pmtr_store).
+MOP-71: after_store → ts_on_store publishes tr+0x51; do not claim the store.
 
 Coordinated map: 30 PROB, 31 RST, 32 SLIC, 33 SWING, 34 TSPD. Not listed
 in sdk/catalog.json (no force-list).
@@ -30,7 +30,8 @@ MODULE = Module(
     proof_note="Production TSPD=34 unit with pad_to=8 dest. MOP-67: tip-matched lea-free .mwrm Undo "
                "alone→PMTR 30 (planned 34) on twin b20f20f1… after #38/#39; LCD glyph not clear TSPD. "
                "MOP-61 lea-free; MOP-48 ot_lfo_pmtr_dest. Guards from local 1.40C. "
-               "ts_lfo_store deferred. Audible / Keep / catalog not done. No force-list.",
+               "MOP-71 after_store ts_on_store → tr+0x51 (base owns store). Audible / Keep / "
+               "catalog open. No force-list.",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),

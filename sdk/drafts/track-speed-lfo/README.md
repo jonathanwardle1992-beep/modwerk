@@ -9,13 +9,13 @@ Maps each audio track’s **scale (speed)** to a new LFO **PMTR** destination,
 effect slot). Original OS 1.40C.
 
 **Draft** under `sdk/drafts/track-speed-lfo/` (outside the publication
-tree). Linked `unit.s` is the **production TSPD=34** ColdFire unit
-(`pad_to=8` dest + formatter; count 35). A prior private USB RAM **Undo**
-of an index-31 stub is retained as `unit.stub.s`
+tree). Linked `unit.s` is the **production TSPD=34** ColdFire unit.
+MOP-71 publish uses contribute `after_store` → `ts_on_store` (base owns
+the dest store; do not private-detour `ts_lfo_store`). A prior private USB
+RAM **Undo** of an index-31 stub is retained as `unit.stub.s`
 ([evidence/usb-ram-trial-2026-11-22.md](evidence/usb-ram-trial-2026-11-22.md)).
-Store-site publish (`ts_lfo_store`) is coded but not yet detoured. The
-module is **not** listed in `sdk/catalog.json` (no force-list) until
-audible TSPD=34, measured performance and Keep/persistence evidence land.
+**Not** listed in `sdk/catalog.json` (no force-list) until audible
+TSPD=34, measured performance and Keep/persistence evidence land.
 Release notes: [CHANGELOG.md](CHANGELOG.md). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 

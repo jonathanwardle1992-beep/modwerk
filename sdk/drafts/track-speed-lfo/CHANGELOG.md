@@ -4,6 +4,13 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-92)
+
+- Hygiene: drop stale “wire `ts_lfo_store` / store deferred” tips in
+  hardware.md, manifest, octamod, README, INVESTIGATION, verify. MOP-71
+  `ts_on_store` is the publish path; next gate is audible TSPD / PER TRACK.
+  Tip docs only — no USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-71)
 
 - Contribute ABI 2: `ts_lfo_pmtr.after_store` → `ts_on_store` maps the high

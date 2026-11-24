@@ -65,9 +65,9 @@
       "USB packages contribute ot_lfo_pmtr_dest (SWING index 33) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/; not in the configurator (no force-list).",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
-      "Store-site publish detour (0x4000d07a) deferred until span/rejoin confirmed; dest lea dropped (MOP-61); store still deferred.",
+      "MOP-71: after_store sw_on_store publishes tr+0x52; base owns 0x4000d07a (do not private-detour the store). Dest lea dropped (MOP-61).",
       "Swing step masks are not LFO destinations in this version.",
-      "USB RAM Undo observed only on a temporary index-31 stub; production SWING=33 not re-trialed. Audible swing, ot_emu and Keep untested."
+      "Audible swing / Keep / catalog still open (MOP-84). Stub Undo was index-31 only; tip twin proved after_store publish, not audible energy."
     ]
   },
   "resources": {
@@ -114,7 +114,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (SWING 33). Draft only: fill_guards.py, native verify, ot_emu and hardware have not been run.",
+    "summary": "MOP-71: after_store sw_on_store → tr+0x52 (base owns store). MOP-61 lea-free contribute; MOP-48 ot_lfo_pmtr_dest (SWING 33). Audible swing / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
     "gates": [

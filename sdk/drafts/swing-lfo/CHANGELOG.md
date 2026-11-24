@@ -4,6 +4,13 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-92)
+
+- Hygiene: drop stale “wire private `0x4000d07a` / store deferred” tips in
+  hardware.md, manifest, octamod, README, INVESTIGATION, verify. MOP-71
+  `sw_on_store` is the publish path; next gate is audible swing. Tip docs
+  only — no USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-71)
 
 - Contribute ABI 2: `sw_lfo_pmtr.after_store` → `sw_on_store` publishes the
