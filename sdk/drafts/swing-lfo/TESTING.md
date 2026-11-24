@@ -31,17 +31,27 @@ No twin / Accept / force-list in this tip pass.
 ### MOP-92 store-claim hygiene (docs-only, no twin)
 
 Stale “wire private `0x4000d07a` / store deferred” tips corrected: base owns
-the dest store; MOP-71 `sw_on_store` is the publish path. Next gate remains
-audible swing (MOP-84). No Accept / catalog pin.
+the dest store; MOP-71 `sw_on_store` is the publish path. Audible half later
+landed as mop125; catalog pin still **SHUT** (MOP-84 / MOP-137). No Accept /
+catalog pin.
+
+### MOP-140 catalog honesty (docs-only, no twin)
+
+Short restatement: SWING is **USB-audibleProven** under coexist Keep-safe
+Undo ([#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) /
+mop125), but catalog listing remains **SHUT** until publishability criteria
+elsewhere are met — do not invent readiness; never force-list
+`sdk/catalog.json`. Cross-link mop137 checklist:
+[MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 
 ### MOP-84 catalog gate (docs-only, no twin)
 
 Byte publish (MOP-71) does **not** open `sdk/catalog.json`. Keep-safe Undo
 coexist WAV is **audibleProven** (MOP-125 / mop125 — onset Δ +2113; peaks
 near-null); catalog pin still **SHUT** pending `tests.qualification` +
-owner review (MOP-137 / MOP-113 checklist). Twin without Screen Off softs
-`UP+NO` (MOP-76). See `evidence/catalog-gate-mop84-2026-11-24.md`.
-**Forbidden** to force-list.
+owner review (MOP-137 / MOP-113 checklist; MOP-140 honesty restatement).
+Twin without Screen Off softs `UP+NO` (MOP-76). See
+`evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-71 peer after_store publish (docs note on 0.1.0-experimental)
 

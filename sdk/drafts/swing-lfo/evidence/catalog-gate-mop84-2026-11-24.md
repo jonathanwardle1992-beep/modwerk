@@ -1,9 +1,9 @@
 # Catalog gate — MOP-84 SWING (honest furtherance)
 
 Host tip lineage through MOP-125 audible claim. Docs refresh MOP-137;
-**no** twin / Accept / lifecycle / `sdk/catalog.json` force-list from this
-note. Assemble hygiene is owned elsewhere (MOP-82); this note does not
-touch `.s`.
+MOP-140 honesty restatement (README / TESTING). **no** twin / Accept /
+lifecycle / `sdk/catalog.json` force-list from this note. Assemble hygiene
+is owned elsewhere (MOP-82); this note does not touch `.s`.
 
 ## Why catalog stays closed
 
