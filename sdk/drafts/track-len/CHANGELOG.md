@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-152)
+
+- Tip-docs honesty: USB-audibleProven under coexist Keep-safe Undo (#116 /
+  mop145), but catalog listing remains **SHUT** until publishability
+  criteria elsewhere are met — do not invent readiness; never force-list
+  `sdk/catalog.json`. Cross-link MOP-152 / MOP-113 checklist; README /
+  TESTING / INVESTIGATION / catalog-gate pointers restated.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-146)
 
 - Tip-only post-TLEN handoff pointer: after TLEN Undo peeks/WAV + Undo `[]`

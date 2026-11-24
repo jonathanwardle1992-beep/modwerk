@@ -4,7 +4,13 @@ USB packages contribute `ot_lfo_pmtr_dest` (MOP-48) and drop base-owned count/fo
 
 Version: 0.1.0-experimental · author: [@jonathanwardle1992-beep](https://github.com/jonathanwardle1992-beep)
 
-**Draft.** Parked under `sdk/drafts/track-len/` (not `sdk/octabam/modules/`) until stock-guard hashes, native packages, emulator and hardware evidence exist. **Not** listed in `sdk/catalog.json`.
+**Draft.** Parked under `sdk/drafts/track-len/` (not `sdk/octabam/modules/`).
+Keep-safe Undo coexist WAV is **USB-audibleProven**
+([#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116) /
+mop145) — catalog listing stays **SHUT** until publishability criteria
+elsewhere are met (`tests.qualification` + owner review); do **not**
+force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
+[MOP-113 / MOP-152](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 
 ## Overview
 
@@ -38,8 +44,8 @@ before several custom PMTR modules can coexist.
 ## Compatibility and limitations
 
 - Firmware **1.40C**. ColdFire-only; no DSP, no effect slot.
-- **Not** listed in `sdk/catalog.json` until stock_guard hashes, packages and
-  evidence exist (no force-list).
+- **Not** listed in `sdk/catalog.json` — audibleProven is not a catalog pin
+  (no force-list; see MOP-152 / MOP-113 checklist).
 - Audio tracks only; MIDI lengths / MIDI LFOs unwired in 0.1.0.
 - In **NORMAL** scale mode, TLEN writes the shared pattern length (`+0x8e53`),
   so every track shares that write.
@@ -51,9 +57,11 @@ before several custom PMTR modules can coexist.
   destination lea (`0x4000d042`) cannot be owned by each custom-PMTR module.
   A base-owned PMTR-extension table is required before catalogue coexistence
   with Trig Prob / Seq Reset / Seq Pos.
-- MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Audible TLEN / panel / Keep / ot_emu not observed; no force-list.
-- Linked `unit.s` is the production TLEN=35 pad_to=8 dest stub; full length/apply draft is `unit.full.s`. Index-31 stub archived as `unit.evidence-stub.s`. Twin Undo of production-index package `0b625b535ec50884…` recorded (MOP-16/18/22); audible/Keep not observed.
-- Keep-safe audible protocol tip:
+- MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Early stub trial: audible TLEN / panel / Keep / ot_emu not observed; no force-list.
+- Linked `unit.s` is the production TLEN=35 pad_to=8 dest stub; full length/apply draft is `unit.full.s`. Index-31 stub archived as `unit.evidence-stub.s`. Twin Undo of production-index package `0b625b535ec50884…` recorded (MOP-16/18/22).
+- Keep-safe Undo audible claim:
+  [mop145](evidence/usb-audible-mop145-2026-11-24.md) / [#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116)
+  (onset Δ +526; peaks near-null). Protocol tip:
   [MOP-106 fixture](evidence/next-audible-fixture-mop106-2026-11-24.md)
   (queue lever #4 after MOP-100; catalog gate MOP-84).
 

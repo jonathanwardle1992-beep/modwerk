@@ -392,8 +392,8 @@ Leave mop98 twin alone.
 
 ### Catalog gate checklist (MOP-113)
 
-Honest eligibility refresh (MOP-148) after SLIC / TLEN Keep-safe Undo
-audible: claims for SWING
+Honest eligibility refresh (**MOP-152**) after mop148 hub sync: Keep-safe
+Undo audible claims for SWING
 ([#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) /
 [mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md)),
 TSPD ([#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) /
@@ -408,12 +408,14 @@ sheets are protocols only. Do **not** force-list. Leave mop98 twin alone.
 Cross-link: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) (Screen Off /
 empty-twin inventory + LFO drafts stay parked).
 
-**MOP-140 / MOP-148 honesty (tip-docs):** SWING (#97 / mop125), TSPD (#101 /
+**MOP-152 honesty (tip-docs):** SWING (#97 / mop125), TSPD (#101 /
 mop127), SLIC (#114 / mop135), and TLEN (#116 / mop145) are
 **USB-audibleProven** under coexist Keep-safe Undo, but catalog listing
 remains **SHUT** until publishability criteria elsewhere are met — do not
-invent readiness. Draft README / TESTING pointers restated to match this
-checklist; draft ColdFire left alone.
+invent readiness. #5–#9 stay tip-ready **not** proven on this mop148-aligned
+checklist (draft USB notes may be cited only — mop147 TSTR / mop153 RST —
+without flipping hub status). Draft README / TESTING / catalog-gate
+pointers for SLIC + TLEN restated to match; draft ColdFire left alone.
 
 **Shared requirements (every lever, every session):**
 
@@ -440,15 +442,17 @@ checklist; draft ColdFire left alone.
 | 3 | SLIC | **audibleProven** (onset Δ +860; peaks near-null) | **SHUT** ([MOP-84](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md)) | Fixture [mop105](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md); claim [mop135](../sdk/drafts/slice-num/evidence/usb-audible-mop135-2026-11-24.md) ([#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114)); peeks [MOP-141](#queue-3-slic-coexist-peeks-cheat-mop-141); trial [MOP-128](#queue-3-undo-trial-slic-after-tspd-tip-mop-128) |
 | 4 | TLEN | **audibleProven** (onset Δ +526; peaks near-null) | **SHUT** ([MOP-84](../sdk/drafts/track-len/evidence/catalog-gate-mop84-2026-11-24.md)) | Fixture [mop106](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md); claim [mop145](../sdk/drafts/track-len/evidence/usb-audible-mop145-2026-11-24.md) ([#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116)); trial [MOP-129](#queue-4-undo-trial-tlen-after-slic-peeks-mop-129); handoffs [MOP-142](#post-slic-handoff-to-queue-4-tlen-mop-142) / [MOP-146](#post-tlen-handoff-to-queue-5-tstr-mop-146) |
 | 5 | TSTR | tip-ready — claim [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; cite only) | **SHUT** ([MOP-84](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md)) | [mop107](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md) + [MOP-146 handoff](#post-tlen-handoff-to-queue-5-tstr-mop-146) + [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130) + [MOP-149 handoff](#post-tstr-handoff-to-queue-6-rst-mop-149) |
-| 6 | RST | tip-ready — **not** audibleProven | **SHUT** ([MOP-84](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md)) | [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) + [MOP-149 handoff](#post-tstr-handoff-to-queue-6-rst-mop-149) + [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131) + [MOP-144 handoff](#post-rst-handoff-to-queue-7-phas-mop-144) |
+| 6 | RST | tip-ready — claim [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) / [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) (onset Δ +571; cite only) | **SHUT** ([MOP-84](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md)) | [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) + [MOP-149 handoff](#post-tstr-handoff-to-queue-6-rst-mop-149) + [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131) + [MOP-144 handoff](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | PHAS | tip-ready — **not** audibleProven | **SHUT** ([MOP-83](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md)) | [mop109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) + [MOP-144 handoff](#post-rst-handoff-to-queue-7-phas-mop-144) + [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) + [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) |
 | 8 | SPOS | tip-ready — **not** audibleProven | **SHUT** ([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) + [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) + [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) + [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) |
 | 9 | PROB | tip-ready — **not** audibleProven | **SHUT** ([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md)) | [mop111](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) + [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) + [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143** mop98 abort honesty; lineage [MOP-97](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) / [MOP-91](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) / [mop98](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md)) |
 
 A catalog pin still needs Keep-safe Undo audible proof **and**
-owner-reviewed `tests.qualification` + migration step 6 below. SWING,
-TSPD, SLIC, and TLEN have the audible half only; #5–#9 still need the USB
-Undo run. Do not invent further audible claims from tip sheets alone.
+owner-reviewed `tests.qualification` + migration step 6 below. On this
+mop148-aligned checklist, SWING / TSPD / SLIC / TLEN have the audible half
+only and #5–#9 stay tip-ready **not** proven — do not invent further
+audible claims from tip sheets alone, and do **not** force-list
+`sdk/catalog.json`.
 
 ### Keep-safe twin resume after power-cycle (MOP-114)
 

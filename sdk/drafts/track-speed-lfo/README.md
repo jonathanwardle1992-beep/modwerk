@@ -20,7 +20,7 @@ mop127) — catalog listing stays **SHUT** until publishability criteria
 elsewhere are met (`tests.qualification` + measured cycles / stronger
 PER-TRACK evidence if required + owner review); do **not** force-list
 `sdk/catalog.json` and do **not** invent readiness. Checklist:
-[MOP-113 / MOP-137](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-152](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 Keep-safe audible protocol tip: [MOP-104 fixture](evidence/next-audible-fixture-mop104-2026-11-24.md)
 (queue lever #2 after MOP-100; catalog gate MOP-84). Release notes:
 [CHANGELOG.md](CHANGELOG.md). See

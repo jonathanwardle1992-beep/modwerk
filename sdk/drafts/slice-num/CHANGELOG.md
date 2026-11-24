@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-152)
+
+- Tip-docs honesty: USB-audibleProven under coexist Keep-safe Undo (#114 /
+  mop135), but catalog listing remains **SHUT** until publishability
+  criteria elsewhere are met — do not invent readiness; never force-list
+  `sdk/catalog.json`. Cross-link MOP-152 / MOP-113 checklist; README /
+  TESTING / INVESTIGATION / catalog-gate pointers restated.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-135)
 
 - Keep-safe Undo coexist WAV A/B after mop141/mop128 tips: PMTR **32**,

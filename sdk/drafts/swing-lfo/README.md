@@ -17,7 +17,7 @@ of an index-31 stub is retained under
 / mop125) — catalog listing stays **SHUT** until publishability criteria
 elsewhere are met (`tests.qualification` + owner review); do **not**
 force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
-[MOP-113 / MOP-137](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-152](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 Keep-safe audible protocol tip: [MOP-103 fixture](evidence/next-audible-fixture-mop103-2026-11-24.md)
 (queue lever #1 after MOP-100; catalog gate MOP-84). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).

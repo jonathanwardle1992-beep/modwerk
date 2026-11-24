@@ -12,8 +12,13 @@ destination **SLIC**, so stock LFOs can address slice number. ColdFire only
 Guards are filled; linked `unit.s` is the production SLIC=32 `pad_to=8` dest
 stub (index-31 stub archived as `unit.evidence-stub.s`). Twin USB **Undo** of
 production-index package `4aba505cdf7a47f8…` is recorded (MOP-16/18/22).
-Audible LFO→SLIC is **not** proven, so the module stays out of
-`sdk/catalog.json`. Keep-safe audible protocol tip:
+Keep-safe Undo coexist WAV is **USB-audibleProven**
+([#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114) /
+mop135) — catalog listing stays **SHUT** until publishability criteria
+elsewhere are met (`tests.qualification` + owner review); do **not**
+force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
+[MOP-113 / MOP-152](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+Keep-safe audible protocol tip:
 [MOP-105 fixture](evidence/next-audible-fixture-mop105-2026-11-24.md)
 (queue lever #3 after MOP-100; catalog gate MOP-84). Coexist peeks cheat
 after Jon PC:
