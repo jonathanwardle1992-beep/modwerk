@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Octatrack base LFO PMTR (MOP-70): claim dest store `0x4000d07a` → `mw_lfo_pmtr_store` (replay `move.w` + budget `subq`); dest resolve reloads frame-builder MACSR/ACC1/ACC2, takes track from a4, and restores bipolar centre `0x4000` into contributed words each hit so in-place MAC does not rail. Keep-safe Undo twin: coexist SWING=33 contribution words moved (16+ unique samples). No Accept / catalog pin / elemod flash.
 - Draft LFO PMTR peers (MOP-68): tip-matched private `.mwrm` for trig-prob + eight peers as one MWMS whole-set Undo on RAM `--dev` twin `b20f20f1…` — SETUP dial hits planned indexes **30–38** (count `0x27`); LCD PROB / SWIN / TSTR among others; Undo → `[]`. No Accept / catalog pin / elemod flash. Docs: MWMS empty baseline is `setIdentity()` (MWS1), not base hash.
 - Draft `swing-lfo` / `track-speed-lfo` (MOP-67): tip-matched private `.mwrm` Undo-only SETUP contribute on RAM `--dev` twin `b20f20f1…` after #38/#39 — alone → PMTR index 30 (planned 33/34); count `1f`, beq nop, lea stays base; Undo → `[]`. No Accept / catalog pin / elemod flash. LCD glyph at 30 matches mop63 peer pattern (not clear SWING/TSPD words).
 - Draft `swing-lfo`: archive `unit.full.s` ColdFire assemble — same illegal immediate-to-indexed dirty marks as MOP-65; linked `unit.s` unchanged. No catalog pin.

@@ -1551,7 +1551,7 @@
    "declaration": "struct modwerk_lfo_pmtr_dest {\n    uint16_t index;                  /* destination index; 30-38 reserved for parked drafts */\n    uint16_t flags;                  /* MODWERK_LFO_PMTR_* */\n    const char *label;               /* SETUP string (PROB, RST, \u2026), NUL-padded short name */\n    uint16_t *words;                 /* 8 live halfwords, one per audio track (LFO store form) */\n};\n#define MODWERK_LFO_PMTR_ABI 1u\n#define MODWERK_LFO_PMTR_AUDIO 1u     /* audio LFO page only (MIDI twin later) */",
    "when": "audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter and the PMTR beq that skipped WAVE's descriptor-count clamp; modules contribute one record each",
    "context": "the UI task (SETUP) and the audio LFO engine (destination resolve): short, no firmware call that can block",
-   "contract": "Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea own/jmp at 0x4000d042 length 8 (lea + cmpi.w #0x7f00,d0; pad_to=8; rejoin 0x4000d04a; OS 1.40C). FM Synth po_lfo3b migrated to 0x4000d03a pad 8 so it no longer overlaps. SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses.",
+   "contract": "Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea own/jmp at 0x4000d042 length 8 (lea + cmpi.w #0x7f00,d0; pad_to=8; rejoin 0x4000d04a; OS 1.40C). Dest store own/jmp at 0x4000d07a length 6 (move.w d0,(a1) + subq.l #1,4(sp); rejoin 0x4000d080) -> mw_lfo_pmtr_store (MOP-70). Dest resolve saves/restores MACSR+ACC and takes track from a4 (LFO state). FM Synth po_lfo3b migrated to 0x4000d03a pad 8 so it no longer overlaps. SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses.",
    "order": "lower first, then module id: SETUP scroll order among extended destinations. Drafts: PROB 30 order 10, RST 31 order 20, \u2026 TSTR 38 order 90.",
    "subscribers": [],
    "orderEvidence": "Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts under sdk/drafts/ contribute over USB (MOP-40/48) and still keep package dest lea pending a follow-up drop. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d\u2026). MOP-37/43 twins: contribute packages reached PROB on a private base.",
@@ -1562,7 +1562,15 @@
      "guard": "412d91594354e553d2a90677a72a0131603f8dade41cf1ad6c1b73269838c75e",
      "op": "jmp",
      "target": "mw_lfo_pmtr_dest",
-     "what": "audio LFO destination lea+cmpi (pad_to=8); contributed indexes resolve to words[track]; rejoin 0x4000d04a (OS 1.40C; MOP-16/39)"
+     "what": "audio LFO destination lea+cmpi (pad_to=8); contributed indexes resolve to words[track] (track from a4; MACSR/ACC saved); rejoin 0x4000d04a (OS 1.40C; MOP-16/39/70)"
+    },
+    {
+     "site": "0x4000d07a",
+     "length": 6,
+     "guard": "05513c90a3f4765378f011e125ede9c6eb20d8fdd856ecc65c5f8a7f8bcfb4ee",
+     "op": "jmp",
+     "target": "mw_lfo_pmtr_store",
+     "what": "audio LFO destination store (move.w d0,(a1) + subq.l #1,4(sp)); rejoin 0x4000d080 (OS 1.40C; MOP-70)"
     },
     {
      "site": "0x4003923c",
