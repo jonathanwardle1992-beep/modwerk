@@ -319,7 +319,7 @@ chord;
 
 | # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |
 | -: | ----- | ------------------- | --------------------------- | --------------- |
-| 1 | **SWING** | MOP-71 `tr+0x52` | [MOP-84 swing](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Timing / swing energy vs stock — [MOP-103 fixture](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
+| 1 | **SWING** | MOP-71 `tr+0x52` | [MOP-84 swing](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Timing / swing energy vs stock — [MOP-103 fixture](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md); executable after-Keep trial [MOP-120](#first-lever-undo-trial-swing-after-keep-mop-120) |
 | 2 | **TSPD** | MOP-71 `tr+0x51` | [MOP-84 TSPD](../sdk/drafts/track-speed-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Rate / PER TRACK energy vs stock — [MOP-104 fixture](../sdk/drafts/track-speed-lfo/evidence/next-audible-fixture-mop104-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 3 | **SLIC** | MOP-72 live SLIC | [MOP-84 SLIC](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md) | Multi-slice addressing heard — [MOP-105 fixture](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 4 | **TLEN** | MOP-72 `tr+0x50` | [MOP-84 TLEN](../sdk/drafts/track-len/evidence/catalog-gate-mop84-2026-11-24.md) | Loop-length colour vs stock — [MOP-106 fixture](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
@@ -405,10 +405,13 @@ stayed on RAM twin / inventory 0 — Project store note
    [`protocol-mop91-stuck-sample-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md)
    (Keep-before → RAM mop71 Undo twin → SRC still non-`RECORDING1` → drop
    preflight → WAV only if both pass → Undo → ASK JON PC). **No Accept.**
-3. **First audible USB lever from the MOP-100 queue** — queue #1 **SWING**
-   via
-   [`next-audible-fixture-mop103-2026-11-24.md`](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md)
-   (Keep-safe peeks + WAV plan; tip-only). Remaining levers stay in the
+3. **First audible USB lever from the MOP-100 queue** — queue #1 **SWING**.
+   Executable one-page trial sheet:
+   [MOP-120](#first-lever-undo-trial-swing-after-keep-mop-120)
+   (points at mop103 fixture + this resume order +
+   [MOP-117](#keep-safe-undo-peeks-sheet-mop-117) SWING peeks). Full protocol:
+   [`next-audible-fixture-mop103-2026-11-24.md`](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md).
+   Remaining levers stay in the
    [MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100)
    through last tip path queue #9 **PROB**
    [`next-audible-fixture-mop111-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
@@ -438,7 +441,7 @@ inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
 
 | # | Lever | Coexist PMTR | Distinctive peeks (summary) | Fixture peeks |
 | -: | ----- | ------------ | --------------------------- | ------------- |
-| 1 | **SWING** | **33** `SWIN` | `sw_on_store` → `tr+0x52` (0..30); `sw_swing_w` / `sw_dirty` | [mop103 peeks](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
+| 1 | **SWING** | **33** `SWIN` | `sw_on_store` → `tr+0x52` (0..30); `sw_swing_w` / `sw_dirty` | [mop103 peeks](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); executable trial [MOP-120](#first-lever-undo-trial-swing-after-keep-mop-120) |
 | 2 | **TSPD** | **34** `TSPD` | `ts_on_store` → `tr+0x51` (0..6); `ts_spd_w` / `ts_dirty` | [mop104 peeks](../sdk/drafts/track-speed-lfo/evidence/next-audible-fixture-mop104-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
 | 3 | **SLIC** | **32** `SLIC` | `sn_on_store` → live SRC SLIC `0x80000830+72·t+1` (0..63); `sn_slic_w` | [mop105 peeks](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
 | 4 | **TLEN** | **35** `TLEN` | `tl_on_store` → `tr+0x50` (1..64); `tl_len_w` / `tl_dirty` | [mop106 peeks](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim) |
@@ -453,6 +456,63 @@ Every row still requires Keep preflight, base `mw_lfo_pmtr_store` at
 row), and the MOP-76 Screen Off twin-trap warning — see the linked peeks
 tables. Peeks pass ≠ audible claim; WAV only after peeks pass, per each
 fixture.
+
+### First-lever Undo trial — SWING after Keep (MOP-120)
+
+Tip-docs only. **Executable** one-page checklist so the next USB pass can
+run queue #1 **SWING** immediately after MOP-98 stuck-sample Undo finishes
+and Keep is restored. Stitches
+[MOP-114 resume](#keep-safe-twin-resume-after-power-cycle-mop-114) +
+[MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117) row #1 +
+[mop103 fixture](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md).
+Do **not** invent WAV / energy / timing deltas here. Catalog gate stays
+**SHUT** ([MOP-84](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) /
+[MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
+lifecycle, or force-list `sdk/catalog.json` from this tip. Leave mop98 twin
+alone if it is still on USB.
+
+**When to use:** mop98 session is done (or was never needed this restore
+cycle) **and** Keep tip24 is back. If Identify still shows a twin digest /
+inventory 0 → ASK JON power-cycle; stop.
+
+**Executable order (one twin session):**
+
+1. **Keep gate (MOP-114 §1)** — Identify Keep `eb667962`, inventory **24**,
+   Screen Off + Mute Modes present, nothing missing. Twin-trap / tip24:
+   [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118.
+2. **Skip mop98 if already completed this Keep restore** — otherwise run
+   [#67](https://github.com/jonathanwardle1992-beep/modwerk/pull/67) /
+   [`protocol-mop91-stuck-sample-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md)
+   first, Undo, ASK JON PC, then re-confirm Keep before SWING.
+3. **RAM `--dev` Undo twin** of tip-matched private `swing-lfo` (or MWMS
+   that still leaves SWING as the only exercised destination). **Never**
+   Accept / lifecycle / `device lifecycle`.
+4. **Preflight peeks (must pass before WAV)** — MOP-117 SWING row + mop103
+   peeks table:
+
+   | Check | Pass rule |
+   | --- | --- |
+   | Contribute index | SETUP PMTR coexist **33** (`SWIN`); alone may dial-max 30 |
+   | `after_store` | `sw_lfo_pmtr.after_store` → `sw_on_store` |
+   | Words | `sw_swing_w` / `wordsPtr` move under PLAY |
+   | Publish | `tr+0x52` unique samples in **0..30** under PLAY |
+   | Dirty | `sw_dirty[track]` non-zero while LFO drives that track |
+   | Store | `0x4000d07a` = base `mw_lfo_pmtr_store` only |
+
+   Full table:
+   [mop103 peeks](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim).
+   Fail → stop; do not compare WAV.
+5. **Fixture + WAV plan** — follow mop103 candidate fixture (single-track
+   groove; stock TRACK TRIG EDIT SWING reference; PMTR=SWING; DEP low vs
+   high; matched PLAY). A null / near-null audible delta is valid — write
+   it; do not invent movement. Byte peeks ≠ audible claim.
+6. **Undo → inventory `[]`.** ASK JON power-cycle before the next lever
+   (TSPD mop104) **or** before judging Keep soft.
+
+**Sources (do not reorder):** resume [MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114);
+peeks [MOP-117](#keep-safe-undo-peeks-sheet-mop-117) #1; full protocol
+[mop103](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md);
+queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 
 ## Migration path
 

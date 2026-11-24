@@ -22,8 +22,12 @@ Shared queue (do not reorder this tip):
 **After Jon power-cycle** (clear RAM twin → Keep tip24): follow
 [MOP-114 resume](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114)
 — confirm Keep, then MOP-98 stuck-sample Undo (#67 / mop91), **then** this
-SWING lever as the first MOP-100 audible. Blocked context: Project store
-`internal/mop98-blocked-keep.md`.
+SWING lever as the first MOP-100 audible. Executable one-page trial for
+that SWING session:
+[MOP-120](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#first-lever-undo-trial-swing-after-keep-mop-120)
+(peeks cheat-sheet
+[MOP-117](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117)
+row #1). Blocked context: Project store `internal/mop98-blocked-keep.md`.
 
 Catalog ceiling (still closed):
 [`catalog-gate-mop84-2026-11-24.md`](catalog-gate-mop84-2026-11-24.md).
@@ -118,6 +122,8 @@ Do **not** relabel PROB drop counters, PHAS bias counters, or MOP-71
 ## Cross links
 
 - Queue: MOP-100 audible USB queue (SWING lever #1)
+- Executable trial sheet: MOP-120 (after Keep + mop98)
+- Resume order: MOP-114; peeks index: MOP-117 row #1
 - Catalog ceiling: `catalog-gate-mop84-2026-11-24.md`
 - Publish Undo: `usb-publish-mop71-2026-11-24.md`
 - Soft UP+NO: MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`
