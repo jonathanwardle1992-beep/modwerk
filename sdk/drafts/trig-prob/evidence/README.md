@@ -30,6 +30,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `tp-trig-histogram-plan-mop97-2026-11-24.md` | MOP-97: tip-only Undo recipe — private `tp_hits_t[8]` from `d1&7` @ `wordsPtr+28`; STATIC @00% expect T1≈0; FLEX expect T1≈`Δdrops`; no twin / catalog; elevated by MOP-111 |
 | `next-audible-fixture-mop111-2026-11-24.md` | MOP-111: Keep-safe Undo audible protocol consolidating #67 stuck-sample + #69 histogram + drop-preflight (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-81/86/90 gates; tip-only; cites mop98 stick-abort honesty. MOP-114: last MOP-100 queue tip path after Keep restore. MOP-134 / **MOP-143**: executable after-SPOS trial (alone dest 30 OK; abort honesty) |
 | `usb-audible-mop160-2026-11-24.md` | MOP-160: queue #9 tip24 Keep Undo; toast LCD yes; words T1 stuck `4000`; drops gate fail; WAV peaks null — audible **not** proven |
+| `usb-audible-mop160-retry-2026-11-24.md` | MOP-160 retry: LFO park → words/gate **pass** (+16289→0); WAV peaks identical → honestNullAudible — audible **not** proven |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,

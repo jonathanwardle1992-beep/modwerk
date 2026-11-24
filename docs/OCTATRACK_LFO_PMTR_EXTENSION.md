@@ -1547,12 +1547,14 @@ queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 ### Queue #9 PROB Undo ran (MOP-160)
 
 Keep-safe Undo USB on tip24 Keep (`eb667962…`/24) after SPOS + Jon PC.
-Alone dest **30**, package **1122 B**, trigJmp + PMTR hit. Toast LCD
-`T1 PROB 00%`/`100%` yes; words T1 stuck `4000` from load; FLEX drops gate
-**fail** (~+7k both arms); WAV peaks ~null — **audible not proven**. Undo
-`[]` → **ASK JON PC**. Evidence:
+Alone dest **30**, package **1122 B**, trigJmp + PMTR hit. First pass:
+toast LCD yes; words T1 stuck `4000` (LFO restamp); gate fail —
 [mop160](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-2026-11-24.md).
-Catalog stays **SHUT**. Last MOP-100 audible lever attempted.
+**Retry** (park T1 LFO PMTR off PROB before toast): words `0000`/`7f00`,
+FLEX drops gate **pass** (+16289→0); WAV peaks still identical →
+**honestNullAudible** —
+[mop160-retry](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-retry-2026-11-24.md).
+Undo `[]` → **ASK JON PC**. Catalog stays **SHUT**.
 
 ### Final PROB Undo tip ready (MOP-159)
 
