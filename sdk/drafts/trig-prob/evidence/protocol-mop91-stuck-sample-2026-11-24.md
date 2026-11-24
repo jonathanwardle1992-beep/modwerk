@@ -80,5 +80,7 @@ Never Accept / never `device lifecycle`.
 
 ## After hardware
 
-Replace this prep with `usb-audible-mop91-…md` (or honest non-result) + catalog
-gate if still closed. Keep `sdk/catalog.json` untouched until audible proof.
+**MOP-98 ran this protocol (24 Nov 2026):** STATIC assign stuck `key gabout`;
+FLEX select reset to `RECORDING1` → stick abort; drop/WAV skipped. See
+`usb-audible-mop98-2026-11-24.md`. Keep `sdk/catalog.json` untouched until
+audible proof.
