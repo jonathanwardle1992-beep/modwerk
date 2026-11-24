@@ -121,7 +121,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-71: after_store ts_on_store → tr+0x51 (base owns store). MOP-61 lea-free; MOP-48 ot_lfo_pmtr_dest (TSPD 34). Audible TSPD / Keep / catalog open. Drafts-only.",
+    "summary": "MOP-71: after_store ts_on_store → tr+0x51 (base owns store). MOP-104 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TSPD 34. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "86daa1b5d3ba7215a1e60bd09eb5375b9022df5f",
     "gates": [

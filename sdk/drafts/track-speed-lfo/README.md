@@ -16,7 +16,9 @@ RAM **Undo** of an index-31 stub is retained as `unit.stub.s`
 ([evidence/usb-ram-trial-2026-11-22.md](evidence/usb-ram-trial-2026-11-22.md)).
 **Not** listed in `sdk/catalog.json` (no force-list) until audible
 TSPD=34, measured performance and Keep/persistence evidence land.
-Release notes: [CHANGELOG.md](CHANGELOG.md). See
+Keep-safe audible protocol tip: [MOP-104 fixture](evidence/next-audible-fixture-mop104-2026-11-24.md)
+(queue lever #2 after MOP-100; catalog gate MOP-84). Release notes:
+[CHANGELOG.md](CHANGELOG.md). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Track Speed LFO thumbnail: scale steps feeding LFO PMTR TSPD](presentation/thumbnail.svg)

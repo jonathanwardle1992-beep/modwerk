@@ -32,7 +32,8 @@ Linked `unit.s`: TSPD **34**, contribute `ts_lfo_pmtr` with `after_store` →
 
 ## Still required before catalog list
 
-1. Audible SCALE / LFO→TSPD under Undo (prefer PER TRACK); null delta allowed.
+1. Audible SCALE / LFO→TSPD under Undo (prefer PER TRACK); null delta allowed —
+   Keep-safe protocol tip: [next-audible-fixture-mop104-2026-11-24.md](next-audible-fixture-mop104-2026-11-24.md).
 2. Keep only if requested.
 3. Measured ColdFire performance and OT UI captures.
 4. Only then list in `sdk/catalog.json` — **do not force-list**.
