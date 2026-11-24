@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-156): short hub clarify after PHAS [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) /
+  mop154 (onset Δ +707) — #1–#7 **audibleProven**; #8–#9 tip-ready;
+  **next USB after Jon PC = #8 SPOS** ([MOP-150](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150) /
+  [MOP-133](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133));
+  cross-links [MOP-155](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers)
+  queue. Hub + HARDWARE_TRAPS. Tip-docs only; no USB twin / Accept /
+  catalog force-list; cites #126 only — no invented extras.
+
 - Docs (MOP-155): hub ordered-queue sync — #1–#6 **SWING / TSPD / SLIC /
   TLEN / TSTR / RST** **audibleProven** with PR refs (#97 / #101 / #114 /
   #116 / #119 / #123); #7–#9 tip-ready; **next USB after Jon PC = #7 PHAS**;
