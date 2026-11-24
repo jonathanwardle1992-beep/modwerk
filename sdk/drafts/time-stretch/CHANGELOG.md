@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-107)
+
+- Tip-only Keep-safe Undo audible protocol for lever #5 TSTR:
+  `evidence/next-audible-fixture-mop107-2026-11-24.md` (preflight peeks on
+  live SRC SETUP / `after_store`, WAV A/B compare plan, MOP-76 twin trap).
+  Links MOP-100 queue + MOP-84 catalog gate. No USB twin / Accept / catalog
+  pin; leaves mop104 TSPD / mop106 TLEN / mop98 alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-96)
 
 - Hygiene: drop stale “fill/plan `0x4000d07a` → xs_after_store” / “until store

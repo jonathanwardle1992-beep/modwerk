@@ -116,8 +116,11 @@ MOP-72 proved live TSTR mode publish under Undo. That does **not** open
 `evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
-## Open questions
+## Still to measure (**fill**)
 
+- Audible LFO→TSTR stretch colour under Undo (MOP-84 gate); protocol tip in
+  `evidence/next-audible-fixture-mop107-2026-11-24.md` (MOP-107) — not
+  another private store wire; no force-list.
 - Exact PMTR name table and formatter for appending `TSTR`.
 - Whether Part shadow / battery-backed SRC SETUP bytes must also be written
   for p-lock/scene identity (v0.1 live-only).

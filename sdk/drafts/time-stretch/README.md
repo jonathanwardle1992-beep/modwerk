@@ -11,8 +11,10 @@ only (no DSP, no effect slot). Original OS 1.40C.
 **Draft.** Parked under `sdk/drafts/time-stretch/` (not `sdk/octabam/modules/`)
 until stock-guard hashes, native packages, emulator and hardware evidence
 exist. The module is **not** listed in `sdk/catalog.json` and does not appear
-in the configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md)
-and [TESTING.md](TESTING.md).
+in the configurator until those land. Keep-safe audible protocol tip:
+[MOP-107 fixture](evidence/next-audible-fixture-mop107-2026-11-24.md)
+(queue lever #5 after MOP-100; catalog gate MOP-84). See
+[INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Time Stretch thumbnail: stretch modes feeding LFO PMTR TSTR](presentation/thumbnail.svg)
 

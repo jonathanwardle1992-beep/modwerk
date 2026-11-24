@@ -117,7 +117,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (TSTR 38). Production TSTR=38 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible TSTR / Keep / ot_emu not observed; hardwareStatus remains untested.",
+    "summary": "MOP-72: after_store xs_on_store → live SRC SETUP TSTR (base owns store). MOP-107 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TSTR 38. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
     "gates": [
