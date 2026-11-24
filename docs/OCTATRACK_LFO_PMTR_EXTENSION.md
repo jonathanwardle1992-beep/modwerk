@@ -317,15 +317,14 @@ chord;
 
 ### Ordered remaining audible levers
 
-**Queue status (MOP-158 hub sync seven audibleProven after PHAS #126;
-canonicalizes [MOP-156](#ordered-remaining-audible-levers) clarify +
-[MOP-155](#ordered-remaining-audible-levers) six-proven; next USB
-[MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150)):**
+**Queue status (MOP-159 final PROB tip ready; cross-links
+[MOP-158](#ordered-remaining-audible-levers) seven-proven +
+[MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151)):**
 
 | Status | Levers | Note |
 | --- | --- | --- |
 | **audibleProven** | #1 **SWING**, #2 **TSPD**, #3 **SLIC**, #4 **TLEN**, #5 **TSTR**, #6 **RST**, #7 **PHAS** | Coexist Keep-safe Undo WAV only — [#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) / [mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md) (onset Δ +2113); [#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) / [mop127](../sdk/drafts/track-speed-lfo/evidence/usb-audible-mop127-2026-11-24.md) (onset Δ +574; peaks/ZC near-null); [#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114) / [mop135](../sdk/drafts/slice-num/evidence/usb-audible-mop135-2026-11-24.md) (onset Δ +860; peaks near-null); [#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116) / [mop145](../sdk/drafts/track-len/evidence/usb-audible-mop145-2026-11-24.md) (onset Δ +526; peaks near-null); [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; peaks/ZC near-null); [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) / [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) (onset Δ +571; peaks/edges near-null); [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) / [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) (onset Δ +707; peaks near-null). Catalog gates still **SHUT**. |
-| **tip-ready for USB** | #8–#9 **SPOS…PROB** | Executable Keep-safe Undo tip sheets landed. **No** audible claim until a later Undo worker runs each tip. |
+| **tip-ready for USB** | #8–#9 **SPOS…PROB** | Executable Keep-safe Undo tip sheets landed. **No** audible claim until a later Undo worker runs each tip. **Last lever** after #8 SPOS USB + Jon PC = #9 **PROB** ([MOP-159](#final-prob-undo-tip-ready-mop-159)). |
 
 **Shared USB envelope (every remaining lever):** Keep tip24 → prefer
 **coexist MWMS** when dial needs peers (alone dial-max **30** vs planned
@@ -336,11 +335,12 @@ force-list. **Next USB after Jon PC:** queue #8 **SPOS** —
 [MOP-150 handoff](#post-phas-handoff-to-queue-8-spos-mop-150) →
 [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) (coexist dest
 **37**; tip-ready only). **After** that SPOS session (peeks/WAV + Undo
-`[]` + Jon PC): queue #9 **PROB** —
+`[]` + Jon PC): **last lever** queue #9 **PROB** —
 [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
 [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143**
-strengthen; alone dest **30** OK; tip-ready only). No invented audible
-claims beyond cited PRs.
+stuck-sample abort honesty; alone dest **30** OK; tip-ready only —
+[MOP-159](#final-prob-undo-tip-ready-mop-159)). No invented audible
+claims beyond cited PRs. Catalog still **SHUT**.
 
 | # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |
 | -: | ----- | ------------------- | --------------------------- | --------------- |
@@ -1528,16 +1528,34 @@ coexist pattern [#95](https://github.com/jonathanwardle1992-beep/modwerk/pull/95
 dial why [#96](https://github.com/jonathanwardle1992-beep/modwerk/pull/96);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 
+### Final PROB Undo tip ready (MOP-159)
+
+Tip-docs only. Short hub stamp: after queue #8 **SPOS** Keep-safe Undo
+(peeks/WAV + Undo `[]`) + **Jon PC**, the **last** MOP-100 lever is
+queue #9 **PROB**. Tip stack already landed — do not invent SPOS or PROB
+audible claims here; catalog stays **SHUT**.
+
+| Piece | Role |
+| --- | --- |
+| [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) | After SPOS → next USB = #9 PROB |
+| [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) | Executable Keep-safe Undo sheet (alone dest **30** OK) |
+| **MOP-143** strengthen | Stuck-sample **abort honesty** (mop91/mop98 STATIC stick → FLEX reset → skip drop/WAV; write the miss) |
+| Catalog | Every pin **SHUT** — no force-list `sdk/catalog.json` |
+
+**When SPOS USB finishes:** run MOP-134 (**MOP-143**); honest stick abort
+or null WAV is valid; Undo → ASK JON PC. Never Accept / lifecycle.
+
 ### Post-SPOS handoff to queue #9 PROB (MOP-151)
 
 Tip-docs only. One short **handoff** so the USB operator cannot miss the
-next lever after queue #8 **SPOS**. Once SPOS Keep-safe Undo finishes —
+**last** lever after queue #8 **SPOS**. Once SPOS Keep-safe Undo finishes —
 [MOP-133 peeks/WAV](#queue-8-undo-trial-spos-after-phas-tip-mop-133)
 (null delta allowed) → Undo → inventory `[]` → **ASK JON power-cycle** —
-the **next USB** is queue #9 **PROB**:
+the **next USB** is queue #9 **PROB**
+([MOP-159](#final-prob-undo-tip-ready-mop-159)):
 [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) tip
-(**MOP-143** strengthen); alone dest **30** OK (coexist dial only if peers
-must share SETUP PMTR —
+(**MOP-143** stuck-sample abort honesty); alone dest **30** OK (coexist
+dial only if peers must share SETUP PMTR —
 [MOP-122](#alone-dial-max-30-vs-dest-33-mop-122)). Peeks/WAV from
 [mop111](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
 (histogram + stuck-sample + mop98 abort honesty + drop-preflight). Do

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-159): short hub stamp — after #8 **SPOS** USB + Jon PC, **last
+  lever = #9 PROB** ([MOP-151](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) /
+  [MOP-134](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134) /
+  **MOP-143** stuck-sample abort honesty). Catalog still **SHUT**; no
+  invented audible. Hub + HARDWARE_TRAPS. Tip-docs only; no USB twin /
+  Accept / catalog force-list.
+
 - Docs (MOP-158): hub ordered-queue sync — #1–#7 **SWING / TSPD / SLIC /
   TLEN / TSTR / RST / PHAS** **audibleProven** with PR refs (#97 / #101 /
   #114 / #116 / #119 / #123 / #126); #8–#9 tip-ready; **next USB after Jon
