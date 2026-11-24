@@ -145,6 +145,8 @@ bytes). No Elektron firmware or extracted tables are included.
 LFO SETUP with PMTR=SPOS is captured on hardware
 ([`media/ot-setup-pmtr-spos.png`](media/ot-setup-pmtr-spos.png) /
 [`media/capture.json`](media/capture.json); MOP-172). FUNC+TRACK+LEVEL /
-FUNC+TRACK+NO toast pages remain open. Captures must be real
-black-and-white LCD pixels (emulator framebuffer or hardware). The module
-makes no sound of its own.
+FUNC+TRACK+NO toast pages remain open — USB attempt **missed** (MOP-175:
+SRC/LEV / stock DISARM ALL; no `Tn SPOS` glyphs —
+[`evidence/usb-toasts-miss-mop175-2026-11-24.md`](evidence/usb-toasts-miss-mop175-2026-11-24.md)).
+Captures must be real black-and-white LCD pixels. The module makes no
+sound of its own.

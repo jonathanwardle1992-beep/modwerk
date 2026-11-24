@@ -1794,6 +1794,16 @@ written; Undo `[]`; no Accept. Toast pages still open (USB key path
 unproven). Catalog stays **SHUT**. Evidence:
 [`usb-setup-pmtr-mop172-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md).
 
+### SPOS FUNC+TRACK toast USB miss (MOP-175)
+
+**MOP-175 attempted toast pages** on the same tip twin / tip dual path:
+FUNC+TRACK+LEVEL LCD stayed **SRC FLEX / LEV** (no `Tn SPOS nn`);
+FUNC+TRACK+NO showed stock **DISARM ALL** (no `Tn SPOS OFF`). FUNC-first
+retry unchanged for LEVEL. Undo `[]`; no Accept. Toast USB path remains
+**unproven** — do not publish miss frames as toast evidence. Catalog
+**SHUT**. Evidence:
+[`usb-toasts-miss-mop175-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md).
+
 **Sources:** parent outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 UI contract [MODULE_UI_CAPTURES.md](MODULE_UI_CAPTURES.md);
@@ -1852,12 +1862,14 @@ Leave PROB / sibling drafts alone. No USB this pass.
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — outline [MOP-168](#spos-qualification-stub-fill-path-mop-168); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) (toasts still open) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172); toast USB **miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** SETUP capture
 [mop172](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
+toast miss
+[mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 prior stamp [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173);
 qualification recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
 gate

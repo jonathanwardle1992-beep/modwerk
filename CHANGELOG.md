@@ -11,6 +11,14 @@
   (`qualification-fill-recipe-mop176-2026-11-24.md`) / README / TESTING /
   CHANGELOG. Tip-docs only; no USB twin / Accept / catalog force-list.
 
+- Docs (MOP-175): SPOS Keep-safe USB FUNC+TRACK toast attempt on tip twin
+  `775d9322…` — tip dual staged; LEVEL under FUNC+TRACK showed SRC/LEV only
+  (no `Tn SPOS nn`); FUNC+TRACK+NO showed stock **DISARM ALL** (no
+  `Tn SPOS OFF`); Undo `[]`; no Accept. Toast USB path remains unproven
+  (PROB mop49-class honesty). Hub + draft evidence
+  `usb-toasts-miss-mop175-2026-11-24.md` / README / TESTING / CHANGELOG.
+  Catalog stays **SHUT**.
+
 - Docs (MOP-174): hub sync SPOS publishability gates after mop172 SETUP
   PMTR=SPOS hardware capture — SETUP label **Proven** (toasts open);
   words-move still **Open**; qualification / cycles tip **paths** only;

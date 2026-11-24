@@ -20,6 +20,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `qualification-fill-recipe-mop176-2026-11-24.md` | MOP-176: tip-only QLR-shaped fill recipe for mop168 §1 (anti-patterns, identity command, coldfire cycles / memory / hardware / docs); leave object absent; no invented numbers |
 | `setup-pmtr-provenance-plan-mop171-2026-11-24.md` | MOP-171: tip-only SETUP PMTR=SPOS monochrome / `capture.json` recipe (coexist dial, Keep-safe hardware / ot_emu, palette, minimum pages, manifest `otUi`); no PNGs / invented hashes |
 | `usb-setup-pmtr-mop172-2026-11-24.md` | MOP-172: ran mop171 — tip dual PMTR **37**; hardware `ot-setup-pmtr-spos.png` + `capture.json`; Undo `[]`; no Accept |
+| `usb-toasts-miss-mop175-2026-11-24.md` | MOP-175: FUNC+TRACK toast USB miss — SRC/LEV / DISARM ALL; no `Tn SPOS` glyphs; Undo `[]`; no Accept |
 | `media/` | Twin/unit panel PNGs; publication SETUP PMTR=SPOS under `../media/` (mop172); toast pages still open |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,

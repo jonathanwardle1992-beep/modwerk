@@ -12,6 +12,14 @@ Evidence:
 [`evidence/qualification-fill-recipe-mop176-2026-11-24.md`](evidence/qualification-fill-recipe-mop176-2026-11-24.md).
 **No twin / Accept / force-list**; no invented cycle / memory / pass marks.
 
+### MOP-175 FUNC+TRACK toast USB miss (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin → tip dual → USB FUNC+TRACK+LEVEL / +NO: no
+`Tn SPOS nn` / `Tn SPOS OFF` on LCD (SRC/LEV and stock DISARM ALL). Undo
+`[]`; no Accept. Evidence:
+[`evidence/usb-toasts-miss-mop175-2026-11-24.md`](evidence/usb-toasts-miss-mop175-2026-11-24.md).
+Catalog stays **SHUT**.
+
 ### MOP-174 hub sync after SETUP capture (pointer, tip-only)
 
 After mop172 SETUP PMTR=SPOS hardware label: consolidate remaining gates —
