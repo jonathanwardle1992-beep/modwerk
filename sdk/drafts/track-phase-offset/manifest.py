@@ -4,7 +4,9 @@ USB (MOP-48 / MOP-61): runtime.json contributes po_lfo_pmtr to ot_lfo_pmtr_dest
 (order 70). Alone-sink count/formatter/beq/lea are base-owned after #21/#23/#25.
 
 MOP-73: Detour po_fire at 0x400a2e12 (pad_to=10: lea 0x80001904 + store)
-biases scheduled fire time by signed (high−64). after_store stays NULL.
+biases scheduled fire time by signed (high−64).
+MOP-74: after_store → po_on_store broadcasts the written halfword across all
+eight poff_w tracks; probe fields isolate bias magnitude under PLAY.
 Drafts only — not in sdk/catalog.json.
 """
 
@@ -26,8 +28,9 @@ MODULE = Module(
     proof=Proof.UNTESTED,
     proof_note=(
         "Production PHAS=36. MOP-73: Detour 0x400a2e12 pad_to=10 → po_fire "
-        "(lea+store of 0x80001904[t] on the audio tick). after_store NULL. "
-        "MOP-61 lea-free contribute. Not catalog-listed."
+        "(lea+store of 0x80001904[t] on the audio tick). MOP-74: after_store "
+        "po_on_store broadcasts words; bias probes isolate magnitude. "
+        "MOP-61 lea-free contribute. Audible bias energy open. Not catalog-listed."
     ),
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),

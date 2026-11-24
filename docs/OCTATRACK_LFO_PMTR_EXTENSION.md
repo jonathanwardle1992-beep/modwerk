@@ -206,9 +206,17 @@ Accept / catalog pin / elemod.
 MOP-73 (DESKTOP-JH92J0W, tip after #45): `seq-pos` arms enable via
 `after_store` and Detours `0x400a2d6a` → `sp_audio_step` (conflicts with
 playmodes). `track-phase-offset` Detours `0x400a2e12` pad_to=10 → `po_fire`
-(fire-time bias on `0x80001904[t]`); its `after_store` stays NULL. Keep-safe
-Undo twin — see Project store `internal/mop73-spos-phas.md`. No Accept /
-catalog pin / elemod.
+(fire-time bias on `0x80001904[t]`). Keep-safe Undo twin — see Project store
+`internal/mop73-spos-phas.md`. No Accept / catalog pin / elemod.
+
+MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
+`after_store` → `po_on_store` (broadcast written halfword across all eight
+`poff_w` tracks) plus probe fields `po_fire_hits` / `po_bias_last` /
+`po_pre` / `po_post`. Bias magnitude isolated under PLAY (unique −64..0,
+`delta === bias_last`, broadcastOk). Audible PHAS micro-timing / MAIN energy
+move with bias remains open — see draft
+`evidence/next-audible-fixture-mop89-2026-11-24.md`. No Accept / catalog pin /
+elemod.
 
 ### What this does **not** claim
 

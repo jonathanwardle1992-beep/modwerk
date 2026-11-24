@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-89)
+
+- Hygiene: `manifest.py` / `verify.py` / `octamod.module.json` no longer claim
+  `after_store NULL` — they match MOP-74 `po_on_store` broadcast + bias probes.
+- Next-audible fixture plan (honest, no invented peaks):
+  `evidence/next-audible-fixture-mop89-2026-11-24.md`. Linked `unit.s`
+  unchanged. Tip docs only — no USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-82)
 
 - Archive `unit.full.s` ColdFire assemble: dbra→subq/bpl, movem lea-frame,

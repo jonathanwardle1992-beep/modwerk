@@ -118,9 +118,13 @@ FUNC+TRACK+A is believed free on the main screen (not measured).
 
 MOP-74 proved bias magnitude under Undo (broadcast + probe counters). That
 does **not** open `sdk/catalog.json`. Audible PHAS micro-timing / energy move
-with bias remains the publish gate. See
+with bias remains the publish gate. Fixture plan (no invented delta):
+`evidence/next-audible-fixture-mop89-2026-11-24.md`. Catalog ceiling:
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
+
+Manifest / verify / octamod summaries must say `after_store` → `po_on_store`
+(MOP-74), not the pre-MOP-74 `NULL` line (hygiene fixed MOP-89).
 
 ## Open questions
 
