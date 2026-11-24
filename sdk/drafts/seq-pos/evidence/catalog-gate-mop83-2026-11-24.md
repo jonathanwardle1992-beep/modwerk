@@ -1,11 +1,12 @@
 # Catalog gate — MOP-83 SPOS (honest furtherance)
 
 Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
-MOP-168 qualification fill path + MOP-170 ColdFire cycles /
-`performance.json` recipe + MOP-171 SETUP PMTR monochrome /
-`capture.json` recipe. Docs refresh after #130 / #131 / #133 / #136 /
-#137 / #139; **no** twin / Accept / lifecycle / `sdk/catalog.json`
-force-list from this note.
+MOP-167 dual-install inventory/remapper + MOP-169 words dig + MOP-168
+qualification fill path + MOP-170 ColdFire cycles / `performance.json`
+recipe + MOP-171 SETUP PMTR monochrome / `capture.json` recipe +
+**MOP-173** hub sync. Docs refresh after #130 / #131 / #133 / #136 /
+#137 / #138 / #139 / #140 / #141; **no** twin / Accept / lifecycle /
+`sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
 
@@ -13,8 +14,9 @@ force-list from this note.
 | --- | --- |
 | Contribute / SETUP PMTR=SPOS (index 37) on tip twin | Proven (MOP-68/73); alone dial-max 30 vs dest 37 needs coexist (MOP-122) |
 | `sp_on_store` arms enable; Detour `0x400a2d6a` → `sp_audio_step` | Proven (MOP-73 words move / after_store calls) |
-| Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); **dual-install Keep proof still open** |
-| Tip-matched base remapper (no private Detour) | **Open** — mop157 twin showed package Detour bytes at `0x400a2d6a` |
+| Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); dual-install inventory + tip remapper **Proven** (mop167); **words-move** still open |
+| Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942` on twin `775d9322…`); mop157 Detour-on-twin honesty retained |
+| Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live on tip remapper) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Unmeasured** (all null; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md)) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Open** (load-safe PNGs; recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); label confirmation still gated) |
@@ -23,10 +25,13 @@ force-list from this note.
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
-bytes ≠ tip-matched remapper proof. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+bytes ≠ tip-matched remapper proof (mop167 closed that half). Tip remapper
+words-move still open (mop169). Do not force-list. Hub checklist:
+[MOP-113 / MOP-162 / MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
+Hub sync after tip fan-out:
+[MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 
 ## Shared session traps (still required)
 
@@ -39,10 +44,12 @@ MOP-166 tip strengthen:
 
 ## Honest next publication steps (tip / later USB — no invented claims)
 
-1. **Dual-install Keep proof** — Play Modes order 40 + SPOS order 50 on
-   tip-matched `ev_audio_step` (inventory includes both; no private Detour).
-   Protocol tip only:
-   [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md).
+1. **Dual-install words-move** on tip-matched remapper (inventory + remapper
+   already Proven mop167; mop169: afterStore live / words frozen `0x4000`).
+   Protocol + USB notes:
+   [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md),
+   [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md),
+   [`usb-words-dig-mop169-2026-11-24.md`](usb-words-dig-mop169-2026-11-24.md).
 2. Owner-reviewed `tests.qualification` bound to mop157 identity (no
    invented numbers) — fill path tip:
    [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md).
@@ -60,7 +67,8 @@ Audible fixture retained:
 ## Docs touched
 
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
-- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-170 / MOP-171)
+- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-170 /
+  MOP-171 / **MOP-173**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

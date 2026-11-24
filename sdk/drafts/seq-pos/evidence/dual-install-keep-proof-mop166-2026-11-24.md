@@ -103,13 +103,16 @@ relabel mop157 onset Δ as dual-install proof.
 | Gate | Status |
 | --- | --- |
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
-| Tip-matched base remapper (no private Detour) | **Open** (mop157 Detour-on-twin) |
-| Dual-install Keep proof (this sheet) | **Open** — protocol only |
+| Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
+| Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
+
+Hub sync: [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 
 ## Cross links
 

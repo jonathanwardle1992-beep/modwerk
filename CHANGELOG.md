@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-173): hub sync SPOS publishability gates after mop167–171 tip
+  fan-out — dual-install inventory+remapper **Proven**; words frozen on tip
+  remapper (mop169); qualification / cycles / SETUP tip **paths** only;
+  catalog still **SHUT** (never force-list). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-173
+  stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
+  gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
+  Accept / catalog force-list; no invented readiness.
+
 - Docs (MOP-171): SPOS tip-docs for SETUP PMTR=SPOS monochrome `media/` +
   `capture.json` provenance plan after MOP-168 / MOP-170 — PROB-shaped
   recipe (coexist dial for dest **37**, Keep-safe hardware / ot_emu

@@ -164,16 +164,18 @@ On the **module** image under ot_emu:
    Performance.
 4. Point qualification `cycles` method at this filled record
    ([mop168 §1](qualification-fill-path-mop168-2026-11-24.md#1-testsqualification-stub-path)).
-5. Still **no** `sdk/catalog.json` pin until dual-install Keep proof,
-   filled `tests.qualification`, SETUP PMTR media, and owner review close.
+5. Still **no** `sdk/catalog.json` pin until dual-install **words-move**,
+   filled `tests.qualification`, SETUP PMTR media, and owner review close
+   (inventory + tip remapper already Proven mop167).
 
 ## Remaining gates vs Keep catalog SHUT (cite only)
 
 | Gate | Status after this tip |
 | --- | --- |
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
-| Tip-matched base remapper (no private Detour) | **Open** (mop157 Detour-on-twin) |
-| Dual-install Keep proof (PM + SPOS) | **Open** — [mop166](dual-install-keep-proof-mop166-2026-11-24.md) protocol |
+| Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
+| Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) fill path |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe documented (this sheet) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) (expands [mop168 §3](qualification-fill-path-mop168-2026-11-24.md#3-setup-pmtr-provenance-media--capturejson)) |
@@ -184,8 +186,10 @@ On the **module** image under ot_emu:
 - That ColdFire cycles / cfmeter / stress numbers exist for Seq Pos.
 - That `perf:audit -- check` passes on filled measurements.
 - That a private remix compose was run on this tip host.
-- Dual-install Keep proof, tip-matched remapper, qualification, or SETUP labels.
+- Dual-install words-move, qualification fill, or SETUP labels.
 - Any `sdk/catalog.json` pin / force-list.
+
+Hub sync: [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 
 ## Cross links
 

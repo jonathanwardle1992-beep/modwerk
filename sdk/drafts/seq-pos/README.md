@@ -15,20 +15,23 @@ done yet. Keep-safe Undo coexist WAV is **USB-audibleProven**
 mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
-(`tests.qualification` + owner review + dual-install Keep proof + measured
-cycles + SETUP PMTR media); do **not** force-list `sdk/catalog.json` and
-do **not** invent readiness. Checklist:
-[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+(`tests.qualification` + owner review + dual-install **words-move** +
+measured cycles + SETUP PMTR media; inventory+remapper half landed mop167);
+do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
+Checklist:
+[MOP-113 / MOP-162 / MOP-173](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
 [MOP-168](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
-words dig (tip remapper after_store live / words frozen `0x4000`)
+words dig (tip remapper afterStore live / words frozen `0x4000`)
 [MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md);
 cycles recipe
 [MOP-170](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170);
 SETUP provenance
-[MOP-171](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
+[MOP-171](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
+hub sync
+[MOP-173](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -91,9 +94,11 @@ that word and sets enable.
   Keep-safe audible protocol tip:
   [MOP-110 fixture](evidence/next-audible-fixture-mop110-2026-11-24.md)
   (queue lever #8 after MOP-100; catalog gate MOP-83). Dual-install Keep
-  proof tip (Play Modes 40 + SPOS 50 on tip-matched remapper):
-  [MOP-166](evidence/dual-install-keep-proof-mop166-2026-11-24.md)
-  — protocol only; not yet run.
+  proof (Play Modes 40 + SPOS 50 on tip-matched remapper):
+  [MOP-166](evidence/dual-install-keep-proof-mop166-2026-11-24.md) /
+  [mop167](evidence/usb-dual-install-mop167-2026-11-24.md) — inventory +
+  remapper **Proven**; words-move still open
+  ([mop169](evidence/usb-words-dig-mop169-2026-11-24.md)).
 - **PMTR index 37** (SPOS). Coordinated lock: PROB=30, RST=31, SLIC=32,
   SWING=33, TSPD=34, TLEN=35, PHAS=36; next free 38.
 - **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared
@@ -107,8 +112,8 @@ that word and sets enable.
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
 - USB Keep-safe Undo audible coexist: **proven** (mop157); tip-matched
-  remapper dual-install, chip timing / cycles, and owner qualification:
-  **not** yet.
+  remapper dual-install inventory+remapper: **proven** (mop167);
+  words-move / chip timing / cycles / owner qualification: **not** yet.
 ## Tests and measurements
 
 See [TESTING.md](TESTING.md). No performance record or hardware report

@@ -462,13 +462,14 @@ coexist MWMS — after PHAS
 (claim [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
 mop157; tip strengthen
 [MOP-166](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
-— mop157 Detour-on-twin honesty + dual-install Keep proof protocol;
-qualification fill path
-[MOP-168](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
-ColdFire cycles / `performance.json` recipe
-[MOP-170](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170);
-SETUP PMTR monochrome / `capture.json` recipe
+— mop157 Detour-on-twin honesty; dual-install inventory+remapper
+**Proven** mop167 / words frozen tip remapper mop169; qualification /
+cycles / SETUP tip paths
+[MOP-168](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168) /
+[MOP-170](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170) /
 [MOP-171](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
+hub sync
+[MOP-173](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
@@ -494,7 +495,7 @@ and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent
 other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
 publication gates are met. Honest catalog-eligibility (MOP-113 / MOP-152 /
-MOP-155 / MOP-156 / MOP-158 / MOP-161 / **MOP-162**): SWING / TSPD / SLIC /
+MOP-155 / MOP-156 / MOP-158 / MOP-161 / MOP-162 / **MOP-173**): SWING / TSPD / SLIC /
 TLEN / TSTR / RST / PHAS / SPOS Keep-safe Undo **audibleProven** (8/9
 after #130 / #131); #9 PROB USB ran (mop160 / #132) — toast LCD OK, T1
 words stuck `4000`, WAV peaks null → **audibleProven false** (**not**
