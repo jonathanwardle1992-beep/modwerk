@@ -4,10 +4,11 @@ Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
 MOP-167 dual-install inventory/remapper + MOP-169 words dig + MOP-168
 qualification fill path + MOP-176 QLR-shaped fill recipe + MOP-170 ColdFire
 cycles / `performance.json` recipe + MOP-178 cycles USB dig (static **752**)
-+ MOP-171 SETUP PMTR monochrome / `capture.json` recipe + MOP-172 SETUP
-hardware capture + MOP-175 FUNC+TRACK toast USB miss + MOP-174 hub sync +
-MOP-177 hub sync after toast miss and qual recipe + **MOP-180** hub sync
-after mop178 cycles static **752**. Docs refresh after
++ MOP-179 measured/load/stress dig (measured **752**; load 287.8/287.8;
+stress ILLEGAL ~30.8 s) + MOP-171 SETUP PMTR monochrome / `capture.json`
+recipe + MOP-172 SETUP hardware capture + MOP-175 FUNC+TRACK toast USB miss
++ MOP-174 hub sync + MOP-177 hub sync after toast miss and qual recipe +
+**MOP-180** hub sync after mop178 cycles static **752**. Docs refresh after
 #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 / #141 / #142 / #143 /
 #144 / #145 / #146 / #147 / #148; **no** Accept / lifecycle / `sdk/catalog.json`
 force-list from this note.
@@ -22,7 +23,7 @@ force-list from this note.
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942` on twin `775d9322…`); mop157 Detour-on-twin honesty retained |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live on tip remapper) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
-| Measured cycles (`performance.json`) | **Partial** — `static=752` object dump ([mop178](usb-cycles-mop178-2026-11-24.md)); measured/load/stress still null (recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md)) |
+| Measured cycles (`performance.json`) | **Partial** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **incomplete** ILLEGAL ~30.8 s (not ≥60 s REACHED); recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); no publication toast PNGs) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
@@ -67,10 +68,10 @@ Hub sync after cycles static:
    [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md);
    QLR-shaped fill recipe:
    [`qualification-fill-recipe-mop176-2026-11-24.md`](qualification-fill-recipe-mop176-2026-11-24.md).
-   Measured ColdFire cycles — **Partial** static **752**
-   ([mop178](usb-cycles-mop178-2026-11-24.md)); measured/load/stress still
-   open — recipe tip:
-   [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md).
+   Measured ColdFire cycles — **Partial** static/measured **752**; load
+   filled; stress soak still open ([mop179](usb-cycles-mop179-2026-11-24.md);
+   static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe
+   [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md)).
 3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
    USB **miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md); recipe
    [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP label
