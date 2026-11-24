@@ -1,7 +1,7 @@
 # Qualification stub fill recipe (MOP-176, tip-only strengthen of mop168 §1)
 
 Host tip after [#144](https://github.com/jonathanwardle1992-beep/modwerk/pull/144)
-/ [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)
+/ [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174) / [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177)
 and parent outline
 [MOP-168](qualification-fill-path-mop168-2026-11-24.md). Hub already lists
 #8 SPOS as **audibleProven**
@@ -163,7 +163,7 @@ UI contract:
 | --- | --- |
 | Keep-safe Undo coexist audible (onset Δ −254) | Jump colour; owner stress / functional report |
 | Tip-matched remapper + dual inventory (mop167) | Dual-install **words-move** (mop169 frozen `0x4000`) |
-| SETUP PMTR=SPOS monochrome + `capture.json` (mop172) | FUNC+TRACK toast pages |
+| SETUP PMTR=SPOS monochrome + `capture.json` (mop172) | FUNC+TRACK toast pages (USB miss mop175) |
 | mop168 skeleton + mop170 cycles recipe | Measured `performance.json`; filled `tests.qualification` |
 
 ## Remaining gates vs Keep catalog SHUT (cite only)
@@ -176,7 +176,8 @@ UI contract:
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — outline [mop168](qualification-fill-path-mop168-2026-11-24.md); **recipe this sheet** |
 | Measured cycles (`performance.json`) | **Unmeasured** — [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -184,14 +185,14 @@ UI contract:
 
 - That `tests.qualification` is filled or owner-reviewed.
 - That ColdFire cycles / memory integers / hardware pass marks exist.
-- That FUNC+TRACK toast pages are captured.
+- That FUNC+TRACK toast pages are captured (USB miss mop175 — still open).
 - Dual-install words-move, jump colour, or a catalog pin.
 - Any `sdk/catalog.json` force-list.
 - Any copy of QLR / PROB measured numbers into Seq Pos.
 
 Hub: [MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176)
 (parent [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
-gates [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)).
+gates [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177)).
 
 ## Cross links
 

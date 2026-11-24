@@ -161,17 +161,18 @@ honest until the session exists.
 | Dual-install words-move peek | **Open** — [mop167](usb-dual-install-mop167-2026-11-24.md) / [mop169](usb-words-dig-mop169-2026-11-24.md) afterStore live / words frozen `0x4000` |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) outline; [mop176](qualification-fill-recipe-mop176-2026-11-24.md) recipe |
 | Measured cycles (`performance.json`) | **Unmeasured** — [mop170](cycles-performance-plan-mop170-2026-11-24.md) recipe |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe this sheet) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (recipe this sheet) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 ## What this tip does **not** claim
 
-- That FUNC+TRACK toast pages are captured (SETUP label filled by mop172).
+- That FUNC+TRACK toast pages are captured (SETUP label filled by mop172; USB miss mop175 — still open).
 - That qualification `documentation.screenshots` are filled.
 - Dual-install Keep proof, tip-matched words-move, cycles, or qualification.
 - Any `sdk/catalog.json` pin / force-list.
 
-Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
+Hub sync: [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
 
 ## Cross links
 

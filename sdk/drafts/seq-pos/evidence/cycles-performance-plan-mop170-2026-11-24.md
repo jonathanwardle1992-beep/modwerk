@@ -178,7 +178,8 @@ On the **module** image under ot_emu:
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) outline; [mop176](qualification-fill-recipe-mop176-2026-11-24.md) recipe |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe documented (this sheet) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 ## What this tip does **not** claim
@@ -189,7 +190,7 @@ On the **module** image under ot_emu:
 - Dual-install words-move, qualification fill, or toast-page captures.
 - Any `sdk/catalog.json` pin / force-list.
 
-Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)
+Hub sync: [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177)
 (prior [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173)).
 
 ## Cross links

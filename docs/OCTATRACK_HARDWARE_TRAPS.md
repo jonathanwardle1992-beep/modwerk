@@ -478,6 +478,8 @@ hub sync after SETUP capture
 [MOP-174](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174);
 FUNC+TRACK toast USB miss
 [MOP-175](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-miss-mop-175);
+hub sync after toast miss + qual recipe
+[MOP-177](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
