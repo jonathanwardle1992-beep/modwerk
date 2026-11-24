@@ -53,6 +53,9 @@ before several custom PMTR modules can coexist.
   with Trig Prob / Seq Reset / Seq Pos.
 - MOP-16: private USB load+Undo of pad_to=8 dest stub OK (`evidence/usb-ram-trial-2026-11-22.md`). Audible TLEN / panel / Keep / ot_emu not observed; no force-list.
 - Linked `unit.s` is the production TLEN=35 pad_to=8 dest stub; full length/apply draft is `unit.full.s`. Index-31 stub archived as `unit.evidence-stub.s`. Twin Undo of production-index package `0b625b535ec50884…` recorded (MOP-16/18/22); audible/Keep not observed.
+- Keep-safe audible protocol tip:
+  [MOP-106 fixture](evidence/next-audible-fixture-mop106-2026-11-24.md)
+  (queue lever #4 after MOP-100; catalog gate MOP-84).
 
 ## Tests and measurements
 
