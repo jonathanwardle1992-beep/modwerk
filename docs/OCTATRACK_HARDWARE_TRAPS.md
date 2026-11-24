@@ -478,6 +478,18 @@ power-on while the module stays Kept). Before calling Screen Off soft after
 a reboot, confirm Identify base and that inventory still names `screen-off`;
 do not diagnose Keep soft while a twin is still in RAM.
 
+**Keep tip24 carries Mute Modes + Screen Off; empty `--dev` twins make both
+soft until power-cycle.** Observed across MOP-21 Keep restore and later
+twin sessions (MOP-118): healthy Keep `eb667962…` inventory **24** names
+Mute Modes `73bab3b1` and Screen Off `66166c56` together. A fresh RAM
+`--dev` twin boots with empty live inventory, so Mute Modes mute behaviour
+and the Screen Off chord are both absent (soft) until Jon power-cycles
+back to Keep — same restore path as the MOP-76 Screen Off trap and the
+[Keep-safe twin resume checklist (MOP-114)](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114).
+Screen Off operator wording for the twin trap is the MOP-116 sibling when
+present; this note is the Mute Modes / tip24 inventory half. No Accept /
+lifecycle / catalog force-list from the note alone.
+
 **MWMS whole-set baseline is the MWS1 journal digest, not the base hash.**
 On an empty `--dev` twin, `status` / Identify may show `active` equal to the
 base identity, but `encodeModuleSet` baseline must be
