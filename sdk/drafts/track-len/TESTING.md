@@ -67,9 +67,10 @@ catalog pin.
 
 ### MOP-84 catalog gate (docs-only, no twin)
 
-Length-byte publish (MOP-72) does **not** open `sdk/catalog.json`. Audible
-TLEN still open. Next: Undo fixture where TLEN changes loop length vs stock.
-Twin without Screen Off softs UP+NO (MOP-76). See
+Length-byte publish (MOP-72) does **not** open `sdk/catalog.json`. Keep-safe
+Undo coexist WAV is **audibleProven** (MOP-145 / mop145 — onset Δ +526;
+peaks near-null); catalog pin still **SHUT** (MOP-152 / MOP-113). Twin
+without Screen Off softs UP+NO (MOP-76). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-72 peer after_store publish (docs note on 0.1.0-experimental)

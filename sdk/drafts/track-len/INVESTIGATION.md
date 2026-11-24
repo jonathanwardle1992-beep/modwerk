@@ -112,16 +112,18 @@ conflicts once those modules are in-tree. Play Modes takes TRACK+UP/DOWN
 
 ## Catalog / publish ceiling (MOP-84)
 
-MOP-72 proved `tr+0x50` length publish under Undo. That does **not** open
-`sdk/catalog.json`. Audible TLEN remains the publish gate. See
-`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76).
+MOP-72 proved `tr+0x50` length publish under Undo. Keep-safe Undo coexist
+WAV is **audibleProven** (mop145 / #116 — onset Δ +526). That still does
+**not** open `sdk/catalog.json` — pin stays **SHUT** (MOP-152 / MOP-113).
+See `evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off
+softs UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Audible LFO→TLEN loop-length colour under Undo (MOP-84 gate); protocol tip in
-  `evidence/next-audible-fixture-mop106-2026-11-24.md` (MOP-106) — not
-  another private store wire; no force-list.
+- Owner-reviewed `tests.qualification` + measured cycles before any catalog
+  pin (audible half already landed: mop145); protocol tip retained in
+  `evidence/next-audible-fixture-mop106-2026-11-24.md` (MOP-106) — no
+  force-list.
 - Exact PMTR name table and formatter for appending `TLEN`.
 - Whether index 35 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
 - Whether writing pattern length mid-play needs an extra sequencer re-home call (stock SCALE edit path).

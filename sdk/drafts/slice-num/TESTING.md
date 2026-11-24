@@ -61,9 +61,10 @@ Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 
 ### MOP-84 catalog gate (docs-only, no twin)
 
-Live SLIC publish (MOP-72) does **not** open `sdk/catalog.json`. Audible
-slice addressing still open. Next: Undo multi-slice fixture where SLIC moves
-which slice is heard. Twin without Screen Off softs UP+NO (MOP-76). See
+Live SLIC publish (MOP-72) does **not** open `sdk/catalog.json`. Keep-safe
+Undo coexist WAV is **audibleProven** (MOP-135 / mop135 — onset Δ +860;
+peaks near-null); catalog pin still **SHUT** (MOP-152 / MOP-113). Twin
+without Screen Off softs UP+NO (MOP-76). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-72 peer after_store publish (docs note on 0.1.0-experimental)
@@ -107,7 +108,7 @@ python3 sdk/drafts/slice-num/fill_guards.py --os ~/.cache/modwerk-native/section
 
 ### Not observed / still required before publication
 
-- Audible LFO → SLIC slice addressing (blocker for catalog list)
+- Catalog pin / `tests.qualification` (audible half landed: mop135; pin still SHUT)
 - Panel labels / `--dev` keys/screen (base without `--dev` for this pass)
 - Keep
 - ot_emu behavioural pass

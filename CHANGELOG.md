@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-152): refresh catalog-eligibility checklist after mop148 —
+  #1–#4 **SWING / TSPD / SLIC / TLEN** Keep-safe Undo **audibleProven**;
+  #5–#9 tip-ready **not** proven; every catalog pin **SHUT**; coexist
+  dial-max + Keep-safe Undo + ASK JON PC still required. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-113) + HARDWARE_TRAPS
+  eligibility pointer; SLIC / TLEN draft honesty (README / TESTING /
+  INVESTIGATION / catalog-gate). Tip-docs only; no USB twin / Accept /
+  catalog force-list; no invented audible claims.
+
 - Docs (MOP-151): clear post-SPOS handoff — after SPOS Undo peeks/WAV +
   Undo `[]` + Jon PC, **next USB = queue #9 PROB** (MOP-134 tip /
   **MOP-143** strengthen; alone dest **30** OK). Hub one short section +
