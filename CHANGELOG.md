@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- Docs (MOP-162): honest **catalog-gate checklist** refresh after SPOS
+  audible [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130),
+  hub sync [#131](https://github.com/jonathanwardle1992-beep/modwerk/pull/131),
+  and PROB USB miss [#132](https://github.com/jonathanwardle1992-beep/modwerk/pull/132)
+  / mop160 — **8/9** Keep-safe Undo **audibleProven** (SWING…SPOS); #9
+  **PROB** USB ran (toast LCD OK; T1 words stuck `4000`; WAV peaks null)
+  → **audibleProven false** (**not** 9/9); every catalog pin still
+  **SHUT** (never force-list `sdk/catalog.json`). Supersedes MOP-152
+  four-proven stamp; draft README / TESTING / catalog-gate honesty for
+  TSTR / RST / PHAS / SPOS (+ #1–#4 / PROB miss pointers). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS. Tip-docs only;
+  no USB twin / Accept / catalog force-list; no invented PROB audible.
+
 - Docs (MOP-161): hub ordered-queue sync — #1–#8 **SWING / TSPD / SLIC /
   TLEN / TSTR / RST / PHAS / SPOS** **audibleProven** with PR refs (#97 /
   #101 / #114 / #116 / #119 / #123 / #126 / #130); #9 **PROB** tip-ready;

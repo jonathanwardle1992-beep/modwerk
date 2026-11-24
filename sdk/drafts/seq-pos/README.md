@@ -9,10 +9,14 @@ audio-track LFO can address which step plays. ColdFire only (no DSP, no
 effect slot). Original OS 1.40C.
 
 **Draft.** Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence are not done yet. The
-module is **not** listed in `sdk/catalog.json` and does not appear in the
-configurator until those land. See [INVESTIGATION.md](INVESTIGATION.md) and
-[TESTING.md](TESTING.md).
+native packages, emulator and hardware evidence for publication are not
+done yet. Keep-safe Undo coexist WAV is **USB-audibleProven**
+([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
+mop157) — catalog listing stays **SHUT** until publishability criteria
+elsewhere are met (`tests.qualification` + owner review); do **not**
+force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
+[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
 

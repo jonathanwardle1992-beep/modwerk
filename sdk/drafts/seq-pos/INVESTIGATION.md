@@ -108,10 +108,11 @@ Play Modes already takes TRACK + UP / DOWN (no FUNC).
 
 ## Catalog / publish ceiling (MOP-83)
 
-MOP-73 proved `sp_on_store` arm + `sp_audio_step` Detour under Undo. That does
-**not** open `sdk/catalog.json`. Catalog stays closed while Keep Play Modes
-owns `0x400a2d6a` and audible address-mode is unproven. Prefer a base-owned
-`ev_audio_step` before coexistence. See
+MOP-73 proved `sp_on_store` arm + `sp_audio_step` Detour under Undo. Keep-safe
+Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254). That
+still does **not** open `sdk/catalog.json` — pin stays **SHUT** (MOP-162 /
+MOP-113). Base `ev_audio_step` landed (MOP-102); Play Modes dual-install
+Keep proof remains a coexistence publication gap. See
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
@@ -135,9 +136,10 @@ no behaviour change in this tip.
 
 ## Still to measure (**fill**)
 
-- Audible LFO→SPOS address-mode under Undo (MOP-83 gate); protocol tip in
-  `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — remapper
-  coexistence peeks after MOP-102; no force-list.
+- Owner-reviewed `tests.qualification` + measured cycles before any catalog
+  pin (audible half already landed: mop157); protocol tip retained in
+  `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
+  force-list.
 - Keep-safe Undo dual-install of Play Modes + SPOS on `ev_audio_step`
   (orders 40 → 50) before dropping the declared conflict.
 

@@ -109,16 +109,18 @@ FUNC+TRACK+YES is believed free (not measured).
 
 ## Catalog / publish ceiling (MOP-84)
 
-MOP-72 proved rising-edge `sr_on_store` under Undo. That does **not** open
-`sdk/catalog.json`. Audible RST remains the publish gate. See
+MOP-72 proved rising-edge `sr_on_store` under Undo. Keep-safe Undo coexist WAV
+is **audibleProven** (mop153 / #123 — onset Δ +571). That still does **not**
+open `sdk/catalog.json` — pin stays **SHUT** (MOP-162 / MOP-113). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Audible RST / playhead restart under Undo (MOP-84 gate); protocol tip in
-  `evidence/next-audible-fixture-mop108-2026-11-24.md` (MOP-108) — not
-  another private store wire; no force-list.
+- Owner-reviewed `tests.qualification` + measured cycles before any catalog
+  pin (audible half already landed: mop153); protocol tip retained in
+  `evidence/next-audible-fixture-mop108-2026-11-24.md` (MOP-108) — no
+  force-list.
 - Exact PMTR name table and formatter for appending `RST` at index 31.
 - Whether extended indices need the scene-lock map grown (PARAM_PAGES: destinations 0..29 use scene bytes).
 - MIDI-track LFOs and MIDI step counters (v0.1 is audio tracks only).

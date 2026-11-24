@@ -63,7 +63,7 @@ Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 
 Live SLIC publish (MOP-72) does **not** open `sdk/catalog.json`. Keep-safe
 Undo coexist WAV is **audibleProven** (MOP-135 / mop135 — onset Δ +860;
-peaks near-null); catalog pin still **SHUT** (MOP-152 / MOP-113). Twin
+peaks near-null); catalog pin still **SHUT** (MOP-162 / MOP-113). Twin
 without Screen Off softs UP+NO (MOP-76). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
 

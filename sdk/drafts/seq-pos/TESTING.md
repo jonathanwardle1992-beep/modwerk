@@ -89,10 +89,11 @@ moveq). Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 
 ### MOP-83 catalog gate (docs-only, no twin)
 
-Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Conflicts
-with Keep Play Modes on `0x400a2d6a` (`pm_audio_step` stock_guard) until a
-base-owned `ev_audio_step` lands; audible address-mode still open. Twin
-without Screen Off softs UP+NO until Keep returns (MOP-76). See
+Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Keep-safe
+Undo coexist WAV is **audibleProven** (MOP-157 / mop157 — onset Δ −254;
+peaks near-null); catalog pin still **SHUT** (MOP-162 / MOP-113). Base
+`ev_audio_step` landed (MOP-102); Play Modes dual-install Keep proof still
+open. Twin without Screen Off softs UP+NO until Keep returns (MOP-76). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-73 audio_step + after_store arm (docs note on 0.1.0-experimental)

@@ -1,5 +1,17 @@
 ﻿# Trig Prob testing
 
+### MOP-162 catalog gate (docs-only, no twin)
+
+After SPOS audible [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130),
+hub sync [#131](https://github.com/jonathanwardle1992-beep/modwerk/pull/131),
+and PROB USB miss [#132](https://github.com/jonathanwardle1992-beep/modwerk/pull/132)
+/ mop160: **8/9** peers are Keep-safe Undo **audibleProven**; #9 PROB USB
+ran (toast LCD OK; T1 words stuck `4000`; WAV peaks null) →
+**audibleProven false** (**not** 9/9). Catalog pin still **SHUT**
+(MOP-162 / MOP-113); never force-list `sdk/catalog.json`. Checklist:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+**No twin / Accept** in this tip; no invented audible claims.
+
 ### MOP-111 next audible fixture (pointer, tip-only)
 
 Concrete Keep-safe Undo audible protocol for lever **#9 PROB**: consolidates

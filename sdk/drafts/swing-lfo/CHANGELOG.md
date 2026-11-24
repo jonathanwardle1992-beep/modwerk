@@ -4,6 +4,12 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-162)
+
+- Tip-docs: point README / verify string at MOP-162 / MOP-113 catalog-gate
+  checklist (8/9 audibleProven; pin still **SHUT**; #9 PROB mop160 miss —
+  **not** 9/9). No USB twin / Accept / catalog force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-152)
 
 - Tip-docs: point README / verify string at MOP-152 / MOP-113 catalog-gate

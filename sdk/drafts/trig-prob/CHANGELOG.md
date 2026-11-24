@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-162)
+
+- Tip-docs honesty: after #130/#131, **8/9** peers audibleProven; #9 PROB
+  USB ran (mop160 / #132) — toast LCD OK; T1 words stuck `4000`; WAV
+  peaks null → **audibleProven false** (**not** 9/9); catalog pin still
+  **SHUT** — never force-list `sdk/catalog.json`. Cross-link MOP-162 /
+  MOP-113 checklist; README / TESTING pointers restated. No Accept; no
+  invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-160)
 
 - Keep-safe Undo queue #9 PROB on tip24 Keep (`eb667962…`/24) after SPOS

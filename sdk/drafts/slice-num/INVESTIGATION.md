@@ -109,7 +109,7 @@ base-owned destination table and audible confirmation before promotion.
 
 MOP-72 proved live SLIC publish under Undo. Keep-safe Undo coexist WAV is
 **audibleProven** (mop135 / #114 — onset Δ +860). That still does **not**
-open `sdk/catalog.json` — pin stays **SHUT** (MOP-152 / MOP-113). See
+open `sdk/catalog.json` — pin stays **SHUT** (MOP-162 / MOP-113). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 

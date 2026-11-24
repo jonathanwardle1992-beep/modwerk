@@ -17,7 +17,7 @@ Keep-safe Undo coexist WAV is **USB-audibleProven**
 mop135) — catalog listing stays **SHUT** until publishability criteria
 elsewhere are met (`tests.qualification` + owner review); do **not**
 force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
-[MOP-113 / MOP-152](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 Keep-safe audible protocol tip:
 [MOP-105 fixture](evidence/next-audible-fixture-mop105-2026-11-24.md)
 (queue lever #3 after MOP-100; catalog gate MOP-84). Coexist peeks cheat

@@ -114,7 +114,7 @@ conflicts once those modules are in-tree. Play Modes takes TRACK+UP/DOWN
 
 MOP-72 proved `tr+0x50` length publish under Undo. Keep-safe Undo coexist
 WAV is **audibleProven** (mop145 / #116 — onset Δ +526). That still does
-**not** open `sdk/catalog.json` — pin stays **SHUT** (MOP-152 / MOP-113).
+**not** open `sdk/catalog.json` — pin stays **SHUT** (MOP-162 / MOP-113).
 See `evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off
 softs UP+NO until Keep returns (MOP-76).
 
