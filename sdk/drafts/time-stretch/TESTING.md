@@ -1,5 +1,14 @@
 # Time Stretch testing
 
+### MOP-107 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#5 TSTR**: preflight
+peeks (`after_store`, `xs_tstr_w`, live SRC SETUP TSTR / `0x80000834`, dirty),
+WAV A/B compare plan, twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop107-2026-11-24.md`](evidence/next-audible-fixture-mop107-2026-11-24.md).
+Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
+in this tip; leaves mop104 TSPD, mop106 TLEN, and mop98 twin alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **TSTR is lever #5**. Shared note:

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Draft `time-stretch` (MOP-107): tip-only Keep-safe Undo audible protocol for
+  queue lever #5 TSTR — `evidence/next-audible-fixture-mop107-…` (preflight
+  peeks on live SRC SETUP / `after_store` / `xs_tstr_w`, WAV A/B compare plan,
+  MOP-76 twin trap). Links MOP-100 queue + MOP-84 catalog gate. No USB twin /
+  Accept / catalog pin; leaves mop104 TSPD, mop106 TLEN, and mop98 twin alone.
+
 - Draft `track-len` (MOP-106): tip-only Keep-safe Undo audible protocol for
   queue lever #4 TLEN — `evidence/next-audible-fixture-mop106-…` (preflight
   peeks on `after_store` / `tl_len_w` / `tr+0x50`, WAV A/B compare plan,
