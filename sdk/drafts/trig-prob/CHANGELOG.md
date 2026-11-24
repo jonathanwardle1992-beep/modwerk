@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-160)
+
+- Keep-safe Undo queue #9 PROB on tip24 Keep (`eb667962…`/24) after SPOS
+  (#130). Alone dest **30**, package **1122 B**, trigJmp + PMTR hit.
+  Toast LCD `T1 PROB 00%`/`100%` proven; words T1 stuck `4000` from load
+  (gate fail: drops ~+7k at both arms). WAV peaks ~null; onset Δ not
+  claimed without gate. Undo `[]`. **Audible not proven.** No Accept /
+  catalog pin. See `evidence/usb-audible-mop160-2026-11-24.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-151)
 
 - Tip-only post-SPOS handoff: after SPOS Undo peeks/WAV + Undo `[]` + Jon
