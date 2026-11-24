@@ -18,12 +18,13 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `catalog-gate-mop77-2026-11-24.md` | MOP-77: honest catalog furtherance — pin still forbidden; next fixture = LOOP OFF / trig-gated (warn Screen Off soft on twin) |
 | `usb-audible-mop78-2026-11-24.md` | MOP-78: LOOP OFF / FLEX fixture attempt; toast + counter gate reconfirmed; T1/hot USB peaks still identical — audible drop **not** proven |
 | `catalog-gate-mop79-2026-11-24.md` | MOP-79: honest catalog furtherance — pin still forbidden after LOOP OFF miss; next = different one-shot / sparse-trig fixture (warn Screen Off soft on twin) |
+| `usb-audible-mop80-2026-11-24.md` | MOP-80: sparse grid + LOOP OFF re-verify + live TRIG1; toast + counter gate reconfirmed; T1/hot peaks still identical — audible drop **not** proven |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
 isolated track), a filled `tests.qualification`, and publication OT UI.
 Measured cycles (MOP-55) and cfmeter load/stress (MOP-57, emulator) filled.
 SETUP PMTR=PROB, panel toast (including 00%), and counter-level fire-gate
-(MOP-74/75/78) are proven on `--dev` twins. USB capture works (WDM-KS); MOP-75
-and MOP-78 showed track energy without a PROB peak delta on FLEX/`RECORDING1`
-(including a LOOP OFF attempt). No catalog force-list.
+(MOP-74/75/78/80) are proven on `--dev` twins. USB capture works (WDM-KS); MOP-75,
+MOP-78, and MOP-80 showed track energy without a PROB peak delta on
+FLEX/`RECORDING1` (LOOP OFF + sparse/live attempts). No catalog force-list.
