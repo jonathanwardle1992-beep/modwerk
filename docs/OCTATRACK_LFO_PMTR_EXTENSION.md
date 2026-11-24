@@ -317,8 +317,10 @@ chord;
 
 ### Ordered remaining audible levers
 
-**Queue status (MOP-156 hub clarify after PHAS #126 audible; cross-links
-[MOP-155](#ordered-remaining-audible-levers) six-proven + [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150)):**
+**Queue status (MOP-158 hub sync seven audibleProven after PHAS #126;
+canonicalizes [MOP-156](#ordered-remaining-audible-levers) clarify +
+[MOP-155](#ordered-remaining-audible-levers) six-proven; next USB
+[MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150)):**
 
 | Status | Levers | Note |
 | --- | --- | --- |
@@ -359,7 +361,7 @@ cheap default between sessions.
 ### Landed audible tip fixtures (MOP-112 index)
 
 Tip-docs only. Paths are Keep-safe Undo **protocols** (peeks + WAV plan).
-MOP-156: #1–#7 **SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS** hold
+MOP-158: #1–#7 **SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS** hold
 separate **audibleProven** USB notes
 ([mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md) /
 [mop127](../sdk/drafts/track-speed-lfo/evidence/usb-audible-mop127-2026-11-24.md) /
@@ -386,8 +388,9 @@ Leave mop98 twin alone.
 
 ### Catalog gate checklist (MOP-113)
 
-Honest eligibility refresh (MOP-156) after PHAS Keep-safe Undo audible
-([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126); extends
+Honest eligibility refresh (MOP-158) after PHAS Keep-safe Undo audible
+([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126);
+canonicalizes [MOP-156](#ordered-remaining-audible-levers) /
 [MOP-155](#ordered-remaining-audible-levers)): claims for SWING
 ([#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) /
 [mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md)),
@@ -409,14 +412,14 @@ sheets are protocols only. Do **not** force-list. Leave mop98 twin alone.
 Cross-link: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) (Screen Off /
 empty-twin inventory + LFO drafts stay parked).
 
-**MOP-156 honesty (tip-docs; extends MOP-155 six-proven checklist):**
-SWING (#97 / mop125), TSPD (#101 / mop127), SLIC (#114 / mop135), TLEN
-(#116 / mop145), TSTR (#119 / mop147), RST (#123 / mop153), and PHAS
-(#126 / mop154) are **USB-audibleProven** under coexist Keep-safe Undo,
-but catalog listing remains **SHUT** until publishability criteria
-elsewhere are met — do not invent readiness. #8–#9 stay tip-ready **not**
-proven. Draft README / TESTING / catalog-gate pointers restated to match;
-draft ColdFire left alone.
+**MOP-158 honesty (tip-docs; supersedes MOP-155 six-proven; canonicalizes
+MOP-156 clarify):** SWING (#97 / mop125), TSPD (#101 / mop127), SLIC
+(#114 / mop135), TLEN (#116 / mop145), TSTR (#119 / mop147), RST (#123 /
+mop153), and PHAS (#126 / mop154) are **USB-audibleProven** under coexist
+Keep-safe Undo, but catalog listing remains **SHUT** until publishability
+criteria elsewhere are met — do not invent readiness. #8–#9 stay tip-ready
+**not** proven. Draft README / TESTING / catalog-gate pointers restated to
+match; draft ColdFire left alone.
 
 **Shared requirements (every lever, every session):**
 
@@ -511,8 +514,8 @@ stayed on RAM twin / inventory 0 — Project store note
    strengthen; alone dest **30** OK)
    — #8–#9 **tip-ready for USB** in
    [MOP-100 order](#audible-usb-queue-after-store-wire-tip-mop-100)
-   ([status table](#ordered-remaining-audible-levers); [MOP-155](#ordered-remaining-audible-levers)
-   six-proven lineage).
+   ([status table](#ordered-remaining-audible-levers); [MOP-158](#ordered-remaining-audible-levers)
+   seven-proven / [MOP-155](#ordered-remaining-audible-levers) lineage).
    SWING/TSPD/SLIC/TLEN/TSTR/RST/PHAS trial sheets remain
    [MOP-120](#first-lever-undo-trial-swing-after-keep-mop-120) /
    [MOP-126](#queue-2-undo-trial-tspd-after-swing-peeks-mop-126) /
@@ -1158,7 +1161,7 @@ dial-max **30** vs record **31** —
 [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md).
 TSTR is **audibleProven** on [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) /
 [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md)
-(onset Δ +1903; hub [MOP-155](#ordered-remaining-audible-levers)). Do **not**
+(onset Δ +1903; hub [MOP-158](#ordered-remaining-audible-levers)). Do **not**
 invent further RST claims in this handoff — RST claim is
 [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) /
 [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md)
@@ -1273,7 +1276,7 @@ next lever after queue #6 **RST**. Once RST Keep-safe Undo finishes —
 [MOP-131 peeks/WAV](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131)
 → claim [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) /
 [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md)
-(onset Δ +571; hub [MOP-155](#ordered-remaining-audible-levers)) → Undo →
+(onset Δ +571; hub [MOP-158](#ordered-remaining-audible-levers)) → Undo →
 inventory `[]` → **ASK JON power-cycle** — the **next USB** is queue #7
 **PHAS**:
 [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) tip; prefer
@@ -1407,7 +1410,9 @@ Do **not** invent SPOS address-mode audible claims here. Catalog gate stays
 ([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). No Accept / lifecycle /
 force-list `sdk/catalog.json`. Leave sibling drafts alone. Queue lineage:
-[MOP-155](#ordered-remaining-audible-levers) / [MOP-156 status](#ordered-remaining-audible-levers).
+[MOP-158 status](#ordered-remaining-audible-levers) (canonicalizes
+[MOP-156](#ordered-remaining-audible-levers) /
+[MOP-155](#ordered-remaining-audible-levers)).
 
 **Handoff (after PHAS session):**
 
@@ -1685,7 +1690,8 @@ queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
    [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126); levers
    **#8–#9 tip-ready for USB** — ordered queue in
    [Audible USB queue after store-wire tip (MOP-100)](#audible-usb-queue-after-store-wire-tip-mop-100)
-   / [MOP-156 status](#ordered-remaining-audible-levers) (extends
+   / [MOP-158 status](#ordered-remaining-audible-levers) (canonicalizes
+   [MOP-156](#ordered-remaining-audible-levers) /
    [MOP-155](#ordered-remaining-audible-levers)). Catalog still closed.)
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.
