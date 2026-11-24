@@ -1,5 +1,12 @@
 # Swing LFO testing
 
+### MOP-84 catalog gate (docs-only, no twin)
+
+Byte publish (MOP-71) does **not** open `sdk/catalog.json`. Audible swing
+still open. Next: Undo fixture where SWING moves timing vs stock. Twin
+without Screen Off softs UP+NO (MOP-76). See
+`evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
+
 ### MOP-71 peer after_store publish (docs note on 0.1.0-experimental)
 
 Tip after #43: contribute ABI 2 wires `sw_on_store` as `after_store`. Keep-safe

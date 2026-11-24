@@ -92,6 +92,13 @@ PMTR=TSPD. A future base `ev_after_lfo` remains the right shared fix.
 | Modulation | LFO SETUP → PMTR = TSPD |
 | PER TRACK | Per-track publish is audible when scale mode is PER TRACK; under NORMAL the pattern scale still wins until the musician switches (documented limit) |
 
+## Catalog / publish ceiling (MOP-84)
+
+MOP-71 proved `ts_on_store` → `tr+0x51` under Undo. That does **not** open
+`sdk/catalog.json`. Audible TSPD / PER TRACK remains the publish gate. See
+`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Still to measure (**fill**)
 
 - Confirm `0x4000d07a` 6-byte store span stock_guard and wire **ts_lfo_store** (code ready; Seq Reset defers the same site until confirmed).

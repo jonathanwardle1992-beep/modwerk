@@ -105,6 +105,13 @@ evidence stub (`unit.s`); 4-byte lea-only rejoins at `0x4000d046` reboot
 this unit. Full draft (`unit.full.s`, index 32 + publish) still needs a
 base-owned destination table and audible confirmation before promotion.
 
+## Catalog / publish ceiling (MOP-84)
+
+MOP-72 proved live SLIC publish under Undo. That does **not** open
+`sdk/catalog.json`. Audible slice addressing remains the publish gate. See
+`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Open questions
 
 - Exact stock SLIC value range / OFF encoding (clamp 0..63 provisional).

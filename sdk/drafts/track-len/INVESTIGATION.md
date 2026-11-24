@@ -110,6 +110,13 @@ conflicts once those modules are in-tree. Play Modes takes TRACK+UP/DOWN
 3. Confirm MIDI engine lea if audio-only is lifted.
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
 
+## Catalog / publish ceiling (MOP-84)
+
+MOP-72 proved `tr+0x50` length publish under Undo. That does **not** open
+`sdk/catalog.json`. Audible TLEN remains the publish gate. See
+`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `TLEN`.
