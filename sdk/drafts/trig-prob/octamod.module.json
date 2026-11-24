@@ -76,7 +76,7 @@
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
       "FM Synth po_lfo3b sits at 0x4000d03a pad 8; base owns dest lea 0x4000d042 (mw_lfo_pmtr_dest).",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
-      "MOP-58 wires FUNC+TRACK+LEVEL (TRACK 0x40040250 + LEVEL 0x4004eb24 pad_to=8). MOP-59/60/63 DESKTOP Undo: toast proven (incl. T1 PROB 00%); audible MAIN drop not proven — MOP-63 pattern scan still sees frozen trig counter (see evidence/usb-audible-mop63-2026-11-23.md)."
+      "MOP-58 wires FUNC+TRACK+LEVEL (TRACK 0x40040250 + LEVEL 0x4004eb24 pad_to=8). MOP-59/60/63 DESKTOP Undo: toast proven (incl. T1 PROB 00%). MOP-74/75: package hit/keep/drop counters prove tp_trig traffic + 00%/100% gate; MOP-75 MAIN/track WAV peaks did not move with PROB on FLEX/RECORDING1 — audible drop not proven; no sdk/catalog.json pin (see evidence/usb-audible-mop75-2026-11-24.md)."
     ]
   },
   "resources": {
