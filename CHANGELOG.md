@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Octatrack LFO PMTR peers (MOP-100): single ordered audible USB queue after
+  MOP-96 store-wire tip (`faeda6ce`) — SWING → TSPD → SLIC → TLEN → TSTR →
+  RST → PHAS → SPOS → PROB — with Keep-safe Undo order protecting tip24
+  Screen Off / Mute Modes and the MOP-76 twin trap. Cross-links MOP-81/83/84/86/90
+  catalog gates (no force-list); links MOP-97/#69 histogram and MOP-91/#67
+  stuck-sample without duplicating them; PHAS points at MOP-89 fixture and
+  links MOP-99 remapper tip (no duplicate); SPOS links MOP-92/MOP-101 design.
+  Short TESTING pointers on the nine drafts. No USB twin / Accept / catalog pin.
+
 - Draft `seq-pos` (MOP-101): tip design for smallest base `ev_audio_step`
   remapper — SPOS + Play Modes only (`call` at `0x400a2d6a`, rejoin
   `0x400a2d74`, orders 40/50); links MOP-92 + MOP-99 (PHAS off list). No USB

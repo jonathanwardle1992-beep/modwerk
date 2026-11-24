@@ -1,5 +1,14 @@
 ﻿# Trig Prob testing
 
+### MOP-100 audible USB queue (pointer)
+
+Ordered Keep-safe Undo queue after MOP-96: **PROB is lever #9** (last —
+histogram + stuck-sample). **Link only:** [MOP-97 / #69 histogram](evidence/tp-trig-histogram-plan-mop97-2026-11-24.md)
+(leave #69 alone); [MOP-91 / #67 stuck-sample](evidence/protocol-mop91-stuck-sample-2026-11-24.md)
+→ MOP-98. Catalog gates MOP-81/86/90 stay closed. Shared note:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
+No twin / Accept / force-list in this tip pass.
+
 ## Publish ceiling (2026-11-22 / 23)
 
 Parked under `sdk/drafts/trig-prob/` (same pattern as #12 / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into

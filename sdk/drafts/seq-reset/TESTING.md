@@ -1,5 +1,11 @@
 # Seq Reset testing
 
+### MOP-100 audible USB queue (pointer)
+
+Ordered Keep-safe Undo queue after MOP-96: **RST is lever #6**. Shared note:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
+No twin / Accept / force-list in this tip pass.
+
 ### MOP-96 store-claim hygiene (docs-only, no twin)
 
 Manifest docstring leftover “Deferred store… not wired” corrected to match
