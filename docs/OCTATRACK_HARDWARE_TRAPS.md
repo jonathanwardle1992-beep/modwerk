@@ -437,6 +437,7 @@ Same trap for alone `track-speed-lfo` dest **34** (MOP-67/69); queue #2
 Keep-safe Undo prefers coexist MWMS —
 [MOP-126 TSPD trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
 Same for alone `slice-num` dest **32**; queue #3 prefers coexist —
+[MOP-141 SLIC peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-slic-coexist-peeks-cheat-mop-141) →
 [MOP-128 SLIC trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
 Same trap for alone `track-len` dest **35**; queue #4 Keep-safe Undo
 prefers coexist MWMS —
@@ -532,13 +533,15 @@ authorization. Hub after Jon PC: coexist dial-max for dest **31–38**
 [MOP-122](OCTATRACK_LFO_PMTR_EXTENSION.md#alone-dial-max-30-vs-dest-33-mop-122);
 [ordered queue / MOP-136](OCTATRACK_LFO_PMTR_EXTENSION.md#ordered-remaining-audible-levers))
 and **next USB = #3 SLIC**
-([MOP-128](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128);
+([MOP-141 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-slic-coexist-peeks-cheat-mop-141) →
+[MOP-128](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128);
 SWING+TSPD already **audibleProven**, SLIC tip-ready only). Operator /
 resume / peeks:
 [Screen Off soft after RAM twins (MOP-116)](OCTATRACK_LFO_PMTR_EXTENSION.md#screen-off-soft-after-ram-twins-mop-76),
 [MOP-118 tip24 inventory](OCTATRACK_LFO_PMTR_EXTENSION.md#tip24-inventory-mop-118),
 [MOP-114 resume](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-twin-resume-after-power-cycle-mop-114),
-[MOP-117 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117).
+[MOP-117 peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#keep-safe-undo-peeks-sheet-mop-117),
+[MOP-141 SLIC coexist peeks](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-slic-coexist-peeks-cheat-mop-141).
 
 **MWMS whole-set baseline is the MWS1 journal digest, not the base hash.**
 On an empty `--dev` twin, `status` / Identify may show `active` equal to the

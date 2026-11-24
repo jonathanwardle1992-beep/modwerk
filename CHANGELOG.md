@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-141): one-page Keep-safe Undo **peeks** cheat for queue #3
+  SLIC under coexist MWMS (dest **32**) — mop117-style; USB operator path
+  after Jon PC unmistakable (peeks → MOP-128 WAV). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + mop105 / slice-num TESTING /
+  evidence README + HARDWARE_TRAPS next-USB pointers. Tip-docs only; no
+  USB twin / Accept / catalog force-list; leave siblings alone; no
+  invented audible claims.
+
 - Docs (MOP-140): honest SWING + TSPD catalog status — USB-audibleProven
   under coexist Keep-safe Undo (#97 / mop125, #101 / mop127), but catalog
   listing stays **SHUT** until publishability criteria elsewhere are met;
