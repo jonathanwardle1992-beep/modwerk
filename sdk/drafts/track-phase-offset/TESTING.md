@@ -1,5 +1,11 @@
 # Track Phase Offset testing
 
+### MOP-82 archive ColdFire assemble (docs note on 0.1.0-experimental)
+
+Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`
+(dbra→subq/bpl, movem lea-frame, lsr.l, addi.l). Linked `unit.s` unchanged.
+Cloud only — no USB twin. No catalog pin.
+
 ### MOP-83 catalog gate (docs-only, no twin)
 
 Bias/counter proof (MOP-74) does **not** open `sdk/catalog.json`. Audible PHAS

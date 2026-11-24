@@ -27,6 +27,10 @@
 | Site plan: INVESTIGATION.md. Addresses from octabam LFO.md and
 | playmodes/adapter.c (OS 1.40C).
 
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no addi.b, no immediate-to-indexed memory, no >±32K An displacement.
+| Archive only — linked production unit is unit.s (lea-free contribute).
+
         .text
         .global tl_dest_audio, tl_lfo_store, tl_level, tl_off, tl_init
         .global tl_apply, tl_map_len, tl_pattern, tl_arm, tl_read_len
@@ -55,7 +59,8 @@ tl_init:
 1:      clr.b   (%a0)+
         clr.w   (%a1)+
         move.b  #16,(%a2)+
-        dbra    %d0,1b
+        subq.l  #1,%d0
+        bpl.s   1b
         rts
 
 | ---- d0=value 0..127 -> d0=length 1..64 --------------------------------
@@ -70,7 +75,8 @@ tl_map_len:
 
 | ---- a0 = playing pattern ----------------------------------------------
 tl_pattern:
-        movem.l %d0-%d2,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d0-%d2,(%sp)
         moveq   #0,%d1
         move.b  (SEQ_BANK).l,%d1
         move.l  #BANK_STRIDE,%d2
@@ -83,16 +89,21 @@ tl_pattern:
         move.l  #BANK_BLOB,%d0
         add.l   %d1,%d0
         move.l  %d0,%a0
-        movem.l (%sp)+,%d0-%d2
+        movem.l (%sp),%d0-%d2
+        lea     12(%sp),%sp
         rts
 
 | ---- d0=track -> d0=current stock length byte (1..64, default 16) ------
 tl_read_len:
-        movem.l %d1/%a0,-(%sp)
+        lea     -8(%sp),%sp
+        movem.l %d1/%a0,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d1
         bsr.w   tl_pattern
-        tst.b   PAT_SCALE_MODE(%a0)
+        lea     (%a0),%a1
+        move.l  #PAT_SCALE_MODE,%d0
+        adda.l  %d0,%a1
+        tst.b   (%a1)
         beq.s   .pat
         move.l  #AUDIO_TRACK,%d0
         mulu.l  %d0,%d1
@@ -101,19 +112,25 @@ tl_read_len:
         move.b  TRK_LENGTH(%a0),%d0
         bra.s   .clamp
 .pat:   moveq   #0,%d0
-        move.b  PAT_LENGTH(%a0),%d0
+        lea     (%a0),%a1
+        move.l  #PAT_LENGTH,%d1
+        adda.l  %d1,%a1
+        move.b  (%a1),%d0
 .clamp: tst.l   %d0
         bne.s   1f
         moveq   #16,%d0
 1:      cmpi.l  #MAX_LEN,%d0
         bls.s   2f
         moveq   #MAX_LEN,%d0
-2:      movem.l (%sp)+,%d1/%a0
+2:
+        movem.l (%sp),%d1/%a0
+        lea     8(%sp),%sp
         rts
 
 | ---- d0=track, d1=length 1..64: write into playing pattern -------------
 tl_write_len:
-        movem.l %d0-%d2/%a0,-(%sp)
+        lea     -16(%sp),%sp
+        movem.l %d0-%d2/%a0,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d2                 | track
         move.l  %d1,%d0                 | length
@@ -124,7 +141,10 @@ tl_write_len:
         moveq   #16,%d0
 2:      move.l  %d0,%d1                 | clamped length
         bsr.w   tl_pattern              | a0 = pattern (d2 still track)
-        tst.b   PAT_SCALE_MODE(%a0)
+        lea     (%a0),%a1
+        move.l  #PAT_SCALE_MODE,%d0
+        adda.l  %d0,%a1
+        tst.b   (%a1)
         beq.s   .wnorm
         move.l  %d2,%d0
         move.l  #AUDIO_TRACK,%d2
@@ -132,19 +152,27 @@ tl_write_len:
         adda.l  %d0,%a0
         move.b  %d1,TRK_LENGTH(%a0)
         bra.s   .wdone
-.wnorm: move.b  %d1,PAT_LENGTH(%a0)
-.wdone: movem.l (%sp)+,%d0-%d2/%a0
+.wnorm:
+        lea     (%a0),%a1
+        move.l  #PAT_LENGTH,%d0
+        adda.l  %d0,%a1
+        move.b  %d1,(%a1)
+.wdone:
+        movem.l (%sp),%d0-%d2/%a0
+        lea     16(%sp),%sp
         rts
 
 | ---- d0=track: arm enable; capture saved + seed live word once ---------
 tl_arm:
-        movem.l %d1-%d2/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d1-%d2/%a0,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d2                 | track
         lea     tl_en,%a0
         tst.b   (%a0,%d2.l)
         bne.s   .already
-        move.b  #1,(%a0,%d2.l)
+        moveq   #1,%d1
+        move.b  %d1,(%a0,%d2.l)
         move.l  %d2,%d0
         bsr.w   tl_read_len             | d0 = current length
         lea     tl_saved,%a0
@@ -159,12 +187,14 @@ tl_arm:
         lea     tl_len_w,%a0
         move.w  %d1,(%a0,%d2.l*2)
 .already:
-        movem.l (%sp)+,%d1-%d2/%a0
+        movem.l (%sp),%d1-%d2/%a0
+        lea     12(%sp),%sp
         rts
 
 | ---- d0=track: if enabled, map live word and write length --------------
 tl_apply:
-        movem.l %d1-%d2/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d1-%d2/%a0,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d2                 | track
         lea     tl_en,%a0
@@ -172,13 +202,15 @@ tl_apply:
         beq.s   .skip
         lea     tl_len_w,%a0
         move.w  (%a0,%d2.l*2),%d1
-        lsr.w   #8,%d1
+        lsr.l   #8,%d1
         move.l  %d1,%d0
         bsr.w   tl_map_len
         move.l  %d0,%d1                 | length
         move.l  %d2,%d0                 | track
         bsr.w   tl_write_len
-.skip:  movem.l (%sp)+,%d1-%d2/%a0
+.skip:
+        movem.l (%sp),%d1-%d2/%a0
+        lea     12(%sp),%sp
         rts
 
 | ---- LFO dest lea replacement (audio engine) ---------------------------
@@ -212,7 +244,8 @@ tl_dest_audio:
 | Exact displace length / rejoin from fill_guards.py.
 tl_lfo_store:
         move.w  %d0,(%a1)
-        movem.l %d0-%d1/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d0-%d1/%a0,(%sp)
         lea     tl_len_w,%a0
         cmpa.l  %a0,%a1
         blo.s   .done
@@ -224,19 +257,22 @@ tl_lfo_store:
         sub.l   %a0,%d0
         asr.l   #1,%d0                  | track index
         bsr.w   tl_apply
-.done:  movem.l (%sp)+,%d0-%d1/%a0
+.done:
+        movem.l (%sp),%d0-%d1/%a0
+        lea     12(%sp),%sp
         jmp     (0x4000d07c).l          | provisional; confirm with OS
 
 | ---- FUNC+TRACK+LEVEL: set TLEN and enable -----------------------------
 | d0 = track 0..7, d1 = signed encoder delta.
 tl_level:
-        movem.l %d2-%d4/%a0-%a1,-(%sp)
+        lea     -20(%sp),%sp
+        movem.l %d2-%d4/%a0-%a1,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d4
         bsr.w   tl_arm
         lea     tl_len_w,%a1
         move.w  (%a1,%d0.l*2),%d2
-        lsr.w   #8,%d2
+        lsr.l   #8,%d2
         andi.l  #0x7f,%d2
         add.l   %d1,%d2
         bpl.s   1f
@@ -256,7 +292,7 @@ tl_level:
         lea     tl_toast,%a0
         move.b  #'T',(%a0)+
         move.b  %d4,%d1
-        addi.b  #'1',%d1
+        addi.l  #'1',%d1
         move.b  %d1,(%a0)+
         move.b  #' ',(%a0)+
         move.b  #'T',(%a0)+
@@ -268,25 +304,27 @@ tl_level:
         move.w  %d3,%d2
         divu.w  #10,%d2
         move.w  %d2,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
         clr.w   %d2
         swap    %d2
         move.w  %d2,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
         clr.b   (%a0)
         pea     40
         pea     tl_toast
         jsr     (NOTIFY).l
         addq.l  #8,%sp
-        movem.l (%sp)+,%d2-%d4/%a0-%a1
+        movem.l (%sp),%d2-%d4/%a0-%a1
+        lea     20(%sp),%sp
         rts
 
 | ---- FUNC+TRACK+NO: restore saved length and disable -------------------
 | d0 = track 0..7
 tl_off:
-        movem.l %d1-%d2/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d1-%d2/%a0,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d2
         lea     tl_en,%a0
@@ -301,7 +339,7 @@ tl_off:
 .toast: lea     tl_toast,%a0
         move.b  #'T',(%a0)+
         move.b  %d2,%d1
-        addi.b  #'1',%d1
+        addi.l  #'1',%d1
         move.b  %d1,(%a0)+
         move.b  #' ',(%a0)+
         move.b  #'T',(%a0)+
@@ -317,7 +355,8 @@ tl_off:
         pea     tl_toast
         jsr     (NOTIFY).l
         addq.l  #8,%sp
-        movem.l (%sp)+,%d1-%d2/%a0
+        movem.l (%sp),%d1-%d2/%a0
+        lea     12(%sp),%sp
         rts
 
         .bss

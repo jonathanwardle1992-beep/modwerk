@@ -526,6 +526,18 @@ immediate into a data register first (`moveq #1,%d1` then
 immediate stores remain fine. Caught on tip `swing-lfo` /
 `track-speed-lfo` `unit.s` (MOP-65), 23 November 2026.
 
+**Archive `unit.full.s` peers need the same ColdFire ISA subset as
+linked `unit.s`.** Classic `dbra`, predecrement/postincrement `movem`,
+`lsr.w` / `addi.b`, and An displacements outside ±32K all fail
+`-mcpu=54455`. Use `subq.l`/`bpl`, `lea -N(%sp)` + `movem …,(%sp)`,
+`lsr.l` / `addi.l`, and `adda.l #off` for large pattern offsets
+(`PAT_LENGTH` / `PAT_SCALE_MODE` at `+0x8e53`/`+0x8e55`). Preserve a
+live scratch register when replacing immediate-to-indexed (do not
+clobber an encoder delta still needed for the next add). MOP-82 ported
+`seq-pos`, `track-phase-offset`, `slice-num`, `track-len`, and
+`time-stretch` archives; linked production units were already green
+(MOP-65/66).
+
 **A non-zero popup pointer does not mean FX SETUP is open.** `0x460d175c`
 points at a popup object shared by MIXER, TEMPO and other dialogs. Check its
 open flag and SETUP's geometry before calling the FX window's draw. A

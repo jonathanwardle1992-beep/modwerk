@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-82)
+
+- Archive `unit.full.s` ColdFire assemble: dbra→subq/bpl, movem lea-frame,
+  lsr.l / addi.l, immediate-to-indexed via moveq (scratch preserved), and
+  (track-len) `PAT_*` via `adda.l` for >±32K An displacement. Linked `unit.s`
+  unchanged. Cloud assemble only — no USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — 2026-11-22
 
 - Draft: per-track sequencer position as LFO PMTR destination SPOS (index 37), FUNC+TRACK+LEVEL enable/edit, FUNC+TRACK+NO to follow stock playhead, and tick audio step address remap.
