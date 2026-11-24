@@ -3,11 +3,19 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-179)
+
+- Keep-safe measured / load / stress dig (mop170): ot_emu PC-watch worst
+  **752** (matches static); CF METER page-2 load 287.8/287.8 µs idle 0;
+  stress ILLEGAL ~30.8 s (not ≥60 s REACHED); Undo `[]`; Keep tip24 after
+  Jon PC; no Accept. Evidence `usb-cycles-mop179-2026-11-24.md`;
+  `performance.json` filled. Catalog SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-180)
 
 - Tip-docs hub sync after mop178 cycles static **752**: catalog-gate +
   remaining-gate tables now show cycles **Partial** (`static=752`;
-  measured/load/stress still null); words-move / qualification / toast
+  measured/load/stress later mop179); words-move / qualification / toast
   pages still open; catalog still **SHUT**. Hub MOP-180; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
   force-list; no invented readiness.

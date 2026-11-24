@@ -6,7 +6,8 @@ After mop178 ColdFire cycles static **752**: consolidate remaining gates —
 dual-install inventory+remapper **Proven**; words-move still **Open** /
 frozen tip remapper; SETUP label **Proven**; toast pages **USB miss** /
 still **Open**; `tests.qualification` **Not started** (recipe tip only);
-cycles **Partial** (`static=752`; measured/load/stress still **null**);
+cycles **Partial** at that stamp (`static=752`; measured/load/stress then
+null — filled by [MOP-179](#mop-179-coldfire-cycles-measured--load--stress-dig-docs-note-on-010-experimental));
 catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
 Prior stamp:
@@ -32,11 +33,20 @@ Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
 
+### MOP-179 ColdFire cycles measured / load / stress dig (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin Undo `[]` → Jon PC → Keep tip24. ot_emu PC-watch
+worst **752** (matches static); CF METER page-2 load stock/module
+longest **287.8** / **287.8** µs (idle 0); stress **ILLEGAL** ~30.8 s
+(not ≥60 s REACHED). No Accept. Evidence:
+[`evidence/usb-cycles-mop179-2026-11-24.md`](evidence/usb-cycles-mop179-2026-11-24.md);
+[`evidence/performance.json`](evidence/performance.json). Catalog **SHUT**.
+
 ### MOP-178 ColdFire cycles USB dig (docs note on 0.1.0-experimental)
 
 Keep tip24 → tip twin → tip dual → remapper `4ef940ac7942`; host
 `unit.s` object dump → `cycles.static = 752` (39+8)×16. Measured /
-cfmeter / stress still **null**. Undo `[]`; no Accept. Evidence:
+cfmeter / stress filled later by mop179. Undo `[]`; no Accept. Evidence:
 [`evidence/usb-cycles-mop178-2026-11-24.md`](evidence/usb-cycles-mop178-2026-11-24.md).
 Catalog stays **SHUT**.
 
@@ -313,16 +323,22 @@ by omitting the module or pressing FUNC+TRACK+NO per track.
 
 ## Performance
 
-Not run. Concrete recipe (MOP-170 tip, expands MOP-168 §2):
-[`evidence/cycles-performance-plan-mop170-2026-11-24.md`](evidence/cycles-performance-plan-mop170-2026-11-24.md)
-— compose unblock, static ×16 on `sp_map` (+ wrapper), ot_emu PC-watch,
-cfmeter stock-vs-module flood, ≥60 s stress (PROB mop55/mop57 shape; cite
-only). When measuring, start from
-`npm run perf:audit -- template coldfire`, write
-`evidence/performance.json` for `seq-pos@0.1.0-experimental`, and
-`npm run perf:audit -- check` it. Worst case should be one map per
-enabled audio track step plus the redirected lea per LFO frame when
-PMTR=SPOS. ColdFire frame 362.8 µs. Never invent numbers.
+| Field | Value | Notes |
+| --- | ---: | --- |
+| `cycles.static` | **752** | mop178 object dump (39+8)×16 |
+| `cycles.measured` | **752** | mop179 ot_emu PC-watch worst (on_0 / on_127) |
+| `cycles.budget` | **4790** | 10% of 362.8 µs @ 132 MHz |
+| `load.stockLongestUs` | **287.8** | mop179 page-2 watch-mem (4 cycles) |
+| `load.moduleLongestUs` | **287.8** | same flood; Δ 0 with address mode off |
+| `load.*IdlePercent` | **0.0** / **0.0** | no CF METER IDLE |
+| stress ≥60 s | **incomplete** | ILLEGAL at Part call ~30.8 s (mop179) |
+
+Recipe:
+[`evidence/cycles-performance-plan-mop170-2026-11-24.md`](evidence/cycles-performance-plan-mop170-2026-11-24.md).
+Dig:
+[`evidence/usb-cycles-mop179-2026-11-24.md`](evidence/usb-cycles-mop179-2026-11-24.md).
+Record: [`evidence/performance.json`](evidence/performance.json). Emulator
+≠ chip. Full stress REACHED still open.
 
 ## Qualification stub
 

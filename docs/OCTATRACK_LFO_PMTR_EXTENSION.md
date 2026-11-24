@@ -1844,9 +1844,9 @@ on tip twin `775d9322…` / tip dual / remapper `4ef940ac7942`. Host
 `m68k-elf-as -mcpu=54455 --defsym MODWERK_EVENTS=1` + `objdump -d` on
 `unit.s`: address-on `sp_map` **39** + `sp_ev_audio_step` **8** = **47**
 authored → **`cycles.static = 752`** (×16). Object-only unlinked — not a
-linked remix objdump. **ot_emu PC-watch / cfmeter load / ≥60 s stress not
-run** — `measured` / load / stress stay **null**; `perf:audit` still fails
-those rows. Undo `[]`; no Accept. Catalog **SHUT**. Evidence:
+linked remix objdump. ot_emu PC-watch / cfmeter load / stress filled by
+[MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179). Undo `[]`;
+no Accept. Catalog **SHUT**. Evidence:
 [`usb-cycles-mop178-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md).
 
 **Sources:** recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
@@ -1854,6 +1854,29 @@ stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
 tip remapper [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
 PROB pattern cite-only
 [mop55](../sdk/drafts/trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gates [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180);
+dig [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179).
+
+### SPOS ColdFire cycles measured / load / stress dig (MOP-179)
+
+Keep-safe dig against [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170)
+after [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178) static **752**. Tip
+twin Undo `[]` → Jon PC → Keep tip24. ot_emu `--mkii` PC-watch on private
+`test/seq-pos` BUILD=94: worst event **47** authored → **`cycles.measured =
+752`** (matches static); budget **4790**. CF METER page-2 `--watch-mem`
+load (block-dump T8 silent on this NOPROJ): stock/module longest **287.8** /
+**287.8** µs; idle **0.0** / **0.0**. Stress attempted 62 s; Part
+`callAsMain` ended **ILLEGAL** at ~30.8 s (`hangs=1`) — not a ≥60 s REACHED
+soak. No Accept. Catalog **SHUT**. Evidence:
+[`usb-cycles-mop179-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md);
+[`performance.json`](../sdk/drafts/seq-pos/evidence/performance.json).
+
+**Sources:** recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
+static dig [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178);
+PROB cite-only
+[mop55](../sdk/drafts/trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md) /
+[mop57](../sdk/drafts/trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 gates [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180).
 
@@ -1970,25 +1993,26 @@ paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
 
 Tip-docs only. Hub sync after [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178)
 ColdFire cycles USB dig (`cycles.static = 752`) — consolidate remaining
-gates vs catalog **SHUT**; do **not** invent readiness, measured/load/
-stress numbers, or a catalog pin. Do **not** boot twin, Accept, lifecycle,
-or force-list `sdk/catalog.json`. Leave PROB / sibling drafts alone. No USB
-this pass.
+gates vs catalog **SHUT**; do **not** invent readiness or a catalog pin.
+Measured/load filled by [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179);
+≥60 s stress soak still open. Do **not** boot twin, Accept, lifecycle, or
+force-list `sdk/catalog.json`. Leave PROB / sibling drafts alone.
 
-| Gate | Status after mop178 |
+| Gate | Status after mop178 / mop179 |
 | --- | --- |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — outline [MOP-168](#spos-qualification-stub-fill-path-mop-168); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
-| Measured cycles (`performance.json`) | **Partial** — `static=752` object dump [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178); measured/load/stress still **null** (recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170)) |
+| Measured cycles (`performance.json`) | **Partial** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress soak still open (ILLEGAL ~30.8 s); static dig [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) (SRC/LEV / DISARM ALL; no publication toast PNGs) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** cycles dig
-[mop178](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md);
+[mop178](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md) /
+[mop179](../sdk/drafts/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md);
 stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
 toast miss
 [mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
