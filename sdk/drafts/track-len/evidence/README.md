@@ -12,7 +12,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop145-2026-11-24.md` | MOP-145: coexist WAV A/B — PMTR 35, peeks pass, onset Δ +526 (audibleProven; peaks near-null) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
-MOP-129 tip executed as MOP-145 USB Undo (coexist MWMS). Next after Jon PC:
-queue #5 TSTR. Catalogue still needs measured cycles, filled
-`tests.qualification`, and publication review. Catalog pin still forbidden
-(MOP-84).
+MOP-129 tip executed as MOP-145 USB Undo (coexist MWMS). Post-TLEN
+handoff (tip-only): after TLEN peeks/WAV + Undo `[]` + Jon PC, next USB
+is #5 TSTR —
+[MOP-146](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-tlen-handoff-to-queue-5-tstr-mop-146).
+Catalogue still needs measured cycles, filled `tests.qualification`, and
+publication review. Catalog pin still forbidden (MOP-84).

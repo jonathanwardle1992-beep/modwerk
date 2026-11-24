@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-146): clear post-TLEN handoff — after TLEN Undo peeks/WAV +
+  Undo `[]` + Jon PC, **next USB = queue #5 TSTR** (MOP-130 tip; coexist
+  dest **38**). Hub one short section + cross-links in
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` / HARDWARE_TRAPS / track-len +
+  time-stretch TESTING. Tip-docs only; no USB twin / Accept / catalog
+  force-list; no invented audible claims.
+
 - Docs (MOP-144): clear post-RST handoff — after RST Undo peeks/WAV +
   Undo `[]` + Jon PC, **next USB = queue #7 PHAS** (MOP-132 tip; coexist
   dest **36**). Hub one short section + cross-links in

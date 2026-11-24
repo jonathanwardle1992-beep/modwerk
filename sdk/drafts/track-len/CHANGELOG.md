@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-146)
+
+- Tip-only post-TLEN handoff pointer: after TLEN Undo peeks/WAV + Undo `[]`
+  + Jon PC, next USB is queue #5 TSTR (MOP-130 tip; coexist dest **38**).
+  Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-146). No USB twin /
+  Accept / catalog pin; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-145)
 
 - Keep-safe Undo coexist WAV A/B after mop129 tip: PMTR **35**, peeks
@@ -71,4 +78,3 @@ added when the module is catalog-listed.
 - Not listed in the configurator yet: stock_guard spans, native packages, emulator and hardware evidence are still required. Enable/length words are DRAM-only in this draft (do not survive reboot).
 - Parked under sdk/drafts/track-len/ (not sdk/octabam/modules/) until stock_guard spans, packages and evidence exist.
 - MOP-16 (22 Nov 2026): fill_guards from local 1.40C; ColdFire pad_to=8 dest stub in unit.s; private USB package 282 B `5bb5352f…`; 10 s RAM trial + Undo on base `6d23e888…`. No Keep / no force-list. Production TLEN=35 logic retained in unit.full.s (pad_to=8 rejoin). Audible/panel behaviour not observed.
-

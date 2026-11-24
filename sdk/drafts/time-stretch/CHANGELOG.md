@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-146)
+
+- Tip-only post-TLEN handoff: after TLEN Undo peeks/WAV + Undo `[]` + Jon
+  PC, next USB is queue #5 TSTR (MOP-130 tip; coexist dest **38**). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-146). No USB twin / Accept /
+  catalog pin; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-130)
 
 - Tip-only executable Keep-safe Undo trial sheet for queue #5 TSTR — after
