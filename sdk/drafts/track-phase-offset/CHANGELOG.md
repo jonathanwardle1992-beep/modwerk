@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-109)
+
+- Tip-only Keep-safe Undo audible protocol for lever #7 PHAS:
+  `evidence/next-audible-fixture-mop109-2026-11-24.md` (preflight peeks on
+  `po_fire` / fire-time Detour, `after_store` → `po_on_store`, bias probes;
+  WAV A/B compare plan; MOP-76 twin trap). Links MOP-100 queue + MOP-89
+  fixture + MOP-99 remapper relation + MOP-83 catalog gate. No USB twin /
+  Accept / catalog pin; leaves other audible-prep siblings alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-99)
 
 - Parallel to #68 / MOP-92 `ev_audio_step` remapper design: PHAS stays off the

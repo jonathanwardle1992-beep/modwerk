@@ -6,7 +6,8 @@ print(
 )
 print(
     "track-phase-offset: lea-free after MOP-61; base owns 0x4000d042; "
-    "MOP-73 fire-time; MOP-74 bias probes; audible energy still open"
+    "MOP-73 fire-time; MOP-74 bias probes; audible energy still open "
+    "(MOP-109 fixture tip; MOP-83 gate closed)"
 )
 print(
     "track-phase-offset: MOP-99 — not an ev_audio_step remapper "

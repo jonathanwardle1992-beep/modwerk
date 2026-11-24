@@ -4,6 +4,10 @@ Host tip after #59 / MOP-86. **Docs only** — no twin boot, no Accept, no
 lifecycle, no `sdk/catalog.json` force-list. Do **not** invent a WAV / USB
 peak delta here.
 
+Later Keep-safe Undo protocol (peeks + WAV plan; elevates this sketch):
+[`next-audible-fixture-mop109-2026-11-24.md`](next-audible-fixture-mop109-2026-11-24.md)
+(MOP-109; queue lever #7 after MOP-100).
+
 ## Why this note
 
 MOP-74 proved fire-time bias **magnitude** (probe counters + broadcast).

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Draft `track-phase-offset` (MOP-109): tip-only Keep-safe Undo audible
+  protocol for queue lever #7 PHAS — `evidence/next-audible-fixture-mop109-…`
+  (preflight peeks on `po_fire` / fire-time Detour / `after_store` →
+  `po_on_store` / bias probes, WAV A/B compare plan, MOP-76 twin trap).
+  Links MOP-100 queue + MOP-89 fixture + MOP-99 remapper relation + MOP-83
+  catalog gate. No USB twin / Accept / catalog pin; leaves other
+  audible-prep siblings alone.
+
 - Draft `seq-pos` (MOP-110): tip-only Keep-safe Undo audible protocol for
   queue lever #8 SPOS — `evidence/next-audible-fixture-mop110-…` (remapper-aware
   preflight peeks on `after_store` / `sp_pos_w` / `sp_en` / `ev_audio_step`
