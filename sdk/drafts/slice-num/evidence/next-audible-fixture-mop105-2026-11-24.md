@@ -30,13 +30,19 @@ Peer tip style (SWING lever #1):
 
 ## Keep-safe Undo envelope (every SLIC audible session)
 
-Run **one** lever per twin session. Prefer SLIC alone (or a tip-matched
-MWMS that still leaves SLIC as the only exercised destination).
+Run **one** lever per twin session. **Prefer tip-matched coexist MWMS**
+(nine-draft mop71 set) so SETUP dial can reach PMTR **32** — alone
+`slice-num` dial-maxes at **30** while the record stays at **32**
+(same count = 30+N ABI that blocked SWING dest 33 / TSPD dest 34;
+[`../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md`](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md);
+MOP-68). Executable after-TSPD sheet:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
+Still exercise **only** the SLIC destination under PLAY.
 
 1. **Confirm Keep before twin:** Identify base is Keep (not a twin digest),
    inventory **24**, Screen Off + Mute Modes present, nothing missing.
-2. RAM `--dev` Undo twin of the tip-matched private `slice-num` package
-   (or coexist MWMS) only.
+2. RAM `--dev` Undo twin of the tip-matched coexist MWMS (or alone package
+   only if dial already reaches 32).
 3. **Never** Accept / lifecycle / `device lifecycle` on the twin
    (accidental Accept wiped Keep — MOP-67, MOP-74).
 4. Complete peeks + captures (below), then Undo → inventory `[]`.
@@ -56,7 +62,7 @@ Sites match MOP-72 Undo publish; do not treat them as audible proof.
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **32** (`SLIC` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Coexist hits **32** (`SLIC` glyph); alone may still dial-max 30 ([MOP-122 why](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md); MOP-68; [MOP-128 trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128)) |
 | after_store | `sn_lfo_pmtr.after_store` | non-NULL → `sn_on_store` |
 | Words live | `sn_slic_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-72: 11) |
 | Live SRC SETUP SLIC | `0x80000830 + 72·t + 1` (T0 `0x80000831`) | under PLAY, unique samples in **0..63** (MOP-72: `0,3,8,17,22,31,36,45,50,59,63`) |

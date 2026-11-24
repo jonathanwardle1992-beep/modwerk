@@ -436,6 +436,8 @@ reaches record **33** — tip diagnosis in
 Same trap for alone `track-speed-lfo` dest **34** (MOP-67/69); queue #2
 Keep-safe Undo prefers coexist MWMS —
 [MOP-126 TSPD trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
+Same for alone `slice-num` dest **32**; queue #3 prefers coexist —
+[MOP-128 SLIC trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
 MOP-70: dest
 resolve must reload frame-builder MACSR (`0x20`) and ACC1/ACC2 clamp
 constants after any C call; take track from a4 (LFO state at `0x80004858`),
