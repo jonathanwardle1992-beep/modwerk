@@ -1573,21 +1573,28 @@ alone. No USB this pass.
    [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
    ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)).
 
-**Dual-install Keep proof protocol (tip sheet — not run):**
+**Dual-install Keep proof protocol (tip sheet):**
 
 Executable Keep-safe Undo sheet for Play Modes order **40** + SPOS order
 **50** on a tip-matched `ev_audio_step` base (inventory includes both; **no**
 private Detour; refuse standalone Play Modes Detour `.mwrm` on a site-owning
 base — loader rule 4). Full peeks table + optional WAV honesty:
 [`dual-install-keep-proof-mop166-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/dual-install-keep-proof-mop166-2026-11-24.md).
-Largest coexistence publication blocker after audible.
+
+**MOP-167 ran that sheet** on tip-matched twin `775d9322…` (mop71 twin
+lacked the site — subscribe packages malformed). Inventory dual + remapper
+`4ef940ac7942` = base ownership; dial-max / PMTR **37**; enArmed; **words
+did not move**; WAV onset Δ −2878 recorded without dual-install audible
+claim; Undo `[]`; no Accept. Evidence:
+[`usb-dual-install-mop167-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md).
 
 **Remaining gates vs Keep catalog SHUT (cite only — no invented claims):**
 
 | Gate | Status |
 | --- | --- |
-| Tip-matched base remapper (no private Detour) | **Open** (mop157 Detour-on-twin) |
-| Dual-install Keep proof (PM + SPOS) | **Open** — protocol only |
+| Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
+| Dual-install words-move peek | **Open** (mop167: unique=1) |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168) |
 | Measured cycles (`performance.json`) | **Unmeasured** — plan [MOP-168](#spos-qualification-stub-fill-path-mop-168) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — path [MOP-168](#spos-qualification-stub-fill-path-mop-168) |

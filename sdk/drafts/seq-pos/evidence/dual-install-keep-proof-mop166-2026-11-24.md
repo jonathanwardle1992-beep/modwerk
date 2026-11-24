@@ -5,9 +5,10 @@ Host tip after #134 (`ffbdad23e`; main later may move). Hub already lists
 [mop157](usb-audible-mop157-2026-11-24.md)) and catalog **SHUT**
 ([#131](https://github.com/jonathanwardle1992-beep/modwerk/pull/131) /
 [#133](https://github.com/jonathanwardle1992-beep/modwerk/pull/133)).
-**Docs only** — no USB twin, no Accept, no lifecycle, no
-`sdk/catalog.json` force-list. Do **not** invent a dual-install peeks /
-WAV result here.
+**Docs only when written** — no Accept, no lifecycle, no
+`sdk/catalog.json` force-list. Do **not** invent peeks / WAV here.
+**MOP-167 ran this sheet:** [`usb-dual-install-mop167-2026-11-24.md`](usb-dual-install-mop167-2026-11-24.md)
+(inventory dual + tip remapper proven; words-move open).
 
 ## Why this note
 

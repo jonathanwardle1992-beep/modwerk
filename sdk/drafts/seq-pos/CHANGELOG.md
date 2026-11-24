@@ -13,6 +13,18 @@ added when the module is catalog-listed.
   `qualification-fill-path-mop168-2026-11-24.md`. No USB / Accept /
   force-list; no invented cycle counts or SETUP label claims.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-167)
+
+- USB dual-install Keep-safe Undo on tip-matched `--dev` twin `775d9322…`
+  (owns `ev_audio_step`): tip-matched Play Modes (`--octabam-machine`) +
+  SPOS `runtime.json` 600 B + LFO coexist peers (**trig-prob** omitted —
+  refusal 3 vs Play Modes). Inventory dual **yes**; remapper
+  `4ef940ac7942` = base ownership (not mop157 private Detour); dial-max /
+  PMTR **37**; enArmed; **words did not move** this session; WAV onset Δ
+  −2878 recorded without dual-install audible claim. Undo `[]`; no Accept.
+  Old mop71 twin unusable for subscribe packages. Evidence
+  `usb-dual-install-mop167-2026-11-24.md`. Catalog stays SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-166)
 
 - Tip-docs strengthen for publishability: mop157 honesty (remapper
