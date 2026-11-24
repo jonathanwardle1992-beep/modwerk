@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-174): hub sync SPOS publishability gates after mop172 SETUP
+  PMTR=SPOS hardware capture — SETUP label **Proven** (toasts open);
+  words-move still **Open**; qualification / cycles tip **paths** only;
+  catalog still **SHUT** (never force-list). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-174
+  stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
+  gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
+  Accept / catalog force-list; no invented readiness.
+
 - Docs (MOP-173): hub sync SPOS publishability gates after mop167–171 tip
   fan-out — dual-install inventory+remapper **Proven**; words frozen on tip
   remapper (mop169); qualification / cycles / SETUP tip **paths** only;
@@ -9,7 +18,8 @@
   `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-173
   stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
   gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
-  Accept / catalog force-list; no invented readiness.
+  Accept / catalog force-list; no invented readiness. (Current stamp
+  MOP-174 after mop172.)
 
 - Docs (MOP-172): SPOS Keep-safe USB SETUP PMTR=SPOS monochrome capture on tip
   twin `775d9322…` — tip dual coexist dial-max / PMTR **37**; LCD

@@ -161,16 +161,17 @@ honest until the session exists.
 | Dual-install words-move peek | **Open** — [mop167](usb-dual-install-mop167-2026-11-24.md) / [mop169](usb-words-dig-mop169-2026-11-24.md) afterStore live / words frozen `0x4000` |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) fill path |
 | Measured cycles (`performance.json`) | **Unmeasured** — [mop170](cycles-performance-plan-mop170-2026-11-24.md) recipe |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — recipe documented (this sheet); load-safe PNGs only |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe this sheet) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 ## What this tip does **not** claim
 
-- That SETUP PMTR=SPOS LCD label is confirmed.
-- That publication PNGs or `media/capture.json` exist.
-- That manifest `otUi` / qualification screenshots are filled.
+- That FUNC+TRACK toast pages are captured (SETUP label filled by mop172).
+- That qualification `documentation.screenshots` are filled.
 - Dual-install Keep proof, tip-matched words-move, cycles, or qualification.
 - Any `sdk/catalog.json` pin / force-list.
+
+Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
 
 ## Cross links
 

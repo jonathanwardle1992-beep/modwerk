@@ -242,7 +242,7 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — fill path documented (this sheet) |
 | Measured cycles (`performance.json`) | **Unmeasured** — outline here; full recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — outline here; full recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -250,11 +250,12 @@ tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 
 - That `tests.qualification` is filled or owner-reviewed.
 - That ColdFire cycles / cfmeter / stress numbers exist.
-- That SETUP PMTR=SPOS LCD label is confirmed or PNGs are publication-ready.
+- That FUNC+TRACK toast pages are captured (SETUP label filled by mop172).
 - Dual-install words-move, jump colour, or a catalog pin.
 - Any `sdk/catalog.json` force-list.
 
-Hub sync: [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
+Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)
+(prior [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173)).
 
 ## Cross links
 

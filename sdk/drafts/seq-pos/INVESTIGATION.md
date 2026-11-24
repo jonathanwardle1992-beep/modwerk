@@ -113,17 +113,17 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113). Base `ev_audio_step` landed (MOP-102); Play Modes
-dual-install Keep proof remains a coexistence publication gap (tip protocol:
+(MOP-162 / MOP-113 / MOP-174). Base `ev_audio_step` landed (MOP-102); Play
+Modes dual-install **words-move** remains a coexistence publication gap
+(inventory+remapper Proven mop167; tip protocol:
 `evidence/dual-install-keep-proof-mop166-2026-11-24.md`). Also open:
 `tests.qualification`, standalone Play Modes Detours — fill path tip
 MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
 measured ColdFire cycles — recipe tip MOP-170
-(`evidence/cycles-performance-plan-mop170-2026-11-24.md`); SETUP PMTR
-media provenance — recipe tip MOP-171
-(`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`). See
-`evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76).
+(`evidence/cycles-performance-plan-mop170-2026-11-24.md`). SETUP PMTR=SPOS
+label **Proven** mop172 (`evidence/usb-setup-pmtr-mop172-2026-11-24.md`;
+toasts still open). See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin
+without Screen Off softs UP+NO until Keep returns (MOP-76).
 
 ## Play Modes site conflict (MOP-92)
 
@@ -159,9 +159,9 @@ no behaviour change in this tip.
   (mop167); words still frozen on tip remapper (mop169). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
-  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-173.
-- SETUP PMTR=SPOS monochrome `media/` + provenance (load-safe PNGs only
-  until label confirmation) — recipe tip MOP-171
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-174.
+- FUNC+TRACK toast pages (SETUP PMTR=SPOS label already Proven mop172) —
+  recipe tip MOP-171
   (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).
 - Standalone Play Modes `.mwrm` → owner-approved `runtime.json` (still
   Detours).

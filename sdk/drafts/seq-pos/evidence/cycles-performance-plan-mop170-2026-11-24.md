@@ -178,7 +178,7 @@ On the **module** image under ot_emu:
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) fill path |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe documented (this sheet) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) (expands [mop168 §3](qualification-fill-path-mop168-2026-11-24.md#3-setup-pmtr-provenance-media--capturejson)) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (toasts still open; recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 ## What this tip does **not** claim
@@ -186,10 +186,11 @@ On the **module** image under ot_emu:
 - That ColdFire cycles / cfmeter / stress numbers exist for Seq Pos.
 - That `perf:audit -- check` passes on filled measurements.
 - That a private remix compose was run on this tip host.
-- Dual-install words-move, qualification fill, or SETUP labels.
+- Dual-install words-move, qualification fill, or toast-page captures.
 - Any `sdk/catalog.json` pin / force-list.
 
-Hub sync: [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
+Hub sync: [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174)
+(prior [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173)).
 
 ## Cross links
 
