@@ -446,6 +446,8 @@ Alone `time-stretch` dest **38** is the same count miss (MOP-63/68); queue
 [MOP-130 TSTR trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130).
 Same for alone `track-phase-offset` dest **36**; queue #7 prefers coexist —
 [MOP-132 PHAS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132).
+Same for alone `seq-pos` dest **37**; queue #8 prefers coexist —
+[MOP-133 SPOS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV) —
 [MOP-134 PROB trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
