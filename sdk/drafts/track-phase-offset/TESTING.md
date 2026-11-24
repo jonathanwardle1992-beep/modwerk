@@ -6,12 +6,20 @@ Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`
 (dbra→subq/bpl, movem lea-frame, lsr.l, addi.l). Linked `unit.s` unchanged.
 Cloud only — no USB twin. No catalog pin.
 
+### MOP-89 tip hygiene + next-audible plan (docs-only, no twin)
+
+Stale `after_store NULL` claims in `manifest.py` / `verify.py` /
+`octamod.module.json` corrected to match MOP-74 `po_on_store` broadcast.
+Honest next USB fixture plan (preflight counters → two-track bias energy
+compare; null delta allowed): `evidence/next-audible-fixture-mop89-2026-11-24.md`.
+No twin / Accept / catalog pin.
+
 ### MOP-83 catalog gate (docs-only, no twin)
 
 Bias/counter proof (MOP-74) does **not** open `sdk/catalog.json`. Audible PHAS
 micro-timing still open. Next publish gate: Undo fixture where USB/MAIN energy
-moves with bias — do not invent that delta. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76). See
+moves with bias — do not invent that delta (see MOP-89 fixture plan). Twin
+without Screen Off softs UP+NO until Keep returns (MOP-76). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-74 bias magnitude (docs note on 0.1.0-experimental)
@@ -121,6 +129,6 @@ Package no longer detours `0x4000d042`; base `mw_lfo_pmtr_dest` owns it after #2
 ### MOP-68 coexist (docs note)
 
 Tip-matched private package in MWMS whole-set with the other eight LFO drafts
-on RAM `--dev` twin `b20f20f1�` (default chunk). Planned PMTR index
+on RAM `--dev` twin `b20f20f1…` (default chunk). Planned PMTR index
 reachable under Undo (count `0x27`); alone still dial-max 30. No Accept /
 catalog pin / elemod flash. See `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`.

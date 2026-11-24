@@ -115,7 +115,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-73: Detour 0x400a2e12 pad_to=10 po_fire biases 0x80001904[t]; after_store NULL. MOP-61 lea-free contribute PHAS 36. Draft under sdk/drafts/; audible / Keep open. Not catalog-listed.",
+    "summary": "MOP-73: Detour 0x400a2e12 pad_to=10 po_fire biases 0x80001904[t]. MOP-74: after_store po_on_store broadcasts words + bias probes. MOP-61 lea-free contribute PHAS 36. Draft under sdk/drafts/; audible bias energy / Keep open. Not catalog-listed.",
     "hardwareStatus": "untested",
     "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
     "gates": [

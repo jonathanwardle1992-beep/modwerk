@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Draft `track-phase-offset` (MOP-89): tip hygiene — drop stale `after_store
+  NULL` claims (match MOP-74 `po_on_store`); add honest next-audible fixture
+  plan under `evidence/`. No USB twin / Accept / catalog pin.
 - Draft LFO peer archives (MOP-82): ColdFire assemble for `seq-pos` /
   `track-phase-offset` / `slice-num` / `track-len` / `time-stretch`
   `unit.full.s` (dbra, movem predec, lsr.w, addi.b, immediate-to-indexed,
