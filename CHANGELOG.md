@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-131): tip-only executable Keep-safe Undo trial sheet for queue
+  #6 RST — after TSTR tip (#102 / MOP-130). Prefer tip-matched coexist MWMS
+  when dial needs peers (alone dial-max 30 vs dest **31**; #95/#96), mop108
+  peeks + WAV plan (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + seq-reset
+  fixture / TESTING / evidence README). No USB twin / Accept / catalog
+  force-list; leaves TSPD / SLIC / TLEN / TSTR / PHAS / SPOS / PROB
+  siblings alone.
+
 - Docs (MOP-133): tip-only executable Keep-safe Undo trial sheet for queue
   #8 SPOS — next USB after the PHAS tip (#103 / MOP-132; mop109 peeks;
   remapper + WAV from mop110). Prefer tip-matched coexist MWMS when dial
