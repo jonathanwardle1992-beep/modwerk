@@ -292,11 +292,29 @@ Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md)
 | 6 | **RST** | MOP-72 rising-edge | [MOP-84 RST](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | Rising-edge playhead restart heard — [MOP-108 fixture](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 7 | **PHAS** | MOP-74 bias counters | [MOP-83 PHAS](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md) | Bias energy — [MOP-109 fixture](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only; elevates [MOP-89](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop89-2026-11-24.md)); **link only** [MOP-99 remapper relation](../sdk/drafts/track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md) (PHAS stays off `ev_audio_step`; consumes post-remap fire) |
 | 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | Address-mode energy — [MOP-110 fixture](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) (Keep-safe remapper peeks + WAV plan; tip-only); remapper lineage [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) + [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) |
-| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **Link only:** histogram [MOP-97 / #69](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) (leave #69 alone); then stuck-sample [MOP-91 / #67](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) → MOP-98 twin. No force-list |
+| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **TODO (MOP-111 tip in flight):** land `sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-…` then link here. Until then **link only:** histogram [MOP-97 / #69](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) (leave #69 alone); then stuck-sample [MOP-91 / #67](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) → MOP-98 twin. No force-list |
 
 Field after_store peers (1–6) stay ahead of PHAS/SPOS hook energy and of
 PROB’s stuck-sample / histogram twin work so tip24 Keep restore stays the
 cheap default between sessions.
+
+### Landed audible tip fixtures (MOP-112 index)
+
+Tip-docs only. Paths are Keep-safe Undo **protocols** (peeks + WAV plan); none
+claim a measured audible destination or open a catalog gate. Leave mop98 twin
+alone.
+
+| Queue # | Lever | Tip PR | Fixture path |
+| ------: | ----- | -----: | ------------ |
+| 1 | SWING | [#74](https://github.com/jonathanwardle1992-beep/modwerk/pull/74) | [`next-audible-fixture-mop103-2026-11-24.md`](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md) |
+| 2 | TSPD | [#79](https://github.com/jonathanwardle1992-beep/modwerk/pull/79) | [`next-audible-fixture-mop104-2026-11-24.md`](../sdk/drafts/track-speed-lfo/evidence/next-audible-fixture-mop104-2026-11-24.md) |
+| 3 | SLIC | [#76](https://github.com/jonathanwardle1992-beep/modwerk/pull/76) | [`next-audible-fixture-mop105-2026-11-24.md`](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md) |
+| 4 | TLEN | [#81](https://github.com/jonathanwardle1992-beep/modwerk/pull/81) | [`next-audible-fixture-mop106-2026-11-24.md`](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md) |
+| 5 | TSTR | [#82](https://github.com/jonathanwardle1992-beep/modwerk/pull/82) | [`next-audible-fixture-mop107-2026-11-24.md`](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md) |
+| 6 | RST | [#77](https://github.com/jonathanwardle1992-beep/modwerk/pull/77) | [`next-audible-fixture-mop108-2026-11-24.md`](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) |
+| 7 | PHAS | [#80](https://github.com/jonathanwardle1992-beep/modwerk/pull/80) | [`next-audible-fixture-mop109-2026-11-24.md`](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) (elevates mop89) |
+| 8 | SPOS | [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) | [`next-audible-fixture-mop110-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) |
+| 9 | PROB | — | **TODO:** await MOP-111 tip merge → `trig-prob/evidence/next-audible-fixture-mop111-…` |
 
 ## Migration path
 
