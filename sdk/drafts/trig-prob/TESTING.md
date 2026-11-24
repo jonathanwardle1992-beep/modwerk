@@ -8,15 +8,17 @@ one executable fixture (preflight peeks, WAV A/B compare plan, twin-trap /
 Screen Off notes). See
 [`evidence/next-audible-fixture-mop111-2026-11-24.md`](evidence/next-audible-fixture-mop111-2026-11-24.md).
 Links MOP-100 queue + MOP-81/86/90 catalog gates. **No twin / Accept /
-force-list** in this tip; leaves mop98 twin alone (blocked on Keep).
+force-list** in this tip; cites mop98 stick-abort honesty (do not re-run).
 
 ### MOP-134 queue #9 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for PROB — **next USB after the SPOS tip**
 (mop110 / #78). Stitches mop111 peeks + MOP-97 histogram + MOP-91
-stuck-sample + drop-preflight + WAV plan; alone dest **30** OK. Hub:
+stuck-sample + mop98 stick-abort honesty + drop-preflight + WAV plan;
+alone dest **30** OK (coexist dial only if peers needed). **MOP-143**
+strengthens abort honesty on that sheet. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
-**No twin / Accept / force-list** in this tip; leaves mop98 twin alone.
+**No twin / Accept / force-list** in this tip; Keep-safe Undo + ASK JON PC.
 
 ### MOP-100 audible USB queue (pointer)
 
@@ -24,7 +26,8 @@ Ordered Keep-safe Undo queue after MOP-96: **PROB is lever #9** (last —
 histogram + stuck-sample). Concrete fixture: [MOP-111](evidence/next-audible-fixture-mop111-2026-11-24.md).
 **Link only (lineage):** [MOP-97 / #69 histogram](evidence/tp-trig-histogram-plan-mop97-2026-11-24.md);
 [MOP-91 / #67 stuck-sample](evidence/protocol-mop91-stuck-sample-2026-11-24.md)
-→ MOP-98 (leave twin alone). Catalog gates MOP-81/86/90 stay closed. Shared note:
+→ [MOP-98 / #92 stick abort](evidence/usb-audible-mop98-2026-11-24.md) (cite;
+do not re-run). Catalog gates MOP-81/86/90 stay closed. Shared note:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
 No twin / Accept / force-list in this tip pass.
 

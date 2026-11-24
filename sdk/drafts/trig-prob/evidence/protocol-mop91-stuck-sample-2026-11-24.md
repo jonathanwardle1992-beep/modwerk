@@ -7,8 +7,8 @@ unit waits Keep restore. **No twin in this commit.** No Accept, no lifecycle,
 Later Keep-safe Undo protocol (consolidates this + histogram + drop-preflight):
 [`next-audible-fixture-mop111-2026-11-24.md`](next-audible-fixture-mop111-2026-11-24.md)
 (MOP-111; queue lever #9 after MOP-100). Executable after-SPOS trial sheet:
-[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134).
-Leave mop98 twin alone.
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+(**MOP-143** stick-abort honesty). Cite mop98 abort; do not re-run that twin.
 
 ## Why this lever
 

@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-143)
+
+- Tip-only strengthen of the queue #9 PROB Keep-safe Undo sheet (MOP-134):
+  mop91/mop98 stuck-sample abort honesty (STATIC→FLEX resets `RECORDING1`
+  → skip drop/WAV), MOP-97 histogram plan, alone dest **30** / coexist dial
+  only if peers needed, Keep-safe Undo + ASK JON PC. Updates mop111 fixture
+  pointers (mop98 no longer “blocked”). No USB twin / Accept / catalog pin;
+  leave sibling drafts alone; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-134)
 
 - Tip-only executable Keep-safe Undo trial sheet for queue #9 PROB — next
