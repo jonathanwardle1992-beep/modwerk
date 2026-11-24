@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-168 qualification stub fill path (pointer, tip-only)
+
+After MOP-166: document owner-reviewable `tests.qualification` fill path
+bound to mop157 identity (no invented numbers) + ColdFire cycles /
+`performance.json` plan + SETUP PMTR=SPOS monochrome `media/` /
+`capture.json` provenance path. Gates stay open; catalog still **SHUT**.
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
+Evidence:
+[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md).
+**No twin / Accept / force-list**; no invented cycle counts or SETUP label
+claims.
+
 ### MOP-166 tip strengthen (pointer, tip-only)
 
 mop157 honesty: remapper Detour-on-twin ≠ tip-matched base `ev_audio_step`;
@@ -7,7 +20,8 @@ jump-colour unverified; peeks ≠ audible; audibleProven ≠ catalog pin.
 Dual-install Keep proof protocol (Play Modes order 40 + SPOS order 50 on
 tip-matched remapper; no private Detour) — tip sheet only, **not** run.
 Remaining gates noted (qualification, cycles, SETUP PMTR media, Play Modes
-Detours). Hub:
+Detours); fill path [MOP-168](#mop-168-qualification-stub-fill-path-pointer-tip-only).
+Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Evidence:
 [`evidence/dual-install-keep-proof-mop166-2026-11-24.md`](evidence/dual-install-keep-proof-mop166-2026-11-24.md).
@@ -110,8 +124,9 @@ peaks near-null; jump-colour gap; Detour-on-twin honesty); catalog pin
 still **SHUT** (MOP-162 / MOP-113). Base `ev_audio_step` landed (MOP-102);
 Play Modes dual-install Keep proof still open (MOP-166 tip protocol).
 Also open: `tests.qualification`, measured cycles, SETUP PMTR media
-provenance, standalone Play Modes Detours. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76). See
+provenance, standalone Play Modes Detours — fill path tip MOP-168
+(`evidence/qualification-fill-path-mop168-2026-11-24.md`). Twin without
+Screen Off softs UP+NO until Keep returns (MOP-76). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-73 audio_step + after_store arm (docs note on 0.1.0-experimental)
@@ -172,12 +187,24 @@ by omitting the module or pressing FUNC+TRACK+NO per track.
 
 ## Performance
 
-Not run. When measuring, start from
+Not run. Concrete plan (MOP-168 tip):
+[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
+§2. When measuring, start from
 `npm run perf:audit -- template coldfire`, write
 `evidence/performance.json` for `seq-pos@0.1.0-experimental`, and
 `npm run perf:audit -- check` it. Worst case should be one map per
 enabled audio track step plus the redirected lea per LFO frame when
-PMTR=SPOS. Compare against stock under `cfmeter` / `ot_emu`.
+PMTR=SPOS. Compare against stock under `cfmeter` / `ot_emu` (ColdFire
+frame 362.8 µs; stress ≥60 s planned). Never invent numbers.
+
+## Qualification stub
+
+Draft has `qualification.example.json` only — **no**
+`tests.qualification` in the manifest until measured. Fill path tip
+MOP-168 binds identity to mop157 lineage and keeps nulls/placeholders
+until owner-reviewed results exist. See
+[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
+§1 and [`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
 
 ## Resources
 
@@ -194,7 +221,10 @@ frontend MCP once packages exist — **do not Keep / do not force-list**.
 ## OT UI capture evidence
 
 Pending: FUNC+TRACK+LEVEL toast, FUNC+TRACK+NO toast, and LFO SETUP with
-PMTR=SPOS.
+PMTR=SPOS. Provenance path (monochrome + `media/capture.json`; coexist
+dial for dest **37**; no PNGs in this tip): MOP-168
+[`evidence/qualification-fill-path-mop168-2026-11-24.md`](evidence/qualification-fill-path-mop168-2026-11-24.md)
+§3.
 
 ## MOP-16 (22 Nov 2026)
 - fill_guards OK; private USB package; RAM Undo 10 s on base `6d23e888…` (pad_to=8 dest stub).

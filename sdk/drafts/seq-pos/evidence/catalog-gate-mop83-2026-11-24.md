@@ -1,8 +1,9 @@
 # Catalog gate — MOP-83 SPOS (honest furtherance)
 
-Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen.
-Docs refresh after #130 / #131 / #133; **no** twin / Accept / lifecycle /
-`sdk/catalog.json` force-list from this note.
+Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
+MOP-168 qualification / cycles / SETUP provenance fill path.
+Docs refresh after #130 / #131 / #133 / #136; **no** twin / Accept /
+lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
 
@@ -13,10 +14,10 @@ Docs refresh after #130 / #131 / #133; **no** twin / Accept / lifecycle /
 | Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); **dual-install Keep proof still open** |
 | Tip-matched base remapper (no private Detour) | **Open** — mop157 twin showed package Detour bytes at `0x400a2d6a` |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
-| Measured cycles (`performance.json`) | **Unmeasured** (all null; cfmeter / ot_emu method stubbed) |
-| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Open** (load-safe PNGs; label confirmation still gated) |
+| Measured cycles (`performance.json`) | **Unmeasured** (all null; fill plan MOP-168) |
+| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Open** (load-safe PNGs; provenance path MOP-168; label confirmation still gated) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
-| `tests.qualification` filled + owner review | Not started (example stub only) |
+| `tests.qualification` filled + owner review | Not started (example stub only; fill path MOP-168) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
@@ -41,9 +42,10 @@ MOP-166 tip strengthen:
    Protocol tip only:
    [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md).
 2. Owner-reviewed `tests.qualification` bound to mop157 identity (no
-   invented numbers) + measured ColdFire cycles.
+   invented numbers) + measured ColdFire cycles — fill path tip:
+   [`qualification-fill-path-mop168-2026-11-24.md`](qualification-fill-path-mop168-2026-11-24.md).
 3. SETUP PMTR=SPOS monochrome capture + provenance (elevates `media/` past
-   load-safe-only).
+   load-safe-only) — same MOP-168 sheet §3.
 4. Catalog pin / migration step 6 — only after the gates above; never
    force-list.
 
@@ -53,7 +55,7 @@ Audible fixture retained:
 ## Docs touched
 
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
-- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166)
+- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

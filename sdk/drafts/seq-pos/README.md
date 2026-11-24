@@ -20,7 +20,9 @@ cycles + SETUP PMTR media); do **not** force-list `sdk/catalog.json` and
 do **not** invent readiness. Checklist:
 [MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
-[MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
+[MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
+qualification / cycles / SETUP provenance fill path
+[MOP-168](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -105,7 +107,9 @@ that word and sets enable.
 
 See [TESTING.md](TESTING.md). No performance record or hardware report
 yet; add `evidence/performance.json` from the coldfire perf:audit
-template when measurements exist.
+template when measurements exist. Qualification stub fill path + cycles /
+SETUP PMTR provenance plan (tip-only, no invented numbers):
+[evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md).
 
 ## Authorship and licences
 
@@ -117,5 +121,6 @@ bytes). No Elektron firmware or extracted tables are included.
 ## Screens and audio
 
 UI captures of FUNC+TRACK+LEVEL, FUNC+TRACK+NO and LFO SETUP with
-PMTR=SPOS are not made yet. They must be real black-and-white LCD pixels
+PMTR=SPOS are not made yet (provenance path tip: MOP-168). They must be
+real black-and-white LCD pixels
 (emulator framebuffer or hardware). The module makes no sound of its own.
