@@ -441,6 +441,9 @@ Same for alone `slice-num` dest **32**; queue #3 prefers coexist —
 Same trap for alone `track-len` dest **35**; queue #4 Keep-safe Undo
 prefers coexist MWMS —
 [MOP-129 TLEN trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129).
+Alone `time-stretch` dest **38** is the same count miss (MOP-63/68); queue
+#5 Keep-safe Undo prefers coexist MWMS —
+[MOP-130 TSTR trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130).
 Same for alone `track-phase-offset` dest **36**; queue #7 prefers coexist —
 [MOP-132 PHAS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9

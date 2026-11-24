@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-130)
+
+- Tip-only executable Keep-safe Undo trial sheet for queue #5 TSTR — after
+  TLEN tip (#100 / MOP-129). Prefer tip-matched coexist MWMS when dial
+  needs peers (alone dial-max 30 vs dest **38**; same ABI as SWING / TSPD
+  / SLIC / TLEN), mop107 peeks + WAV plan. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-130). Fixture envelope
+  updated to prefer coexist. No USB twin / Accept / catalog pin; leaves
+  sibling tip drafts alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-107)
 
 - Tip-only Keep-safe Undo audible protocol for lever #5 TSTR:
