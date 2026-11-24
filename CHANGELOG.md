@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Draft `slice-num` (MOP-105): tip-only Keep-safe Undo audible protocol for
+  queue lever #3 SLIC — `evidence/next-audible-fixture-mop105-…` (preflight
+  peeks on live SRC SETUP / `after_store` / `sn_slic_w`, WAV A/B compare plan,
+  MOP-76 twin trap). Links MOP-100 queue + MOP-84 catalog gate. No USB twin /
+  Accept / catalog pin; leaves mop102 remapper, mop98 twin, and mop104 TSPD
+  alone.
+
 - Octatrack base (MOP-102): implement `ev_audio_step` at `0x400a2d6a` (rejoin
   `0x400a2d74`, ABI like `ev_play_increment`, room 8). Play Modes subscribes
   order 40 via `machine-ports.json` (replaces `pm_audio_step`; native sources

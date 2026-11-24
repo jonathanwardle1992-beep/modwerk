@@ -286,7 +286,7 @@ Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md)
 | -: | ----- | ------------------- | --------------------------- | --------------- |
 | 1 | **SWING** | MOP-71 `tr+0x52` | [MOP-84 swing](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Timing / swing energy vs stock — [MOP-103 fixture](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 2 | **TSPD** | MOP-71 `tr+0x51` | [MOP-84 TSPD](../sdk/drafts/track-speed-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Rate / PER TRACK energy vs stock |
-| 3 | **SLIC** | MOP-72 live SLIC | [MOP-84 SLIC](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md) | Multi-slice addressing heard |
+| 3 | **SLIC** | MOP-72 live SLIC | [MOP-84 SLIC](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md) | Multi-slice addressing heard — [MOP-105 fixture](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md) (Keep-safe peeks + WAV plan; tip-only) |
 | 4 | **TLEN** | MOP-72 `tr+0x50` | [MOP-84 TLEN](../sdk/drafts/track-len/evidence/catalog-gate-mop84-2026-11-24.md) | Loop-length colour vs stock |
 | 5 | **TSTR** | MOP-72 TSTR mode | [MOP-84 TSTR](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md) | Stretch colour OFF vs NORM/BEAT |
 | 6 | **RST** | MOP-72 rising-edge | [MOP-84 RST](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | Rising-edge playhead restart heard |

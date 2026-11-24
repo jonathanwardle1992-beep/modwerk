@@ -116,7 +116,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-61: lea-free contribute. MOP-48: USB runtime contributes ot_lfo_pmtr_dest (SLIC 32). Production SLIC=32 pad_to=8 dest stub linked; twin USB Undo OK (MOP-16/18/22). Audible LFO→SLIC, Keep and ot_emu not observed; hardwareStatus remains untested.",
+    "summary": "MOP-72: after_store sn_on_store → live SRC SETUP SLIC (base owns store). MOP-105 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 SLIC 32. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "3a0efa8ba90c8cb428a3eb200e4b2d8d82a50040",
     "gates": [

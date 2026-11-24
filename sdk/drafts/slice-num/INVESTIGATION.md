@@ -112,8 +112,11 @@ MOP-72 proved live SLIC publish under Undo. That does **not** open
 `evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
-## Open questions
+## Still to measure (**fill**)
 
+- Audible LFO→SLIC slice addressing under Undo (MOP-84 gate); protocol tip in
+  `evidence/next-audible-fixture-mop105-2026-11-24.md` (MOP-105) — not
+  another private store wire; no force-list.
 - Exact stock SLIC value range / OFF encoding (clamp 0..63 provisional).
 - Whether Part shadow / battery-backed SRC SETUP bytes must also be written
   for p-lock/scene identity (v0.1 live-only).

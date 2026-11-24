@@ -10,6 +10,14 @@ added when the module is catalog-listed.
   MOP-72 `sn_on_store` is the publish path. Tip docs only — no twin / Accept /
   catalog pin.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-105)
+
+- Tip-only Keep-safe Undo audible protocol for lever #3 SLIC:
+  `evidence/next-audible-fixture-mop105-2026-11-24.md` (preflight peeks on
+  live SRC SETUP / `after_store`, WAV A/B compare plan, MOP-76 twin trap).
+  Links MOP-100 queue + MOP-84 catalog gate. No USB twin / Accept / catalog
+  pin; leaves mop102 / mop98 / mop104 alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-93)
 
 - `fill_guards.py`: store span is hash-only; footer says do **not** private-detour
