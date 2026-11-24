@@ -56,4 +56,8 @@ print(
     "Undo dual-install + audible address-mode still open; not catalog-listed; "
     "see evidence/base-ev-audio-step-impl-mop102-2026-11-24.md"
 )
+print(
+    "seq-pos: audible SPOS still open (MOP-110 fixture tip; MOP-83 gate closed; "
+    "remapper peeks after MOP-92/101/102)"
+)
 sys.exit(0)

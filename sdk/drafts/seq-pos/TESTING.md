@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-110 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#8 SPOS**: remapper-aware
+preflight peeks (`after_store` → `sp_on_store`, `sp_pos_w` / `sp_en`, base
+`ev_audio_step` at `0x400a2d6a` with Play Modes 40 → SPOS 50 coexistence),
+WAV A/B compare plan, twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop110-2026-11-24.md`](evidence/next-audible-fixture-mop110-2026-11-24.md).
+Links MOP-100 queue + MOP-83 catalog gate + MOP-92/101/102 remapper lineage.
+**No twin / Accept / force-list** in this tip; leave other audible-prep
+siblings alone.
+
 ### MOP-102 base `ev_audio_step` implementation (tip assemble, no twin)
 
 After #72 / MOP-101: base owns `0x400a2d6a` as `ev_audio_step`. Draft

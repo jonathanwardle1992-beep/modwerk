@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Draft `seq-pos` (MOP-110): tip-only Keep-safe Undo audible protocol for
+  queue lever #8 SPOS — `evidence/next-audible-fixture-mop110-…` (remapper-aware
+  preflight peeks on `after_store` / `sp_pos_w` / `sp_en` / `ev_audio_step`
+  coexistence, WAV A/B compare plan, MOP-76 twin trap). Links MOP-100 queue +
+  MOP-83 catalog gate + MOP-92/101/102 remapper lineage. No USB twin / Accept /
+  catalog pin; leave other audible-prep siblings alone.
+
 - Draft `seq-reset` (MOP-108): tip-only Keep-safe Undo audible protocol for
   queue lever #6 RST — `evidence/next-audible-fixture-mop108-…` (preflight
   peeks on `sr_on_store` / rising-edge / step clear sites, WAV A/B compare

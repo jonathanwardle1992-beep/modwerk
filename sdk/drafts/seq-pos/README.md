@@ -65,12 +65,15 @@ that word and sets enable.
   stock_guard spans, packages and evidence exist. **Not** catalog-listed.
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
-- **Conflicts with Play Modes** while both would claim the tick audio
-  step remap site (`0x400a2d6a`, identical stock_guard). Prefer a
-  base-owned `ev_audio_step` remapper list — see
-  [evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md](evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md);
-  smallest base change (call ABI / orders):
-  [evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md](evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md).
+- **Conflicts with Play Modes** while a standalone Play Modes package still
+  Detours the tick audio step remap site (`0x400a2d6a`). Base owns
+  `ev_audio_step` after MOP-102 — see
+  [evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md](evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md),
+  [evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md](evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md),
+  [evidence/base-ev-audio-step-impl-mop102-2026-11-24.md](evidence/base-ev-audio-step-impl-mop102-2026-11-24.md).
+  Keep-safe audible protocol tip:
+  [MOP-110 fixture](evidence/next-audible-fixture-mop110-2026-11-24.md)
+  (queue lever #8 after MOP-100; catalog gate MOP-83).
 - **PMTR index 37** (SPOS). Coordinated lock: PROB=30, RST=31, SLIC=32,
   SWING=33, TSPD=34, TLEN=35, PHAS=36; next free 38.
 - **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared

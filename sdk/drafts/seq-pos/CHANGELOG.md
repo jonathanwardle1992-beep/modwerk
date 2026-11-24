@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-110)
+
+- Tip-only Keep-safe Undo audible protocol for lever #8 SPOS:
+  `evidence/next-audible-fixture-mop110-2026-11-24.md` (remapper-aware
+  preflight peeks on `after_store` / `sp_pos_w` / `sp_en` / `ev_audio_step`
+  coexistence, WAV A/B compare plan, MOP-76 twin trap). Links MOP-100
+  queue + MOP-83 catalog gate + MOP-92/101/102 remapper lineage. No USB twin
+  / Accept / catalog pin; leave other audible-prep siblings alone.
+
 ## 0.1.0-experimental — tip note 2026-11-24 (MOP-102)
 
 - Base `ev_audio_step` implemented (MOP-101 design). Draft subscribes order 50

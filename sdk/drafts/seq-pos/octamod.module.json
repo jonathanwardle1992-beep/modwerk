@@ -123,7 +123,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-102: base ev_audio_step at 0x400a2d6a; draft subscribes order 50 (sp_ev_audio_step). Play Modes order 40 via machine-ports; standalone Play Modes .mwrm still Detours until owner-approved runtime.json. MOP-73 after_store arms enable; MOP-61 SPOS 37. Audible address-mode + Undo dual-install open. Not catalog-listed.",
+    "summary": "MOP-102: base ev_audio_step at 0x400a2d6a; draft order 50. MOP-110 tip: next-audible Keep-safe protocol (remapper peeks + WAV plan; links MOP-100/MOP-83/MOP-92/101/102). MOP-73 after_store arms enable; MOP-61 SPOS 37. Audible + Undo dual-install + catalog open. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [
