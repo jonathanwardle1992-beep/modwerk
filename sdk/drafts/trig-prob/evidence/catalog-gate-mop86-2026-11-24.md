@@ -22,7 +22,10 @@ pin would contradict the draft publish ceiling.
 ## Honest next publish gate (not another identical USB fixture)
 
 Do **not** schedule another USB peak compare that only swaps sample/machine
-labels while hoping peaks move. Next concrete gate:
+labels while hoping peaks move. Consolidated Keep-safe Undo fixture
+(MOP-111; queue lever #9 after MOP-100):
+[`next-audible-fixture-mop111-2026-11-24.md`](next-audible-fixture-mop111-2026-11-24.md).
+Drop-preflight remains the necessary counter gate:
 
 1. **Preflight on the exact candidate fixture:** under Undo, prove
    `tp_drops` separates at PROB 00% vs 100% (FLEX-class: drops ≫ 0 at 00%,

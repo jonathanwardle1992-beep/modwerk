@@ -10,8 +10,10 @@ slot). Original OS 1.40C.
 `ot_lfo_pmtr_dest` (PROB) and drop base-owned count/formatter/beq/lea
 alone-sink sites (#21/#23/#25). MOP-58 wires FUNC+TRACK+LEVEL (TRACK hold +
 plain LEVEL pad_to=8). Still conflicts with Mute Modes (trig) and Play Modes
-(TRACK site); not in `sdk/catalog.json`. See [TESTING.md](TESTING.md) and
-[INVESTIGATION.md](INVESTIGATION.md).
+(TRACK site); not in `sdk/catalog.json`. Keep-safe audible protocol tip:
+[MOP-111 fixture](evidence/next-audible-fixture-mop111-2026-11-24.md)
+(queue lever #9 after MOP-100; catalog gates MOP-81/86/90). See
+[TESTING.md](TESTING.md) and [INVESTIGATION.md](INVESTIGATION.md).
 
 ![Trig Prob thumbnail: probability bars feeding LFO PMTR PROB](presentation/thumbnail.svg)
 

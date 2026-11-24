@@ -19,19 +19,22 @@ buffer.
 
 ## Honest next publish gate (different lever)
 
-Do **not** repeat another FLEX/`RECORDING1` peak compare. Pick one:
+Do **not** repeat another FLEX/`RECORDING1` peak compare. Consolidated
+Keep-safe Undo fixture (MOP-111; queue lever #9 after MOP-100):
+[`next-audible-fixture-mop111-2026-11-24.md`](next-audible-fixture-mop111-2026-11-24.md)
+— histogram + stuck non-`RECORDING1` + drop-preflight → WAV. Lineage still:
 
 1. **Stuck non-`RECORDING1` assign under FLEX** — prove sample name on SRC
-   still before play; drop-preflight then WAV only if assign stuck.
+   still before play; drop-preflight then WAV only if assign stuck (MOP-91).
 2. **STATIC keeps≈hits diagnosis** — **answered by MOP-88**
    (`evidence/static-drop-mop88-2026-11-24.md`): with T1 word `0000`, drops+0
-   means T1 never entered `tp_trig` (not a roll/toast bug). Optional next =
-   per-track hit histogram under Undo; do not schedule more STATIC WAV until
-   T1 shows at the site.
-3. **PHAS bias audible** — separate LFO-peer lever if PROB WAV stays blocked.
+   means T1 never entered `tp_trig` (not a roll/toast bug). Histogram under
+   Undo is MOP-97; do not schedule more STATIC WAV until T1 shows at the site.
+3. **PHAS bias audible** — separate LFO-peer lever if PROB WAV stays blocked
+   (see MOP-109).
 
 Warn: twin without Screen Off softs UP+NO until Keep returns (MOP-76).
-Undo-only; never lifecycle.
+Undo-only; never lifecycle. Leave mop98 twin alone.
 
 ## Docs touched
 

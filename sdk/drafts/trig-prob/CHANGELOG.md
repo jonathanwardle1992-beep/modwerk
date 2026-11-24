@@ -1,0 +1,26 @@
+# Trig Prob changelog
+
+Draft notes only. Community `src/community/module-changelogs/` entries are
+added when the module is catalog-listed.
+
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-111)
+
+- Tip-only Keep-safe Undo audible protocol for lever #9 PROB:
+  `evidence/next-audible-fixture-mop111-2026-11-24.md` consolidates
+  MOP-91/#67 stuck-sample + MOP-97/#69 histogram + MOP-86/87 drop-preflight
+  into one executable fixture (preflight peeks, WAV A/B compare plan,
+  MOP-76 twin trap). Links MOP-100 queue + MOP-81/86/90 catalog gates. No
+  USB twin / Accept / catalog pin; leaves mop98 twin alone.
+
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-97)
+
+- Tip-only Undo recipe for per-track `tp_trig` hit histogram (`d1&7` →
+  `tp_hits_t[8]` @ `wordsPtr+28`) after MOP-88 STATIC site-miss diagnosis.
+  See `evidence/tp-trig-histogram-plan-mop97-2026-11-24.md`. No USB twin /
+  Accept / catalog pin.
+
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-91)
+
+- Tip-only stuck non-`RECORDING1` audible protocol prep:
+  `evidence/protocol-mop91-stuck-sample-2026-11-24.md`. No twin in prep; no
+  Accept / catalog pin.

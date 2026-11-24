@@ -47,7 +47,9 @@ Mute Modes coexistence + Undo twin proof — not a silent `unit.s` tweak.
 ## Next hardware probe
 
 Expanded executable recipe (ABI offsets, twin steps, pass/fail):
-`tp-trig-histogram-plan-mop97-2026-11-24.md` (MOP-97).
+`tp-trig-histogram-plan-mop97-2026-11-24.md` (MOP-97). Consolidated Keep-safe
+audible fixture (histogram + stuck-sample + drop-preflight):
+`next-audible-fixture-mop111-2026-11-24.md` (MOP-111; queue lever #9).
 
 1. Add private `tp_hits_t[8]` bumped from `d1&7` in `tp_trig` before the roll;
    USB peek `wordsPtr+28`. STATIC @00%: expect T1 ≈ 0; FLEX @00%: T1 ≈
@@ -63,4 +65,5 @@ Expanded executable recipe (ABI offsets, twin steps, pass/fail):
 - FLEX contrast: `usb-audible-mop87-2026-11-24.md` (drops separate; WAV still flat)
 - Catalog: `catalog-gate-mop90-2026-11-24.md` (asked for this STATIC diagnosis)
 - Histogram plan: `tp-trig-histogram-plan-mop97-2026-11-24.md`
+- Consolidated fixture: `next-audible-fixture-mop111-2026-11-24.md`
 - Store: `internal/mop88-static-drop-diagnosis.md`
