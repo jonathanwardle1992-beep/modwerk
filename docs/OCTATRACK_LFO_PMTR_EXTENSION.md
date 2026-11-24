@@ -316,6 +316,31 @@ alone.
 | 8 | SPOS | [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) | [`next-audible-fixture-mop110-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) |
 | 9 | PROB | — | **TODO:** await MOP-111 tip merge → `trig-prob/evidence/next-audible-fixture-mop111-…` |
 
+### Catalog gate checklist (MOP-113)
+
+Honest restatement after the MOP-100 queue + landed tip fixtures (#74–#82) and
+the MOP-112 index (#83). **Every catalog gate stays SHUT** until a Keep-safe
+Undo twin records an audible destination under Keep (WAV / energy / timing
+delta that the fixture protocol asks for). Tip fixture paths are protocols
+only — they do **not** open a gate. Do **not** force-list `sdk/catalog.json`.
+Leave mop98 twin alone.
+
+| # | Lever | Catalog gate (closed) | Audible fixture |
+| -: | ----- | --------------------- | --------------- |
+| 1 | SWING | [MOP-84](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | [mop103](../sdk/drafts/swing-lfo/evidence/next-audible-fixture-mop103-2026-11-24.md) |
+| 2 | TSPD | [MOP-84](../sdk/drafts/track-speed-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | [mop104](../sdk/drafts/track-speed-lfo/evidence/next-audible-fixture-mop104-2026-11-24.md) |
+| 3 | SLIC | [MOP-84](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md) | [mop105](../sdk/drafts/slice-num/evidence/next-audible-fixture-mop105-2026-11-24.md) |
+| 4 | TLEN | [MOP-84](../sdk/drafts/track-len/evidence/catalog-gate-mop84-2026-11-24.md) | [mop106](../sdk/drafts/track-len/evidence/next-audible-fixture-mop106-2026-11-24.md) |
+| 5 | TSTR | [MOP-84](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md) | [mop107](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md) |
+| 6 | RST | [MOP-84](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) |
+| 7 | PHAS | [MOP-83](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md) | [mop109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) |
+| 8 | SPOS | [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) |
+| 9 | PROB | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **Not on main yet** — MOP-111 tip still in flight (`next-audible-fixture-mop111-…`); until then link only [MOP-97](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) / [MOP-91](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) |
+
+Open a gate only after Keep-safe Undo audible proof for that lever, then
+owner-reviewed `tests.qualification` + catalog pin. Migration step 6 below
+still applies.
+
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
