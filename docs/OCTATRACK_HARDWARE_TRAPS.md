@@ -494,6 +494,8 @@ hub sync after cycles measured
 [MOP-182](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182);
 Play Modes Detours → `runtime.json` tip-wire
 [MOP-183](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183);
+qualification stub fill (cycles into example; object absent; pending owner)
+[MOP-186](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

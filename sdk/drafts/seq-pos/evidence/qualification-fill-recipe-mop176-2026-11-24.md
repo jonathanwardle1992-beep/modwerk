@@ -161,38 +161,39 @@ UI contract:
 
 | Already true | Still open for qualification |
 | --- | --- |
-| Keep-safe Undo coexist audible (onset Δ −254) | Jump colour; owner stress / functional report |
-| Tip-matched remapper + dual inventory (mop167) | Dual-install **words-move** (mop169 frozen `0x4000`) |
-| SETUP PMTR=SPOS monochrome + `capture.json` (mop172) | FUNC+TRACK toast pages (USB miss mop175) |
-| mop168 skeleton + mop170 cycles recipe | Measured `performance.json`; filled `tests.qualification` |
+| Keep-safe Undo coexist audible (onset Δ −254) | Jump colour; owner functional report |
+| Tip-matched remapper + dual inventory (mop167); words-move **Proven** (mop184) | — |
+| SETUP PMTR=SPOS monochrome + `capture.json` (mop172) | FUNC+TRACK toast pages (**Open** waiting USB — mop175) |
+| Measured `performance.json` (mop178/179/181); mop186 cycles stub in example | Owner-reviewed `tests.qualification` in manifest; memory integers |
 
 ## Remaining gates vs Keep catalog SHUT (cite only)
 
-| Gate | Status after this tip |
+| Gate | Status (current after mop186) |
 | --- | --- |
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
-| Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md); T1 unique **33**; mop169 stall cited) |
-| `tests.qualification` + owner review | **Not started** — outline [mop168](qualification-fill-path-mop168-2026-11-24.md); **recipe this sheet** |
-| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md)); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
+| Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md) / #153; T1 unique **33**; mop169 stall cited) |
+| `tests.qualification` + owner review | **Partial stub** / **pending owner** — [mop186](qualification-fill-mop186-2026-11-24.md); outline [mop168](qualification-fill-path-mop168-2026-11-24.md); **recipe this sheet** |
+| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md) / #152); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) |
-| FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
-| Standalone Play Modes Detours → `runtime.json` | **Stalled** — tip recipe [mop183](playmodes-runtime-mop183-2026-11-24.md); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
+| FUNC+TRACK toast pages | **Open** — waiting USB [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
+| Standalone Play Modes Detours → `runtime.json` | **Stalled** ([mop183](playmodes-runtime-mop183-2026-11-24.md) / #154); published 0.1.1 `.mwrm` still Detours |
 | `sdk/catalog.json` | **Must stay absent** |
 
 ## What this tip does **not** claim
 
-- That `tests.qualification` is filled or owner-reviewed.
-- That ColdFire measured / load / stress / memory integers / hardware pass marks exist (static **752** Partial mop178).
+- That `tests.qualification` is in the manifest or owner-reviewed (mop186
+  fills the example stub only).
+- That memory integers or hardware pass marks exist.
 - That FUNC+TRACK toast pages are captured (USB miss mop175 — still open).
-- Dual-install words-move, jump colour, or a catalog pin.
+- Jump colour or a catalog pin.
 - Any `sdk/catalog.json` force-list.
 - Any copy of QLR / PROB measured numbers into Seq Pos.
 
 Hub: [MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176)
 (parent [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
-gates [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182)).
+fill [MOP-186](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186)).
 
 ## Cross links
 

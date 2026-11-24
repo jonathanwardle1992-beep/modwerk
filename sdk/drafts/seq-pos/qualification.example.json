@@ -1,22 +1,22 @@
 {
-  "moduleVersion": "0.1.0",
-  "sourceSha256": "REPLACE_WITH_NATIVE_SOURCE_SHA256",
-  "imageSha256": "REPLACE_WITH_LOCAL_TESTED_IMAGE_SHA256",
+  "moduleVersion": "0.1.0-experimental",
+  "sourceSha256": "ed5e6457e9f4369e488fc2e0b37a1dd9ff8d8a01308443c2c91cb5ff066e23ed",
+  "imageSha256": "REPLACE_WITH_LOCAL_HARDWARE_QUALIFICATION_IMAGE_SHA256",
   "cycles": [
     {
-      "processor": "dsp",
-      "worstCase": null,
-      "maxConfiguration": null,
-      "maxInstances": null,
-      "budget": null,
-      "unit": "cycles/sample",
+      "processor": "coldfire",
+      "worstCase": 752,
+      "maxConfiguration": 752,
+      "maxInstances": 1,
+      "budget": 4790,
+      "unit": "cycles/event",
       "method": "emulator",
       "conditions": {
-        "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
-        "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
-        "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-        "maxLoad": "Describe maximum voices/instances, both cores, FX slots, streaming and USB/MIDI load.",
-        "inputConditions": "Describe silence, impulses, full-scale inputs, feedback and other worst-case signal conditions."
+        "parameterExtremes": "SPOS 0/127 and mid (64); address mode on/off. mop179 ot_emu PC-watch: follow(en=0) 20→320; on_mid 33→528; on_0/on_127 47→752. mop178 static address-on sp_map 39 + sp_ev_audio_step 8 = 47×16 = 752.",
+        "parameterModulation": "LFO→SPOS + DEP extremes cited in recipe; simultaneous multi-LFO / scene / CC matrix not re-measured this tip — cite mop179 worst event only.",
+        "modeSwitching": "Address on/off paths covered in PC-watch cases; FUNC+TRACK+NO / Part / Undo not claimed as qualification stress.",
+        "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop181 stress 62.0 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). mop179 Part path ILLEGAL — omitted.",
+        "inputConditions": "ot_emu card-backed project; address-on worst at SPOS 0/127. Emulator instruction counts ≠ chip wall-clock."
       },
       "report": "TESTING.md"
     }
@@ -24,10 +24,42 @@
   "memory": {
     "regions": [
       {
-        "name": "Replace with each code, state, table, buffer, stack/heap and padding allocation",
-        "space": "dsp-p",
+        "name": "Authored ColdFire unit (code + toast strings, ROM cave)",
+        "space": "cpu-flash",
         "words": null,
-        "wordBits": 24,
+        "wordBits": 8,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "Detours / pokes over stock (if any in the tested image)",
+        "space": "cpu-flash",
+        "words": null,
+        "wordBits": 8,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "Per-track sp_pos_w halfwords (8 tracks)",
+        "space": "cpu-ram",
+        "words": null,
+        "wordBits": 16,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "Per-track sp_en (8)",
+        "space": "cpu-ram",
+        "words": null,
+        "wordBits": 8,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "Per-track length words (8)",
+        "space": "cpu-ram",
+        "words": null,
+        "wordBits": 8,
         "bytes": null,
         "scope": "shared"
       }
@@ -36,28 +68,28 @@
     "sharedBytes": null,
     "maxInstances": null,
     "totalBytes": null,
-    "conditions": "State exact build options, alignment, accounting convention, allocator/stack bounds and reused stock/shared memory; justify every absent allocation class.",
+    "conditions": "Named regions only (mop176 §D). Authored BSS in unit.s: sp_pos_w 16 B + sink 2 B + sp_en 8 B + sp_len 8 B — target narrative, not a filled record. Linked unit / map byte counts unmeasured this tip. No DSP memory.",
     "report": "TESTING.md"
   },
   "hardware": {
     "status": "pending",
     "model": "MKII",
     "testedOn": "YYYY-MM-DD",
-    "tester": "Your credited tester handle; no email",
+    "tester": "pending owner-reviewed functional report",
     "project": {
-      "name": "Your local stress project",
+      "name": "local hardware qualification project",
       "sha256": "REPLACE_WITH_PROJECT_FINGERPRINT",
-      "recipe": "Record generator/tool revision and command, local source template fingerprint, sample recipe, all settings and modifications needed to reproduce this stress project. Keep the project/card/firmware local."
+      "recipe": "Keep card / firmware / project fingerprint local. Prefer tip-matched remapper (mop167). mop157 Keep-safe Undo audible is prior evidence only — not a stress / functional qualification pass."
     },
     "durationMinutes": null,
     "audioTracks": 8,
     "midiTracks": null,
     "conditions": {
-      "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
-      "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
-      "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-      "maxLoad": "Describe maximum voices/instances, both cores, FX slots, streaming and USB/MIDI load.",
-      "inputConditions": "Describe silence, impulses, full-scale inputs, feedback and other worst-case signal conditions."
+      "parameterExtremes": "Pending owner / later USB functional report (mop176 §E).",
+      "parameterModulation": "Pending owner / later USB functional report.",
+      "modeSwitching": "Pending owner / later USB functional report.",
+      "maxLoad": "Pending owner / later USB functional report. Emulator stress mop181 is not hardware.",
+      "inputConditions": "Pending owner / later USB functional report."
     },
     "checks": {
       "audioContinuity": "failed",
@@ -73,12 +105,14 @@
     "tutorial": {
       "title": "Quick tutorial",
       "steps": [
-        "Explain setup and exactly where to select or enable the module.",
-        "Demonstrate the main controls with a useful example setting.",
-        "Explain what to hear/observe and how to stop, reset or bypass."
+        "Include Seq Pos in a private/native build once guards are filled (not yet offered in the public configurator). Put a pattern with distinct steps on an audio track (different locks or samples per step help).",
+        "Hold FUNC and the track’s TRACK key, turn LEVEL. The toast reads `Tn SPOS nn` and address mode turns on; you should hear the addressed step instead of the marching playhead.",
+        "Hold FUNC and press LFO. Set PMTR to SPOS, raise DEP, pick a WAVE. The LFO now sweeps which step plays. Hold FUNC + TRACK and press NO (`Tn SPOS OFF`) to follow the stock playhead again."
       ]
     },
-    "screenshots": [],
+    "screenshots": [
+      "media/ot-setup-pmtr-spos.png"
+    ],
     "screenshotStyle": "black-and-white"
   }
 }

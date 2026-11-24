@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-186)
+
+- Tip: fill `qualification.example.json` ColdFire cycles from mop179/181
+  (`performance.json` worstCase/budget **752**/**4790**); compute
+  `sourceSha256`; memory null; hardware **pending**; `tests.qualification`
+  still **absent** (pending owner). Remaining-gate tables: Detours
+  **Stalled** (#154); words-move **Proven** (#153); stress **Proven**
+  (#152); toast **Open** waiting USB. Catalog **SHUT**. Evidence
+  `qualification-fill-mop186-2026-11-24.md`. No USB / Accept / force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-183)
 
 - Tip (honest stall): exact Play Modes Detours → `runtime.json` recipe for

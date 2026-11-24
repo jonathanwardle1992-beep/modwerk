@@ -15,19 +15,22 @@ done yet. Keep-safe Undo coexist WAV is **USB-audibleProven**
 mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
-(`tests.qualification` + owner review + dual-install **words-move Proven**
-mop184 + measured/load/stress cycles **Filled (emulator)** mop178/179/181
-(static/measured **752**; stress **REACHED**);
-inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
-toast USB miss mop175); do **not** force-list `sdk/catalog.json` and
-do **not** invent readiness. Checklist:
-[MOP-113 / MOP-162 / MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+(owner-reviewed `tests.qualification` — mop186 Partial stub /
+pending owner; dual-install **words-move Proven** mop184; measured/
+load/stress cycles **Filled (emulator)** mop178/179/181; inventory+
+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172; toast
+**Open** waiting USB mop175; Play Modes Detours **Stalled** mop183);
+do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
+Checklist:
+[MOP-113 / MOP-162 / MOP-186](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
 [MOP-168](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
 qualification fill recipe
 [MOP-176](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176);
+qualification stub fill
+[MOP-186](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186);
 words dig (tip remapper afterStore live / words frozen `0x4000`)
 [MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md);
 cycles recipe
@@ -43,7 +46,8 @@ after toast/qual
 after cycles static
 [MOP-180](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180);
 prior [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182);
-current [MOP-183](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
+[MOP-183](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183);
+current [MOP-186](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -112,8 +116,9 @@ that word and sets enable.
   proof (Play Modes 40 + SPOS 50 on tip-matched remapper):
   [MOP-166](evidence/dual-install-keep-proof-mop166-2026-11-24.md) /
   [mop167](evidence/usb-dual-install-mop167-2026-11-24.md) — inventory +
-  remapper **Proven**; words-move still open
-  ([mop169](evidence/usb-words-dig-mop169-2026-11-24.md)).
+  remapper **Proven**; words-move **Proven**
+  ([mop184](evidence/usb-words-move-mop184-2026-11-24.md); mop169 stall
+  cited).
 - **PMTR index 37** (SPOS). Coordinated lock: PROB=30, RST=31, SLIC=32,
   SWING=33, TSPD=34, TLEN=35, PHAS=36; next free 38.
 - **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared
