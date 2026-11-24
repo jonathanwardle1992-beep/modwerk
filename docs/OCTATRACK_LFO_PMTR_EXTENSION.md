@@ -1712,11 +1712,11 @@ alone. No USB this pass.
 | Block | Tip status |
 | --- | --- |
 | Compose unblock (`upstream:tools` + `git submodule update --init`) | Documented — empty `modules/*/upstream` still breaks remix registry |
-| Static cycles (authored × 16 on `sp_map` + wrapper) | **Unmeasured** — count candidates named; leave null |
+| Static cycles (authored × 16 on `sp_map` + wrapper) | **752** object dump (MOP-178) — unlinked `unit.s`; linked remix objdump still preferred |
 | Measured cycles (ot_emu PC-watch) | **Unmeasured** — mop55 method shape; tip-matched `sp_ev_audio_step` preferred over Detour-only |
 | Load (cfmeter stock vs module, frame **362.8** µs) | **Unmeasured** — mop57 flood shape |
 | Stress (≥60 s; eight tracks / three LFOs on SPOS) | **Unmeasured** — record stuck/hangs/dropped honestly when run |
-| `evidence/performance.json` | Still all nulls; method points at this tip |
+| `evidence/performance.json` | `cycles.static=752`; measured/load/stress still null — dig [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178) |
 
 Full sheet:
 [`cycles-performance-plan-mop170-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/cycles-performance-plan-mop170-2026-11-24.md).
@@ -1825,6 +1825,25 @@ hub [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166) /
 [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
 gates [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
 
+### SPOS ColdFire cycles USB dig (MOP-178)
+
+Keep-safe USB dig against [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170)
+on tip twin `775d9322…` / tip dual / remapper `4ef940ac7942`. Host
+`m68k-elf-as -mcpu=54455 --defsym MODWERK_EVENTS=1` + `objdump -d` on
+`unit.s`: address-on `sp_map` **39** + `sp_ev_audio_step` **8** = **47**
+authored → **`cycles.static = 752`** (×16). Object-only unlinked — not a
+linked remix objdump. **ot_emu PC-watch / cfmeter load / ≥60 s stress not
+run** — `measured` / load / stress stay **null**; `perf:audit` still fails
+those rows. Undo `[]`; no Accept. Catalog **SHUT**. Evidence:
+[`usb-cycles-mop178-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md).
+
+**Sources:** recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
+stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
+tip remapper [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
+PROB pattern cite-only
+[mop55](../sdk/drafts/trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
 ### SPOS publishability gates after tip fan-out (MOP-173)
 
 Tip-docs only. Hub sync after mop167 dual-install /
@@ -1910,7 +1929,7 @@ this pass.
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — outline [MOP-168](#spos-qualification-stub-fill-path-mop-168); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
-| Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
+| Measured cycles (`performance.json`) | **Partial** — `static=752` object dump [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178); measured/load/stress still **null** (recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170)) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) (SRC/LEV / DISARM ALL; no publication toast PNGs) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
@@ -1918,6 +1937,8 @@ this pass.
 
 **Sources:** toast miss
 [mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
+cycles dig
+[mop178](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md);
 qualification recipe
 [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) /
 [mop176 sheet](../sdk/drafts/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);

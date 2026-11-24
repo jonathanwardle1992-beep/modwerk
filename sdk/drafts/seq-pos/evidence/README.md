@@ -4,8 +4,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
-| `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu; plan mop170) |
-| `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress); all nulls kept |
+| `performance.json` | ColdFire `schema: 1` — `cycles.static=752` (mop178 object dump); measured/load/stress still null (plan mop170) |
+| `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress) |
+| `usb-cycles-mop178-2026-11-24.md` | MOP-178: Keep-safe USB dig — tip remapper + static **752**; measured/cfmeter/stress open; Undo `[]`; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / MOP-173 / MOP-174 / **MOP-177**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop172 SETUP label Proven; mop175 toast USB miss; mop168/176/170 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |

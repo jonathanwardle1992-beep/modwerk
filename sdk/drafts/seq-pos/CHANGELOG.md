@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-178)
+
+- Keep-safe USB cycles dig (mop170): tip twin `775d9322…` tip dual;
+  remapper `4ef940ac7942`; object dump static **752** (39+8)×16; measured /
+  load / stress still null; Undo `[]`; no Accept. Evidence
+  `usb-cycles-mop178-2026-11-24.md`; `performance.json` static filled.
+  Catalog SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-177)
 
 - Tip-docs hub sync after mop175 toast USB miss + mop176 qualification

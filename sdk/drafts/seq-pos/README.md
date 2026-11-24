@@ -127,8 +127,10 @@ template when measurements exist. Qualification stub fill path (tip-only, no inv
 [evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md);
 QLR-shaped fill recipe:
 [evidence/qualification-fill-recipe-mop176-2026-11-24.md](evidence/qualification-fill-recipe-mop176-2026-11-24.md).
-ColdFire cycles / `performance.json` recipe (still unmeasured):
-[evidence/cycles-performance-plan-mop170-2026-11-24.md](evidence/cycles-performance-plan-mop170-2026-11-24.md).
+ColdFire cycles / `performance.json` recipe + USB dig (`static=752`;
+measured still open):
+[evidence/cycles-performance-plan-mop170-2026-11-24.md](evidence/cycles-performance-plan-mop170-2026-11-24.md),
+[evidence/usb-cycles-mop178-2026-11-24.md](evidence/usb-cycles-mop178-2026-11-24.md).
 SETUP PMTR monochrome / `capture.json` recipe:
 [evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md);
 hardware SETUP capture (MOP-172):

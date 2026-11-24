@@ -14,6 +14,14 @@ Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
 
+### MOP-178 ColdFire cycles USB dig (docs note on 0.1.0-experimental)
+
+Keep tip24 → tip twin → tip dual → remapper `4ef940ac7942`; host
+`unit.s` object dump → `cycles.static = 752` (39+8)×16. Measured /
+cfmeter / stress still **null**. Undo `[]`; no Accept. Evidence:
+[`evidence/usb-cycles-mop178-2026-11-24.md`](evidence/usb-cycles-mop178-2026-11-24.md).
+Catalog stays **SHUT**.
+
 ### MOP-176 qualification stub fill recipe (pointer, tip-only)
 
 After MOP-168 §1 / MOP-174 / MOP-177: QLR-shaped ordered fill recipe for later

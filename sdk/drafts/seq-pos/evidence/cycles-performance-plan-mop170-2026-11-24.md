@@ -177,7 +177,7 @@ On the **module** image under ot_emu:
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live) |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) outline; [mop176](qualification-fill-recipe-mop176-2026-11-24.md) recipe |
-| Measured cycles (`performance.json`) | **Unmeasured** — recipe documented (this sheet) |
+| Measured cycles (`performance.json`) | **Partial** — `static=752` object dump [mop178](usb-cycles-mop178-2026-11-24.md); measured/load/stress still null (this recipe) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) (recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [mop175](usb-toasts-miss-mop175-2026-11-24.md) (no publication toast PNGs) |
 | `sdk/catalog.json` | **Must stay absent** |
