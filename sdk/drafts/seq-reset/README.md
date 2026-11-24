@@ -12,7 +12,10 @@ slot). Original OS 1.40C.
 native packages, emulator and hardware evidence are not done yet. The
 module is **not** listed in `sdk/catalog.json` and does not appear in the
 configurator until those land. Keep-safe audible protocol tip:
-[MOP-108 fixture](evidence/next-audible-fixture-mop108-2026-11-24.md)
+[MOP-108 fixture](evidence/next-audible-fixture-mop108-2026-11-24.md) ·
+executable Undo trial
+[MOP-131](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-6-undo-trial-rst-after-tstr-peeks-mop-131)
+(prefer coexist MWMS)
 (queue lever #6 after MOP-100; catalog gate MOP-84). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
