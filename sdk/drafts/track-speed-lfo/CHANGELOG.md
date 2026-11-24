@@ -4,6 +4,15 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-126)
+
+- Tip-only executable Keep-safe Undo trial sheet for queue #2 TSPD — next
+  USB after Jon PC once SWING #1 is audibleProven (#97 / mop125). Prefer
+  tip-matched coexist MWMS when dial needs peers (alone dial-max 30 vs
+  dest **34**; #95/#96), mop104 peeks + WAV plan. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-126). Fixture envelope
+  updated to prefer coexist. No USB twin / Accept / catalog pin.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-104)
 
 - Tip-only Keep-safe Undo audible protocol for lever #2 TSPD:

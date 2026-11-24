@@ -17,7 +17,9 @@ resolve miss): `evidence/dial-max-diagnosis-mop122-2026-11-24.md`.
 **33**, peeks moved (`tr+0x52` `0,3,16,29,30`) —
 `evidence/usb-coexist-mop124-2026-11-24.md`. **MOP-125** coexist WAV A/B:
 peeks pass + onset Δ **+2113** samples (audibleProven); peaks near-null —
-`evidence/usb-audible-mop125-2026-11-24.md`. No Accept / catalog force-list.
+`evidence/usb-audible-mop125-2026-11-24.md`. Next USB after Jon PC: queue
+#2 TSPD tip [MOP-126](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
+No Accept / catalog force-list.
 
 ### MOP-100 audible USB queue (pointer)
 

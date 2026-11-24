@@ -432,7 +432,11 @@ proof as behavioural store proof; alone peers also mismatch dial 30 vs
 planned record index so `mw_lfo_pmtr_resolve(30,…)` misses. MOP-121/122:
 alone `swing-lfo` after_store non-NULL yet dial-max 30 (count = 30+N) never
 reaches record **33** — tip diagnosis in
-[swing-lfo dial-max mop122](../sdk/drafts/swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md). MOP-70: dest
+[swing-lfo dial-max mop122](../sdk/drafts/swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md).
+Same trap for alone `track-speed-lfo` dest **34** (MOP-67/69); queue #2
+Keep-safe Undo prefers coexist MWMS —
+[MOP-126 TSPD trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
+MOP-70: dest
 resolve must reload frame-builder MACSR (`0x20`) and ACC1/ACC2 clamp
 constants after any C call; take track from a4 (LFO state at `0x80004858`),
 not a5−voice; claim store `0x4000d07a` length 6 → `mw_lfo_pmtr_store` and

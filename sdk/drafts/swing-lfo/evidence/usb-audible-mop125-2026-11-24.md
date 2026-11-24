@@ -31,7 +31,9 @@ Base `eb667962…`, **24**, Screen Off + Mute Modes. Media: store
 
 Peaks near-identical (groove colour, not mute). Onset lag crosses the
 ≥200-sample claim threshold → **audibleProven**. WAV not blocked → TSPD
-queue #2 not started this session.
+queue #2 not started this session. Next USB after Jon PC: tip-docs
+[MOP-126 TSPD trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126)
+(coexist MWMS + mop104 peeks/WAV).
 
 ## Undo / leave
 

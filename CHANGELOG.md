@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-126): tip-only executable Keep-safe Undo trial sheet for queue
+  #2 TSPD — next USB after Jon PC once SWING #1 is audibleProven (#97 /
+  mop125). Prefer tip-matched coexist MWMS when dial needs peers (alone
+  dial-max 30 vs dest **34**; #95/#96), mop104 peeks + WAV plan
+  (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + track-speed-lfo fixture /
+  TESTING / evidence README). No USB twin / Accept / catalog force-list.
+
 - Docs (MOP-122): tip-only ABI/UI diagnosis after MOP-121 / #94 USB dial
   probe — alone `swing-lfo` `after_store` can be wired while SETUP dial-max
   stays **30** because base `ot_lfo_pmtr_dest` count is 30+N unique indexes,
