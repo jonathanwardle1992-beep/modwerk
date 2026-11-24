@@ -44,7 +44,7 @@ sp_lfo_pmtr:
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   sp_lbl_spos
         .long   sp_pos_w
-        .long   0                       | after_store (full publish in unit.full.s)
+        .long   0                       | after_store NULL: SPOS needs audio_step remap (unit.full.s), not a live field write
 
         .bss
         .align 2

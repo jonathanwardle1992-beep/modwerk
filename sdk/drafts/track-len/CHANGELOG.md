@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-72)
+
+- Contribute ABI 2: `tl_lfo_pmtr.after_store` → `tl_on_store` maps the high
+  byte onto length 1..64 and publishes into pattern track length
+  (`tr+0x50`). Base `mw_lfo_pmtr_store` calls it; this package does not claim
+  `0x4000d07a`. Keep-safe Undo twin evidence in Project store
+  `mop72-remaining-after-store`. NORMAL scale-mode shared pattern length and
+  panel enable/restore remain in `unit.full.s`. No Accept / catalog pin /
+  elemod flash.
+
 ## 0.1.0-experimental — 2026-11-22
 
 - Draft: track/pattern length as LFO PMTR destination TLEN (index 35), FUNC+TRACK+LEVEL panel edit, FUNC+TRACK+NO restore.

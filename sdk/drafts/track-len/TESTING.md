@@ -1,5 +1,13 @@
 # Track Len testing
 
+### MOP-72 peer after_store publish (docs note on 0.1.0-experimental)
+
+Tip after #44: contribute ABI 2 wires `tl_on_store` as `after_store`. Keep-safe
+Undo twin evidence in Project store `mop72-remaining-after-store`. Live track
+length byte (`tr+0x50`) publish proven; NORMAL scale-mode shared length and
+panel enable/restore still in `unit.full.s`. No Accept / catalog pin / elemod
+flash.
+
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink

@@ -26,7 +26,7 @@
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
-        .global sr_lfo_store, sr_oneshot, sr_init
+        .global sr_on_store, sr_lfo_store, sr_oneshot, sr_init
         .global sr_reset_track, sr_check_edge
         .global sr_rst_w, sr_prev, sr_sink, sr_lfo_pmtr
 
@@ -93,25 +93,36 @@ sr_check_edge:
 | (MOP-61 dropped sr_dest_audio.)
 
 
-| ---- after LFO store (displace 6 bytes at 0x4000d07a) ------------------
-| Stock: move.w d0,(a1) + following 4 bytes. Rejoin at 0x4000d080.
-sr_lfo_store:
-        move.w  %d0,(%a1)
-        lea     -12(%sp),%sp
-        movem.l %d0-%d1/%a0,(%sp)
+| ---- contribute after_store (C ABI: word pointer on stack; rts)
+| Base already wrote *word. Rising edge on high byte -> clear step.
+| Do not claim 0x4000d07a (MOP-72); fire/oneshot path stays separate.
+sr_on_store:
+        lea     -16(%sp),%sp
+        movem.l %d0-%d1/%a0-%a1,(%sp)
+        move.l  20(%sp),%a1             | word (4 frame + 16 saved)
         lea     sr_rst_w,%a0
         cmpa.l  %a0,%a1
-        blo.s   .done
+        blo.s   .sr_done
         lea     16(%a0),%a0
         cmpa.l  %a0,%a1
-        bhs.s   .done
+        bhs.s   .sr_done
         lea     sr_rst_w,%a0
         move.l  %a1,%d0
         sub.l   %a0,%d0
         asr.l   #1,%d0
+        andi.l  #7,%d0
         bsr.w   sr_check_edge
-.done:  movem.l (%sp),%d0-%d1/%a0
-        lea     12(%sp),%sp
+.sr_done:
+        movem.l (%sp),%d0-%d1/%a0-%a1
+        lea     16(%sp),%sp
+        rts
+
+| ---- legacy site-shaped helper (unused; store site is base-owned)
+sr_lfo_store:
+        move.w  %d0,(%a1)
+        move.l  %a1,-(%sp)
+        bsr.w   sr_on_store
+        addq.l  #4,%sp
         jmp     (STORE_BACK).l
 
 | ---- FUNC+TRACK+YES one-shot (callable; key path still unwired) --------
@@ -147,13 +158,13 @@ sr_oneshot:
 sr_lbl_rst:
         .asciz  "RST"
         .align 2
-| struct modwerk_lfo_pmtr_dest { uint16 index, flags; char *label; uint16 *words; }
+| struct modwerk_lfo_pmtr_dest { index, flags, label, words, after_store }
 sr_lfo_pmtr:
         .word   RST_PMTR
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   sr_lbl_rst
         .long   sr_rst_w
-        .long   0                       | after_store (ABI 2; fire path separate)
+        .long   sr_on_store
 
         .bss
         .align 2

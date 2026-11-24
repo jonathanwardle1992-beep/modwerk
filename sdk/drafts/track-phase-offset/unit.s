@@ -38,7 +38,7 @@ po_lfo_pmtr:
         .word   1                       | MODWERK_LFO_PMTR_AUDIO
         .long   po_lbl_phas
         .long   poff_w
-        .long   0                       | after_store (full publish in unit.full.s)
+        .long   0                       | after_store NULL: PHAS needs fire-time bias (unit.full.s), not a live field write
 
         .bss
         .align 2

@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-72)
+
+- Contribute ABI 2: `sn_lfo_pmtr.after_store` → `sn_on_store` publishes the
+  high byte (clamped 0..63) into live SRC SETUP SLIC
+  (`0x80000830 + 72·t + 1`). Base `mw_lfo_pmtr_store` calls it; this package
+  does not claim `0x4000d07a`. Keep-safe Undo twin evidence in Project store
+  `mop72-remaining-after-store`. No Accept / catalog pin / elemod flash.
+
 ## 0.1.0-experimental — 2026-11-22
 
 - Draft: stock SRC SETUP SLIC as LFO PMTR destination SLIC (index 32). Full publish path (high byte → live SRC SETUP SLIC at `0x80000830 + 72·t + 1`) retained in `unit.full.s`. Base edit stays on stock SRC SETUP → SLIC.

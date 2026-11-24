@@ -1,5 +1,12 @@
 # Seq Reset testing
 
+### MOP-72 after_store rising-edge (docs note on 0.1.0-experimental)
+
+Tip after #44: contribute ABI 2 wires `sr_on_store` as `after_store`. Rising
+edge on the high byte across THRESH clears that track's step/sub-step. Keep-safe
+Undo twin evidence in Project store `mop72-remaining-after-store`. No Accept /
+catalog pin / elemod flash. Audible RST still unverified.
+
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink

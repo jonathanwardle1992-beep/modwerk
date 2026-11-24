@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-72)
+
+- Contribute ABI 2: `xs_lfo_pmtr.after_store` → `xs_on_store` maps the high
+  byte onto TSTR mode 0..3 (OFF/AUTO/NORM/BEAT) and publishes into live SRC
+  SETUP TSTR (`0x80000830 + 72·t + 4`). Base `mw_lfo_pmtr_store` calls it;
+  this package does not claim `0x4000d07a`. Keep-safe Undo twin evidence in
+  Project store `mop72-remaining-after-store`. No Accept / catalog pin /
+  elemod flash.
+
 ## 0.1.0-experimental — 2026-11-22
 
 - Draft: SRC SETUP TSTR (timestretch mode) as LFO PMTR destination TSTR (index 38). Maps LFO high byte to OFF/AUTO/NORM/BEAT and publishes into the live SRC SETUP TSTR byte. Base edit stays on stock SRC SETUP → TSTR.
