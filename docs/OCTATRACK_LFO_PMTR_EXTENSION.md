@@ -2110,6 +2110,36 @@ paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
 [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) /
 [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
 
+### SPOS Play Modes Detours → `runtime.json` (MOP-183)
+
+Tip-docs only. Exact Mute Modes / Repitch migration recipe for Keep Play
+Modes' SPOS-conflicting audio-step Detour → module `runtime.json`.
+**Stalled** on owner-approved Play Modes version / package rebuild (tip
+cannot invent `sdk/playmodes-build-approval.json`). **No USB / Accept /
+lifecycle / catalog force-list.**
+
+| Gate | Status after mop183 / mop184 |
+| --- | --- |
+| Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
+| Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) (T1 unique **33**; mop169 stall cited) |
+| `tests.qualification` + owner review | **Not started** — outline [MOP-168](#spos-qualification-stub-fill-path-mop-168); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
+| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); ≠ chip |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) |
+| Standalone Play Modes Detours → `runtime.json` | **Stalled** — tip recipe [mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours. MIDI/rebuild/LED Detours stay Play Modes' own |
+| `sdk/catalog.json` | **Must stay absent** |
+
+**Sources:** tip evidence
+[mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md);
+prior remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) /
+[MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) /
+[MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md);
+stress [mop181](../sdk/drafts/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
+words-move [MOP-184](#spos-dual-install-words-move-mop-184);
+prior stamp [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
 ### SPOS dual-install words-move (MOP-184)
 
 Keep-safe USB dig after [mop169](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md)

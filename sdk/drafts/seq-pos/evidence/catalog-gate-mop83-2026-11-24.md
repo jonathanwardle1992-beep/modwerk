@@ -10,9 +10,10 @@ SETUP PMTR monochrome / `capture.json` recipe + MOP-172 SETUP hardware
 capture + MOP-175 FUNC+TRACK toast USB miss + MOP-174 hub sync + MOP-177
 hub sync after toast miss and qual recipe + MOP-180 hub sync after mop178
 cycles static **752** + MOP-182 hub sync after mop179 measured (stress
-then incomplete). Docs refresh after #130 / #131 / #133 / #136 / #137 /
+then incomplete) + **MOP-183** Play Modes Detours → `runtime.json`
+tip recipe (honest stall). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 #138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 /
-#148 / #149 / #150 / #151; **no** Accept / lifecycle /
+#148 / #149 / #150 / #151 / #152; **no** Accept / lifecycle /
 `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
@@ -25,10 +26,10 @@ then incomplete). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942` on twin `775d9322…`); mop157 Detour-on-twin honesty retained |
 | Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md) — T1 unique **33** under tip remapper alt DEP/SPD+wiggle; mop169 stall unique=1 @ `0x4000`) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
-| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s REACHED** ([mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
+| Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); no publication toast PNGs) |
-| Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
+| Standalone Play Modes `.mwrm` → `runtime.json` | **Stalled** — tip recipe [mop183](playmodes-runtime-mop183-2026-11-24.md); needs owner-approved Play Modes version + package rebuild / USB; published 0.1.1 `.mwrm` still Detours |
 | `tests.qualification` filled + owner review | Not started (example stub only; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md)) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
@@ -49,6 +50,8 @@ Hub sync after cycles static:
 [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180).
 Hub sync after cycles measured:
 [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182).
+Play Modes Detours → `runtime.json` tip recipe (stalled):
+[MOP-183](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-detours-runtime-mop-183).
 
 ## Shared session traps (still required)
 

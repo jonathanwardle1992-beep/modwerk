@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-183)
+
+- Tip (honest stall): exact Play Modes Detours → `runtime.json` recipe for
+  the SPOS-conflicting audio-step site (`pm_audio_step` / `0x400a2d6a`,
+  MOP-102 body). Landing source needs a greater Play Modes version + owner
+  `playmodes-build-approval.json` (tip cannot invent). Gate **Stalled**;
+  published 0.1.1 `.mwrm` still Detours. mop181 stress stays **Proven
+  REACHED**; mop184 words-move **Proven**. Catalog **SHUT**. Hub MOP-183;
+  evidence `playmodes-runtime-mop183-2026-11-24.md`. No USB / Accept /
+  force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-184)
 
 - Keep-safe dual-install words-move dig (alt after mop169 freeze): tip twin

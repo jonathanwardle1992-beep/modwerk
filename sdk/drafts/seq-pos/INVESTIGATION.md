@@ -117,15 +117,18 @@ That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
-`tests.qualification`, standalone Play Modes Detours — fill path tip
-MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
+`tests.qualification` — fill path tip MOP-168
+(`evidence/qualification-fill-path-mop168-2026-11-24.md`);
 QLR-shaped fill recipe tip MOP-176
 (`evidence/qualification-fill-recipe-mop176-2026-11-24.md`);
 ColdFire cycles **Filled (emulator)** (`static`/`measured` **752** mop178/
-mop179; load 287.8/287.8; stress **REACHED** mop181) — recipe tip MOP-170
-(`evidence/cycles-performance-plan-mop170-2026-11-24.md`); digs
+mop179; load 287.8/287.8; stress **Proven REACHED** mop181) — recipe tip
+MOP-170 (`evidence/cycles-performance-plan-mop170-2026-11-24.md`); digs
 `evidence/usb-cycles-mop179-2026-11-24.md` /
-`evidence/usb-stress-mop181-2026-11-24.md`. SETUP PMTR=SPOS
+`evidence/usb-stress-mop181-2026-11-24.md`. Play Modes Detours →
+`runtime.json` **Stalled** mop183
+(`evidence/playmodes-runtime-mop183-2026-11-24.md`; published 0.1.1
+`.mwrm` still Detours until owner rebuild). SETUP PMTR=SPOS
 label **Proven** mop172 (`evidence/usb-setup-pmtr-mop172-2026-11-24.md`;
 toast USB miss mop175 — still open). See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin
 without Screen Off softs UP+NO until Keep returns (MOP-76).
@@ -171,8 +174,9 @@ no behaviour change in this tip.
 - FUNC+TRACK toast pages (SETUP Proven mop172; USB miss mop175) —
   recipe tip MOP-171
   (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).
-- Standalone Play Modes `.mwrm` → owner-approved `runtime.json` (still
-  Detours).
+- Published standalone Play Modes 0.1.1 `.mwrm` → owner-approved package
+  rebuild after tip-recipe `runtime.json` (MOP-183; still Detours on the
+  published image until rebuild / USB verify).
 
 ## Open questions
 

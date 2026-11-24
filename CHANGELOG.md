@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-183): SPOS Play Modes Detours → `runtime.json` tip recipe
+  (honest stall) — landing source needs owner-approved Play Modes version
+  + `playmodes-build-approval.json` (tip cannot invent). Gate **Stalled**;
+  published 0.1.1 `.mwrm` still Detours. Remaining-gate tables + hub stamp;
+  mop181 stress stays **Proven REACHED**; mop184 words-move **Proven**.
+  Catalog **SHUT**. Evidence `playmodes-runtime-mop183-2026-11-24.md`.
+  No USB / Accept.
+
 - Docs (MOP-184): SPOS Keep-safe dual-install words-move dig on tip remapper
   — after mop169 freeze @ `0x4000`, alt DEP/SPD max + mid-PLAY wiggle → T1
   unique **33** (**Proven**); FUNC+TRACK+LEVEL hold also wrote words; Undo
