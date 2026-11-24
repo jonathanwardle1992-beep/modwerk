@@ -22,6 +22,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `catalog-gate-mop81-2026-11-24.md` | MOP-81: honest catalog furtherance — pin still forbidden after sparse miss; next = disable RTRG/RTIM + short non-`RECORDING1` one-shot / non-FLEX (warn Screen Off soft on twin) |
 | `usb-audible-mop85-2026-11-24.md` | MOP-85: STATIC + `key gabout` + RTRG/RTIM off + LOOP OFF; toast/words yes; drop-counter gate not proven on STATIC; T1/hot peaks still identical — audible drop **not** proven |
 | `catalog-gate-mop86-2026-11-24.md` | MOP-86: honest catalog furtherance — pin still forbidden after STATIC miss; next = drop-counter preflight on exact candidate before WAV (warn Screen Off soft on twin) |
+| `usb-audible-mop87-2026-11-24.md` | MOP-87: FLEX drop-preflight **passed** (+14239→0); WAV peaks identical; non-`RECORDING1` assign did not stick — audible **not** proven |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or

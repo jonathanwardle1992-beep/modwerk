@@ -69,7 +69,7 @@ overlaps.
 | LEVEL enc | `0x4004eb24` → **tp_level_enc** (pad_to=8; rejoin `0x4004eb2c`) |
 | FUNC flag | stock `0x46c7dd26` (nonzero while FUNCTION held) |
 | USB order | Hold **TRACK first**, then FUNC, then LEVEL (MOP-59: FUNC-first often skips TRACK into the site) |
-| Audible proof | Voice `+0x90` stays frozen on this card (MOP-60/63/64). **MOP-74/75/78/80** package `tp_hits`/`tp_keeps`/`tp_drops` prove `tp_trig` traffic and 00%/100% gate on FLEX. **MOP-75/78/80** T1/hot USB peaks identical on A01 FLEX/`RECORDING1`. **MOP-85** STATIC + `key gabout` + RTRG/RTIM off: toast/words yes; `tp_drops` stayed 0; T1/hot peaks still identical (`evidence/usb-audible-mop85-2026-11-24.md`). Catalog pin stays blocked (MOP-86): next gate is drop-counter preflight on the exact candidate before WAV — not another identical USB fixture; twin without Screen Off softs UP+NO (MOP-76). |
+| Audible proof | Voice `+0x90` frozen. **FLEX** drop gate proven (MOP-74/75/78/80/**87**); **STATIC** mop85 drops stayed 0. **MOP-87** preflight +14239→0 then WAV peaks identical on FLEX/`RECORDING1` (non-recorder assign failed) — audible **not** proven (`evidence/usb-audible-mop87-2026-11-24.md`). Catalog blocked; next levers: stuck non-`RECORDING1` assign, STATIC keeps≈hits diagnosis, or PHAS bias — not another RECORDING1 peak pass; twin softs UP+NO (MOP-76). |
 
 ### MOP-58 LEVEL site (DESKTOP stock_guard, OS 1.40C)
 
