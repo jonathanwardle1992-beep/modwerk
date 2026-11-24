@@ -20,7 +20,11 @@ protocol landed on #77 — not an RST audibleProven claim):
 [MOP-132](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-7-undo-trial-phas-after-rst-tip-mop-132)
 — coexist MWMS dest **36**; peeks from mop109 (`po_fire` /
 fire-time Detour); two-track WAV plan; no USB / Accept / catalog
-force-list in that tip.
+force-list in that tip. Post-PHAS handoff (tip-only): after PHAS peeks/WAV
++ Undo `[]` + Jon PC, next USB is #8 SPOS —
+[MOP-150](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150)
+→ [MOP-133](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133);
+no invented PHAS / SPOS audible claims.
 
 Catalogue still needs measured cycles, an **audible** PHAS bias energy move
 (MOP-74 counters alone are not enough — follow the MOP-109 Keep-safe

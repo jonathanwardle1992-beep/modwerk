@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-150)
+
+- Tip-only post-PHAS handoff: after PHAS Undo peeks/WAV + Undo `[]` + Jon
+  PC, next USB is queue #8 SPOS (MOP-133 tip; coexist dest **37**). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-150). No USB twin / Accept /
+  catalog pin; no invented audible claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-144)
 
 - Tip-only post-RST handoff: after RST Undo peeks/WAV + Undo `[]` + Jon

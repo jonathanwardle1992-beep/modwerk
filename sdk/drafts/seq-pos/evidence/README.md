@@ -13,12 +13,15 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `next-audible-fixture-mop110-2026-11-24.md` | MOP-110: Keep-safe Undo audible protocol (remapper peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-83 gate + MOP-92/101/102; tip-only. MOP-133: prefer coexist MWMS (alone dial-max 30 vs dest 37) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
+Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,
+next USB is #8 SPOS —
+[MOP-150](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150).
 Executable next-USB trial sheet after the PHAS tip (#103 / MOP-132; hub,
 tip-only; mop109 peeks; remapper + WAV from mop110):
 [MOP-133](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)
-— coexist MWMS if dial needs peers; remapper peeks at `0x400a2d6a`; no USB /
+— coexist MWMS dest **37**; remapper peeks at `0x400a2d6a`; no USB /
 Accept / catalog force-list in that tip. Leave PHAS / TLEN / TSTR / RST /
-PROB siblings alone.
+PROB siblings alone. No invented SPOS audible claims.
 
 Catalogue still needs measured cycles, audible address-mode proof, a filled
 `tests.qualification`, monochrome `media/` OT UI with provenance, and Keep-safe
