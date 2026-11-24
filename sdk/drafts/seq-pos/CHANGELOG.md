@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-170)
+
+- Tip-docs: ColdFire cycles / `evidence/performance.json` recipe after
+  MOP-168 — compose unblock, static ×16 on `sp_map` (+ wrapper), ot_emu
+  PC-watch, cfmeter stock-vs-module flood, ≥60 s stress (PROB mop55/mop57
+  shape; cite only). All numeric fields stay **null**; catalog still
+  **SHUT**. Hub MOP-170; evidence
+  `cycles-performance-plan-mop170-2026-11-24.md`. No USB / Accept /
+  force-list; no invented cycle counts.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-168)
 
 - Tip-docs: `tests.qualification` stub fill path (owner-reviewable

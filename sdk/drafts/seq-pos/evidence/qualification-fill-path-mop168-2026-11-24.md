@@ -156,7 +156,12 @@ MOP-83 gates.
 
 Current stub: [`performance.json`](performance.json) — `schema: 1`, kind
 `coldfire`, all cycle/load/stress numeric fields **null**. Method text
-already names ot_emu / cfmeter; this plan makes the steps concrete.
+already names ot_emu / cfmeter.
+
+**Expanded recipe (MOP-170):** PROB-shaped compose / static ×16 /
+ot_emu PC-watch / cfmeter stock-vs-module / ≥60 s stress — still all null,
+no invented numbers:
+[`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md).
 
 ### Commands (host with OS + upstream tools — not this tip)
 
@@ -234,7 +239,7 @@ load-safe evidence stays non-publication.
 | Tip-matched base remapper (no private Detour) | **Open** (mop157 Detour-on-twin) |
 | Dual-install Keep proof (PM + SPOS) | **Open** — [mop166](dual-install-keep-proof-mop166-2026-11-24.md) protocol |
 | `tests.qualification` + owner review | **Not started** — fill path documented (this sheet) |
-| Measured cycles (`performance.json`) | **Unmeasured** — cycles plan documented (this sheet) |
+| Measured cycles (`performance.json`) | **Unmeasured** — outline here; full recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — provenance path documented (this sheet) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
@@ -253,6 +258,8 @@ load-safe evidence stays non-publication.
 - Catalog ceiling: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Dual-install protocol: [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md)
 - Cycles stub: [`performance.json`](performance.json)
+- Cycles recipe: [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md)
 - Qualification scaffold: [`../qualification.example.json`](../qualification.example.json)
 - Hub strengthen: [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
 - Hub this tip: [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168)
+- Hub cycles tip: [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170)

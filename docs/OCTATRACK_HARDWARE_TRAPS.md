@@ -463,8 +463,10 @@ coexist MWMS — after PHAS
 mop157; tip strengthen
 [MOP-166](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
 — mop157 Detour-on-twin honesty + dual-install Keep proof protocol;
-qualification / cycles / SETUP PMTR provenance fill path
+qualification / SETUP PMTR provenance fill path
 [MOP-168](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
+ColdFire cycles / `performance.json` recipe
+[MOP-170](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

@@ -4,7 +4,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
-| `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
+| `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu; plan mop170) |
+| `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress); all nulls kept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166: honest catalog furtherance — SPOS structural proof + mop157 audibleProven; tip-matched remapper + dual-install Keep proof open; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
@@ -27,8 +28,10 @@ Accept / catalog force-list in that tip. Leave PHAS / TLEN / TSTR / RST /
 PROB siblings alone. SPOS audible claim landed (mop157 / #130); tip
 strengthen (mop157 honesty + dual-install protocol):
 [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
-Qualification / cycles / SETUP provenance fill path:
+Qualification / SETUP provenance fill path:
 [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
+ColdFire cycles / `performance.json` recipe:
+[MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)

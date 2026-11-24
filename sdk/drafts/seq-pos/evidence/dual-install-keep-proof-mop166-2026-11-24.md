@@ -103,7 +103,7 @@ relabel mop157 onset Δ as dual-install proof.
 | Tip-matched base remapper (no private Detour) | **Open** (mop157 Detour-on-twin) |
 | Dual-install Keep proof (this sheet) | **Open** — protocol only |
 | `tests.qualification` + owner review | **Not started** — fill path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
-| Measured cycles (`performance.json`) | **Unmeasured** — plan [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
+| Measured cycles (`performance.json`) | **Unmeasured** — recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — path [MOP-168](qualification-fill-path-mop168-2026-11-24.md) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
