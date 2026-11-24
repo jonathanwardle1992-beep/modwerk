@@ -30,13 +30,19 @@ Peer tip style (SLIC lever #3):
 
 ## Keep-safe Undo envelope (every TSTR audible session)
 
-Run **one** lever per twin session. Prefer TSTR alone (or a tip-matched
-MWMS that still leaves TSTR as the only exercised destination).
+Run **one** lever per twin session. **Prefer tip-matched coexist MWMS**
+(nine-draft mop71/mop72 set) so SETUP dial can reach PMTR **38** — alone
+`time-stretch` dial-maxes at **30** while the record stays at **38**
+(same count = 30+N ABI that blocked SWING dest 33 / TSPD dest 34;
+[`../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md`](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md);
+MOP-63 / MOP-68). Executable after-TLEN sheet:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130).
+Still exercise **only** the TSTR destination under PLAY.
 
 1. **Confirm Keep before twin:** Identify base is Keep (not a twin digest),
    inventory **24**, Screen Off + Mute Modes present, nothing missing.
-2. RAM `--dev` Undo twin of the tip-matched private `time-stretch` package
-   (or coexist MWMS) only.
+2. RAM `--dev` Undo twin of the tip-matched coexist MWMS (or alone package
+   only if dial already reaches 38).
 3. **Never** Accept / lifecycle / `device lifecycle` on the twin
    (accidental Accept wiped Keep — MOP-67, MOP-74).
 4. Complete peeks + captures (below), then Undo → inventory `[]`.
@@ -56,7 +62,7 @@ Sites match MOP-72 Undo publish; do not treat them as audible proof.
 | Check | Site / counter | Pass rule |
 | --- | --- | --- |
 | Keep preflight | Identify + inventory | Keep base; **24**; Screen Off + Mute Modes; nothing missing |
-| Contribute index | SETUP PMTR | Coexist hits **38** (`TSTR` glyph); alone may still dial-max 30 |
+| Contribute index | SETUP PMTR | Coexist hits **38** (`TSTR` glyph); alone may still dial-max 30 ([MOP-122 why](../../swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md); MOP-63/68; [MOP-130 trial](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130)) |
 | after_store | `xs_lfo_pmtr.after_store` | non-NULL → `xs_on_store` |
 | Words live | `xs_tstr_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-72: 10) |
 | Live SRC SETUP TSTR | `0x80000830 + 72·t + 4` (T0 `0x80000834`) | under PLAY, unique mode samples in **0..3** (MOP-72: `0,1,2` OFF/AUTO/NORM; sample BEAT=3 when possible) |
@@ -76,8 +82,8 @@ Prefer a **Flex / Static** sample where changing TSTR mode is heard as
 stretch colour / grain vs OFF — not a mute gate and not a PROB drop
 counter. RPCH (mode 4) stays off the LFO map; do not chase it here.
 
-1. Keep-safe inventory check; tip-matched `time-stretch` package only (or
-   MWMS that still leaves TSTR as the exercised lever).
+1. Keep-safe inventory check; tip-matched coexist MWMS preferred (or alone
+   `time-stretch` only if dial already reaches PMTR **38**).
 2. T1 = Flex or Static with a loop or sustained body where stretch modes
    are already audible from stock SRC SETUP → TSTR (e.g. NORM or BEAT vs
    OFF). Set a **stock** TSTR base that is already audible when DEP=0 so

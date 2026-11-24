@@ -9,6 +9,16 @@ WAV A/B compare plan, twin-trap / Screen Off notes. See
 Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
 in this tip; leaves mop104 TSPD, mop106 TLEN, and mop98 twin alone.
 
+### MOP-130 queue #5 Undo trial (pointer, tip-only)
+
+Executable Keep-safe Undo sheet for TSTR — after TLEN tip (#100 / MOP-129 /
+mop106) once Keep is restored and prior queue levers through #4 are done.
+Prefer tip-matched **coexist MWMS** when dial needs peers (alone dial-max
+30 vs dest **38**; same ABI as SWING MOP-122 / TSPD MOP-126 / SLIC /
+TLEN), mop107 peeks + WAV plan. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-5-undo-trial-tstr-after-tlen-tip-mop-130).
+**No twin / Accept / force-list** in this tip.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **TSTR is lever #5**. Shared note:
