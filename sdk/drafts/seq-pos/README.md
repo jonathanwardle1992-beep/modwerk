@@ -12,10 +12,15 @@ effect slot). Original OS 1.40C.
 native packages, emulator and hardware evidence for publication are not
 done yet. Keep-safe Undo coexist WAV is **USB-audibleProven**
 ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-mop157) — catalog listing stays **SHUT** until publishability criteria
-elsewhere are met (`tests.qualification` + owner review); do **not**
-force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
-[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
+Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
+**SHUT** until publishability criteria elsewhere are met
+(`tests.qualification` + owner review + dual-install Keep proof + measured
+cycles + SETUP PMTR media); do **not** force-list `sdk/catalog.json` and
+do **not** invent readiness. Checklist:
+[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+tip strengthen
+[MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -77,7 +82,10 @@ that word and sets enable.
   [evidence/base-ev-audio-step-impl-mop102-2026-11-24.md](evidence/base-ev-audio-step-impl-mop102-2026-11-24.md).
   Keep-safe audible protocol tip:
   [MOP-110 fixture](evidence/next-audible-fixture-mop110-2026-11-24.md)
-  (queue lever #8 after MOP-100; catalog gate MOP-83).
+  (queue lever #8 after MOP-100; catalog gate MOP-83). Dual-install Keep
+  proof tip (Play Modes 40 + SPOS 50 on tip-matched remapper):
+  [MOP-166](evidence/dual-install-keep-proof-mop166-2026-11-24.md)
+  — protocol only; not yet run.
 - **PMTR index 37** (SPOS). Coordinated lock: PROB=30, RST=31, SLIC=32,
   SWING=33, TSPD=34, TLEN=35, PHAS=36; next free 38.
 - **Conflicts with Trig Prob** (draft) on FUNC+TRACK+LEVEL until a shared
@@ -90,8 +98,9 @@ that word and sets enable.
 - Opening a project that somehow stored PMTR=37 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
-- Hardware, `ot_emu`, USB Keep/Undo and chip timing: **not tested**.
-
+- USB Keep-safe Undo audible coexist: **proven** (mop157); tip-matched
+  remapper dual-install, chip timing / cycles, and owner qualification:
+  **not** yet.
 ## Tests and measurements
 
 See [TESTING.md](TESTING.md). No performance record or hardware report

@@ -79,7 +79,7 @@ them as audible proof.
 | Words live | `sp_pos_w` / `wordsPtr` | under PLAY, unique halfword samples move (MOP-73: **11**) |
 | Enable arm | `sp_en[track]` | non-zero while LFO targets that track’s SPOS (MOP-73: track 0 armed) |
 | Remapper site | `0x400a2d6a` | base `ev_audio_step` owns site — **no** private Detour when tip-matched base is Keep |
-| Remapper coexist (optional dual) | Play Modes order 40 + SPOS order 50 | Both subscribe; both return 0 to chain; Undo dual-install inventory includes both; standalone Play Modes Detour package refused on site-owning base (loader rule 4) |
+| Remapper coexist (optional dual) | Play Modes order 40 + SPOS order 50 | Both subscribe; both return 0 to chain; Undo dual-install inventory includes both; standalone Play Modes Detour package refused on site-owning base (loader rule 4). Full dual-install Keep proof tip: [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md) (MOP-166; **not** run; mop157 used package Detour bytes) |
 | Remapper alone (declared conflict) | SPOS without Play Modes | Address remap via `sp_ev_audio_step` / `sp_map` when `sp_en`; honest if Play Modes absent on Keep |
 | Store ownership | `0x4000d07a` | base `mw_lfo_pmtr_store` only — **no** private dest-store detour |
 | Screen Off | warn Jon | twin without Screen Off softs UP+NO until Keep returns (MOP-76) |

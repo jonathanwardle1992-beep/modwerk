@@ -24,8 +24,12 @@ store `media/mop157-spos-undo/00-keep-before.json`.
 | afterStoreCalls | 29722 |
 | Counter gate | **pass** |
 
-Honest: remapper site shows package Detour bytes on this twin (mop73
-set); tip-matched base remapper coexistence not separately proven here.
+Honest (**MOP-166 strengthen**): remapper site shows package Detour bytes
+on this twin (mop73 set: `4ef940d24860`); tip-matched base `ev_audio_step`
+remapper coexistence (Play Modes order 40 → SPOS 50, **no** private Detour)
+is **not** proven here. Do not relabel this twin as tip-matched remapper
+proof. Dual-install Keep proof protocol (tip-only):
+[`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md).
 
 ## WAV A/B (T1, 6 s, WDM-KS)
 
@@ -36,11 +40,12 @@ set); tip-matched base remapper coexistence not separately proven here.
 | Δ | ~null | **−254 samples** (~−5.8 ms @ 44.1 kHz) |
 
 Peaks near-null. |onset| ≥200 → **audibleProven**. Honest: timing lag
-under address-mode LFO; distinct-step jump colour not separately verified
-this session. Peeks alone are not the audible claim.
+under address-mode LFO; distinct-step jump colour **not** separately
+verified this session. Peeks alone are **not** the audible claim.
+AudibleProven is **not** a catalog pin and **not** dual-install Keep proof.
 
 ## Undo / leave
 
 Undo → `[]`. Twin on RAM → **ASK JON power-cycle**. Next queue lever:
-**#9 PROB**. Catalog still closed (MOP-83). Media: store
+**#9 PROB**. Catalog still closed (MOP-83 / MOP-162). Media: store
 `media/mop157-spos-undo/`.

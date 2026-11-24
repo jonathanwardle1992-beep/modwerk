@@ -1,12 +1,27 @@
 # Seq Pos testing
 
+### MOP-166 tip strengthen (pointer, tip-only)
+
+mop157 honesty: remapper Detour-on-twin ≠ tip-matched base `ev_audio_step`;
+jump-colour unverified; peeks ≠ audible; audibleProven ≠ catalog pin.
+Dual-install Keep proof protocol (Play Modes order 40 + SPOS order 50 on
+tip-matched remapper; no private Detour) — tip sheet only, **not** run.
+Remaining gates noted (qualification, cycles, SETUP PMTR media, Play Modes
+Detours). Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
+Evidence:
+[`evidence/dual-install-keep-proof-mop166-2026-11-24.md`](evidence/dual-install-keep-proof-mop166-2026-11-24.md).
+**No twin / Accept / force-list**; no invented dual-install claims.
+
 ### MOP-157 USB audible coexist Undo (docs note on 0.1.0-experimental)
 
 Keep tip24 → tip-matched coexist MWMS (mop73 SPOS **620 B**) → SETUP PMTR
 **37**; peeks moved (`sp_en` armed); WAV A/B onset Δ **−254** samples →
-**audibleProven** (peaks near-null). Undo → `[]`. **No Accept.** Evidence:
+**audibleProven** (peaks near-null). Honest: remapper showed package
+Detour bytes — tip-matched base remapper **not** proven; jump-colour
+**not** verified. Undo → `[]`. **No Accept.** Evidence:
 [`evidence/usb-audible-mop157-2026-11-24.md`](evidence/usb-audible-mop157-2026-11-24.md).
-Next: queue #9 PROB after Jon PC / Keep restore.
+MOP-166 strengthen above. Next: queue #9 PROB after Jon PC / Keep restore.
 
 ### MOP-110 next audible fixture (pointer, tip-only)
 
@@ -91,9 +106,12 @@ moveq). Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 
 Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Keep-safe
 Undo coexist WAV is **audibleProven** (MOP-157 / mop157 — onset Δ −254;
-peaks near-null); catalog pin still **SHUT** (MOP-162 / MOP-113). Base
-`ev_audio_step` landed (MOP-102); Play Modes dual-install Keep proof still
-open. Twin without Screen Off softs UP+NO until Keep returns (MOP-76). See
+peaks near-null; jump-colour gap; Detour-on-twin honesty); catalog pin
+still **SHUT** (MOP-162 / MOP-113). Base `ev_audio_step` landed (MOP-102);
+Play Modes dual-install Keep proof still open (MOP-166 tip protocol).
+Also open: `tests.qualification`, measured cycles, SETUP PMTR media
+provenance, standalone Play Modes Detours. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-73 audio_step + after_store arm (docs note on 0.1.0-experimental)

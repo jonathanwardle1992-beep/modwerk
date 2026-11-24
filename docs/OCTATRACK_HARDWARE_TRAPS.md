@@ -458,7 +458,12 @@ prefers coexist MWMS — after RST
 Same for alone `seq-pos` dest **37**; queue #8 Keep-safe Undo prefers
 coexist MWMS — after PHAS
 [MOP-150 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-phas-handoff-to-queue-8-spos-mop-150) →
-[MOP-133 SPOS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133).
+[MOP-133 SPOS trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-8-undo-trial-spos-after-phas-tip-mop-133)
+(claim [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
+mop157; tip strengthen
+[MOP-166](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
+— mop157 Detour-on-twin honesty + dual-install Keep proof protocol; catalog
+still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS
