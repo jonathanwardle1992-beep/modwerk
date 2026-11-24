@@ -1,5 +1,12 @@
 # Time Stretch testing
 
+### MOP-72 peer after_store publish (docs note on 0.1.0-experimental)
+
+Tip after #44: contribute ABI 2 wires `xs_on_store` as `after_store`. Keep-safe
+Undo twin evidence in Project store `mop72-remaining-after-store`. Live TSTR
+mode byte publish proven; audible timestretch still open. No Accept / catalog
+pin / elemod flash.
+
 ### MOP-48 contribute port (docs note on 0.1.0-experimental)
 
 USB packages declare `runtime.json` → contribute `ot_lfo_pmtr_dest`. Alone-sink
