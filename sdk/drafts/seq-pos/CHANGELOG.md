@@ -13,6 +13,14 @@ added when the module is catalog-listed.
   `qualification-fill-recipe-mop176-2026-11-24.md`. No USB / Accept /
   force-list.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-175)
+
+- Keep-safe USB toast attempt on tip twin `775d9322…`: tip dual staged;
+  FUNC+TRACK+LEVEL → SRC/LEV only (no `Tn SPOS nn`); FUNC+TRACK+NO →
+  stock DISARM ALL (no `Tn SPOS OFF`); Undo `[]`; no Accept. Toast USB
+  path unproven. Evidence `usb-toasts-miss-mop175-2026-11-24.md`. Catalog
+  SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-174)
 
 - Tip-docs hub sync after mop172 SETUP capture: catalog-gate + remaining-
