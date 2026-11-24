@@ -15,8 +15,9 @@ MWMS dial-max **38**, PMTR **33** hit, peeks moved —
 resolve miss): `evidence/dial-max-diagnosis-mop122-2026-11-24.md`.
 **MOP-124** Keep-safe Undo on coexist after Jon PC: dial-max **38**, PMTR
 **33**, peeks moved (`tr+0x52` `0,3,16,29,30`) —
-`evidence/usb-coexist-mop124-2026-11-24.md`. Next audible WAV on coexist.
-No Accept / catalog force-list.
+`evidence/usb-coexist-mop124-2026-11-24.md`. **MOP-125** coexist WAV A/B:
+peeks pass + onset Δ **+2113** samples (audibleProven); peaks near-null —
+`evidence/usb-audible-mop125-2026-11-24.md`. No Accept / catalog force-list.
 
 ### MOP-100 audible USB queue (pointer)
 

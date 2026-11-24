@@ -4,6 +4,13 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-125)
+
+- Keep-safe Undo coexist WAV A/B after tip24 restore: PMTR **33**, peeks
+  moved, onset Δ **+2113** samples → audibleProven (peaks near-null).
+  `evidence/usb-audible-mop125-2026-11-24.md`. No Accept / catalog pin.
+  TSPD queue #2 not started (WAV not blocked).
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-122)
 
 - Tip-only ABI/UI diagnosis after MOP-121 / #94 USB dial probe: alone
