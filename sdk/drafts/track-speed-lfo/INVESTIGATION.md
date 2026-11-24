@@ -93,20 +93,22 @@ TSPD words — do not claim `0x4000d07a` from the package. A future base
 | Modulation | LFO SETUP → PMTR = TSPD |
 | PER TRACK | Per-track publish is audible when scale mode is PER TRACK; under NORMAL the pattern scale still wins until the musician switches (documented limit) |
 
-## Catalog / publish ceiling (MOP-84)
+## Catalog / publish ceiling (MOP-84 / MOP-137)
 
-MOP-71 proved `ts_on_store` → `tr+0x51` under Undo. That does **not** open
-`sdk/catalog.json`. Audible TSPD / PER TRACK remains the publish gate. See
-`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76).
+MOP-71 proved `ts_on_store` → `tr+0x51` under Undo. MOP-127 Keep-safe Undo
+coexist WAV is **audibleProven** (onset Δ +574; peaks/ZC near-null; rate
+colour weak). That does **not** open `sdk/catalog.json` — pin still needs
+`tests.qualification` + owner review (stronger PER-TRACK rate/ZC if
+required). See `evidence/catalog-gate-mop84-2026-11-24.md` and hub
+[MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+Twin without Screen Off softs UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Audible TSPD / PER TRACK energy under Undo (MOP-84 gate); protocol tip in
-  `evidence/next-audible-fixture-mop104-2026-11-24.md` (MOP-104) — not
-  another private store wire; no force-list.
+- Owner-reviewed `tests.qualification` / measured cycles before any catalog
+  pin (audible half landed as mop127; SCALE→PER TRACK panel step not
+  separately verified; no force-list).
 - Whether indices past 29 need the scene-lock map extended.
 - MIDI-track LFOs / MIDI scale byte at +0x29 (v0.1 audio only).
 - Whether publishing should auto-switch SCALE mode to PER TRACK (deliberate stock-flow change; not done in 0.1.0).
 - Interaction with Play Modes remapped steps and Euclid while both are installed.
-- Audible TSPD=34 USB trial (prior Undo was index-31 stub only).

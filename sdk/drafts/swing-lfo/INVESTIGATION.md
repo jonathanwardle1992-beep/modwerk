@@ -87,18 +87,20 @@ SWING words — do not claim `0x4000d07a` from the package. A future base
 | uiClaims | `[]` |
 | Modulation | LFO SETUP → PMTR = SWING |
 
-## Catalog / publish ceiling (MOP-84)
+## Catalog / publish ceiling (MOP-84 / MOP-137)
 
-MOP-71 proved `sw_on_store` → `tr+0x52` under Undo. That does **not** open
-`sdk/catalog.json`. Audible swing remains the publish gate. See
-`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76).
+MOP-71 proved `sw_on_store` → `tr+0x52` under Undo. MOP-125 Keep-safe Undo
+coexist WAV is **audibleProven** (onset Δ +2113; peaks near-null). That
+does **not** open `sdk/catalog.json` — pin still needs
+`tests.qualification` + owner review. See
+`evidence/catalog-gate-mop84-2026-11-24.md` and hub
+[MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+Twin without Screen Off softs UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Audible swing energy under Undo (MOP-84 gate); protocol tip in
-  `evidence/next-audible-fixture-mop103-2026-11-24.md` (MOP-103) — not
-  another private store wire; no force-list.
+- Owner-reviewed `tests.qualification` / measured cycles before any catalog
+  pin (audible half landed as mop125; no force-list).
 - PMTR name table / formatter for appending `SWING` at index 33.
 - Whether indices ≥ 30 need the scene-lock map extended.
 - MIDI-track LFOs (v0.1 is audio tracks only).
