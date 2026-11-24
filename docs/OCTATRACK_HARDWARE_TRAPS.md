@@ -542,6 +542,15 @@ behaviour and the Screen Off chord are both absent (soft) until Jon
 power-cycles back to Keep — tip24 restores **only** after that physical
 PC, same path as the MOP-76 Screen Off trap.
 
+**A `--dev` twin built before `ev_audio_step` still shows stock `lea` at
+`0x400a2d6a` and refuses tip-matched subscribe packages as malformed
+(refusal 1).** Observed MOP-167 (24 November 2026): mop71 twin
+`5dc7059c…` remapper bytes `41f9800064d0…` (stock); tip-matched Play Modes /
+SPOS `.mwrm` verify-rejected. Rebuild a tip-matched `--dev` twin that
+exports `modwerk_site_400a2d6a` (e.g. `775d9322…`) before dual-install
+subscribe peeks. Detour packages can still load on the old twin — that is
+**not** tip-matched remapper proof (mop157 honesty / MOP-166).
+
 **Keep-safe twin leave (MOP-76 / MOP-116 / MOP-118).** After any RAM
 `--dev` twin session: **Undo → inventory `[]`**, leave the unit on that
 empty twin, then **ASK JON power-cycle** before the next twin **or**
