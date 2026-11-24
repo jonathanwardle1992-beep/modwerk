@@ -8,6 +8,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `catalog-gate-mop84-2026-11-24.md` | MOP-84: honest catalog furtherance — TSTR mode publish proven (MOP-72); pin still forbidden; next = audible timestretch (warn Screen Off soft on twin) |
 | `next-audible-fixture-mop107-2026-11-24.md` | MOP-107: Keep-safe Undo audible protocol (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-84 gate; tip-only. MOP-130: prefer coexist MWMS (alone dial-max 30 vs dest 38) |
+| `usb-audible-mop147-2026-11-24.md` | MOP-147: coexist Undo WAV A/B — PMTR 38, peeks `0,1,2`, onset +1903 → audibleProven; Undo `[]`; no Accept |
 | `usb-publish-mop72-2026-11-24.md` | MOP-72: coexist after_store publish — PMTR 38, words + live SRC TSTR moved; Undo; no Accept |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
