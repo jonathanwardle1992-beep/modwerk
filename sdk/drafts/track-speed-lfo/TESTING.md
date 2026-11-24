@@ -1,5 +1,12 @@
 # Track Speed LFO testing
 
+### MOP-69 behavioural words (docs note on 0.1.0-experimental)
+
+Tip `44414405e` twin Undo: alone dial 30 ≠ record 34. Coexist hits PMTR
+**34** with live `wordsPtr`, but `ts_spd_w` stayed zero; scale byte
+unchanged; `ts_lfo_store` still deferred. No Accept / catalog pin. Details:
+[evidence/usb-behavioural-mop69-2026-11-24.md](evidence/usb-behavioural-mop69-2026-11-24.md).
+
 ### MOP-67 tip-matched USB Undo (docs note on 0.1.0-experimental)
 
 Private lea-free package `d0999f63…` / 696 B on tip `0cc6f0493`. RAM

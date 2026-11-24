@@ -1,5 +1,13 @@
 # Swing LFO testing
 
+### MOP-69 behavioural words (docs note on 0.1.0-experimental)
+
+Tip `44414405e` twin Undo: alone dial 30 ≠ record 33 (resolve miss). Coexist
+hits PMTR **33** with live `wordsPtr` and moving LFO window, but
+`sw_swing_w` stayed zero; track swing byte unchanged; store `@0x4000d07a`
+still stock. No Accept / catalog pin. Details:
+[evidence/usb-behavioural-mop69-2026-11-24.md](evidence/usb-behavioural-mop69-2026-11-24.md).
+
 ### MOP-67 tip-matched USB Undo (docs note on 0.1.0-experimental)
 
 Private lea-free package `daf3bfbd…` / 696 B on tip `0cc6f0493`. RAM

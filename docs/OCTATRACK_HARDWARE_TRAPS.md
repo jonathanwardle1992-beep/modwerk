@@ -425,7 +425,11 @@ The base now owns table `ot_lfo_pmtr_dest` (formatter `0x4003bf64`, count
 `0x4000d03c` alone — that leaves `blt.s` landing mid-jmp) and rejoins at the
 lea (MOP-39). MOP-34/43 proved alone SETUP PMTR=30 LCD PROB; MOP-68 Undo
 MWMS of all nine lea-free contributors on twin `b20f20f1…` reached planned
-indexes **30–38** with count `0x27` (alone still dial-max 30). Do not claim
+indexes **30–38** with count `0x27` (alone still dial-max 30). MOP-69: with
+PMTR equal to a contributed index and a moving LFO window, contributed
+destination words still stayed zero under Undo — do not treat SETUP dial
+proof as behavioural store proof; alone peers also mismatch dial 30 vs
+planned record index so `mw_lfo_pmtr_resolve(30,…)` misses. Do not claim
 function entry `0x40038e04` for the encoder fix, and do not jmp to
 `0x40039240` (skips `move.l d5,-(sp)`). Do not invent other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
