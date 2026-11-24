@@ -15,7 +15,8 @@ Executable next-USB trial sheet after Jon PC (hub, tip-only; SWING #1
 audibleProven on #97):
 [MOP-126](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126)
 — coexist MWMS if dial needs peers; peeks from mop104; WAV plan; no USB /
-Accept / catalog force-list in that tip.
+Accept / catalog force-list in that tip. After TSPD Undo → PC: queue #3
+[MOP-128 SLIC](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
 
 Catalogue still needs measured cycles, an **audible** TSPD rate move
 (MOP-71 scale-byte publish alone is not enough; alone dial-max blocks dest

@@ -16,6 +16,8 @@ SWING #1 is audibleProven (#97 / mop125). Prefer tip-matched **coexist
 MWMS** when dial needs peers (alone dial-max 30 vs dest **34**; same ABI
 as SWING MOP-122 / #95/#96), mop104 peeks + WAV plan. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-2-undo-trial-tspd-after-swing-peeks-mop-126).
+After TSPD Undo → PC, queue #3 SLIC tip
+[MOP-128](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
 **No twin / Accept / force-list** in this tip.
 
 ### MOP-100 audible USB queue (pointer)
