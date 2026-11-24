@@ -10,6 +10,14 @@ listed in `sdk/catalog.json`.
   path stays contribute `sw_on_store`. Tip docs only — no twin / Accept /
   catalog pin.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-103)
+
+- Tip-only Keep-safe Undo audible protocol for lever #1 SWING:
+  `evidence/next-audible-fixture-mop103-2026-11-24.md` (preflight peeks,
+  WAV A/B compare plan, MOP-76 twin trap). Links MOP-100 queue + MOP-84
+  catalog gate. No USB twin / Accept / catalog pin; leaves mop102 / mop98
+  alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-92)
 
 - Hygiene: drop stale “wire private `0x4000d07a` / store deferred” tips in

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Draft `swing-lfo` (MOP-103): tip-only Keep-safe Undo audible protocol for
+  queue lever #1 SWING — `evidence/next-audible-fixture-mop103-…` (preflight
+  peeks on `after_store` / `sw_swing_w` / `tr+0x52`, WAV A/B compare plan,
+  MOP-76 twin trap). Links MOP-100 queue + MOP-84 catalog gate. No USB twin /
+  Accept / catalog pin; leaves mop102 remapper and mop98 twin alone.
+
 - Octatrack LFO PMTR peers (MOP-100): single ordered audible USB queue after
   MOP-96 store-wire tip (`faeda6ce`) — SWING → TSPD → SLIC → TLEN → TSTR →
   RST → PHAS → SPOS → PROB — with Keep-safe Undo order protecting tip24

@@ -96,7 +96,9 @@ UP+NO until Keep returns (MOP-76).
 
 ## Still to measure (**fill**)
 
-- Audible swing energy under Undo (MOP-84 gate); not another private store wire.
+- Audible swing energy under Undo (MOP-84 gate); protocol tip in
+  `evidence/next-audible-fixture-mop103-2026-11-24.md` (MOP-103) — not
+  another private store wire; no force-list.
 - PMTR name table / formatter for appending `SWING` at index 33.
 - Whether indices ≥ 30 need the scene-lock map extended.
 - MIDI-track LFOs (v0.1 is audio tracks only).

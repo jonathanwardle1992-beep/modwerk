@@ -1,5 +1,14 @@
 # Swing LFO testing
 
+### MOP-103 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#1 SWING**: preflight
+peeks (`after_store`, `sw_swing_w`, `tr+0x52`, dirty), WAV A/B compare plan,
+twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop103-2026-11-24.md`](evidence/next-audible-fixture-mop103-2026-11-24.md).
+Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
+in this tip; leaves mop102 remapper and mop98 twin alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96 store-wire tip: **SWING is lever
