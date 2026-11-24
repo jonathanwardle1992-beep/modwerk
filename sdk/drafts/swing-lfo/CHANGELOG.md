@@ -4,6 +4,13 @@ Catalog `src/community/module-changelogs/` entries are for listed modules
 only. Keep this file until the module is promoted out of `sdk/drafts/` and
 listed in `sdk/catalog.json`.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-137)
+
+- Tip-docs: refresh MOP-84 catalog-gate + MOP-113 hub checklist — mop125
+  audibleProven stands; catalog pin still SHUT; coexist dial-max /
+  Keep-safe Undo + PC / Screen Off soft traps restated. No USB twin /
+  Accept / catalog force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-125)
 
 - Keep-safe Undo coexist WAV A/B after tip24 restore: PMTR **33**, peeks

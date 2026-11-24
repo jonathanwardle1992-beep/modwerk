@@ -6,7 +6,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop84-2026-11-24.md` | MOP-84: honest catalog furtherance — `tr+0x52` publish proven (MOP-71); pin still forbidden; next = audible swing (warn Screen Off soft on twin) |
+| `catalog-gate-mop84-2026-11-24.md` | MOP-84 / MOP-137: honest catalog furtherance — `tr+0x52` publish + mop125 audibleProven; pin still forbidden; coexist dial-max + Keep-safe Undo + Screen Off soft traps |
 | `next-audible-fixture-mop103-2026-11-24.md` | MOP-103: Keep-safe Undo audible protocol (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-84 gate; tip-only. MOP-114: first audible after Keep restore + mop98 stuck-sample Undo |
 | `usb-audible-mop121-2026-11-24.md` | MOP-121: first MOP-100 SWING Undo — alone package dial-max PMTR 30 (not 33); words/track unmoved; WAV captured but **not** claimable; catalog closed |
 | `usb-dial-mop122-2026-11-24.md` | MOP-122 USB: alone dial-max 30 vs coexist PMTR 33 + peeks moved; next audible WAV on coexist |

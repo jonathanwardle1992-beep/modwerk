@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-137): refresh honest MOP-113 catalog-eligibility checklist —
+  SWING + TSPD Keep-safe Undo **audibleProven** only; remaining levers
+  tip-ready **not** proven; every catalog pin **SHUT**; coexist dial-max /
+  Keep-safe Undo + power-cycle / Screen Off `UP+NO` soft under empty twin
+  inventory. Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + HARDWARE_TRAPS
+  pointer + swing/TSPD catalog-gate notes. No USB twin / Accept / catalog
+  force-list.
+
 - Docs (MOP-136): hub sync after Keep-safe Undo tip fan-out (#99–#106) +
   TSPD audible #101 — ordered queue in
   `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` now shows **SWING+TSPD

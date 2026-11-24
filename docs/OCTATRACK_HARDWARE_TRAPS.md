@@ -470,8 +470,13 @@ pool peeks.) Do not claim function entry `0x40038e04` for the encoder fix,
 and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent
 other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
-publication gates are met. See
-[OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
+publication gates are met. Honest catalog-eligibility (MOP-113 / MOP-137):
+SWING + TSPD Keep-safe Undo **audibleProven** only; remaining LFO peers are
+tip-ready **not** proven; every catalog pin stays **SHUT** — coexist
+dial-max for dest 31–38, Keep-safe Undo + power-cycle, and Screen Off
+`UP+NO` soft under empty twin inventory all still apply. Do **not**
+force-list `sdk/catalog.json`. See
+[Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
 Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
 

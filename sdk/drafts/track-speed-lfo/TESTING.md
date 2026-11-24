@@ -42,9 +42,11 @@ audible TSPD / PER TRACK (MOP-84). No Accept / catalog pin.
 
 ### MOP-84 catalog gate (docs-only, no twin)
 
-Scale-byte publish (MOP-71) does **not** open `sdk/catalog.json`. Audible
-TSPD / PER TRACK still open. Next: Undo fixture where TSPD moves rate vs
-stock. Twin without Screen Off softs UP+NO (MOP-76). See
+Scale-byte publish (MOP-71) does **not** open `sdk/catalog.json`. Keep-safe
+Undo coexist WAV is **audibleProven** (MOP-127 / mop127 — onset Δ +574;
+rate colour weak); catalog pin still **SHUT** pending
+`tests.qualification` + owner review (MOP-137 / MOP-113 checklist). Twin
+without Screen Off softs `UP+NO` (MOP-76). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-71 peer after_store publish (docs note on 0.1.0-experimental)
