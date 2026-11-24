@@ -12,7 +12,7 @@ Keep-safe: no Accept, no catalog pin, no elemod flash.
 | `cycles.measured` | **752** (worst ot_emu PC-watch event; matches static) |
 | `cycles.budget` | **4790** (10% of 362.8 µs @ 132 MHz) |
 | cfmeter load | stock longest **287.8** µs / module **287.8** µs; idle **0.0** / **0.0** |
-| ≥60 s stress | **Incomplete** — ILLEGAL at Part call ~30.8 s (hangs=1); not REACHED |
+| ≥60 s stress | **Incomplete** here — ILLEGAL at Part call ~30.8 s (hangs=1); **REACHED** later without Part ([mop181](usb-stress-mop181-2026-11-24.md)) |
 | Catalog | **SHUT** |
 
 ## Measured (ot_emu PC-watch)
@@ -53,12 +53,12 @@ Attempted 62 s / 170,887 frames + STOP/START holds + Part
 `callAsMain 0x4004a8a4` at frame 85,000. Ended **ILLEGAL** (opcode `4ac8`
 at `0x4003b108`) after **85,002** frames (~30.8 s). MIDI IN still queued;
 MIDI OUT 3 bytes; watch-pc total 95,483. **Not** a passing ≥60 s soak.
-`hangs=1`. Full REACHED re-run (no Part call / safe Part path) still open.
+`hangs=1`. Full REACHED re-run without Part: [mop181](usb-stress-mop181-2026-11-24.md).
 
 ## What this dig does **not** claim
 
 - Chip timing (emulator instruction counts / port steps only).
-- A completed ≥60 s stress REACHED.
+- A completed ≥60 s stress REACHED (closed by mop181 without Part).
 - Dual-install words-move, toast pages, qualification fill, or catalog pin.
 - That `cfmeter.py --dump` audio decode worked on this host/project.
 

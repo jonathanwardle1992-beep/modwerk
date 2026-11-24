@@ -2,11 +2,18 @@
 
 ## Unreleased
 
+- Docs (MOP-181): SPOS Keep-safe ≥60 s stress re-run without Part
+  `callAsMain` — ot_emu **170887 / 170887** frames (**62.0** s)
+  **REACHED**; MIDI queue 0; hangs 0; dropped 0; Keep tip24; no twin /
+  Accept. Hub + draft evidence `usb-stress-mop181-2026-11-24.md` /
+  `performance.json` / TESTING / CHANGELOG / catalog-gate. Catalog stays
+  **SHUT**.
+
 - Docs (MOP-182): hub sync SPOS publishability gates after mop179 ColdFire
   cycles measured **752** / load **287.8** µs / stress **incomplete** —
-  cycles **Partial** (measured+load filled; ≥60 s soak still open);
-  words-move / qualification / toast pages still open; catalog still
-  **SHUT** (never force-list). Hub
+  cycles **Partial** (measured+load filled; ≥60 s soak still open at that
+  stamp — closed by mop181); words-move / qualification / toast pages
+  still open; catalog still **SHUT** (never force-list). Hub
   `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-182
   stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
   gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /

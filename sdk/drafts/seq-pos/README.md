@@ -16,7 +16,8 @@ mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
 (`tests.qualification` + owner review + dual-install **words-move** +
-measured/load/stress cycles; static/measured **752** Partial mop179 (load 287.8; stress incomplete);
+measured/load/stress cycles **Filled (emulator)** mop178/179/181
+(static/measured **752**; stress **REACHED**);
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 toast USB miss mop175); do **not** force-list `sdk/catalog.json` and
 do **not** invent readiness. Checklist:

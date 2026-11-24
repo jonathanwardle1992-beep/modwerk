@@ -4,12 +4,13 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
-| `performance.json` | ColdFire `schema: 1` — static/measured **752**; load stock/module longest **287.8** µs (idle 0); stress incomplete ILLEGAL ~30.8 s (mop179) |
+| `performance.json` | ColdFire `schema: 1` — static/measured **752**; load stock/module longest **287.8** µs (idle 0); stress **62 s REACHED** (mop181; mop179 Part path ILLEGAL) |
 | `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress) |
 | `usb-cycles-mop178-2026-11-24.md` | MOP-178: Keep-safe USB dig — tip remapper + static **752**; measured/cfmeter/stress open; Undo `[]`; no Accept |
-| `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s; Undo `[]`; no Accept |
+| `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
+| `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / MOP-173 / MOP-174 / MOP-177 / MOP-180 / MOP-179 / **MOP-182**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop172 SETUP label Proven; mop175 toast USB miss; mop178/179 cycles Partial (measured 752; stress soak open); mop168/176/170 paths; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162 / MOP-166 / MOP-167 / MOP-173 / MOP-174 / MOP-177 / MOP-180 / MOP-179 / MOP-182 / **MOP-181**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop169 words frozen; mop172 SETUP label Proven; mop175 toast USB miss; mop178/179/181 emulator cycles filled (stress REACHED); mop168/176/170 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
@@ -44,6 +45,8 @@ ColdFire cycles / `performance.json` recipe:
 [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170).
 Measured / load / stress dig:
 [MOP-179](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-measured-load-stress-dig-mop-179).
+≥60 s stress REACHED:
+[MOP-181](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-stress-reached-mop-181).
 SETUP PMTR monochrome / `capture.json` recipe:
 [MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
 Hub sync after tip fan-out:

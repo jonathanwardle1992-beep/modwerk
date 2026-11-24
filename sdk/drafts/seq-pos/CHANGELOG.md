@@ -3,22 +3,32 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-181)
+
+- Keep-safe ≥60 s stress re-run (no Part `callAsMain`): ot_emu
+  **170887 / 170887** frames (**62.0** s) **REACHED**; MIDI queue 0;
+  hangs 0; dropped 0; Keep tip24; no twin / Accept. Evidence
+  `usb-stress-mop181-2026-11-24.md`; `performance.json` stress filled.
+  Catalog SHUT.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-182)
 
 - Tip-docs hub sync after mop179 cycles measured **752** / load **287.8** µs
-  / stress **incomplete**: catalog-gate + remaining-gate tables now show
-  cycles **Partial** (measured+load filled; ≥60 s soak still open);
-  words-move / qualification / toast pages still open; catalog still
-  **SHUT**. Hub MOP-182; evidence `catalog-gate-mop83-2026-11-24.md`
-  (+ cross-links). No USB / Accept / force-list; no invented readiness.
+  / stress **incomplete**: catalog-gate + remaining-gate tables then showed
+  cycles **Partial** (measured+load filled; ≥60 s soak still open at that
+  stamp — closed by mop181); words-move / qualification / toast pages still
+  open; catalog still **SHUT**. Hub MOP-182; evidence
+  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
+  force-list; no invented readiness.
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-179)
 
 - Keep-safe measured / load / stress dig (mop170): ot_emu PC-watch worst
   **752** (matches static); CF METER page-2 load 287.8/287.8 µs idle 0;
-  stress ILLEGAL ~30.8 s (not ≥60 s REACHED); Undo `[]`; Keep tip24 after
-  Jon PC; no Accept. Evidence `usb-cycles-mop179-2026-11-24.md`;
-  `performance.json` filled. Catalog SHUT.
+  stress ILLEGAL ~30.8 s (not ≥60 s REACHED — closed by mop181 without
+  Part); Undo `[]`; Keep tip24 after Jon PC; no Accept. Evidence
+  `usb-cycles-mop179-2026-11-24.md`; `performance.json` filled. Catalog
+  SHUT.
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-180)
 
