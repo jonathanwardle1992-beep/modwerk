@@ -10,7 +10,7 @@ Keep-safe Undo coexist WAV is **USB-audibleProven**
 mop145) — catalog listing stays **SHUT** until publishability criteria
 elsewhere are met (`tests.qualification` + owner review); do **not**
 force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
-[MOP-113 / MOP-152](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 
 ## Overview
 
@@ -45,7 +45,7 @@ before several custom PMTR modules can coexist.
 
 - Firmware **1.40C**. ColdFire-only; no DSP, no effect slot.
 - **Not** listed in `sdk/catalog.json` — audibleProven is not a catalog pin
-  (no force-list; see MOP-152 / MOP-113 checklist).
+  (no force-list; see MOP-162 / MOP-113 checklist).
 - Audio tracks only; MIDI lengths / MIDI LFOs unwired in 0.1.0.
 - In **NORMAL** scale mode, TLEN writes the shared pattern length (`+0x8e53`),
   so every track shares that write.

@@ -68,9 +68,10 @@ Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 
 ### MOP-84 catalog gate (docs-only, no twin)
 
-TSTR mode-byte publish (MOP-72) does **not** open `sdk/catalog.json`. Audible
-timestretch still open. Next: Undo fixture where TSTR OFF vs NORM/BEAT moves
-stretch. Twin without Screen Off softs UP+NO (MOP-76). See
+TSTR mode-byte publish (MOP-72) does **not** open `sdk/catalog.json`. Keep-safe
+Undo coexist WAV is **audibleProven** (MOP-147 / mop147 — onset Δ +1903;
+peaks/ZC near-null); catalog pin still **SHUT** (MOP-162 / MOP-113). Twin
+without Screen Off softs UP+NO (MOP-76). See
 `evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
 
 ### MOP-72 peer after_store publish (docs note on 0.1.0-experimental)

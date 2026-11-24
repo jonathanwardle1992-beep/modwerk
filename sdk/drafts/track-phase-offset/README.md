@@ -10,9 +10,14 @@ no effect slot). Original OS 1.40C.
 
 **Draft.** Lives under `sdk/drafts/track-phase-offset/` (outside the
 publication tree). Production **PHAS = index 36** with PMTR count poke **37**
-is wired (`pad_to=8` dest). MOP-16 USB Undo covered an earlier index-31 load
-stub only — index-36 was not re-trialled here. **Not** listed in
-`sdk/catalog.json`. Keep-safe audible protocol tip:
+is wired (`pad_to=8` dest). Keep-safe Undo coexist WAV is
+**USB-audibleProven**
+([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) /
+mop154) — catalog listing stays **SHUT** until publishability criteria
+elsewhere are met (`tests.qualification` + owner review); do **not**
+force-list `sdk/catalog.json` and do **not** invent readiness. Checklist:
+[MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+Keep-safe audible protocol tip:
 [MOP-109 fixture](evidence/next-audible-fixture-mop109-2026-11-24.md)
 (queue lever #7 after MOP-100; catalog gate MOP-83; links MOP-89 + MOP-99).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).

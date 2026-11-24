@@ -6,7 +6,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop84-2026-11-24.md` | MOP-84: honest catalog furtherance — rising-edge after_store proven (MOP-72); pin still forbidden; next = audible RST (warn Screen Off soft on twin) |
+| `catalog-gate-mop84-2026-11-24.md` | MOP-84 / MOP-162: honest catalog furtherance — rising-edge after_store + mop153 audibleProven; pin still **SHUT** (warn Screen Off soft on twin) |
 | `next-audible-fixture-mop108-2026-11-24.md` | MOP-108: Keep-safe Undo audible protocol (peeks, WAV A/B plan, twin trap); links MOP-100 queue + MOP-84 gate; tip-only. MOP-131: prefer coexist MWMS (alone dial-max 30 vs dest 31) |
 | `usb-audible-mop153-2026-11-24.md` | MOP-153: coexist Undo WAV A/B — PMTR 31, peeks high through THRESH + step 0, onset +571 → audibleProven; Undo `[]`; no Accept |
 | `usb-publish-mop72-2026-11-24.md` | MOP-72: coexist after_store rising-edge install — PMTR 31, `sr_on_store`; Undo; no Accept |

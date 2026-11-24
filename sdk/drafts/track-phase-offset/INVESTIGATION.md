@@ -127,11 +127,12 @@ FUNC+TRACK+A is believed free on the main screen (not measured).
 
 ## Catalog / publish ceiling (MOP-83)
 
-MOP-74 proved bias magnitude under Undo (broadcast + probe counters). That
-does **not** open `sdk/catalog.json`. Audible PHAS micro-timing / energy move
-with bias remains the publish gate. Keep-safe protocol tip (peeks + WAV plan;
-no invented delta): `evidence/next-audible-fixture-mop109-2026-11-24.md`
-(MOP-109; elevates MOP-89 sketch). Catalog ceiling:
+MOP-74 proved bias magnitude under Undo (broadcast + probe counters).
+Keep-safe Undo coexist WAV is **audibleProven** (mop154 / #126 — onset Δ
++707). That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
+(MOP-162 / MOP-113). Keep-safe protocol tip (peeks + WAV plan):
+`evidence/next-audible-fixture-mop109-2026-11-24.md` (MOP-109; elevates
+MOP-89 sketch). Catalog ceiling:
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
@@ -140,9 +141,10 @@ Manifest / verify / octamod summaries must say `after_store` → `po_on_store`
 
 ## Still to measure (**fill**)
 
-- Audible PHAS bias energy under Undo (MOP-83 gate); protocol tip in
-  `evidence/next-audible-fixture-mop109-2026-11-24.md` (MOP-109) — not
-  another counter-only pass; no force-list.
+- Owner-reviewed `tests.qualification` + measured cycles before any catalog
+  pin (audible half already landed: mop154); protocol tip retained in
+  `evidence/next-audible-fixture-mop109-2026-11-24.md` (MOP-109) — no
+  force-list.
 - Exact PMTR name table and formatter for appending `PHAS` at index 36.
 - Fire-time word width (word vs long) and the precise instruction after
   stock writes `0x80001904[t]`.

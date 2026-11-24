@@ -3,6 +3,13 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-162)
+
+- Tip-docs: restamp catalog-gate / README / TESTING / INVESTIGATION pointers
+  at MOP-162 / MOP-113 checklist (8/9 audibleProven after #130/#131; pin
+  still **SHUT**; #9 PROB mop160 miss — **not** 9/9). No USB twin /
+  Accept / catalog force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-152)
 
 - Tip-docs honesty: USB-audibleProven under coexist Keep-safe Undo (#116 /

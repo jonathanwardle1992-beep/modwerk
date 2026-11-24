@@ -1,7 +1,7 @@
 # Catalog gate — MOP-84 SLIC (honest furtherance)
 
-Host tip lineage through MOP-135 audible claim. Docs refresh MOP-152 after
-mop148; **no** twin / Accept / lifecycle / `sdk/catalog.json` force-list
+Host tip lineage through MOP-135 audible claim. Docs refresh MOP-162 after
+#130 / #131; **no** twin / Accept / lifecycle / `sdk/catalog.json` force-list
 from this note. Assemble hygiene is owned elsewhere (MOP-82); this note
 does not touch `.s`.
 
@@ -16,7 +16,7 @@ does not touch `.s`.
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Do not force-list. Hub checklist:
-[MOP-113](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 
 ## Shared session traps (still required)
 

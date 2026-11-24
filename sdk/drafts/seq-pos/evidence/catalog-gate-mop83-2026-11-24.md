@@ -1,42 +1,42 @@
-# Catalog gate — MOP-83 SPOS (honest furtherance, no twin)
+# Catalog gate — MOP-83 SPOS (honest furtherance)
 
-Host tip: `060c6bb21` (main after #54 / MOP-81). Docs-only; **no** twin boot,
-**no** Accept, **no** lifecycle, **no** `sdk/catalog.json` force-list.
+Host tip lineage through MOP-157 audible claim. Docs refresh MOP-162 after
+#130 / #131; **no** twin / Accept / lifecycle / `sdk/catalog.json` force-list
+from this note.
 
 ## Why catalog stays closed
 
-| Gate | Status after MOP-73 |
+| Gate | Status |
 | --- | --- |
-| Contribute / SETUP PMTR=SPOS (index 37) on tip twin | Proven (MOP-68/73) |
+| Contribute / SETUP PMTR=SPOS (index 37) on tip twin | Proven (MOP-68/73); alone dial-max 30 vs dest 37 needs coexist (MOP-122) |
 | `sp_on_store` arms enable; Detour `0x400a2d6a` → `sp_audio_step` | Proven (MOP-73 words move / after_store calls) |
-| Coexistence with Keep Play Modes on `0x400a2d6a` | **Blocked** — same stock_guard as `pm_audio_step`; needs base-owned `ev_audio_step` (owner-reviewed) |
-| Audible address-mode / playhead remap delta | **Not proven** |
+| Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Landed (MOP-102 / #75); dual-install Keep proof still open |
+| Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null) |
 | `tests.qualification` filled + owner review | Not started |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
-Structural SPOS proof still does **not** authorize publication while Play Modes
-owns the tick remap site and audible address-mode remains open. Forcing a
-catalog pin would contradict the draft publish ceiling.
+AudibleProven is not a catalog pin. Do not force-list. Hub checklist:
+[MOP-113 / MOP-162](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 
-## Honest next hardware step (when twin is allowed)
+## Shared session traps (still required)
 
-Base `ev_audio_step` landed (MOP-102 / #75). Remaining: (1) Keep-safe Undo
-dual-install of Play Modes + SPOS on the remapper, and/or (2) prove audible
-address-mode under Undo (alone or coexist). Coexistence lineage:
-`playmodes-audio-step-conflict-mop92-2026-11-24.md` ·
-`base-ev-audio-step-remapper-mop101-2026-11-24.md` ·
-`base-ev-audio-step-impl-mop102-2026-11-24.md`. Do **not** invent audible
-claims. Concrete Keep-safe protocol (peeks + WAV plan, tip-only):
-[`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
-(MOP-110; ordered as lever #8 in the MOP-100 audible USB queue). Warn Jon
-first: a RAM twin without Screen Off makes UP+NO look soft until Keep
-returns (MOP-76 / `docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only; never
-lifecycle.
+- Prefer coexist MWMS (count `0x27` / dial-max **38**) so SETUP hits PMTR
+  **37** — alone dial-max stays **30**.
+- Keep-safe Undo only; Undo → `[]`; ASK JON power-cycle before the next
+  twin or before judging Keep soft.
+- RAM twin without Screen Off softs `UP+NO` under empty inventory (MOP-76)
+  — not a Keep fault.
 
-## Docs touched this pass
+## Honest next publication step
 
-- `TESTING.md` — catalog / Play Modes conflict cites MOP-73/83
-- `INVESTIGATION.md` — catalog blocker + `audio_step` conflict
-- `evidence/README.md` — mop83 gate note
+Owner-reviewed `tests.qualification` + measured cycles + catalog pin /
+migration step 6. Keep-safe Undo dual-install of Play Modes + SPOS on
+`ev_audio_step` remains a coexistence publication gap (declared conflict).
+Protocol tip (peeks + WAV plan):
+[`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md).
 
-No catalog entry, no public package, no forge approval, **no twin**.
+## Docs touched
+
+- `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
+
+No catalog entry, no public package from this note alone.

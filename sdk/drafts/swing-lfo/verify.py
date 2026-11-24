@@ -6,5 +6,5 @@ print(
 )
 print(
     "swing-lfo: lea-free after MOP-61; base owns 0x4000d042 and 0x4000d07a; "
-    "audibleProven mop125; catalog pin still closed (MOP-84 / MOP-152)"
+    "audibleProven mop125; catalog pin still closed (MOP-84 / MOP-162)"
 )

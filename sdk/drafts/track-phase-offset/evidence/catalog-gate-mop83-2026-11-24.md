@@ -1,40 +1,43 @@
-# Catalog gate — MOP-83 PHAS (honest furtherance, no twin)
+# Catalog gate — MOP-83 PHAS (honest furtherance)
 
-Host tip: `060c6bb21` (main after #54 / MOP-81). Docs-only; **no** twin boot,
-**no** Accept, **no** lifecycle, **no** `sdk/catalog.json` force-list.
+Host tip lineage through MOP-154 audible claim. Docs refresh MOP-162 after
+#130 / #131; **no** twin / Accept / lifecycle / `sdk/catalog.json` force-list
+from this note.
 
 ## Why catalog stays closed
 
-| Gate | Status after MOP-74 |
+| Gate | Status |
 | --- | --- |
-| Contribute / SETUP PMTR=PHAS (index 36) on tip twin | Proven (MOP-68/73/74) |
+| Contribute / SETUP PMTR=PHAS (index 36) on tip twin | Proven (MOP-68/73/74); alone dial-max 30 vs dest 36 needs coexist (MOP-122) |
 | Fire-time Detour `0x400a2e12` → `po_fire` | Proven installed (MOP-73) |
 | Bias magnitude isolation (`delta === bias_last`, unique −64..0, broadcastOk) | Proven (MOP-74 counters / broadcast) |
-| Audible PHAS micro-timing / MAIN or track peak delta vs bias | **Not proven** |
+| Audible PHAS micro-timing / MAIN or track peak delta vs bias | **audibleProven** Keep-safe Undo coexist WAV ([mop154](usb-audible-mop154-2026-11-24.md) / #126 — onset Δ +707; peaks near-null) |
 | `tests.qualification` filled + owner review | Not started |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
-Counter/bias proof still does **not** authorize publication. Forcing a catalog
-pin would contradict the draft publish ceiling and invent an audible claim.
+AudibleProven is not a catalog pin. Do not force-list. Hub checklist:
+[MOP-113 / MOP-162](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 
-## Honest next hardware step (when twin is allowed)
+## Shared session traps (still required)
 
-Need an Undo-only fixture where USB / MAIN energy **moves** with PHAS bias
-(signed offset vs a reference track), not only probe counters. Do **not**
-invent that delta. Concrete Keep-safe protocol (peeks + WAV plan, tip-only):
+- Prefer coexist MWMS (count `0x27` / dial-max **38**) so SETUP hits PMTR
+  **36** — alone dial-max stays **30**.
+- Keep-safe Undo only; Undo → `[]`; ASK JON power-cycle before the next
+  twin or before judging Keep soft.
+- RAM twin without Screen Off softs `UP+NO` under empty inventory (MOP-76)
+  — not a Keep fault.
+
+## Honest next publication step
+
+Owner-reviewed `tests.qualification` + measured cycles + catalog pin /
+migration step 6. Protocol tip (peeks + WAV plan):
 [`next-audible-fixture-mop109-2026-11-24.md`](next-audible-fixture-mop109-2026-11-24.md)
-(MOP-109; ordered as lever #7 in the MOP-100 audible USB queue; elevates
-[`next-audible-fixture-mop89-2026-11-24.md`](next-audible-fixture-mop89-2026-11-24.md)).
-Relation to the MOP-92 `ev_audio_step` remapper path (PHAS stays on
-fire-time, does not join):
-`audio-step-remapper-relation-mop99-2026-11-24.md`. Warn Jon first: a RAM twin
-without Screen Off makes UP+NO look soft until Keep returns (MOP-76 /
-`docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only; never lifecycle.
+(elevates [`next-audible-fixture-mop89-2026-11-24.md`](next-audible-fixture-mop89-2026-11-24.md)).
+Remapper relation (PHAS stays off `ev_audio_step`):
+`audio-step-remapper-relation-mop99-2026-11-24.md`.
 
-## Docs touched this pass
+## Docs touched
 
-- `TESTING.md` — catalog row cites MOP-74/83
-- `INVESTIGATION.md` — audible/catalog blocker after bias proof
-- `evidence/README.md` — mop83 gate note
+- `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
 
-No catalog entry, no public package, no forge approval, **no twin**.
+No catalog entry, no public package from this note alone.

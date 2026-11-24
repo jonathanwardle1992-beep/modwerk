@@ -6,7 +6,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83: honest catalog furtherance — bias counters proven (MOP-74); pin still forbidden; next = audible bias energy move (warn Screen Off soft on twin) |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 / MOP-162: honest catalog furtherance — bias counters + mop154 audibleProven; pin still **SHUT** (warn Screen Off soft on twin) |
 | `next-audible-fixture-mop89-2026-11-24.md` | MOP-89: tip-only next USB fixture sketch (preflight + two-track bias energy; no invented peaks) |
 | `next-audible-fixture-mop109-2026-11-24.md` | MOP-109: Keep-safe Undo audible protocol (peeks on `po_fire` / fire-time Detour, WAV A/B plan, twin trap); links MOP-100 queue + MOP-89 + MOP-99 + MOP-83 gate; tip-only. MOP-132: prefer coexist MWMS (alone dial-max 30 vs dest 36) |
 | `usb-audible-mop154-2026-11-24.md` | MOP-154: coexist Undo WAV A/B — mop74 564 B, PMTR 36, biases −64..0, onset +707 → audibleProven; Undo `[]`; no Accept |
