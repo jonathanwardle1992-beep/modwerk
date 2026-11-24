@@ -28,6 +28,13 @@ trial hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-4-undo-trial-tlen-after-slic-peeks-mop-129).
 **No twin / Accept / force-list** in this tip.
 
+### MOP-145 coexist USB Undo (pointer)
+
+Keep-safe Undo after Jon PC / mop129: coexist dial-max **38**, PMTR **35**,
+peeks moved (`tr+0x50` `1,3,10,16,23,30,33`), WAV onset Δ **+526** samples
+(audibleProven; peaks near-null) —
+`evidence/usb-audible-mop145-2026-11-24.md`. No Accept / catalog force-list.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **TLEN is lever #4**. Shared note:
