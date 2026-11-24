@@ -23,6 +23,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop85-2026-11-24.md` | MOP-85: STATIC + `key gabout` + RTRG/RTIM off + LOOP OFF; toast/words yes; drop-counter gate not proven on STATIC; T1/hot peaks still identical — audible drop **not** proven |
 | `catalog-gate-mop86-2026-11-24.md` | MOP-86: honest catalog furtherance — pin still forbidden after STATIC miss; next = drop-counter preflight on exact candidate before WAV (warn Screen Off soft on twin) |
 | `usb-audible-mop87-2026-11-24.md` | MOP-87: FLEX drop-preflight **passed** (+14239→0); WAV peaks identical; non-`RECORDING1` assign did not stick — audible **not** proven |
+| `static-drop-mop88-2026-11-24.md` | MOP-88: tip diagnosis — STATIC drops+0 at 00% means T1 never entered `tp_trig` (not a roll/toast bug); next = per-track hit histogram / stuck non-`RECORDING1` |
 | `catalog-gate-mop90-2026-11-24.md` | MOP-90: honest catalog furtherance after mop87; next = stuck non-`RECORDING1` / STATIC drop diagnosis / PHAS bias |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
@@ -32,6 +33,7 @@ Measured cycles (MOP-55) and cfmeter load/stress (MOP-57, emulator) filled.
 SETUP PMTR=PROB, panel toast (including 00%), and FLEX counter-level fire-gate
 (MOP-74/75/78/80) are proven on `--dev` twins. USB capture works (WDM-KS); MOP-75,
 MOP-78, MOP-80, and MOP-85 showed track energy without a PROB peak delta.
-**MOP-86:** do not force-list; next hardware gate is drop-counter preflight on
-the exact candidate (not another label-swap USB peak pass). No catalog force-list.
-
+**MOP-86/88/90:** do not force-list; STATIC toast≠T1 site traffic (MOP-88);
+FLEX drop proof ≠ audible (MOP-87/90). Next hardware lever: stuck
+non-`RECORDING1` assign, per-track hit histogram, or PHAS bias — not another
+FLEX/`RECORDING1` peak pass. No catalog force-list.
