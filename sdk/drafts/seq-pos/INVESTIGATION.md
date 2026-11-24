@@ -113,7 +113,7 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-180). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-182). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install **words-move** remains a coexistence publication gap
 (inventory+remapper Proven mop167; tip protocol:
 `evidence/dual-install-keep-proof-mop166-2026-11-24.md`). Also open:
@@ -121,9 +121,10 @@ Modes dual-install **words-move** remains a coexistence publication gap
 MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
 QLR-shaped fill recipe tip MOP-176
 (`evidence/qualification-fill-recipe-mop176-2026-11-24.md`);
-ColdFire cycles **Partial** (`static=752` mop178; measured/load/stress
-still null) — recipe tip MOP-170
-(`evidence/cycles-performance-plan-mop170-2026-11-24.md`). SETUP PMTR=SPOS
+ColdFire cycles **Partial** (static/measured **752** mop179; load
+287.8/287.8; stress incomplete) — recipe tip MOP-170
+(`evidence/cycles-performance-plan-mop170-2026-11-24.md`); dig
+`evidence/usb-cycles-mop179-2026-11-24.md`. SETUP PMTR=SPOS
 label **Proven** mop172 (`evidence/usb-setup-pmtr-mop172-2026-11-24.md`;
 toast USB miss mop175 — still open). See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin
 without Screen Off softs UP+NO until Keep returns (MOP-76).
@@ -164,7 +165,7 @@ no behaviour change in this tip.
   (mop167); words still frozen on tip remapper (mop169). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
-  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-180.
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-182.
 - FUNC+TRACK toast pages (SETUP Proven mop172; USB miss mop175) —
   recipe tip MOP-171
   (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).

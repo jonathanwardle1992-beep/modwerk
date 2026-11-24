@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Docs (MOP-182): hub sync SPOS publishability gates after mop179 ColdFire
+  cycles measured **752** / load **287.8** µs / stress **incomplete** —
+  cycles **Partial** (measured+load filled; ≥60 s soak still open);
+  words-move / qualification / toast pages still open; catalog still
+  **SHUT** (never force-list). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-182
+  stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
+  gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
+  Accept / catalog force-list; no invented readiness.
+
 - Docs (MOP-180): hub sync SPOS publishability gates after mop178 ColdFire
   cycles static **752** — cycles **Partial** (static only; measured /
   load / stress still **null**); words-move / qualification / toast pages
@@ -28,7 +38,7 @@
   stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
   gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
   Accept / catalog force-list; no invented readiness. (Current stamp
-  MOP-180 after mop178.)
+  MOP-182 after mop179.)
 
 - Docs (MOP-176): SPOS tip strengthen — QLR-shaped `tests.qualification`
   fill recipe after MOP-168 §1 (anti-patterns, identity command, coldfire
@@ -64,7 +74,7 @@
   stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
   gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
   Accept / catalog force-list; no invented readiness. (Current stamp
-  MOP-180 after mop178.)
+  MOP-182 after mop179.)
 
 - Docs (MOP-172): SPOS Keep-safe USB SETUP PMTR=SPOS monochrome capture on tip
   twin `775d9322…` — tip dual coexist dial-max / PMTR **37**; LCD
