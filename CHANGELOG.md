@@ -2,12 +2,19 @@
 
 ## Unreleased
 
+- Docs (MOP-185): SPOS FUNC+TRACK toast USB re-probe after mop175 miss —
+  tip twin tip dual; hold **TRACK** → AMP SETUP / RELOAD PAGE (no `Tn
+  SPOS` glyphs); mop175-shaped no-TRACK compare still SRC/LEV / DISARM
+  ALL; Undo `[]`; ASK JON PC; no Accept. Hub + draft evidence
+  `usb-toasts-reprobe-mop185-2026-11-24.md` / TESTING / CHANGELOG /
+  catalog-gate. Catalog stays **SHUT**.
+
 - Docs (MOP-186): SPOS qualification stub fill from mop176 recipe +
   mop179/181 measured cycles — `qualification.example.json` ColdFire
   worstCase/budget **752**/**4790**; `sourceSha256` computed; memory null;
   hardware **pending**; `tests.qualification` still **absent** (pending
   owner). Remaining-gate tables: Detours **Stalled** (#154); words-move
-  **Proven** (#153); stress **Proven** (#152); toast **Open** waiting USB.
+  **Proven** (#153); stress **Proven** (#152); toast USB **miss** (mop185).
   Catalog **SHUT**. Evidence `qualification-fill-mop186-2026-11-24.md`.
   No USB / Accept.
 

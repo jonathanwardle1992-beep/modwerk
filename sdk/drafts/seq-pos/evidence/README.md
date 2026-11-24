@@ -10,7 +10,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
 | `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … MOP-182 / **MOP-181** / **MOP-184** / **MOP-183** / **MOP-186**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop184 words-move **Proven**; mop172 SETUP label Proven; mop175 toast **Open** waiting USB; mop178/179/181 emulator cycles filled (stress Proven REACHED); mop183 Play Modes Detours **Stalled**; mop186 qualification Partial stub / pending owner; mop168/176/170 paths; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … MOP-182 / **MOP-181** / **MOP-184** / **MOP-183** / **MOP-185** / **MOP-186**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167 inventory dual + tip remapper proven; mop184 words-move **Proven**; mop172 SETUP label Proven; mop175/mop185 toast USB miss (TRACK re-probe); mop178/179/181 emulator cycles filled (stress Proven REACHED); mop183 Play Modes Detours **Stalled**; mop186 qualification Partial stub / pending owner; mop168/176/170 paths; pin still **SHUT** |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
@@ -27,7 +27,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `setup-pmtr-provenance-plan-mop171-2026-11-24.md` | MOP-171: tip-only SETUP PMTR=SPOS monochrome / `capture.json` recipe (coexist dial, Keep-safe hardware / ot_emu, palette, minimum pages, manifest `otUi`); no PNGs / invented hashes |
 | `usb-setup-pmtr-mop172-2026-11-24.md` | MOP-172: ran mop171 — tip dual PMTR **37**; hardware `ot-setup-pmtr-spos.png` + `capture.json`; Undo `[]`; no Accept |
 | `usb-toasts-miss-mop175-2026-11-24.md` | MOP-175: FUNC+TRACK toast USB miss — SRC/LEV / DISARM ALL; no `Tn SPOS` glyphs; Undo `[]`; no Accept |
-| `media/` | Twin/unit panel PNGs; publication SETUP PMTR=SPOS under `../media/` (mop172); toast pages USB miss (mop175) — still open |
+| `usb-toasts-reprobe-mop185-2026-11-24.md` | MOP-185: TRACK-held re-probe miss — AMP SETUP / RELOAD PAGE; mop175-shaped compare still SRC/LEV / DISARM ALL; Undo `[]`; no Accept |
+| `media/` | Twin/unit panel PNGs; publication SETUP PMTR=SPOS under `../media/` (mop172); toast pages USB miss (mop175/mop185) — still open |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #8 SPOS —
@@ -71,11 +72,11 @@ next USB is #9 PROB —
 
 Catalogue still needs owner-reviewed `tests.qualification` in the
 manifest (mop186 filled cycles stub only; object absent; memory /
-hardware pending), FUNC+TRACK toast pages (Open waiting USB — mop175),
-and owner-approved Play Modes version + **package rebuild** after tip
-recipe `runtime.json` (mop183; **Stalled** #154) before pin. Words-move
-**Proven** (mop184 / #153); stress **Proven REACHED** (mop181 / #152);
-SETUP label Proven (mop172). Alone dial-max blocks dest **37** until
-coexist — MOP-68 / MOP-122 ABI. Base event landed (MOP-102); published
-0.1.1 `.mwrm` still Detours. Audible half landed (mop157). No catalog
-force-list.
+hardware pending), FUNC+TRACK toast pages (USB miss mop175/mop185 — still
+Open for publication), and owner-approved Play Modes version + **package
+rebuild** after tip recipe `runtime.json` (mop183; **Stalled** #154)
+before pin. Words-move **Proven** (mop184 / #153); stress **Proven
+REACHED** (mop181 / #152); SETUP label Proven (mop172). Alone dial-max
+blocks dest **37** until coexist — MOP-68 / MOP-122 ABI. Base event
+landed (MOP-102); published 0.1.1 `.mwrm` still Detours. Audible half
+landed (mop157). No catalog force-list.
