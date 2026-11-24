@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-92)
+
+- Honest Play Modes `0x400a2d6a` conflict / coexistence design note
+  (`evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`): same
+  stock_guard as `pm_audio_step`; prefer base-owned `ev_audio_step` before
+  catalog. `verify.py` locks the shared hash. Fixed garbled arrows/dashes in
+  TESTING. Tip-only — no USB twin / Accept / catalog pin. No audible claim.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-82)
 
 - Archive `unit.full.s` ColdFire assemble: dbra→subq/bpl, movem lea-frame,

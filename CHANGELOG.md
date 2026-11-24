@@ -2,10 +2,14 @@
 
 ## Unreleased
 
-- Draft `swing-lfo` / `track-speed-lfo` (MOP-92): tip hygiene — drop stale
-  “wire private `0x4000d07a` / store deferred” tips after MOP-71 contribute
-  `after_store`; next gate remains audible. Also fix corrupted twin-hash
-  ellipsis in peer TESTING.md. No USB twin / Accept / catalog pin.
+- Draft `seq-pos` (MOP-92 SPOS tip): honest Play Modes `0x400a2d6a` conflict /
+  coexistence design note (`evidence/playmodes-audio-step-conflict-…`);
+  `verify.py` locks shared stock_guard with `pm_audio_step`. No USB twin /
+  Accept / catalog pin; no audible claim.
+- Draft `swing-lfo` / `track-speed-lfo` (MOP-92 swing tip / #64): tip hygiene —
+  drop stale “wire private `0x4000d07a` / store deferred” tips after MOP-71
+  contribute `after_store`; next gate remains audible. Also fix corrupted
+  twin-hash ellipsis in peer TESTING.md. No USB twin / Accept / catalog pin.
 - Draft `track-phase-offset` (MOP-89): tip hygiene — drop stale `after_store
   NULL` claims (match MOP-74 `po_on_store`); add honest next-audible fixture
   plan under `evidence/`. No USB twin / Accept / catalog pin.

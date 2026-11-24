@@ -75,8 +75,11 @@ base change).
 | MIDI tick step | `0x400a39b6` | optional; v0.1 audio-only |
 
 v0.1 uses the audio tick site and **conflicts with playmodes** while both
-would own that remap. Prefer a base-owned `ev_seq_step` (or similar) in a
-separate owner-reviewed PR rather than stacking patches. MIDI remap and
+would own that remap (identical stock_guard
+`1cb5e6a4478a2248b033baac126f63d4930860b767556518139cf5f717c08433`). Prefer
+a base-owned `ev_audio_step` in a separate owner-reviewed PR rather than
+stacking patches — see
+`evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`. MIDI remap and
 rebuild/look-ahead sites (playmodes §4) are **not** wired in 0.1.0.
 
 ## Panel gestures
@@ -112,10 +115,18 @@ owns `0x400a2d6a` and audible address-mode is unproven. Prefer a base-owned
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
+## Play Modes site conflict (MOP-92)
+
+Keep Play Modes and this draft both Detour `0x400a2d6a` length 6 with the
+same stock_guard. Declared conflict remains; coexistence design (base
+`ev_audio_step` remapper list, migration order, Undo dual-install proof)
+is recorded in `evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`.
+`verify.py` locks the shared hash. No audible claim; no catalog pin.
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `SPOS` at 37.
 - Whether index 37 needs the scene-lock map extended (PARAM_PAGES: destinations 0..29 use scene bytes).
 - Reading exact track length from the pattern blob (`+0x50`) vs learning from the playhead.
 - MIDI-track LFOs and MIDI step remap (v0.1 is audio tracks only).
-- Coexistence with Play Modes once a shared step-map event exists.
+- Owner order for Play Modes vs SPOS remappers once `ev_audio_step` exists.

@@ -1,5 +1,14 @@
 # Seq Pos testing
 
+### MOP-92 Play Modes `0x400a2d6a` conflict (docs + verify hygiene)
+
+Honest coexistence design note:
+`evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`. Same
+stock_guard as Keep Play Modes `pm_audio_step`; `verify.py` fails if the
+draft hash drifts. Prefer base-owned `ev_audio_step` before catalog.
+Audible address-mode still open. Tip-only — no USB twin / Accept /
+force-list.
+
 ### MOP-82 archive ColdFire assemble (docs note on 0.1.0-experimental)
 
 Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`
@@ -51,10 +60,10 @@ Not run. Planned on one MKII (or MKI), **RAM trial with Undo only** (no
 Keep / no flash unless separately authorized):
 
 - Eight tracks with different SPOS values; isolation when editing one track.
-- LFO â†’ SPOS with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
+- LFO → SPOS with TRI/SQR/RND, p-locks on DEP, scene A/B on DEP.
 - Pattern lengths other than 16; confirm length learning / clamp.
 - Part save/reload and power-cycle survival of enable/SPOS (DRAM-only in
-  0.1.0 â€” **expected gap**: state does not survive reboot until a
+  0.1.0 — **expected gap**: state does not survive reboot until a
   project/PERSONALIZE store is designed).
 - Without Play Modes and without Trig Prob (declared conflicts).
 - After Undo: stock playhead behaviour restored.
@@ -89,7 +98,7 @@ enable + 8 length + toast), a few stock pokes/detours, no DSP memory.
 Untested in this environment (no USB device node / bridge socket on the
 cloud worker). Owner reports the unit is on and connected on their desk;
 next step is a RAM-only `device_trial` + `device_undo` through the
-frontend MCP once packages exist â€” **do not Keep / do not force-list**.
+frontend MCP once packages exist — **do not Keep / do not force-list**.
 
 ## OT UI capture evidence
 

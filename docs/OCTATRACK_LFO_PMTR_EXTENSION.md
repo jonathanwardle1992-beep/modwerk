@@ -209,6 +209,13 @@ playmodes). `track-phase-offset` Detours `0x400a2e12` pad_to=10 → `po_fire`
 (fire-time bias on `0x80001904[t]`). Keep-safe Undo twin — see Project store
 `internal/mop73-spos-phas.md`. No Accept / catalog pin / elemod.
 
+MOP-92 (tip after #62 / MOP-89): `seq-pos` records the exact Keep Play Modes
+`0x400a2d6a` stock_guard clash and a base-owned `ev_audio_step` coexistence
+design under
+`sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`;
+`verify.py` locks the shared hash. Tip-only — no twin / Accept / catalog pin;
+no audible address-mode claim.
+
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
 `poff_w` tracks) plus probe fields `po_fire_hits` / `po_bias_last` /

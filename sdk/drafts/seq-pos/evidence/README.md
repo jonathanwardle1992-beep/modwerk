@@ -7,6 +7,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `catalog-gate-mop83-2026-11-24.md` | MOP-83: honest catalog furtherance — SPOS structural proof (MOP-73); pin still forbidden; Play Modes `audio_step` conflict + audible address-mode open (warn Screen Off soft on twin) |
+| `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
 Catalogue still needs measured cycles, audible address-mode proof, a filled
