@@ -1,8 +1,22 @@
 # Seq Pos testing
 
+### MOP-177 hub sync after toast miss + qual recipe (pointer, tip-only)
+
+After mop175 FUNC+TRACK toast USB miss + mop176 qualification fill recipe:
+consolidate remaining gates — dual-install inventory+remapper **Proven**;
+words-move still **Open** / frozen tip remapper; SETUP label **Proven**;
+toast pages **USB miss** / still **Open**; `tests.qualification` **Not
+started** (recipe tip only); cycles **Unmeasured**; catalog **SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
+Prior stamp:
+[MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-176 qualification stub fill recipe (pointer, tip-only)
 
-After MOP-168 §1 / MOP-174: QLR-shaped ordered fill recipe for later
+After MOP-168 §1 / MOP-174 / MOP-177: QLR-shaped ordered fill recipe for later
 `tests.qualification` (anti-patterns, identity command, one coldfire
 cycles record → mop170, memory region names, hardware functional shape,
 docs write-back). Leave object absent; no invented numbers; catalog still
@@ -24,13 +38,13 @@ Catalog stays **SHUT**.
 
 After mop172 SETUP PMTR=SPOS hardware label: consolidate remaining gates —
 dual-install inventory+remapper **Proven**; words-move still **Open** /
-frozen tip remapper; SETUP label **Proven** (toasts open); qualification /
-cycles **paths** only; catalog **SHUT**. Hub:
+frozen tip remapper; SETUP label **Proven** (toasts open at that stamp);
+qualification / cycles **paths** only; catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
 Prior stamp:
 [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
-Qualification recipe:
-[MOP-176](#mop-176-qualification-stub-fill-recipe-pointer-tip-only).
+Current stamp:
+[MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -43,7 +57,7 @@ remapper; qualification / cycles / SETUP **paths** only (historical —
 SETUP label filled by mop172). Catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Current stamp:
-[MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
+[MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -102,9 +116,9 @@ jump-colour unverified; peeks ≠ audible; audibleProven ≠ catalog pin.
 Dual-install Keep proof protocol (Play Modes order 40 + SPOS order 50 on
 tip-matched remapper; no private Detour) — **ran** as mop167 (inventory +
 remapper Proven; words-move open / mop169). Remaining gates: qualification, cycles, Play Modes Detours, words-move
-(SETUP label Proven mop172; toasts open); fill path
+(SETUP label Proven mop172; toast USB miss mop175); fill path
 [MOP-168](#mop-168-qualification-stub-fill-path-pointer-tip-only); hub sync
-[MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
+[MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Evidence:
@@ -205,11 +219,12 @@ moveq). Linked `unit.s` unchanged. Cloud only — no USB twin. No catalog pin.
 Structural SPOS proof (MOP-73) does **not** open `sdk/catalog.json`. Keep-safe
 Undo coexist WAV is **audibleProven** (MOP-157 / mop157 — onset Δ −254;
 peaks near-null; jump-colour gap; Detour-on-twin honesty); catalog pin
-still **SHUT** (MOP-162 / MOP-113 / **MOP-174**). Base `ev_audio_step`
+still **SHUT** (MOP-162 / MOP-113 / **MOP-177**). Base `ev_audio_step`
 landed (MOP-102); dual-install inventory + tip remapper **Proven**
 (mop167); **words-move** still open (mop169); SETUP PMTR=SPOS label
-**Proven** (mop172; toasts open). Also open: `tests.qualification`,
-measured cycles, standalone Play Modes Detours — paths MOP-168 / MOP-170.
+**Proven** (mop172); toast USB **miss** mop175. Also open:
+`tests.qualification` (recipe MOP-176), measured cycles, standalone Play
+Modes Detours — paths MOP-168 / MOP-170.
 Twin without Screen Off softs UP+NO until Keep returns (MOP-76). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
 
@@ -310,7 +325,7 @@ frontend MCP once packages exist — **do not Keep / do not force-list**.
 
 LFO SETUP with PMTR=SPOS: **captured** (mop172 —
 [`evidence/usb-setup-pmtr-mop172-2026-11-24.md`](evidence/usb-setup-pmtr-mop172-2026-11-24.md)).
-Pending: FUNC+TRACK+LEVEL / FUNC+TRACK+NO toast pages. Recipe (MOP-171 tip):
+Pending: FUNC+TRACK+LEVEL / FUNC+TRACK+NO toast pages (USB miss mop175). Recipe (MOP-171 tip):
 [`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 
 ## MOP-16 (22 Nov 2026)

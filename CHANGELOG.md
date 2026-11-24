@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Docs (MOP-177): hub sync SPOS publishability gates after mop175 FUNC+TRACK
+  toast USB miss + mop176 qualification fill recipe — SETUP label
+  **Proven**; toast pages **USB miss** / still **Open**; qualification
+  **Not started** (recipe tip only); words-move / cycles still open;
+  catalog still **SHUT** (never force-list). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-177
+  stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
+  gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
+  Accept / catalog force-list; no invented readiness.
+
 - Docs (MOP-176): SPOS tip strengthen — QLR-shaped `tests.qualification`
   fill recipe after MOP-168 §1 (anti-patterns, identity command, coldfire
   cycles → mop170, memory region names, hardware functional shape, docs
@@ -36,7 +46,7 @@
   stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / remaining
   gate tables / README / TESTING / CHANGELOG. Tip-docs only; no USB twin /
   Accept / catalog force-list; no invented readiness. (Current stamp
-  MOP-174 after mop172.)
+  MOP-177 after mop175+mop176.)
 
 - Docs (MOP-172): SPOS Keep-safe USB SETUP PMTR=SPOS monochrome capture on tip
   twin `775d9322…` — tip dual coexist dial-max / PMTR **37**; LCD

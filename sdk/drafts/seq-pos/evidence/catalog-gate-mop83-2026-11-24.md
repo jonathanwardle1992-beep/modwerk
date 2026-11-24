@@ -4,10 +4,11 @@ Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
 MOP-167 dual-install inventory/remapper + MOP-169 words dig + MOP-168
 qualification fill path + MOP-176 QLR-shaped fill recipe + MOP-170 ColdFire
 cycles / `performance.json` recipe + MOP-171 SETUP PMTR monochrome /
-`capture.json` recipe + MOP-172 SETUP hardware capture + **MOP-174** hub
-sync. Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 /
-#140 / #141 / #142 / #143 / #144; **no** twin / Accept / lifecycle /
-`sdk/catalog.json` force-list from this note.
+`capture.json` recipe + MOP-172 SETUP hardware capture + MOP-175 FUNC+TRACK
+toast USB miss + MOP-174 hub sync + **MOP-177** hub sync after toast miss
+and qual recipe. Docs refresh after #130 / #131 / #133 / #136 / #137 /
+#138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146; **no** twin /
+Accept / lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
 
@@ -20,22 +21,25 @@ sync. Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 /
 | Dual-install words-move peek | **Open** (mop167/mop169: unique=1 @ `0x4000`; afterStore live on tip remapper) |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Unmeasured** (all null; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md)) |
-| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); toasts still open) |
+| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
+| FUNC+TRACK toast pages | **USB miss** / still **Open** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); no publication toast PNGs) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
 | `tests.qualification` filled + owner review | Not started (example stub only; outline MOP-168; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md)) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
 bytes ≠ tip-matched remapper proof (mop167 closed that half). Tip remapper
-words-move still open (mop169). SETUP label Proven ≠ toast pages ≠
-qualification. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+words-move still open (mop169). SETUP label Proven ≠ toast USB miss ≠
+qualification recipe ≠ catalog pin. Do not force-list. Hub checklist:
+[MOP-113 / MOP-162 / MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
 [MOP-173](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Hub sync after SETUP capture:
 [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174).
+Hub sync after toast miss + qual recipe:
+[MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177).
 
 ## Shared session traps (still required)
 
@@ -62,8 +66,10 @@ Hub sync after SETUP capture:
    Measured ColdFire cycles — recipe tip:
    [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md).
 3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
-   recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP
-   label already [mop172](usb-setup-pmtr-mop172-2026-11-24.md).
+   USB **miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md); recipe
+   [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP label
+   already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not publish
+   miss frames as toast evidence.
 4. Catalog pin / migration step 6 — only after the gates above; never
    force-list.
 
@@ -74,7 +80,7 @@ Audible fixture retained:
 
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
 - Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-176 /
-  MOP-170 / MOP-171 / MOP-172 / MOP-173 / **MOP-174**)
+  MOP-170 / MOP-171 / MOP-172 / MOP-173 / MOP-174 / MOP-175 / **MOP-177**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

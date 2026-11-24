@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-177)
+
+- Tip-docs hub sync after mop175 toast USB miss + mop176 qualification
+  fill recipe: catalog-gate + remaining-gate tables now split SETUP
+  **Proven** from FUNC+TRACK toast **USB miss** / still **Open**; 
+  `tests.qualification` still **Not started** (recipe tip only); words-move
+  / cycles still open; catalog still **SHUT**. Hub MOP-177; evidence
+  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
+  force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-176)
 
 - Tip-docs: QLR-shaped `tests.qualification` fill recipe after MOP-168 §1
@@ -38,7 +48,7 @@ added when the module is catalog-listed.
   catalog still **SHUT**. Hub MOP-173; evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
   force-list; no invented readiness. (SETUP hardware fill: mop172;
-  current stamp MOP-174.)
+  current stamp MOP-177.)
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-172)
 
