@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-138): refresh HARDWARE_TRAPS twin-inventory note (MOP-76 /
+  MOP-116 / MOP-118 lineage) — RAM `--dev` empty inventory softens Screen
+  Off `UP+NO`; tip24 Mute Modes / Screen Off restore only after physical
+  power-cycle; Keep-safe leave is Undo → `[]` then ASK JON PC; never
+  Accept during Keep-safe; cross-links hub coexist dial-max (MOP-122) +
+  next USB #3 SLIC after Jon PC (MOP-128 / MOP-136). Tip-docs only; no
+  USB twin / Accept / catalog force-list; no invented audible claims.
+
 - Docs (MOP-137): refresh honest MOP-113 catalog-eligibility checklist —
   SWING + TSPD Keep-safe Undo **audibleProven** only; remaining levers
   tip-ready **not** proven; every catalog pin **SHUT**; coexist dial-max /
