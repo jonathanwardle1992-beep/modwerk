@@ -1,9 +1,22 @@
 # Track Phase Offset testing
 
+### MOP-109 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#7 PHAS**: preflight
+peeks (`po_fire` / fire-time Detour `0x400a2e12`, `after_store` →
+`po_on_store`, bias probes), WAV A/B compare plan, twin-trap / Screen Off
+notes. See
+[`evidence/next-audible-fixture-mop109-2026-11-24.md`](evidence/next-audible-fixture-mop109-2026-11-24.md).
+Links MOP-100 queue + MOP-89 fixture + MOP-99 remapper relation + MOP-83
+catalog gate. **No twin / Accept / force-list** in this tip; leaves other
+audible-prep siblings alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **PHAS is lever #7** (after field
-after_store peers). Use [MOP-89 fixture](evidence/next-audible-fixture-mop89-2026-11-24.md);
+after_store peers). Keep-safe protocol tip:
+[MOP-109 fixture](evidence/next-audible-fixture-mop109-2026-11-24.md)
+(elevates [MOP-89](evidence/next-audible-fixture-mop89-2026-11-24.md));
 do **not** duplicate MOP-99 remapper tip (PHAS stays off `ev_audio_step`).
 Shared note:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
@@ -37,9 +50,10 @@ No twin / Accept / catalog pin. MOP-99 reaffirms that hygiene still holds.
 
 Bias/counter proof (MOP-74) does **not** open `sdk/catalog.json`. Audible PHAS
 micro-timing still open. Next publish gate: Undo fixture where USB/MAIN energy
-moves with bias — do not invent that delta (see MOP-89 fixture plan). Twin
-without Screen Off softs UP+NO until Keep returns (MOP-76). See
-`evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to force-list.
+moves with bias — do not invent that delta (see MOP-109 Keep-safe protocol;
+MOP-89 sketch). Twin without Screen Off softs UP+NO until Keep returns
+(MOP-76). See `evidence/catalog-gate-mop83-2026-11-24.md`. **Forbidden** to
+force-list.
 
 ### MOP-74 bias magnitude (docs note on 0.1.0-experimental)
 

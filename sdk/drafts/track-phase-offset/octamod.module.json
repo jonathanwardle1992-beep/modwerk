@@ -115,7 +115,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-73/99: Detour 0x400a2e12 pad_to=10 po_fire biases 0x80001904[t] (off ev_audio_step remapper list; see evidence mop99). MOP-74/89: after_store po_on_store broadcast + bias probes. MOP-61 lea-free contribute PHAS 36. Draft under sdk/drafts/; audible bias energy open. Not catalog-listed.",
+    "summary": "MOP-73/99: Detour 0x400a2e12 pad_to=10 po_fire biases 0x80001904[t] (off ev_audio_step remapper list; see evidence mop99). MOP-74/89/109: after_store po_on_store broadcast + bias probes; MOP-109 tip Keep-safe audible protocol (peeks + WAV plan; links MOP-100/MOP-83). MOP-61 lea-free contribute PHAS 36. Draft under sdk/drafts/; audible bias energy open. Not catalog-listed.",
     "hardwareStatus": "untested",
     "evidenceRevision": "d53799093d0798896521d38f39a96451c3603ee7",
     "gates": [
