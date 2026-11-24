@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Docs (MOP-187): hub sync SPOS publishability gates after mop185 FUNC+TRACK
+  toast USB TRACK-held re-probe miss + mop186 qualification stub fill —
+  remapper+words-move **Proven** (mop167/184); stress ≥60 s **Proven**
+  (mop181); SETUP PMTR **Proven** (mop172); toast **Open/miss** (mop175 +
+  mop185); Detours → `runtime.json` **Stalled** (mop183; needs owner Play
+  Modes approval); qualification **Partial stub** / `tests.qualification`
+  **pending owner** (mop186); catalog still **SHUT** (never force-list).
+  Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist +
+  MOP-187 stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate /
+  remaining-gate tables / README / TESTING / CHANGELOG. Tip-docs only; no
+  USB twin / Accept / catalog force-list; no invented readiness.
+
 - Docs (MOP-185): SPOS FUNC+TRACK toast USB re-probe after mop175 miss —
   tip twin tip dual; hold **TRACK** → AMP SETUP / RELOAD PAGE (no `Tn
   SPOS` glyphs); mop175-shaped no-TRACK compare still SRC/LEV / DISARM

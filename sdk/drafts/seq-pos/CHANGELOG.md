@@ -3,6 +3,18 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-187)
+
+- Tip-docs hub sync after mop185 FUNC+TRACK toast USB TRACK-held re-probe
+  miss + mop186 qualification stub fill: catalog-gate + remaining-gate
+  tables now show remapper+words-move **Proven** (mop167/184); stress
+  ≥60 s **Proven** (mop181); SETUP PMTR **Proven** (mop172); toast
+  **Open/miss** (mop175 + mop185); Detours → `runtime.json` **Stalled**
+  (mop183; needs owner Play Modes approval); qualification **Partial
+  stub** / `tests.qualification` **pending owner** (mop186); catalog
+  still **SHUT**. Hub MOP-187; evidence `catalog-gate-mop83-2026-11-24.md`
+  (+ cross-links). No USB / Accept / force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-185)
 
 - Keep-safe FUNC+TRACK toast USB re-probe after mop175 miss: tip twin
@@ -54,9 +66,9 @@ added when the module is catalog-listed.
   / stress **incomplete**: catalog-gate + remaining-gate tables then showed
   cycles **Partial** (measured+load filled; ≥60 s soak still open at that
   stamp — closed by mop181); words-move / qualification / toast pages still
-  open; catalog still **SHUT**. Hub MOP-182; evidence
-  `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
-  force-list; no invented readiness.
+  open; catalog still **SHUT**. Hub MOP-182 (historical; current MOP-187);
+  evidence `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB /
+  Accept / force-list; no invented readiness.
 
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-179)
 
@@ -73,7 +85,7 @@ added when the module is catalog-listed.
   remaining-gate tables then showed cycles **Partial** (`static=752`;
   measured/load/stress still null at that stamp); words-move /
   qualification / toast pages still open; catalog still **SHUT**. Hub
-  MOP-180 (historical; current MOP-182); evidence
+  MOP-180 (historical; current MOP-187); evidence
   `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB / Accept /
   force-list; no invented readiness.
 
