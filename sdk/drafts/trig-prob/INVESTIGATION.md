@@ -69,7 +69,7 @@ overlaps.
 | LEVEL enc | `0x4004eb24` → **tp_level_enc** (pad_to=8; rejoin `0x4004eb2c`) |
 | FUNC flag | stock `0x46c7dd26` (nonzero while FUNCTION held) |
 | USB order | Hold **TRACK first**, then FUNC, then LEVEL (MOP-59: FUNC-first often skips TRACK into the site) |
-| Audible proof | Voice `+0x90` stays frozen on this card (MOP-60/63/64). **MOP-74/75/78/80** package `tp_hits`/`tp_keeps`/`tp_drops` prove `tp_trig` traffic and 00%/100% gate. **MOP-75**, **MOP-78**, and **MOP-80** MAIN silent; T1/hot USB peaks identical at PROB 00% vs 100% on A01 FLEX/`RECORDING1` (MOP-78 LOOP OFF; MOP-80 sparse grid + LOOP OFF re-verify + live TRIG1; peaks bit-match mop75) — audible drop **not** proven (`evidence/usb-audible-mop80-2026-11-24.md`). Catalog pin stays blocked (MOP-81): need a **different** approach (disable RTRG/RTIM + short non-`RECORDING1` one-shot / non-FLEX), not another sparse/`RECORDING1` pass; twin without Screen Off softs UP+NO (MOP-76). |
+| Audible proof | Voice `+0x90` stays frozen on this card (MOP-60/63/64). **MOP-74/75/78/80** package `tp_hits`/`tp_keeps`/`tp_drops` prove `tp_trig` traffic and 00%/100% gate on FLEX. **MOP-75/78/80** T1/hot USB peaks identical on A01 FLEX/`RECORDING1`. **MOP-85** ran the MOP-81 next-gate fixture (STATIC + `key gabout` + RTRG/RTIM off + LOOP OFF): toast/words yes; `tp_drops` stayed 0 at 00%; T1/hot peaks still identical — audible drop **not** proven (`evidence/usb-audible-mop85-2026-11-24.md`). Catalog pin stays blocked; twin without Screen Off softs UP+NO (MOP-76). |
 
 ### MOP-58 LEVEL site (DESKTOP stock_guard, OS 1.40C)
 
