@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-108)
+
+- Tip-only Keep-safe Undo audible protocol for lever #6 RST:
+  `evidence/next-audible-fixture-mop108-2026-11-24.md` (preflight peeks on
+  `sr_on_store` / rising-edge, WAV A/B compare plan, MOP-76 twin trap).
+  Links MOP-100 queue + MOP-84 catalog gate. No USB twin / Accept / catalog
+  pin; leaves TSPD / TLEN / TSTR siblings alone.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-96)
 
 - Hygiene follow-up: manifest docstring still said “Deferred store… not wired”;

@@ -20,7 +20,13 @@ Rising-edge hook install is not an audible claim. Do not force-list.
 
 Undo-only fixture where an LFO rising edge through 64 audibly restarts the
 track playhead vs stock. Warn: RAM twin without Screen Off softs UP+NO
-(MOP-76). Never lifecycle.
+(MOP-76). Never lifecycle. Concrete Keep-safe protocol (peeks + WAV plan,
+tip-only):
+[`next-audible-fixture-mop108-2026-11-24.md`](next-audible-fixture-mop108-2026-11-24.md)
+(MOP-108; ordered as lever #6 in the MOP-100 audible USB queue). Concrete Keep-safe protocol (peeks + WAV plan,
+tip-only):
+[`next-audible-fixture-mop108-2026-11-24.md`](next-audible-fixture-mop108-2026-11-24.md)
+(MOP-108; ordered as lever #6 in the MOP-100 audible USB queue).
 
 ## Docs touched
 
