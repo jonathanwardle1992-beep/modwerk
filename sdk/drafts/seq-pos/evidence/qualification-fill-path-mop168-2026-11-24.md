@@ -229,7 +229,8 @@ audio track step + redirected lea per LFO frame when PMTR=SPOS.
 6. Keep firmware, cards, raw dumps, and private logs out of Git.
 
 This tip does **not** add PNGs or a `capture.json`. Label unconfirmed →
-load-safe evidence stays non-publication.
+load-safe evidence stays non-publication. Full capture recipe after this
+tip: [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 
 ## Remaining gates vs Keep catalog SHUT (cite only)
 
@@ -240,7 +241,7 @@ load-safe evidence stays non-publication.
 | Dual-install Keep proof (PM + SPOS) | **Open** — [mop166](dual-install-keep-proof-mop166-2026-11-24.md) protocol |
 | `tests.qualification` + owner review | **Not started** — fill path documented (this sheet) |
 | Measured cycles (`performance.json`) | **Unmeasured** — outline here; full recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — provenance path documented (this sheet) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — outline here; full recipe [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) |
 | Standalone Play Modes Detours → `runtime.json` | Still Detours until owner-approved |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -259,7 +260,9 @@ load-safe evidence stays non-publication.
 - Dual-install protocol: [`dual-install-keep-proof-mop166-2026-11-24.md`](dual-install-keep-proof-mop166-2026-11-24.md)
 - Cycles stub: [`performance.json`](performance.json)
 - Cycles recipe: [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md)
+- SETUP provenance recipe: [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](setup-pmtr-provenance-plan-mop171-2026-11-24.md)
 - Qualification scaffold: [`../qualification.example.json`](../qualification.example.json)
 - Hub strengthen: [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166)
 - Hub this tip: [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168)
 - Hub cycles tip: [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170)
+- Hub SETUP tip: [MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171)

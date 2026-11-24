@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-171)
+
+- Tip-docs: SETUP PMTR=SPOS monochrome `media/` + `capture.json`
+  provenance recipe after MOP-168 §3 — coexist dial dest **37**, Keep-safe
+  hardware / ot_emu capture, palette, minimum SETUP + toast pages,
+  capture.json field set, manifest `otUi` write-back (PROB mop49 shape;
+  cite only). No PNGs / invented hashes; catalog still **SHUT**. Hub
+  MOP-171; evidence
+  `setup-pmtr-provenance-plan-mop171-2026-11-24.md`. No USB / Accept /
+  force-list; no SETUP label claims.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-170)
 
 - Tip-docs: ColdFire cycles / `evidence/performance.json` recipe after

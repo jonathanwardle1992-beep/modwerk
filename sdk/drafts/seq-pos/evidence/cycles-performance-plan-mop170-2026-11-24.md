@@ -176,7 +176,7 @@ On the **module** image under ot_emu:
 | Dual-install Keep proof (PM + SPOS) | **Open** — [mop166](dual-install-keep-proof-mop166-2026-11-24.md) protocol |
 | `tests.qualification` + owner review | **Not started** — [mop168](qualification-fill-path-mop168-2026-11-24.md) fill path |
 | Measured cycles (`performance.json`) | **Unmeasured** — recipe documented (this sheet) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — [mop168 §3](qualification-fill-path-mop168-2026-11-24.md#3-setup-pmtr-provenance-media--capturejson) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Open** — [mop171](setup-pmtr-provenance-plan-mop171-2026-11-24.md) (expands [mop168 §3](qualification-fill-path-mop168-2026-11-24.md#3-setup-pmtr-provenance-media--capturejson)) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 ## What this tip does **not** claim
@@ -195,4 +195,6 @@ On the **module** image under ot_emu:
   [`../trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md`](../../trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md)
 - Claim honesty: [`usb-audible-mop157-2026-11-24.md`](usb-audible-mop157-2026-11-24.md)
 - Catalog ceiling: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
+- SETUP provenance recipe: [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](setup-pmtr-provenance-plan-mop171-2026-11-24.md)
 - Hub this tip: [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170)
+- Hub SETUP tip: [MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171)

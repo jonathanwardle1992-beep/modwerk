@@ -1,9 +1,10 @@
 # Catalog gate — MOP-83 SPOS (honest furtherance)
 
 Host tip lineage through MOP-157 audible claim + MOP-166 tip strengthen +
-MOP-168 qualification / SETUP provenance fill path + MOP-170 ColdFire
-cycles / `performance.json` recipe. Docs refresh after #130 / #131 / #133 /
-#136 / #137; **no** twin / Accept / lifecycle / `sdk/catalog.json`
+MOP-168 qualification fill path + MOP-170 ColdFire cycles /
+`performance.json` recipe + MOP-171 SETUP PMTR monochrome /
+`capture.json` recipe. Docs refresh after #130 / #131 / #133 / #136 /
+#137 / #139; **no** twin / Accept / lifecycle / `sdk/catalog.json`
 force-list from this note.
 
 ## Why catalog stays closed
@@ -16,7 +17,7 @@ force-list from this note.
 | Tip-matched base remapper (no private Detour) | **Open** — mop157 twin showed package Detour bytes at `0x400a2d6a` |
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Unmeasured** (all null; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md)) |
-| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Open** (load-safe PNGs; provenance path MOP-168; label confirmation still gated) |
+| Monochrome SETUP PMTR=SPOS `media/` + provenance | **Open** (load-safe PNGs; recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); label confirmation still gated) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | Still Detours until owner-approved version |
 | `tests.qualification` filled + owner review | Not started (example stub only; fill path MOP-168) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
@@ -48,7 +49,8 @@ MOP-166 tip strengthen:
    Measured ColdFire cycles — recipe tip:
    [`cycles-performance-plan-mop170-2026-11-24.md`](cycles-performance-plan-mop170-2026-11-24.md).
 3. SETUP PMTR=SPOS monochrome capture + provenance (elevates `media/` past
-   load-safe-only) — MOP-168 sheet §3.
+   load-safe-only) — recipe tip:
+   [`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 4. Catalog pin / migration step 6 — only after the gates above; never
    force-list.
 
@@ -58,7 +60,7 @@ Audible fixture retained:
 ## Docs touched
 
 - `TESTING.md`, `INVESTIGATION.md`, `evidence/README.md`, `README.md`
-- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-170)
+- Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-166 / MOP-168 / MOP-170 / MOP-171)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

@@ -16,7 +16,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `dual-install-keep-proof-mop166-2026-11-24.md` | MOP-166: tip-only Play Modes order 40 + SPOS order 50 Keep proof protocol on tip-matched `ev_audio_step` (no private Detour); remaining gates noted |
 | `usb-dual-install-mop167-2026-11-24.md` | MOP-167: ran mop166 sheet — inventory dual + tip remapper `4ef940ac7942`; dial-max 37; enArmed; words **not** moved; Undo `[]`; no Accept |
 | `usb-words-dig-mop169-2026-11-24.md` | MOP-169: tip dual afterStore Δ 7543 / words frozen `0x4000`; tip alone dial-max 30; Detour on tip twin refusal 9; Undo `[]`; no Accept |
-| `qualification-fill-path-mop168-2026-11-24.md` | MOP-168: tip-only `tests.qualification` stub fill path (mop157-bound identity; no invented numbers) + ColdFire cycles plan + SETUP PMTR monochrome / `capture.json` provenance; gates stay open |
+| `qualification-fill-path-mop168-2026-11-24.md` | MOP-168: tip-only `tests.qualification` stub fill path (mop157-bound identity; no invented numbers) + ColdFire cycles plan + SETUP PMTR monochrome / `capture.json` provenance outline; gates stay open |
+| `setup-pmtr-provenance-plan-mop171-2026-11-24.md` | MOP-171: tip-only SETUP PMTR=SPOS monochrome / `capture.json` recipe (coexist dial, Keep-safe hardware / ot_emu, palette, minimum pages, manifest `otUi`); no PNGs / invented hashes |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,
@@ -30,10 +31,12 @@ Accept / catalog force-list in that tip. Leave PHAS / TLEN / TSTR / RST /
 PROB siblings alone. SPOS audible claim landed (mop157 / #130); tip
 strengthen (mop157 honesty + dual-install protocol):
 [MOP-166](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
-Qualification / SETUP provenance fill path:
+Qualification fill path:
 [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168).
 ColdFire cycles / `performance.json` recipe:
 [MOP-170](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-coldfire-cycles-performance-plan-mop-170).
+SETUP PMTR monochrome / `capture.json` recipe:
+[MOP-171](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)
