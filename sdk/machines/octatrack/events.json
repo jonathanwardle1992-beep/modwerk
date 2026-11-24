@@ -338,6 +338,20 @@
     "jmp 0x40004d16"
    ],
    "done": null
+  },
+  {
+   "site": "0x400a2d6a",
+   "length": 6,
+   "guard": "1cb5e6a4478a2248b033baac126f63d4930860b767556518139cf5f717c08433",
+   "routine": "the tick's audio pass, just before 0x4009d1e8(track, bank, pattern, step, n): stock loads step = 0x800064d0[track] (track in d5) via lea 0x800064d0,%a0 (this site) then mvzb; remappers mutate the step before the call",
+   "head": [
+    "lea     0x800064d0,%a0",
+    "mvz.b   (0,%a0,%d5.l),%d0 | stock step for track d5 (displaced mvzb at 0x400a2d70)"
+   ],
+   "tail": [
+    "jmp 0x400a2d74 | movel %d0,%sp@- (the step argument to 0x4009d1e8)"
+   ],
+   "done": null
   }
  ],
  "events": [
@@ -1548,13 +1562,13 @@
    "record": 12,
    "key": null,
    "room": 16,
-   "declaration": "struct modwerk_lfo_pmtr_dest {\n    uint16_t index;                  /* destination index; 30-38 reserved for parked drafts */\n    uint16_t flags;                  /* MODWERK_LFO_PMTR_* */\n    const char *label;               /* SETUP string (PROB, RST, \u2026), NUL-padded short name */\n    uint16_t *words;                 /* 8 live halfwords, one per audio track (LFO store form) */\n};\n#define MODWERK_LFO_PMTR_ABI 1u\n#define MODWERK_LFO_PMTR_AUDIO 1u     /* audio LFO page only (MIDI twin later) */",
-   "when": "audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter and the PMTR beq that skipped WAVE's descriptor-count clamp; modules contribute one record each",
+   "declaration": "typedef void modwerk_lfo_pmtr_after_store(uint16_t *word); /* audio path; publish live state from *word */\nstruct modwerk_lfo_pmtr_dest {\n    uint16_t index;                  /* destination index; 30-38 reserved for parked drafts */\n    uint16_t flags;                  /* MODWERK_LFO_PMTR_* */\n    const char *label;               /* SETUP string (PROB, RST, …), NUL-padded short name */\n    uint16_t *words;                 /* 8 live halfwords, one per audio track (LFO store form) */\n    modwerk_lfo_pmtr_after_store *after_store; /* optional; NULL = no peer publish */\n};\n#define MODWERK_LFO_PMTR_ABI 2u\n#define MODWERK_LFO_PMTR_AUDIO 1u     /* audio LFO page only (MIDI twin later) */",
+   "when": "audio LFO SETUP PMTR past stock 0-29: the base owns the page count, SETUP formatter, the PMTR beq that skipped WAVE's descriptor-count clamp, dest lea and dest store; modules contribute one record each",
    "context": "the UI task (SETUP) and the audio LFO engine (destination resolve): short, no firmware call that can block",
-   "contract": "Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea own/jmp at 0x4000d042 length 8 (lea + cmpi.w #0x7f00,d0; pad_to=8; rejoin 0x4000d04a; OS 1.40C). Dest store own/jmp at 0x4000d07a length 6 (move.w d0,(a1) + subq.l #1,4(sp); rejoin 0x4000d080) -> mw_lfo_pmtr_store (MOP-70). Dest resolve saves/restores MACSR+ACC and takes track from a4 (LFO state). FM Synth po_lfo3b migrated to 0x4000d03a pad 8 so it no longer overlaps. SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses.",
-   "order": "lower first, then module id: SETUP scroll order among extended destinations. Drafts: PROB 30 order 10, RST 31 order 20, \u2026 TSTR 38 order 90.",
+   "contract": "Contribute one struct modwerk_lfo_pmtr_dest. index must be unique among contributors and >= 30; the first record for an index wins. words points at eight track-indexed halfwords the LFO engine stores into. Optional after_store runs on the audio path after mw_lfo_pmtr_store writes *word (NULL = engine write only; peers must not claim 0x4000d07a). Room 16. Published SETUP count is 30 + number of unique contributed indexes (clamped to room). Dest lea own/jmp at 0x4000d042 length 8 (lea + cmpi.w #0x7f00,d0; pad_to=8; rejoin 0x4000d04a; OS 1.40C). Dest store own/jmp at 0x4000d07a length 6 (move.w d0,(a1) + subq.l #1,4(sp); rejoin 0x4000d080) -> mw_lfo_pmtr_store (MOP-70/71). Resolve reloads MACSR/ACC1/ACC2 and takes track from a4. FM Synth po_lfo3b migrated to 0x4000d03a pad 8 so it no longer overlaps. SETUP encoder (MOP-34 twin live-patch): own/poke 0x4003923c length 2, stock 6734 (beq.s to 0x40039272) -> 4e71 nop; fall-through 0x4003923e (move.l d5,-(sp)). Not a detour at function entry 0x40038e04. Do not invent other addresses.",
+   "order": "lower first, then module id: SETUP scroll order among extended destinations. Drafts: PROB 30 order 10, RST 31 order 20, … TSTR 38 order 90.",
    "subscribers": [],
-   "orderEvidence": "Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts under sdk/drafts/ contribute over USB (MOP-40/48) and still keep package dest lea pending a follow-up drop. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d\u2026). MOP-37/43 twins: contribute packages reached PROB on a private base.",
+   "orderEvidence": "Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts under sdk/drafts/ contribute over USB (MOP-40/48) and still keep package dest lea pending a follow-up drop. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d…). MOP-37/43 twins: contribute packages reached PROB on a private base.",
    "sites": [
     {
      "site": "0x4000d042",
@@ -1595,6 +1609,43 @@
      "what": "audio LFO page PMTR count word: base publishes 30+n from contributions"
     }
    ]
+  },
+  {
+   "event": "ev_audio_step",
+   "index": 32,
+   "site": "0x400a2d6a",
+   "length": 6,
+   "room": 8,
+   "prototype": "int f(unsigned *step, unsigned track)",
+   "args": [
+    "&d0",
+    "d5"
+   ],
+   "results": {
+    "0": "next",
+    "*": "tail"
+   },
+   "when": "the tick's audio pass loads step = 0x800064d0[track] (track in d5) just before 0x4009d1e8(track, bank, pattern, step, n); remappers may change the step that plays",
+   "context": "the audio tick / frame interrupt: short, no firmware call that can block, the EMAC kept as found",
+   "contract": "Base loads the stock step into *step. Change *step to change which pattern step plays for this track. Return nonzero to take the track: no later handler runs. The base leaves the final step in d0 and rejoins at 0x400a2d74. The tick's d2-d7/a2-a6 are intact in a handler and must be kept, as C keeps them. PHAS does not subscribe (fire-time 0x400a2e12).",
+   "order": "lower first, then module id. 40: Keep Play Modes mode map; 50: Seq Pos address remap when enabled. v1 remappers return 0 to chain.",
+   "subscribers": [
+    {
+     "module": "playmodes",
+     "fn": "pm_ev_audio_step",
+     "order": 40,
+     "does": "maps the raw (or prior) step through the current play mode; returns 0 to chain",
+     "evidence": "sdk/octabam/modules/playmodes/hooks.s pm_step_entry / pm_seq_step; machine-ports subscribe replaces pm_audio_step (MOP-102); standalone runtime.json migration is a follow-up owner-approved version"
+    },
+    {
+     "module": "seq-pos",
+     "fn": "sp_ev_audio_step",
+     "order": 50,
+     "does": "when sp_en[t], address-remaps *step via sp_map; else leaves it; returns 0 to chain",
+     "evidence": "sdk/drafts/seq-pos/unit.s sp_map; runtime.json subscribe replaces sp_audio_step (MOP-102); draft, not catalog-listed"
+    }
+   ],
+   "orderEvidence": "MOP-101: Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped step. PHAS stays off this list (MOP-99 / #71). Nonzero take reserved for a future exclusive remapper."
   }
  ]
 }

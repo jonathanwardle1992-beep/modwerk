@@ -826,6 +826,28 @@
     "modwerk_controller_write_end"
    ],
    "why": "Every Analog BD chooser, page and renderer seam is the base registry's. Its package links the analog-bd lane's controller (analog_bd_runtime.port: no writes to stock's descriptor row 5; analog_bd_write_lease.port: render only under the board's write lease, else the stock silent source), whose two lease functions are the exact base's exports. ab_type and ab_engine_right are not descriptor fields: both assume chooser row 5, and the registry's signature lookup and RIGHT dispatch do the same with the machine's actual row."
+  },
+  "playmodes": {
+   "sources": {
+    "sdk/octabam/modules/playmodes/manifest.py": "36c814b0157ca9a694ccd13cfe5ee871eb43379cbef7a9ad982010588956c0f1",
+    "sdk/octabam/modules/playmodes/hooks.s": "f200060a69a2c744330b2719159e36fe4c05f2d9fe98914b857aabb8b07a3849"
+   },
+   "subscribe": [
+    {
+     "event": "ev_audio_step",
+     "fn": "pm_ev_audio_step",
+     "order": 40,
+     "replaces": "pm_audio_step"
+    }
+   ],
+   "callWrappers": [
+    {
+     "fn": "pm_ev_audio_step",
+     "via": "pm_step_entry",
+     "shape": "step_ptr_track"
+    }
+   ],
+   "why": "MOP-102: base owns 0x400a2d6a as ev_audio_step. This port replaces pm_audio_step so modules:compat and USB sets subscribe instead of Detour; glue wraps pm_step_entry. Standalone --octabam packages still need a follow-up owner-approved playmodes version with runtime.json before the published .mwrm drops the Detour. MIDI/rebuild/LED Detours stay Play Modes' own."
   }
  }
 }

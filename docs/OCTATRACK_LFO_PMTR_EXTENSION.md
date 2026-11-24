@@ -230,6 +230,14 @@ then 50 (`sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11
 Links MOP-99 (PHAS off list). Tip-only — no twin / Accept / catalog pin; no
 audible address-mode claim; no behaviour change.
 
+MOP-102 (tip after #72 / MOP-101): base implements `ev_audio_step` (index 32,
+room 8). Play Modes order 40 via `machine-ports.json` (replaces
+`pm_audio_step`; native sources unchanged). Draft `seq-pos` order 50
+(`sp_ev_audio_step`). Tip assemble evidence
+`sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md`.
+No twin / Accept / catalog pin; standalone Play Modes `.mwrm` still Detours
+until an owner-approved `runtime.json` version.
+
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
 `poff_w` tracks) plus probe fields `po_fire_hits` / `po_bias_last` /

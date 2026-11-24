@@ -166,6 +166,12 @@
    "kind": "table",
    "room": 16,
    "record": 12
+  },
+  {
+   "index": 32,
+   "event": "ev_audio_step",
+   "kind": "call",
+   "room": 8
   }
  ]
 }

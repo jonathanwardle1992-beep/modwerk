@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — tip note 2026-11-24 (MOP-102)
+
+- Base `ev_audio_step` implemented (MOP-101 design). Draft subscribes order 50
+  (`sp_ev_audio_step` under `MODWERK_EVENTS`, replaces `sp_audio_step` in
+  `runtime.json`). Tip assemble only — no USB twin / Accept / catalog pin.
+  No audible claim. Conflict with Play Modes Detour remains until its
+  standalone package carries `runtime.json`.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-101)
 
 - Smallest base `ev_audio_step` remapper design for **SPOS + Play Modes**

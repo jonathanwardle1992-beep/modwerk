@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Octatrack base (MOP-102): implement `ev_audio_step` at `0x400a2d6a` (rejoin
+  `0x400a2d74`, ABI like `ev_play_increment`, room 8). Play Modes subscribes
+  order 40 via `machine-ports.json` (replaces `pm_audio_step`; native sources
+  unchanged). Draft `seq-pos` subscribes order 50 (`sp_ev_audio_step`). PHAS
+  off list. Also sync `ot_lfo_pmtr_dest` registry declaration to ABI 2
+  (`after_store`) so `events.py --write` matches the MOP-71 header. Tip
+  assemble only — no USB twin / Accept / catalog pin; no audible claim.
+  Standalone Play Modes `.mwrm` still Detours until an owner-approved
+  `runtime.json` version.
 - Draft `swing-lfo` (MOP-103): tip-only Keep-safe Undo audible protocol for
   queue lever #1 SWING — `evidence/next-audible-fixture-mop103-…` (preflight
   peeks on `after_store` / `sw_swing_w` / `tr+0x52`, WAV A/B compare plan,

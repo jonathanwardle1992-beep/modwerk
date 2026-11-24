@@ -242,7 +242,9 @@ class SiteEventTests(unittest.TestCase):
                             self.assertTrue(d.site == at and max(d.pad_to or 6, d.expect.length) >= site['length'],
                                             '%s %s' % (module.name, d.symbol))
                         else:
-                            self.assertEqual((d.site, d.pad_to, d.expect.length, d.expect.sha256), (at, site['length'], site['length'], site['guard']),
+                            # pad_to defaults to 6 when omitted (Play Modes pm_audio_step on ev_audio_step)
+                            self.assertEqual((d.site, d.pad_to or 6, d.expect.length, d.expect.sha256),
+                                             (at, site['length'], site['length'], site['guard']),
                                              '%s %s' % (module.name, d.symbol))
                         met.add((module.name, d.symbol))
         self.assertTrue({('repitch', 'rate_hook'), ('mute-modes', 'fresh_bind'), ('poly8', 'mr_rate_hook'), ('poly8', 'mr_stop_voice'),
