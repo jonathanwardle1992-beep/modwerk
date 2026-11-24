@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Draft LFO peer archives (MOP-82): ColdFire assemble for `seq-pos` /
+  `track-phase-offset` / `slice-num` / `track-len` / `time-stretch`
+  `unit.full.s` (dbra, movem predec, lsr.w, addi.b, immediate-to-indexed,
+  large An displacement). Linked `unit.s` unchanged. No catalog pin; no USB.
 - Octatrack LFO PMTR peers (MOP-71): contribute ABI 2 adds optional `after_store`; base `mw_lfo_pmtr_store` calls the hook stashed by resolve (peers must not claim `0x4000d07a`). `swing-lfo` / `track-speed-lfo` publish live track swing (`tr+0x52`) / scale (`tr+0x51`) from that path; other parked drafts carry NULL. Keep-safe Undo twin evidence in the MOP-71 report. No Accept / catalog pin / elemod flash.
 - Octatrack base LFO PMTR (MOP-70): claim dest store `0x4000d07a` → `mw_lfo_pmtr_store` (replay `move.w` + budget `subq`); dest resolve reloads frame-builder MACSR/ACC1/ACC2, takes track from a4, and restores bipolar centre `0x4000` into contributed words each hit so in-place MAC does not rail. Keep-safe Undo twin: coexist SWING=33 contribution words moved (16+ unique samples). No Accept / catalog pin / elemod flash.
 - Draft LFO PMTR peers (MOP-68): tip-matched private `.mwrm` for trig-prob + eight peers as one MWMS whole-set Undo on RAM `--dev` twin `b20f20f1…` — SETUP dial hits planned indexes **30–38** (count `0x27`); LCD PROB / SWIN / TSTR among others; Undo → `[]`. No Accept / catalog pin / elemod flash. Docs: MWMS empty baseline is `setIdentity()` (MWS1), not base hash.

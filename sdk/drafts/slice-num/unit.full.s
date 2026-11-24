@@ -24,6 +24,10 @@
 | Site plan: INVESTIGATION.md. Addresses from octabam LFO notes and poly8
 | SRC SETUP layout (OS 1.40C).
 
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no addi.b, no immediate-to-indexed memory, no >±32K An displacement.
+| Archive only — linked production unit is unit.s (lea-free contribute).
+
         .text
         .global sn_dest_audio, sn_after_store, sn_publish, sn_sync, sn_init
         .global sn_slic_w, sn_dirty
@@ -37,16 +41,20 @@
 
 | ---- defaults: sync shadows from live SRC SETUP SLIC -------------------
 sn_init:
-        movem.l %d0-%d1/%a0-%a1,-(%sp)
+        lea     -16(%sp),%sp
+        movem.l %d0-%d1/%a0-%a1,(%sp)
         moveq   #7,%d0
 1:      bsr.w   sn_sync_one
-        dbra    %d0,1b
-        movem.l (%sp)+,%d0-%d1/%a0-%a1
+        subq.l  #1,%d0
+        bpl.s   1b
+        movem.l (%sp),%d0-%d1/%a0-%a1
+        lea     16(%sp),%sp
         rts
 
 | ---- d0=track: copy live SLIC into sn_slic_w and clear dirty -----------
 sn_sync_one:
-        movem.l %d1-%d2/%a0-%a1,-(%sp)
+        lea     -16(%sp),%sp
+        movem.l %d1-%d2/%a0-%a1,(%sp)
         andi.l  #7,%d0
         bsr.w   sn_live_ptr           | a0 = &SLIC byte
         move.b  (%a0),%d1
@@ -60,51 +68,62 @@ sn_sync_one:
         move.w  %d2,(%a1,%d0.l*2)
         lea     sn_dirty,%a1
         clr.b   (%a1,%d0.l)
-        movem.l (%sp)+,%d1-%d2/%a0-%a1
+        movem.l (%sp),%d1-%d2/%a0-%a1
+        lea     16(%sp),%sp
         rts
 
 | ---- public: sync every non-dirty track --------------------------------
 sn_sync:
-        movem.l %d0/%a0,-(%sp)
+        lea     -8(%sp),%sp
+        movem.l %d0/%a0,(%sp)
         moveq   #7,%d0
 1:      lea     sn_dirty,%a0
         tst.b   (%a0,%d0.l)
         bne.s   2f
         bsr.w   sn_sync_one
-2:      dbra    %d0,1b
-        movem.l (%sp)+,%d0/%a0
+2:
+        subq.l  #1,%d0
+        bpl.s   1b
+        movem.l (%sp),%d0/%a0
+        lea     8(%sp),%sp
         rts
 
 | ---- d0=track -> a0 = &live SLIC byte (preserves d0) -------------------
 sn_live_ptr:
-        movem.l %d0-%d1,-(%sp)
+        lea     -8(%sp),%sp
+        movem.l %d0-%d1,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d1
         move.l  #SLIC_STRIDE,%d0
         mulu.l  %d0,%d1
         add.l   #SLIC_LIVE+SLIC_OFF,%d1
         move.l  %d1,%a0
-        movem.l (%sp)+,%d0-%d1
+        movem.l (%sp),%d0-%d1
+        lea     8(%sp),%sp
         rts
 
 | ---- publish dirty shadows into live SLIC bytes ------------------------
 sn_publish:
-        movem.l %d0-%d2/%a0-%a1,-(%sp)
+        lea     -20(%sp),%sp
+        movem.l %d0-%d2/%a0-%a1,(%sp)
         moveq   #7,%d0
 1:      lea     sn_dirty,%a1
         tst.b   (%a1,%d0.l)
         beq.s   2f
         lea     sn_slic_w,%a1
         move.w  (%a1,%d0.l*2),%d1
-        lsr.w   #8,%d1
+        lsr.l   #8,%d1
         andi.l  #0xff,%d1
         cmpi.l  #SLIC_MAX,%d1
         bls.s   3f
         moveq   #SLIC_MAX,%d1
 3:      bsr.w   sn_live_ptr
         move.b  %d1,(%a0)
-2:      dbra    %d0,1b
-        movem.l (%sp)+,%d0-%d2/%a0-%a1
+2:
+        subq.l  #1,%d0
+        bpl.s   1b
+        movem.l (%sp),%d0-%d2/%a0-%a1
+        lea     20(%sp),%sp
         rts
 
 | ---- LFO dest lea replacement (audio engine) ---------------------------
@@ -118,7 +137,10 @@ sn_dest_audio:
         asr.l   #6,%d0
         andi.l  #7,%d0
         lea     sn_dirty,%a1
-        move.b  #1,(%a1,%d0.l)
+        move.l  %d1,-(%sp)
+        moveq   #1,%d1
+        move.b  %d1,(%a1,%d0.l)
+        move.l  (%sp)+,%d1
         lea     sn_slic_w,%a1
         lea     (%a1,%d0.l*2),%a1
         jmp     (0x4000d046).l
@@ -134,7 +156,8 @@ sn_dest_audio:
 |
 | Provisional until fill_guards wires the store displace/rejoin.
 sn_after_store:
-        movem.l %d0-%d1/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d0-%d1/%a0,(%sp)
         lea     sn_slic_w,%a0
         move.l  %a1,%d0
         sub.l   %a0,%d0
@@ -144,10 +167,11 @@ sn_after_store:
         lsr.l   #1,%d0                  | track index
         andi.l  #7,%d0
         lea     sn_dirty,%a0
-        move.b  #1,(%a0,%d0.l)
+        moveq   #1,%d1
+        move.b  %d1,(%a0,%d0.l)
         lea     sn_slic_w,%a0
         move.w  (%a0,%d0.l*2),%d1
-        lsr.w   #8,%d1
+        lsr.l   #8,%d1
         andi.l  #0xff,%d1
         cmpi.l  #SLIC_MAX,%d1
         bls.s   1f
@@ -155,7 +179,8 @@ sn_after_store:
 1:      bsr.w   sn_live_ptr
         move.b  %d1,(%a0)
 .notours:
-        movem.l (%sp)+,%d0-%d1/%a0
+        movem.l (%sp),%d0-%d1/%a0
+        lea     12(%sp),%sp
         rts
 
         .bss

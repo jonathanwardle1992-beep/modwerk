@@ -18,6 +18,10 @@
 |
 | Dest rejoin is 0x4000d04a (pad_to=8). Site plan: INVESTIGATION.md.
 
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no addi.b, no immediate-to-indexed memory, no >±32K An displacement.
+| Archive only — linked production unit is unit.s (lea-free contribute).
+
         .text
         .global sp_dest_audio, sp_audio_step, sp_level, sp_off, sp_init, sp_map
         .global sp_pos_w, sp_en, sp_len, sp_dest_sink
@@ -38,14 +42,16 @@ sp_init:
 1:      clr.b   (%a0)+
         move.w  #0x0000,(%a1)+
         move.b  #16,(%a2)+
-        dbra    %d0,1b
+        subq.l  #1,%d0
+        bpl.s   1b
         rts
 
 | ---- d0=track, d1=raw step -> d0 = step to play ------------------------
 | When address mode is off, returns raw. When on, maps SPOS high byte
 | across sp_len[track]: step = (value * len) >> 7, clamped to len-1.
 sp_map:
-        movem.l %d1-%d3/%a0,-(%sp)      | d1 = raw on entry
+        lea     -16(%sp),%sp
+        movem.l %d1-%d3/%a0,(%sp)
         move.l  %d1,%d3                 | keep raw
         andi.l  #7,%d0
         lea     sp_en,%a0
@@ -72,7 +78,7 @@ sp_map:
         move.b  %d2,(%a0,%d0.l)
 2:      lea     sp_pos_w,%a0
         move.w  (%a0,%d0.l*2),%d1
-        lsr.w   #8,%d1
+        lsr.l   #8,%d1
         andi.l  #0x7f,%d1
         mulu.w  %d2,%d1                 | value * len
         lsr.l   #7,%d1                  | / 128
@@ -81,11 +87,13 @@ sp_map:
         move.l  %d2,%d1
         subq.l  #1,%d1
 3:      move.l  %d1,%d0
-        movem.l (%sp)+,%d1-%d3/%a0
+        movem.l (%sp),%d1-%d3/%a0
+        lea     16(%sp),%sp
         rts
 .follow:
         move.l  %d3,%d0
-        movem.l (%sp)+,%d1-%d3/%a0
+        movem.l (%sp),%d1-%d3/%a0
+        lea     16(%sp),%sp
         rts
 
 | ---- LFO dest @ 0x4000d042 (lea + cmpi.w #0x7f00,d0; pad_to=8) --------
@@ -110,7 +118,10 @@ sp_dest_audio:
         lea     (%a1,%d0.l*2),%a1
         | Addressing an LFO at SPOS also arms address mode for that track.
         lea     sp_en,%a0
-        move.b  #1,(%a0,%d0.l)
+        move.l  %d1,-(%sp)
+        moveq   #1,%d1
+        move.b  %d1,(%a0,%d0.l)
+        move.l  (%sp)+,%d1
         move.l  (%sp)+,%d0
         cmpi.w  #0x7f00,%d0
         jmp     (DEST_BACK).l
@@ -133,14 +144,16 @@ sp_audio_step:
 | ---- FUNC+TRACK+LEVEL: set SPOS and enable -----------------------------
 | d0 = track 0..7, d1 = signed encoder delta.
 sp_level:
-        movem.l %d2-%d4/%a0-%a1,-(%sp)
+        lea     -20(%sp),%sp
+        movem.l %d2-%d4/%a0-%a1,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d4
         lea     sp_en,%a0
-        move.b  #1,(%a0,%d0.l)
+        moveq   #1,%d3
+        move.b  %d3,(%a0,%d0.l)
         lea     sp_pos_w,%a1
         move.w  (%a1,%d0.l*2),%d2
-        lsr.w   #8,%d2
+        lsr.l   #8,%d2
         andi.l  #0x7f,%d2
         add.l   %d1,%d2
         bpl.s   1f
@@ -154,7 +167,7 @@ sp_level:
         lea     sp_toast,%a0
         move.b  #'T',(%a0)+
         move.b  %d4,%d1
-        addi.b  #'1',%d1
+        addi.l  #'1',%d1
         move.b  %d1,(%a0)+
         move.b  #' ',(%a0)+
         move.b  #'S',(%a0)+
@@ -172,32 +185,34 @@ sp_level:
         move.w  %d3,%d2
         divu.w  #10,%d2
         move.w  %d2,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
         clr.w   %d2
         swap    %d2
         move.w  %d2,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
         clr.b   (%a0)
         pea     40
         pea     sp_toast
         jsr     (NOTIFY).l
         addq.l  #8,%sp
-        movem.l (%sp)+,%d2-%d4/%a0-%a1
+        movem.l (%sp),%d2-%d4/%a0-%a1
+        lea     20(%sp),%sp
         rts
 
 | ---- FUNC+TRACK+NO: disable address mode -------------------------------
 | d0 = track 0..7
 sp_off:
-        movem.l %d1/%a0,-(%sp)
+        lea     -8(%sp),%sp
+        movem.l %d1/%a0,(%sp)
         andi.l  #7,%d0
         lea     sp_en,%a0
         clr.b   (%a0,%d0.l)
         lea     sp_toast,%a0
         move.b  #'T',(%a0)+
         move.b  %d0,%d1
-        addi.b  #'1',%d1
+        addi.l  #'1',%d1
         move.b  %d1,(%a0)+
         move.b  #' ',(%a0)+
         move.b  #'S',(%a0)+
@@ -213,7 +228,8 @@ sp_off:
         pea     sp_toast
         jsr     (NOTIFY).l
         addq.l  #8,%sp
-        movem.l (%sp)+,%d1/%a0
+        movem.l (%sp),%d1/%a0
+        lea     8(%sp),%sp
         rts
 
         .bss

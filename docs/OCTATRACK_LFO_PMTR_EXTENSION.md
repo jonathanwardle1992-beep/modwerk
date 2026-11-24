@@ -146,6 +146,13 @@ ColdFire `move.b #1,(%a0,%d0.l)` (assembler `operands mismatch`). Both now
 `moveq` then register-to-indexed, matching peers that already assembled.
 Still lea-free / contribute-compatible for indexes 33–34; no catalog pin.
 
+MOP-82: tip assemble hygiene for peer archive `unit.full.s` —
+`seq-pos`, `track-phase-offset`, `slice-num`, `track-len`, `time-stretch`
+(dbra / movem predec / lsr.w / addi.b / immediate-to-indexed / >±32K An
+displacement). Linked `unit.s` and swing/track-speed archives stayed
+green after MOP-65/66. `m68k-linux-gnu-as -mcpu=54455`/`5475` +
+`drafts:park-check` pass. No USB / Accept / catalog pin.
+
 MOP-67 (DESKTOP-JH92J0W): tip-matched private packages after #38/#39 on RAM
 `--dev` twin `b20f20f1…` (default WinUSB chunk). Alone Undo SETUP contribute
 for `swing-lfo` (`daf3bfbd…` / 696 B) and `track-speed-lfo` (`d0999f63…` /

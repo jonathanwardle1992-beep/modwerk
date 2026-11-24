@@ -21,6 +21,10 @@
 | audio LFO destination lea and PMTR count poke until a base-owned
 | PMTR-extend event exists.
 
+| Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w,
+| no addi.b, no immediate-to-indexed memory, no >±32K An displacement.
+| Archive only — linked production unit is unit.s (lea-free contribute).
+
         .text
         .global po_dest_audio, po_fire, po_level, po_init, po_signed
         .global poff_w, po_base
@@ -37,7 +41,8 @@ po_init:
         moveq   #7,%d0
 1:      move.b  #64,(%a0)+
         move.w  #0x4000,(%a1)+
-        dbra    %d0,1b
+        subq.l  #1,%d0
+        bpl.s   1b
         rts
 
 | ---- d0=track -> d0 = signed offset -64..+63 --------------------------
@@ -45,7 +50,7 @@ po_signed:
         andi.l  #7,%d0
         lea     poff_w,%a0
         move.w  (%a0,%d0.l*2),%d0
-        lsr.w   #8,%d0
+        lsr.l   #8,%d0
         andi.l  #0x7f,%d0
         subi.l  #64,%d0
         rts
@@ -76,20 +81,23 @@ po_dest_audio:
 | d0 = track 0..7 on entry (confirm with fill_guards). Adds signed offset
 | ticks to the scheduled fire time long. Provisional rejoin filled later.
 po_fire:
-        movem.l %d0-%d1/%a0,-(%sp)
+        lea     -12(%sp),%sp
+        movem.l %d0-%d1/%a0,(%sp)
         move.l  %d0,%d1
         andi.l  #7,%d1
         move.l  %d1,%d0
         bsr.w   po_signed
         lea     FIRE_TIME,%a0
         add.l   %d0,(%a0,%d1.l*4)
-        movem.l (%sp)+,%d0-%d1/%a0
+        movem.l (%sp),%d0-%d1/%a0
+        lea     12(%sp),%sp
         jmp     (0x4009d1ee).l          | provisional; confirm displace length
 
 | ---- FUNC+TRACK+A -----------------------------------------------------
 | d0 = track 0..7, d1 = signed encoder delta.
 po_level:
-        movem.l %d2-%d4/%a0-%a1,-(%sp)
+        lea     -20(%sp),%sp
+        movem.l %d2-%d4/%a0-%a1,(%sp)
         andi.l  #7,%d0
         move.l  %d0,%d4
         lea     po_base,%a0
@@ -112,7 +120,7 @@ po_level:
         lea     po_toast,%a0
         move.b  #'T',(%a0)+
         move.b  %d4,%d1
-        addi.b  #'1',%d1
+        addi.l  #'1',%d1
         move.b  %d1,(%a0)+
         move.b  #' ',(%a0)+
         move.b  #'P',(%a0)+
@@ -131,25 +139,26 @@ po_level:
         bhs.s   .tens
         move.b  #'0',(%a0)+
         move.b  %d3,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
         bra.s   .done
 .tens:  move.l  %d3,%d2
         divu.w  #10,%d2
         move.w  %d2,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
         clr.w   %d2
         swap    %d2
         move.w  %d2,%d1
-        addi.b  #'0',%d1
+        addi.l  #'0',%d1
         move.b  %d1,(%a0)+
 .done:  clr.b   (%a0)
         pea     40
         pea     po_toast
         jsr     (NOTIFY).l
         addq.l  #8,%sp
-        movem.l (%sp)+,%d2-%d4/%a0-%a1
+        movem.l (%sp),%d2-%d4/%a0-%a1
+        lea     20(%sp),%sp
         rts
 
         .bss
