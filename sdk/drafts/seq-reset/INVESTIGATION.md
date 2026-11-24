@@ -107,6 +107,13 @@ FUNC+TRACK+YES is believed free (not measured).
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py` (count → 32,
    label RST at index 31; reserve/blank label at 30 if PROB absent).
 
+## Catalog / publish ceiling (MOP-84)
+
+MOP-72 proved rising-edge `sr_on_store` under Undo. That does **not** open
+`sdk/catalog.json`. Audible RST remains the publish gate. See
+`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `RST` at index 31.

@@ -6,6 +6,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
+| `catalog-gate-mop84-2026-11-24.md` | MOP-84: honest catalog furtherance — live SLIC publish proven (MOP-72); pin still forbidden; next = audible slice addressing (warn Screen Off soft on twin) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
-Catalogue still needs measured cycles, audible SLIC destination, SETUP PMTR=SLIC label proof, a filled `tests.qualification`, monochrome `media/` OT UI with provenance, and a **base-owned LFO PMTR extension table** before multi-module coexistence. No catalog force-list.
+Catalogue still needs measured cycles, an **audible** LFO→SLIC move
+(MOP-72 live-byte publish alone is not enough), a filled `tests.qualification`,
+and publication review. No catalog force-list.

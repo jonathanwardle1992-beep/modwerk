@@ -1,5 +1,12 @@
 # Time Stretch testing
 
+### MOP-84 catalog gate (docs-only, no twin)
+
+TSTR mode-byte publish (MOP-72) does **not** open `sdk/catalog.json`. Audible
+timestretch still open. Next: Undo fixture where TSTR OFF vs NORM/BEAT moves
+stretch. Twin without Screen Off softs UP+NO (MOP-76). See
+`evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
+
 ### MOP-72 peer after_store publish (docs note on 0.1.0-experimental)
 
 Tip after #44: contribute ABI 2 wires `xs_on_store` as `after_store`. Keep-safe

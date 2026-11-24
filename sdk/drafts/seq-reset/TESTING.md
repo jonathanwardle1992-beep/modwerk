@@ -1,5 +1,12 @@
 # Seq Reset testing
 
+### MOP-84 catalog gate (docs-only, no twin)
+
+Rising-edge after_store (MOP-72) does **not** open `sdk/catalog.json`. Audible
+RST still open. Next: Undo fixture where an LFO rising edge audibly restarts
+the playhead. Twin without Screen Off softs UP+NO (MOP-76). See
+`evidence/catalog-gate-mop84-2026-11-24.md`. **Forbidden** to force-list.
+
 ### MOP-72 after_store rising-edge (docs note on 0.1.0-experimental)
 
 Tip after #44: contribute ABI 2 wires `sr_on_store` as `after_store`. Rising

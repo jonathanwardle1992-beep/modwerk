@@ -109,6 +109,13 @@ v0.1.
 3. Confirm MIDI engine lea offset if audio-only is lifted.
 4. Wire `Detour` / `Poke` / `TableGrow` lines into `manifest.py`.
 
+## Catalog / publish ceiling (MOP-84)
+
+MOP-72 proved live TSTR mode publish under Undo. That does **not** open
+`sdk/catalog.json`. Audible timestretch remains the publish gate. See
+`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Open questions
 
 - Exact PMTR name table and formatter for appending `TSTR`.

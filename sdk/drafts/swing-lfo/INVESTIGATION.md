@@ -87,6 +87,13 @@ right shared fix if more modules need a post-LFO pass.
 | uiClaims | `[]` |
 | Modulation | LFO SETUP → PMTR = SWING |
 
+## Catalog / publish ceiling (MOP-84)
+
+MOP-71 proved `sw_on_store` → `tr+0x52` under Undo. That does **not** open
+`sdk/catalog.json`. Audible swing remains the publish gate. See
+`evidence/catalog-gate-mop84-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
+
 ## Still to measure (**fill**)
 
 - Exact halfword store after `0x4000d046` (opcode, length, rejoin).
