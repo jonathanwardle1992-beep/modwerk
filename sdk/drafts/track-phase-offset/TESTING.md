@@ -6,13 +6,23 @@ Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`
 (dbra→subq/bpl, movem lea-frame, lsr.l, addi.l). Linked `unit.s` unchanged.
 Cloud only — no USB twin. No catalog pin.
 
+### MOP-99 vs `ev_audio_step` remapper path (docs-only, no twin)
+
+After #68 / MOP-92 SPOS Play Modes design: PHAS does **not** register on the
+base `ev_audio_step` remapper list. Remappers own `0x400a2d6a` (step choose);
+PHAS keeps fire-time Detour `0x400a2e12` → `po_fire` and biases after the
+chosen step is scheduled. Design note:
+`evidence/audio-step-remapper-relation-mop99-2026-11-24.md`. Cross-links
+MOP-92 evidence + MOP-89 after_store hygiene. Audible bias energy still
+open (MOP-89 fixture). Tip-only — no USB twin / Accept / force-list.
+
 ### MOP-89 tip hygiene + next-audible plan (docs-only, no twin)
 
 Stale `after_store NULL` claims in `manifest.py` / `verify.py` /
 `octamod.module.json` corrected to match MOP-74 `po_on_store` broadcast.
 Honest next USB fixture plan (preflight counters → two-track bias energy
 compare; null delta allowed): `evidence/next-audible-fixture-mop89-2026-11-24.md`.
-No twin / Accept / catalog pin.
+No twin / Accept / catalog pin. MOP-99 reaffirms that hygiene still holds.
 
 ### MOP-83 catalog gate (docs-only, no twin)
 

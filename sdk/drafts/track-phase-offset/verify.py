@@ -8,3 +8,8 @@ print(
     "track-phase-offset: lea-free after MOP-61; base owns 0x4000d042; "
     "MOP-73 fire-time; MOP-74 bias probes; audible energy still open"
 )
+print(
+    "track-phase-offset: MOP-99 — not an ev_audio_step remapper "
+    "(that list is 0x400a2d6a Play Modes/SPOS); fire-time 0x400a2e12 stays; "
+    "see evidence/audio-step-remapper-relation-mop99-2026-11-24.md"
+)

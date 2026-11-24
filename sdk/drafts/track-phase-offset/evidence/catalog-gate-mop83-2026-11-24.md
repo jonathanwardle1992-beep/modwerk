@@ -22,8 +22,10 @@ pin would contradict the draft publish ceiling and invent an audible claim.
 Need an Undo-only fixture where USB / MAIN energy **moves** with PHAS bias
 (signed offset vs a reference track), not only probe counters. Do **not**
 invent that delta. Concrete preflight + two-track plan:
-`next-audible-fixture-mop89-2026-11-24.md`. Warn Jon first: a RAM twin without
-Screen Off makes UP+NO look soft until Keep returns (MOP-76 /
+`next-audible-fixture-mop89-2026-11-24.md`. Relation to the MOP-92
+`ev_audio_step` remapper path (PHAS stays on fire-time, does not join):
+`audio-step-remapper-relation-mop99-2026-11-24.md`. Warn Jon first: a RAM twin
+without Screen Off makes UP+NO look soft until Keep returns (MOP-76 /
 `docs/OCTATRACK_HARDWARE_TRAPS.md`). Undo-only; never lifecycle.
 
 ## Docs touched this pass

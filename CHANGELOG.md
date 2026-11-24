@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Draft `track-phase-offset` (MOP-99): tip design note — PHAS stays off the
+  base `ev_audio_step` remapper list (fire-time `0x400a2e12`, not tick remap
+  `0x400a2d6a`); cross-links MOP-92 SPOS evidence + MOP-89 after_store
+  hygiene. No USB twin / Accept / catalog pin; no audible claim.
 - Draft `trig-prob` (MOP-97): tip-only Undo recipe for per-track `tp_trig`
   hit histogram (`d1&7` → `tp_hits_t[8]` @ `wordsPtr+28`) after MOP-88 STATIC
   site-miss diagnosis — expect T1≈0 on STATIC @00%, T1≈`Δdrops` on FLEX;
