@@ -22,9 +22,9 @@ catalog pin.
 | USB RAM trial + Undo | Done on base `6d23e888…` (10 s + 50 s; see Hardware) |
 | Publication-tree CI / PR mergeability | Green on `7ea91317f` (rebased onto main `#12` / `356762794`); mergeable `CLEAN` |
 | Owner merge of drafts-only PR | **Allowed** — lands `sdk/drafts/trig-prob/` on main without catalog/configurator listing |
-| Audible PROB / LFO→PROB / panel key path | Panel toast **proven** (MOP-59/60/63). **MOP-74/75**: package `tp_hits`/`tp_keeps`/`tp_drops` counters prove `tp_trig` traffic + 00%/100% gate (drops appear vs `deltaDrops=0`). **MOP-75** Undo WAV: MAIN silent; T1/hot USB peaks **identical** at 00% vs 100% on FLEX/`RECORDING1` — **audible fire-gate drop not proven** (see `evidence/usb-audible-mop75-2026-11-24.md`). Voice `+0x90` still frozen. No catalog pin. |
+| Audible PROB / LFO→PROB / panel key path | Panel toast **proven** (MOP-59/60/63). **MOP-74/75/78**: package `tp_hits`/`tp_keeps`/`tp_drops` counters prove `tp_trig` traffic + 00%/100% gate. **MOP-75** and **MOP-78** Undo WAV: MAIN silent; T1/hot USB peaks **identical** at 00% vs 100% on FLEX/`RECORDING1` (MOP-78 LOOP OFF attempt) — **audible fire-gate drop not proven** (see `evidence/usb-audible-mop78-2026-11-24.md`). Voice `+0x90` still frozen. No catalog pin. |
 | Coexist PMTR indexes with peers | **MOP-68** Undo MWMS of all nine tip-matched private packages on twin `b20f20f1…`: planned **30–38** reachable (count `0x27`); LCD **PROB** at 30. No Accept / catalog pin |
-| Catalog list / public packages / forge approvals | **Forbidden** (MOP-77): counter/toast evidence is not enough. Need a fixture where USB MAIN or isolated-track energy **moves** with PROB 00% vs 100% under Undo, then owner review. Do **not** force-list `sdk/catalog.json`. Twin without Screen Off softs UP+NO until Keep returns (MOP-76). |
+| Catalog list / public packages / forge approvals | **Forbidden** (MOP-77/78): counter/toast evidence is not enough; MOP-78 LOOP OFF / FLEX/`RECORDING1` still showed identical USB peaks. Need a fixture where USB MAIN or isolated-track energy **moves** with PROB 00% vs 100% under Undo, then owner review. Do **not** force-list `sdk/catalog.json`. Twin without Screen Off softs UP+NO until Keep returns (MOP-76). |
 
 ### MOP-58 fire-gate wire (source)
 
