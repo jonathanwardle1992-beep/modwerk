@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-135)
+
+- Keep-safe Undo coexist WAV A/B after mop141/mop128 tips: PMTR **32**,
+  peeks moved (live SRC SLIC samples in 0..63), onset Δ **+860** samples
+  → audibleProven (peaks near-null). Use mop72 tip-matched `slice-num`
+  452 B (268 B stub misses dest). `evidence/usb-audible-mop135-2026-11-24.md`.
+  No Accept / catalog pin. Next queue lever: TLEN.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-142)
 
 - Tip-only post-SLIC handoff pointer: after SLIC Undo peeks/WAV + Undo `[]`

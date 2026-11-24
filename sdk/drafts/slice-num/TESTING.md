@@ -18,6 +18,15 @@ unmistakable. Hub:
 Points at mop105 peeks + MOP-117 #3; continues to MOP-128 for WAV. **No
 twin / Accept / force-list** in this tip; leave siblings alone.
 
+### MOP-135 coexist USB Undo (pointer)
+
+Keep-safe Undo after Jon PC / mop141+mop128: coexist dial-max **38**,
+PMTR **32**, peeks moved (live `0x80000831` samples in 0..63), WAV onset
+Δ **+860** samples (audibleProven; peaks near-null) —
+`evidence/usb-audible-mop135-2026-11-24.md`. Use mop72 tip-matched
+`slice-num` **452 B** (268 B stub misses dest). No Accept / catalog
+force-list.
+
 ### MOP-128 queue #3 Undo trial (pointer, tip-only)
 
 Executable Keep-safe Undo sheet for SLIC — **next USB after the TSPD
