@@ -246,6 +246,50 @@ elemod.
 - No `sdk/catalog.json` pin and no move into `sdk/octabam/modules/`.
 - Index allocation 30–38 remains the Project lock.
 
+## Audible USB queue after store-wire tip (MOP-100)
+
+Store-claim tip hygiene for the nine peers landed through MOP-96
+(`faeda6ce`). **No further private `0x4000d07a` / `*_lfo_store` wire tips**
+belong here. Remaining publish gates are **audible / behavioural USB** only.
+This section is the single ordered queue; peer `TESTING.md` files carry
+short pointers only. Do **not** force-list `sdk/catalog.json`.
+
+### Keep-safe Undo order (protect tip24 Screen Off / Mute Modes)
+
+Run **one** lever per twin session. Prefer this order so Keep tip24
+(Screen Off + Mute Modes) stays recoverable:
+
+1. Confirm Keep **before** twin: Identify base is Keep (not a twin digest),
+   inventory **24**, Screen Off + Mute Modes present, nothing missing.
+2. RAM `--dev` Undo twin of the tip-matched private package(s) only.
+3. **Never** Accept / lifecycle / `device lifecycle` on the twin (accidental
+   Accept wiped Keep twice — MOP-67, MOP-74).
+4. Undo → inventory `[]`.
+5. **ASK JON power-cycle** before the next twin **or** before judging Keep
+   soft — restore tip24 Screen Off / Mute Modes first.
+
+**Twin trap (MOP-76):** a RAM twin without Screen Off makes `UP+NO` look soft
+until Keep returns. Soft chord on twin is expected residue, not a Keep /
+Mute Modes clash. See [OCTATRACK_HARDWARE_TRAPS.md](OCTATRACK_HARDWARE_TRAPS.md).
+
+### Ordered remaining audible levers
+
+| # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |
+| -: | ----- | ------------------- | --------------------------- | --------------- |
+| 1 | **SWING** | MOP-71 `tr+0x52` | [MOP-84 swing](../sdk/drafts/swing-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Timing / swing energy vs stock |
+| 2 | **TSPD** | MOP-71 `tr+0x51` | [MOP-84 TSPD](../sdk/drafts/track-speed-lfo/evidence/catalog-gate-mop84-2026-11-24.md) | Rate / PER TRACK energy vs stock |
+| 3 | **SLIC** | MOP-72 live SLIC | [MOP-84 SLIC](../sdk/drafts/slice-num/evidence/catalog-gate-mop84-2026-11-24.md) | Multi-slice addressing heard |
+| 4 | **TLEN** | MOP-72 `tr+0x50` | [MOP-84 TLEN](../sdk/drafts/track-len/evidence/catalog-gate-mop84-2026-11-24.md) | Loop-length colour vs stock |
+| 5 | **TSTR** | MOP-72 TSTR mode | [MOP-84 TSTR](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md) | Stretch colour OFF vs NORM/BEAT |
+| 6 | **RST** | MOP-72 rising-edge | [MOP-84 RST](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | Rising-edge playhead restart heard |
+| 7 | **PHAS** | MOP-74 bias counters | [MOP-83 PHAS](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md) | Bias energy — [MOP-89 fixture](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop89-2026-11-24.md); **link only** [MOP-99 remapper relation](../sdk/drafts/track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md) (PHAS stays off `ev_audio_step`; consumes post-remap fire) |
+| 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | Address-mode energy; Play Modes coexistence / smallest base remapper design after [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) |
+| 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **Link only:** histogram [MOP-97 / #69](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan-mop97-2026-11-24.md) (leave #69 alone); then stuck-sample [MOP-91 / #67](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md) → MOP-98 twin. No force-list |
+
+Field after_store peers (1–6) stay ahead of PHAS/SPOS hook energy and of
+PROB’s stuck-sample / histogram twin work so tip24 Keep restore stays the
+cheap default between sessions.
+
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
@@ -256,7 +300,8 @@ elemod.
    #38/#39 assemble. Contiguous coexist 30–38 Undo on MOP-68.)
 4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
    (MOP-68 coexist labels; MOP-70 words move; MOP-71 peer after_store publishes
-   swing/scale track bytes under Undo; audible destination still open.)
+   swing/scale track bytes under Undo; audible destination still open —
+   ordered queue in [Audible USB queue after store-wire tip (MOP-100)](#audible-usb-queue-after-store-wire-tip-mop-100).)
 5. Fill `evidence/performance.json` and `tests.qualification` with real numbers.
 6. Only then promote folder + catalog pin + owner first-release review.
 

@@ -1,5 +1,13 @@
 # Seq Pos testing
 
+### MOP-100 audible USB queue (pointer)
+
+Ordered Keep-safe Undo queue after MOP-96: **SPOS is lever #8**. Address-mode
+energy still open; Play Modes coexistence / base remapper design after
+MOP-92 + MOP-101. Shared note:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
+No twin / Accept / force-list in this tip pass.
+
 ### MOP-101 smallest base `ev_audio_step` remapper (docs-only, no twin)
 
 After #71 / MOP-99 and #68 / MOP-92: tip design pins the smallest base change

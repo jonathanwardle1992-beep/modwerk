@@ -1,5 +1,14 @@
 # Track Phase Offset testing
 
+### MOP-100 audible USB queue (pointer)
+
+Ordered Keep-safe Undo queue after MOP-96: **PHAS is lever #7** (after field
+after_store peers). Use [MOP-89 fixture](evidence/next-audible-fixture-mop89-2026-11-24.md);
+do **not** duplicate MOP-99 remapper tip (PHAS stays off `ev_audio_step`).
+Shared note:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#audible-usb-queue-after-store-wire-tip-mop-100).
+No twin / Accept / force-list in this tip pass.
+
 ### MOP-82 archive ColdFire assemble (docs note on 0.1.0-experimental)
 
 Archive `unit.full.s` now assembles with `m68k-*-as -mcpu=54455`/`5475`
