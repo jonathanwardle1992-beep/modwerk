@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-150): clear post-PHAS handoff — after PHAS Undo peeks/WAV +
+  Undo `[]` + Jon PC, **next USB = queue #8 SPOS** (MOP-133 tip; coexist
+  dest **37**). Hub one short section + cross-links in
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` / HARDWARE_TRAPS / track-phase-offset
+  + seq-pos TESTING. Tip-docs only; no USB twin / Accept / catalog
+  force-list; no invented audible claims.
+
 - Docs (MOP-148): hub ordered-queue sync — #1–#4 **SWING / TSPD / SLIC /
   TLEN** **audibleProven** with PR refs (#97 / #101 / #114 / #116); #5–#9
   tip-ready; **next USB after Jon PC = #5 TSTR**; catalog still **SHUT**.
