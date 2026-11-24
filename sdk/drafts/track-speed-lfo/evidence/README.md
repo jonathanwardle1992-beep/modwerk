@@ -12,7 +12,10 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop127-2026-11-24.md` | MOP-127: coexist WAV A/B — PMTR 34, peeks pass, onset Δ +574 (audibleProven; ZC/peaks near-null) |
 | `media/` | Twin/unit panel PNGs (load-safe only until SETUP PMTR label is confirmed) |
 
-MOP-126 tip executed as MOP-127 USB Undo (coexist MWMS). Catalogue still
-needs measured cycles, stronger PER-TRACK rate/ZC evidence if required,
-filled `tests.qualification`, and publication review. Catalog pin still
-forbidden (MOP-84).
+MOP-126 tip executed as MOP-127 USB Undo (coexist MWMS). After TSPD Undo →
+PC: queue #3
+[MOP-128 SLIC](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-3-undo-trial-slic-after-tspd-tip-mop-128).
+
+Catalogue still needs measured cycles, stronger PER-TRACK rate/ZC evidence
+if required, filled `tests.qualification`, and publication review. Catalog
+pin still forbidden (MOP-84).

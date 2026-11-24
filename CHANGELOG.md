@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-128): tip-only executable Keep-safe Undo trial sheet for queue
+  #3 SLIC — next USB after the TSPD session once SWING #1 is audibleProven
+  (#97) and the TSPD tip landed (#98 / MOP-126). Prefer tip-matched coexist
+  MWMS when dial needs peers (alone dial-max 30 vs dest **32**; #95/#96),
+  mop105 peeks + WAV plan (`docs/OCTATRACK_LFO_PMTR_EXTENSION.md` +
+  slice-num fixture / TESTING / evidence README). No USB twin / Accept /
+  catalog force-list.
+
 - Docs (MOP-126): tip-only executable Keep-safe Undo trial sheet for queue
   #2 TSPD — next USB after Jon PC once SWING #1 is audibleProven (#97 /
   mop125). Prefer tip-matched coexist MWMS when dial needs peers (alone
