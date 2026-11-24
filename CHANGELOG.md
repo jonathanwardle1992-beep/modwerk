@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Draft LFO PMTR peers (MOP-68): tip-matched private `.mwrm` for trig-prob + eight peers as one MWMS whole-set Undo on RAM `--dev` twin `b20f20f1…` — SETUP dial hits planned indexes **30–38** (count `0x27`); LCD PROB / SWIN / TSTR among others; Undo → `[]`. No Accept / catalog pin / elemod flash. Docs: MWMS empty baseline is `setIdentity()` (MWS1), not base hash.
 - Draft `swing-lfo` / `track-speed-lfo` (MOP-67): tip-matched private `.mwrm` Undo-only SETUP contribute on RAM `--dev` twin `b20f20f1…` after #38/#39 — alone → PMTR index 30 (planned 33/34); count `1f`, beq nop, lea stays base; Undo → `[]`. No Accept / catalog pin / elemod flash. LCD glyph at 30 matches mop63 peer pattern (not clear SWING/TSPD words).
 - Draft `swing-lfo`: archive `unit.full.s` ColdFire assemble — same illegal immediate-to-indexed dirty marks as MOP-65; linked `unit.s` unchanged. No catalog pin.
 - Draft `swing-lfo` / `track-speed-lfo`: ColdFire assemble fix — replace illegal `move.b #1,(%a0,%d0.l)` with `moveq` + register store so lea-free peers assemble with `-mcpu=54455`/`5475`. No catalog pin; no forged twin evidence.

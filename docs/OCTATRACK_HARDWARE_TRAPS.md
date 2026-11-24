@@ -415,22 +415,22 @@ replacement, and rejoin at `0x4000d04a`. Observed 22 November 2026 on base
 `6d23e888…` while USB-trying LFO PMTR draft stubs (MOP-16).
 
 **Growing LFO PMTR past stock needs a base-owned destination table before
-several extension modules can share a catalogue build.** Alone, each draft
-that adds a PMTR index (PROB 30 … TSTR 38) pokes the audio PMTR count and
-sinks the indexes it does not own so the lea redirect stays safe. Two such
-modules in one remix collide on that count poke and on the shared lea site.
-Treat the stopgap as single-extender only. The base declares table
-`ot_lfo_pmtr_dest` (formatter `0x4003bf64`, count `0x400d38a8`, encoder beq
-own/poke `0x4003923c` length 2: stock `6734` → `4e71` nop, fall-through
-`0x4003923e`; MOP-34 twin proved SETUP PMTR=30 LCD PROB; dest lea jmp
-`0x4000d042` length 8 → `mw_lfo_pmtr_dest`, rejoin `0x4000d04a`). FM Synth’s
-frame-builder LFO3 mute (`po_lfo3b`) moved to `0x4000d03a` pad 8 (stock
-`blt.s`+`movea.l`+depth; not `0x4000d03c` alone — that leaves `blt.s` landing
-mid-jmp) and rejoins at the lea so the table can own it (MOP-39). Do not claim
+several extension modules can share a catalogue build.** Alone-sink drafts
+that each poke the PMTR count and the shared lea collide in one remix.
+The base now owns table `ot_lfo_pmtr_dest` (formatter `0x4003bf64`, count
+`0x400d38a8`, encoder beq own/poke `0x4003923c` length 2: stock `6734` →
+`4e71` nop, fall-through `0x4003923e`; dest lea jmp `0x4000d042` length 8 →
+`mw_lfo_pmtr_dest`, rejoin `0x4000d04a`). FM Synth’s frame-builder LFO3 mute
+(`po_lfo3b`) moved to `0x4000d03a` pad 8 (stock `blt.s`+`movea.l`+depth; not
+`0x4000d03c` alone — that leaves `blt.s` landing mid-jmp) and rejoins at the
+lea (MOP-39). MOP-34/43 proved alone SETUP PMTR=30 LCD PROB; MOP-68 Undo
+MWMS of all nine lea-free contributors on twin `b20f20f1…` reached planned
+indexes **30–38** with count `0x27` (alone still dial-max 30). Do not claim
 function entry `0x40038e04` for the encoder fix, and do not jmp to
-`0x40039240` (skips `move.l d5,-(sp)`). Do not invent other addresses. Drafts
-stay under `sdk/drafts/` until a flashed base and the other publication gates
-are met. See [OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
+`0x40039240` (skips `move.l d5,-(sp)`). Do not invent other addresses.
+Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
+publication gates are met. See
+[OCTATRACK_LFO_PMTR_EXTENSION.md](OCTATRACK_LFO_PMTR_EXTENSION.md).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
 Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
 
@@ -451,6 +451,14 @@ Mute Modes / Screen Off gone until re-Kept). Prefer Undo-only load proofs on
 twins when the card set must be preserved; restore Keep separately on
 production when needed. Live-panel Accept on a twin is only safe when the
 card impact is understood or the Keep set is reinventoried first.
+
+**MWMS whole-set baseline is the MWS1 journal digest, not the base hash.**
+On an empty `--dev` twin, `status` / Identify may show `active` equal to the
+base identity, but `encodeModuleSet` baseline must be
+`transport.setIdentity()` (empty MWS1 digest, e.g. `87f28e38…`). Using the
+base hash as baseline → verify `rejected`. Observed 24 November 2026
+(MOP-68) before a nine-package LFO coexist Undo that then reached SETUP
+PMTR 30–38 with count `0x27`.
 
 **Stock can branch into the middle of a span a detour displaced.** That
 build check covers the base's own jumps, not stock's. A scale quantizer's
