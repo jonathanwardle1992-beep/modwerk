@@ -1,5 +1,14 @@
 # Slice Num testing
 
+### MOP-105 next audible fixture (pointer, tip-only)
+
+Concrete Keep-safe Undo audible protocol for lever **#3 SLIC**: preflight
+peeks (`after_store`, `sn_slic_w`, live SRC SETUP SLIC / `0x80000831`, dirty),
+WAV A/B compare plan, twin-trap / Screen Off notes. See
+[`evidence/next-audible-fixture-mop105-2026-11-24.md`](evidence/next-audible-fixture-mop105-2026-11-24.md).
+Links MOP-100 queue + MOP-84 catalog gate. **No twin / Accept / force-list**
+in this tip; leaves mop102 remapper, mop98 twin, and mop104 TSPD alone.
+
 ### MOP-100 audible USB queue (pointer)
 
 Ordered Keep-safe Undo queue after MOP-96: **SLIC is lever #3**. Shared note:
