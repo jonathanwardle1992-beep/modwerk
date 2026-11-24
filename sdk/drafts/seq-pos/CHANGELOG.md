@@ -33,6 +33,15 @@ added when the module is catalog-listed.
   (#152); toast USB **miss** (mop185). Catalog **SHUT**. Evidence
   `qualification-fill-mop186-2026-11-24.md`. No USB / Accept / force-list.
 
+## 0.1.0-experimental — docs note 2026-11-24 (MOP-188)
+
+- Owner-authorized tip: Play Modes **0.2.1** lands `runtime.json`
+  (`ev_audio_step` → `pm_ev_audio_step` order 40) + owner approval
+  (mop183 recipe). Gate **Tip landed**; published 0.1.1 `.mwrm` still
+  Detours (`lagsBehind`); USB Undo dual-install verify follows tip.
+  Catalog **SHUT**. Evidence `playmodes-runtime-mop188-2026-11-24.md`.
+  No Accept / lifecycle / force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-183)
 
 - Tip (honest stall): exact Play Modes Detours → `runtime.json` recipe for

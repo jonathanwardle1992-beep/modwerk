@@ -1,6 +1,6 @@
 # Play Modes
 
-Version: `0.2.0-experimental` · author: [@devilfish707](https://github.com/devilfish707) · STEP REPEAT: [@pgstath](https://github.com/pgstath) · source: [pgstath/Octaplay `step-repeat`](https://github.com/pgstath/Octaplay/tree/step-repeat), a fork of [devilfish707/Octaplay](https://github.com/devilfish707/Octaplay)
+Version: `0.2.1-experimental` · author: [@devilfish707](https://github.com/devilfish707) · STEP REPEAT: [@pgstath](https://github.com/pgstath) · source: [pgstath/Octaplay `step-repeat`](https://github.com/pgstath/Octaplay/tree/step-repeat), a fork of [devilfish707/Octaplay](https://github.com/devilfish707/Octaplay)
 
 The sequencer's playhead in six directions, plus STEP REPEAT (hold trig
 keys to loop those steps), per pattern, shared by every track or set per
@@ -9,7 +9,9 @@ track. ColdFire-only (no DSP code, no effect slot), for original OS 1.40C.
 **Experimental.** Played on the author's MKII in test images (builds 12–24,
 3–8 Oct 2026); not stress-tested, chip timing unmeasured. STEP REPEAT
 (0.2.0) is host-tested and run under the ColdFire port only; it has not
-been played on a unit. See [TESTING.md](TESTING.md).
+been played on a unit. 0.2.1 is a runtime-package wire only: on a Modwerk
+base that owns `ev_audio_step`, the module subscribes (order 40) instead
+of Detouring the tick audio-step site; see [TESTING.md](TESTING.md).
 
 ![Play Modes thumbnail: normal, reversed, pingpong and shuffle playhead paths over 16 steps](presentation/thumbnail.svg)
 

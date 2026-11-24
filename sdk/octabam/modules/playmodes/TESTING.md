@@ -1,5 +1,26 @@
 # Play Modes testing
 
+Version: 0.2.1-experimental · author: [devilfish707](https://github.com/devilfish707)
+
+0.2.1 changes the runtime package only: on a base that owns `0x400a2d6a` as
+`ev_audio_step`, Play Modes subscribes (order 40) instead of Detouring the
+site. The historical evidence below is retained; no new hardware or DSP
+qualification is claimed for this tip alone. USB Undo dual-install with Seq
+Pos is a follow-up after tip lands (MOP-188).
+
+## 0.2.1: the audio-step event (MOP-188, 24 November 2026)
+
+- **Native builds unchanged.** `hooks.s` / `playmodes.s` assembled without
+  `MODWERK_EVENTS` (`m68k-elf-as -mcpu=54455`) keep the Detour path
+  byte-identical to 0.2.0; only the `pm_ev_audio_step` block is under the
+  ifdef. MIDI / rebuild / LED / project Detours stay Play Modes' own.
+- **Runtime package.** `runtime.json` replaces the `pm_audio_step` Detour
+  with `pm_ev_audio_step` (exact MOP-102 `callWrappers` `step_ptr_track`
+  body via `pm_step_entry`). Machine-ports subscribe/callWrappers retired.
+  A base without site events refuses the package.
+- Not run in this tip: hardware twin, dual-install Keep/Undo with Seq Pos,
+  standalone `.mwrm` rebuild (published 0.1.1 still Detours / `lagsBehind`).
+
 ## Commands and exact revision
 
 Source: [devilfish707/Octaplay](https://github.com/devilfish707/Octaplay)

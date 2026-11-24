@@ -1635,7 +1635,7 @@
      "fn": "pm_ev_audio_step",
      "order": 40,
      "does": "maps the raw (or prior) step through the current play mode; returns 0 to chain",
-     "evidence": "sdk/octabam/modules/playmodes/hooks.s pm_step_entry / pm_seq_step; machine-ports subscribe replaces pm_audio_step (MOP-102); standalone runtime.json migration is a follow-up owner-approved version"
+     "evidence": "sdk/octabam/modules/playmodes/hooks.s pm_ev_audio_step under MODWERK_EVENTS via pm_step_entry / pm_seq_step; runtime.json subscribe order 40 replaces pm_audio_step (MOP-188; Mute Modes/Repitch pattern; MOP-102 callWrappers body)"
     },
     {
      "module": "seq-pos",

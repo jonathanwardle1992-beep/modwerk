@@ -3155,6 +3155,26 @@ pm_audio_step:
         addq.l  #8,%sp
         jmp     0x400a2d74              | movel %d0,%sp@- (the step argument)
 
+        .ifdef  MODWERK_EVENTS
+| On a Modwerk base that owns 0x400a2d6a as ev_audio_step
+| (sdk/machines/octatrack/events.json), pm_audio_step's map is this
+| subscriber (runtime.json order 40): int f(unsigned *step, unsigned track).
+| Exact MOP-102 callWrappers step_ptr_track body via pm_step_entry.
+| Assembled without MODWERK_EVENTS the Detour path stays byte-identical.
+        .global pm_ev_audio_step
+pm_ev_audio_step:
+        movea.l 4(%sp),%a0
+        move.l  (%a0),-(%sp)
+        move.l  12(%sp),-(%sp)
+        jsr     pm_step_entry
+        addq.l  #8,%sp
+        movea.l 4(%sp),%a0
+        move.l  %d0,(%a0)
+        moveq   #0,%d0
+        rts
+        .balign 4
+        .endif
+
 | 0x400a39b6, the tick's MIDI pass, before 0x4009cf4c(track, bank, pattern,
 | step, n): step = 0x800064d0[8 + track] via the walking pointer at
 | 100(%sp); MIDI track in d7. Displaced (8, the manifest pads one nop):

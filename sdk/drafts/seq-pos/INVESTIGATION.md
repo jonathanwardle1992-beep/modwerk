@@ -122,9 +122,10 @@ Modes dual-install inventory+remapper **Proven** mop167; words-move
 `qualification.example.json`; object absent); fill path tip MOP-168 /
 recipe MOP-176. ColdFire cycles **Filled (emulator)** (`static`/`measured`
 **752** mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181
-/#152). Play Modes Detours → `runtime.json` **Stalled** mop183 / #154
-(`evidence/playmodes-runtime-mop183-2026-11-24.md`; published 0.1.1
-`.mwrm` still Detours until owner rebuild). SETUP PMTR=SPOS
+/#152). Play Modes Detours → `runtime.json` **Tip landed** mop188
+(`evidence/playmodes-runtime-mop188-2026-11-24.md`; Play Modes 0.2.1 +
+owner approval; published 0.1.1 `.mwrm` still Detours / `lagsBehind`;
+USB Undo verify follows tip; recipe mop183). SETUP PMTR=SPOS
 label **Proven** mop172; toast **Open/miss** mop175 + mop185. See
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).

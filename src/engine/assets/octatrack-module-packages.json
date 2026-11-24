@@ -276,8 +276,8 @@
       "bytes": 14846,
       "sha256": "abf1cda888e617408b4d088bb9afd536f9ea96c1bdb90339e56a3932d300bced",
       "path": "octatrack-modules/playmodes/0.1.1-experimental.mwrm",
-      "lagsBehind": "0.2.0-experimental",
-      "lagReason": "0.2.0 needs a new reviewed standalone recipe and hardware results or an owner decision (#764)"
+      "lagsBehind": "0.2.1-experimental",
+      "lagReason": "0.2.1 runtime.json (ev_audio_step) needs a new reviewed standalone recipe and USB/hardware results or an owner decision; published 0.1.1 still Detours pm_audio_step (#764 / MOP-188)"
     },
     {
       "id": "mute-modes",

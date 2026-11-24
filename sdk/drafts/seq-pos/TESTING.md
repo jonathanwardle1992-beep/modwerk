@@ -6,9 +6,10 @@ After mop185 FUNC+TRACK toast USB TRACK-held re-probe miss + mop186
 qualification stub fill: consolidate remaining gates — dual-install
 remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
 (mop181); SETUP PMTR **Proven** (mop172); toast FUNC+TRACK **Open/miss**
-(mop175 + mop185); Detours → `runtime.json` **Stalled** (mop183; needs
-owner Play Modes approval); qualification **Partial stub** /
-`tests.qualification` **pending owner** (mop186); catalog **SHUT**. Hub:
+(mop175 + mop185); Detours → `runtime.json` **Tip landed** (mop188;
+USB verify pending; published 0.1.1 `.mwrm` still Detours); qualification
+**Partial stub** / `tests.qualification` **pending owner** (mop186);
+catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187).
 Prior stamp:
 [MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
@@ -33,12 +34,21 @@ Tip filled `qualification.example.json` ColdFire cycles from
 budget **752** / **4790**; mop179 measured; mop181 stress **62 s
 REACHED**). `sourceSha256` computed; memory integers **null**; hardware
 **pending** (no owner sign-off); `tests.qualification` still **absent**.
-Toast USB **miss** (mop185); Detours **Stalled** (#154); words-move
+Toast USB **miss** (mop185); Detours **Tip landed** (mop188); words-move
 **Proven** (#153). Catalog **SHUT**. Evidence:
 [`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186).
 **No twin / Accept / force-list**.
+
+### MOP-188 Play Modes Detours → `runtime.json` (owner-authorized tip land)
+
+Owner "lets do it": Play Modes **0.2.1-experimental** applies mop183 recipe
+(`runtime.json` order 40, `pm_ev_audio_step`, machine-ports retired, owner
+approval + retained UI 0.2.0). Gate **Tip landed**. Published 0.1.1 `.mwrm`
+still Detours (`lagsBehind` 0.2.1). USB Undo dual-install verify follows tip
+(Keep tip24; Undo-only; no Accept). Catalog **SHUT**.
+Evidence [`playmodes-runtime-mop188-2026-11-24.md`](evidence/playmodes-runtime-mop188-2026-11-24.md).
 
 ### MOP-183 Play Modes Detours → `runtime.json` (tip — honest stall)
 

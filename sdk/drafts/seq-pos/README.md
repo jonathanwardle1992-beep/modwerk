@@ -19,8 +19,9 @@ Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 pending owner; dual-install **words-move Proven** mop184; measured/
 load/stress cycles **Filled (emulator)** mop178/179/181; inventory+
 remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172; toast
-**Open/miss** mop175 + mop185; Play Modes Detours **Stalled** mop183;
-qualification **Partial stub** / pending owner mop186);
+**Open/miss** mop175 + mop185; Play Modes Detours **Tip landed** mop188
+(USB verify pending; 0.1.1 `.mwrm` still Detours); qualification
+**Partial stub** / pending owner mop186);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
 [MOP-113 / MOP-162 / MOP-187](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
