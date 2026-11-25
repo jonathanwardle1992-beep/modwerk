@@ -1,7 +1,7 @@
 {
   "moduleVersion": "0.1.0-experimental",
   "sourceSha256": "ed5e6457e9f4369e488fc2e0b37a1dd9ff8d8a01308443c2c91cb5ff066e23ed",
-  "imageSha256": "REPLACE_WITH_LOCAL_HARDWARE_QUALIFICATION_IMAGE_SHA256",
+  "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
   "cycles": [
     {
       "processor": "coldfire",
@@ -68,38 +68,30 @@
     "sharedBytes": null,
     "maxInstances": null,
     "totalBytes": null,
-    "conditions": "Named regions only (mop176 §D). Authored BSS in unit.s: sp_pos_w 16 B + sink 2 B + sp_en 8 B + sp_len 8 B — target narrative, not a filled record. Linked unit / map byte counts unmeasured this tip. No DSP memory.",
+    "conditions": "Named regions only (mop176 §D). Authored BSS in unit.s: sp_pos_w 16 B + sink 2 B + sp_en 8 B + sp_len 8 B — target narrative, not a filled record. Linked unit / map byte counts unmeasured this tip (MOP-191). Tip packages recorded as 600 B size only — not a region inventory. No DSP memory. Leave null until counted from linked unit/map.",
     "report": "TESTING.md"
   },
   "hardware": {
-    "status": "pending",
+    "kind": "functional",
+    "status": "reported",
     "model": "MKII",
-    "testedOn": "YYYY-MM-DD",
-    "tester": "pending owner-reviewed functional report",
-    "project": {
-      "name": "local hardware qualification project",
-      "sha256": "REPLACE_WITH_PROJECT_FINGERPRINT",
-      "recipe": "Keep card / firmware / project fingerprint local. Prefer tip-matched remapper (mop167). mop157 Keep-safe Undo audible is prior evidence only — not a stress / functional qualification pass."
-    },
-    "durationMinutes": null,
-    "audioTracks": 8,
-    "midiTracks": null,
-    "conditions": {
-      "parameterExtremes": "Pending owner / later USB functional report (mop176 §E).",
-      "parameterModulation": "Pending owner / later USB functional report.",
-      "modeSwitching": "Pending owner / later USB functional report.",
-      "maxLoad": "Pending owner / later USB functional report. Emulator stress mop181 is not hardware.",
-      "inputConditions": "Pending owner / later USB functional report."
-    },
-    "checks": {
-      "audioContinuity": "failed",
-      "transport": "failed",
-      "controls": "failed",
-      "memoryIntegrity": "failed",
-      "recovery": "failed"
-    },
-    "report": "TESTING.md",
-    "maxInstances": null
+    "testedOn": "2026-11-24",
+    "tester": "jonathanwardle1992-beep",
+    "sourceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
+    "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
+    "summary": "Owner-authorized tip fill (MOP-191 / Jon push) of landed Keep-safe Undo USB digs on tip-matched --dev twin lineage (configHash 775d9322…; remapper 4ef940ac7942; OS image 34695b60… from mop172 SETUP capture). Audible address-mode coexist WAV Proven (mop157 / #130 — onset Δ −254; peaks near-null; Detour-on-twin honesty retained). Tip-matched remapper + dual-install inventory Proven (mop167). SETUP PMTR=SPOS monochrome Proven (mop172). Dual-install words-move Proven (mop184 — T1 unique 33). Play Modes 0.2.1 runtime.json dual-install Proven (mop188 tip + mop189 USB — dial/PMTR 37; words unique 25; afterStore 35664; Undo []). Emulator cycles/stress Proven in performance.json (mop179/181 — 752 / 62 s REACHED). All sessions Undo-only; no Accept / lifecycle.",
+    "limitations": [
+      "Memory region integers remain null — linked unit/map not counted; BSS sizes in unit.s are narrative targets only (mop176 §D). Incomplete records fail publication; tests.qualification stays absent until memory is measured.",
+      "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60…) on tip twin 775d9322… lineage. Tip subscribe packages were recorded as 600 B size only in dig sheets (mop167/184/189); full private package digests stay local and were not republished here.",
+      "FUNC+TRACK toast pages remain USB miss (mop175 / mop185 — SRC/LEV / DISARM ALL / AMP SETUP / RELOAD PAGE; no Tn SPOS glyphs; no publication toast PNGs).",
+      "Jump-colour / distinct-step colour under address mode was not separately verified (mop157 peaks near-null; timing-lag audible only).",
+      "Enable / SPOS are DRAM-only in 0.1.0 — reboot survival is an expected gap until a store is designed.",
+      "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
+      "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189, not that twin.",
+      "Published Play Modes 0.1.1 .mwrm still Detours (lagsBehind 0.2.1); mop189 used the source-built 0.2.1 runtime package.",
+      "Duration / eight-track stress on hardware were not recorded as a separate qualification stress pass; mop181 is emulator-only."
+    ],
+    "report": "TESTING.md"
   },
   "documentation": {
     "tutorial": {

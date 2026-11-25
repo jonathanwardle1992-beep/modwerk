@@ -506,6 +506,9 @@ Play Modes 0.2.1 dual-install USB
 [MOP-189](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-021-dual-install-usb-mop-189);
 hub sync after Play Modes tip + USB prove
 [MOP-190](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190);
+qualification owner fill (cycles + functional hardware in example; memory
+null; object absent)
+[MOP-191](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

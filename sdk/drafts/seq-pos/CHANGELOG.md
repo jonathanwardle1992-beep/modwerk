@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-191)
+
+- Tip-docs qualification **owner fill** after mop186 stub (Jon push):
+  `qualification.example.json` cycles **752**/**4790** kept; hardware →
+  QLR-shaped functional from landed digs (mop157/167/172/184/188/189);
+  `imageSha256` = mop172 SETUP OS image; memory **null**;
+  `tests.qualification` still **absent**; Detours **Proven** (mop188/189);
+  toast **Open/miss** (mop175/185); catalog still **SHUT**. Hub MOP-191;
+  evidence `qualification-owner-fill-mop191-2026-11-24.md`. No USB /
+  Accept / force-list; Keep tip24 free; no invented memory or toast pass.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-190)
 
 - Tip-docs hub sync after mop188 Play Modes Detours → `runtime.json` tip
@@ -11,8 +22,8 @@ added when the module is catalog-listed.
   (mop167/184); stress ≥60 s **Proven** (mop181); SETUP PMTR **Proven**
   (mop172); Play Modes Detours → runtime **Proven** (tip #158 + USB #159;
   published 0.1.1 `.mwrm` still Detours / `lagsBehind`); toast
-  **Open/miss** (mop175 + mop185); qualification **Partial stub** /
-  `tests.qualification` **pending owner** (mop186); catalog still
+  **Open/miss** (mop175 + mop185); qualification then **Partial stub** /
+  pending owner (mop186; later MOP-191 owner fill); catalog still
   **SHUT**. Hub MOP-190; evidence `catalog-gate-mop83-2026-11-24.md`
   (+ cross-links). No USB / Accept / force-list; no invented readiness.
 

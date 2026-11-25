@@ -510,6 +510,13 @@ SETUP PMTR **Proven** (mop172), Detours → `runtime.json` **Stalled**
 stamp; current checklist after mop188 tip + mop189 USB prove:
 [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190).
 
+**MOP-191 honesty (tip-docs owner fill after mop186 stub; Jon push; no
+USB):** `qualification.example.json` cycles + QLR-shaped functional
+hardware from landed digs (mop157/167/172/184/188/189); memory **null**;
+`tests.qualification` still **absent**; toast **Open/miss**; Detours
+**Proven**; catalog **SHUT**. Current checklist:
+[MOP-191](#spos-qualification-owner-fill-mop-191).
+
 **MOP-190 honesty (tip-docs hub sync after mop188 tip + mop189 USB prove;
 no USB):** Play Modes Detours → `runtime.json` **Proven**
 ([mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md)
@@ -521,9 +528,11 @@ dual-install; published 0.1.1 `.mwrm` still Detours / `lagsBehind`).
 Remaining vs catalog **SHUT**: dual-install remapper + words-move
 **Proven** (mop167/mop184), stress ≥60 s **Proven** (mop181), SETUP PMTR
 **Proven** (mop172), toast **Open/miss** (mop175 + mop185), qualification
-**Partial stub** / `tests.qualification` **pending owner** (mop186),
-`sdk/catalog.json` absent. Consolidated stamp:
-[MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190).
+then **Partial stub** / pending owner (mop186; later owner fill
+[MOP-191](#spos-qualification-owner-fill-mop-191)), `sdk/catalog.json`
+absent. Historical stamp:
+[MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190);
+current [MOP-191](#spos-qualification-owner-fill-mop-191).
 
 **Shared requirements (every lever, every session):**
 
@@ -1697,11 +1706,11 @@ Evidence:
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) ([#153](https://github.com/jonathanwardle1992-beep/modwerk/pull/153)) |
-| `tests.qualification` + owner review | **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186); outline [MOP-168](#spos-qualification-stub-fill-path-mop-168); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
+| `tests.qualification` + owner review | **Owner fill (example)** [MOP-191](#spos-qualification-owner-fill-mop-191) — cycles + functional hardware from landed digs; memory **null**; object **absent**; stub [MOP-186](#spos-qualification-stub-fill-mop-186); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
-| FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
-| Standalone Play Modes Detours → `runtime.json` | **Tip landed** [MOP-188](#spos-play-modes-detours-runtime-mop-188); USB Undo dual-install **Proven** [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) (0.1.1 `.mwrm` still Detours) |
+| FUNC+TRACK toast pages | **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
+| Standalone Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) tip + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) USB (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
@@ -1711,7 +1720,7 @@ remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102
 hub [MOP-161](#ordered-remaining-audible-levers) /
 [MOP-162](#catalog-gate-checklist-mop-113);
 current remaining-gate stamp
-[MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190).
+[MOP-191](#spos-qualification-owner-fill-mop-191).
 Eligibility fill path after this tip:
 [MOP-168](#spos-qualification-stub-fill-path-mop-168).
 SETUP provenance recipe:
@@ -1728,11 +1737,11 @@ Catalog stays **SHUT**
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
 
-| Path | Tip status (current after mop186) |
+| Path | Tip status (current after mop191) |
 | --- | --- |
-| `tests.qualification` | **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186) — cycles filled in example; object absent; full recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
+| `tests.qualification` | **Owner fill (example)** [MOP-191](#spos-qualification-owner-fill-mop-191) — cycles + functional hardware; memory null; object absent; stub [MOP-186](#spos-qualification-stub-fill-mop-186); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
-| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172); recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); toast **Open** waiting USB [MOP-175](#spos-functrack-toast-usb-miss-mop-175) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172); recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); toast **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) |
 
 Full sheet:
 [`qualification-fill-path-mop168-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-fill-path-mop168-2026-11-24.md).
@@ -1741,7 +1750,8 @@ Dual-install inventory+remapper **Proven** (mop167); words-move **Proven**
 AudibleProven ≠ qualification ≠ catalog pin.
 Qualification fill recipe:
 [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
-fill [MOP-186](#spos-qualification-stub-fill-mop-186).
+stub [MOP-186](#spos-qualification-stub-fill-mop-186);
+owner fill [MOP-191](#spos-qualification-owner-fill-mop-191).
 Cycles recipe after this tip:
 [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170).
 SETUP provenance recipe after this tip:
@@ -1832,15 +1842,15 @@ readiness. Catalog stays **SHUT**
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
 
-| Block | Tip status (current after mop186) |
+| Block | Tip status (current after mop191) |
 | --- | --- |
 | Anti-patterns (no DSP-shaped example copy; no invented zeros) | Documented |
-| Identity (`moduleNativeSourceSha256`; mop157/mop167 lineage cite-only) | **Computed** in example [MOP-186](#spos-qualification-stub-fill-mop-186) — `imageSha256` still placeholder |
+| Identity (`moduleNativeSourceSha256`; mop157/mop167 lineage cite-only) | **Computed** [MOP-186](#spos-qualification-stub-fill-mop-186); `imageSha256` bound mop172 OS image [MOP-191](#spos-qualification-owner-fill-mop-191) |
 | One `coldfire` cycles record → mop170 / `performance.json` | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
-| Memory region names (`cpu-flash` / `cpu-ram`; no DSP) | Named — integers stay null until measured |
-| Hardware functional report (QLR shape; mop157 ≠ stress) | **pending** / pending owner |
-| Documentation (README tutorial order; mop172 SETUP PNG; toast USB miss mop175) | SETUP PNG listed; toast paths empty |
-| Place `tests.qualification` + owner review | **Partial stub** — example filled [MOP-186](#spos-qualification-stub-fill-mop-186); object still **absent**; pending owner |
+| Memory region names (`cpu-flash` / `cpu-ram`; no DSP) | Named — integers stay **null** until measured |
+| Hardware functional report (QLR shape; mop157 ≠ stress) | **Owner fill** — functional from landed digs [MOP-191](#spos-qualification-owner-fill-mop-191) |
+| Documentation (README tutorial order; mop172 SETUP PNG; toast USB miss mop175) | SETUP PNG listed; toast paths empty (**Open/miss**) |
+| Place `tests.qualification` + owner review | **Owner fill (example)** [MOP-191](#spos-qualification-owner-fill-mop-191); object still **absent** (memory null); stub [MOP-186](#spos-qualification-stub-fill-mop-186) |
 
 Full sheet:
 [`qualification-fill-recipe-mop176-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md).
@@ -2231,7 +2241,7 @@ Accept / lifecycle / catalog force-list.** Evidence:
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) ([#153](https://github.com/jonathanwardle1992-beep/modwerk/pull/153)) |
-| `tests.qualification` + owner review | **Partial stub** / **pending owner** — cycles filled in example + [mop186 sheet](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md); object **absent**; memory null; hardware pending; no owner sign-off |
+| `tests.qualification` + owner review | Historical: **Partial stub** / **pending owner** — cycles filled; object absent; later owner fill [MOP-191](#spos-qualification-owner-fill-mop-191) |
 | Measured cycles (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | **USB miss** / still **Open** [MOP-175](#spos-functrack-toast-usb-miss-mop-175); TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
@@ -2239,7 +2249,7 @@ Accept / lifecycle / catalog force-list.** Evidence:
 | `sdk/catalog.json` | **Must stay absent** |
 
 Historical stub-fill stamp; current checklist:
-[MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190).
+[MOP-191](#spos-qualification-owner-fill-mop-191).
 
 **Sources:** fill sheet
 [mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
@@ -2354,8 +2364,11 @@ catalog pin. Do **not** boot twin, Accept, lifecycle, or force-list
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | Play Modes Detours → `runtime.json` | **Proven** — tip [MOP-188](#spos-play-modes-detours-runtime-mop-188) (#158) + USB Undo dual-install [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) (#159); published 0.1.1 `.mwrm` still Detours (`lagsBehind`) |
 | FUNC+TRACK toast pages | **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) + TRACK re-probe [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (AMP SETUP / RELOAD PAGE; no publication toast PNGs) |
-| `tests.qualification` + owner review | **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186) — cycles filled in example; object absent; memory null; hardware pending; no owner sign-off |
+| `tests.qualification` + owner review | Historical stamp: **Partial stub** / **pending owner** [MOP-186](#spos-qualification-stub-fill-mop-186); current [MOP-191](#spos-qualification-owner-fill-mop-191) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+Historical Play Modes prove stamp; current checklist:
+[MOP-191](#spos-qualification-owner-fill-mop-191).
 
 **Sources:** tip
 [mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md);
@@ -2373,6 +2386,39 @@ SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172);
 prior stamp [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187);
 gate
 [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
+### SPOS qualification owner fill (MOP-191)
+
+Tip-docs only. Jon push authorizes owner-review fields from landed
+evidence after [MOP-186](#spos-qualification-stub-fill-mop-186) cycles
+stub + [mop176 recipe](#spos-qualification-stub-fill-recipe-mop-176).
+Upgrade `qualification.example.json` hardware to QLR-shaped
+`kind: "functional"` / `status: "reported"` citing mop157 audible,
+mop167 remapper, mop172 SETUP, mop184 words-move, mop188/189 Play Modes
+**Proven**; keep cycles **752**/**4790**; bind `imageSha256` to mop172
+SETUP OS image `34695b60…`; leave memory **null**; **do not** place
+`tests.qualification` in the manifest (incomplete records fail
+publication). Toast stays **Open/miss**. **No USB / Accept / lifecycle /
+catalog force-list.** Keep tip24 free. Evidence:
+[`qualification-owner-fill-mop191-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md).
+
+| Gate | Status after mop191 |
+| --- | --- |
+| Tip-matched base remapper + dual-install inventory | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) ([#153](https://github.com/jonathanwardle1992-beep/modwerk/pull/153)) |
+| Measured cycles / stress ≥60 s (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
+| Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
+| FUNC+TRACK toast pages | **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) + [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
+| `tests.qualification` + owner review | **Owner fill (example)** — cycles + functional hardware from landed digs; memory **null**; object **absent** pending measured memory; sheet [mop191](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md) |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+**Sources:** owner-fill sheet
+[mop191](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md);
+stub [mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
+recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
+Play Modes prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### Queue #9 PROB Undo ran (MOP-160)
 

@@ -113,17 +113,18 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-190). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-191). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
-`tests.qualification` — **Partial stub** / **pending owner** mop186
-(`evidence/qualification-fill-mop186-2026-11-24.md`; cycles filled in
-`qualification.example.json`; object absent); fill path tip MOP-168 /
-recipe MOP-176. ColdFire cycles **Filled (emulator)** (`static`/`measured`
-**752** mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181
-/#152). Play Modes Detours → `runtime.json` **Proven** mop188 tip +
-mop189 USB (`evidence/playmodes-runtime-mop188-2026-11-24.md` /
+`tests.qualification` in the manifest — mop191 **Owner fill (example)**
+(`evidence/qualification-owner-fill-mop191-2026-11-24.md`; cycles +
+functional hardware; memory null; object absent; stub mop186); fill path
+tip MOP-168 / recipe MOP-176. ColdFire cycles **Filled (emulator)**
+(`static`/`measured` **752** mop178/mop179; load 287.8/287.8; stress
+**Proven REACHED** mop181 /#152). Play Modes Detours → `runtime.json`
+**Proven** mop188 tip + mop189 USB
+(`evidence/playmodes-runtime-mop188-2026-11-24.md` /
 `evidence/usb-playmodes-dual-mop189-2026-11-24.md`; Play Modes 0.2.1 +
 owner approval; published 0.1.1 `.mwrm` still Detours / `lagsBehind`;
 recipe mop183). SETUP PMTR=SPOS label **Proven** mop172; toast
@@ -151,14 +152,12 @@ no behaviour change in this tip.
 
 ## Still to measure (**fill**)
 
-- Owner-reviewed `tests.qualification` + measured cycles before any catalog
-  pin (audible half already landed: mop157); qualification fill path tip
-  MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
-  QLR-shaped fill recipe tip MOP-176
-  (`evidence/qualification-fill-recipe-mop176-2026-11-24.md`);
-  cycles recipe tip MOP-170
-  (`evidence/cycles-performance-plan-mop170-2026-11-24.md`); audible
-  protocol tip retained in
+- Measured memory integers + place `tests.qualification` in the manifest
+  before any catalog pin (mop191 owner-filled example — cycles + functional
+  hardware; object absent; audible half already landed: mop157); fill path
+  tip MOP-168 (`evidence/qualification-fill-path-mop168-2026-11-24.md`);
+  recipe MOP-176 / stub mop186 / owner fill mop191; cycles **Filled**
+  (mop178/179/181; recipe mop170); audible protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
   force-list.
 - Keep-safe Undo dual-install **words-move** of Play Modes + SPOS on
@@ -168,7 +167,7 @@ no behaviour change in this tip.
 @ `0x4000`). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
-  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-190.
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-191.
 - FUNC+TRACK toast pages (SETUP Proven mop172; USB miss mop175; TRACK
   re-probe miss mop185) — recipe tip MOP-171
   (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).
