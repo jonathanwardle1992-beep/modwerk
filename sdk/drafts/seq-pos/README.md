@@ -16,17 +16,17 @@ mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
 (`tests.qualification` **Placed** mop197 — cycles + functional + memory
-tip-wired **908** / mop192 **372** lineage + toast Proven mop196;
+tip-wired **944** / mop202; mop195 **908** / mop192 **372** lineage + toast Proven mop196;
 dual-install **words-move Proven** mop184;
 measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
-`lagsBehind`); jump-colour still **Open** — mop201 `sp_len=0` / C≈D; mop199 C≈D; mop200 tip dig
-stall + next USB);
+`lagsBehind`); jump-colour still **Open** — mop201 `sp_len=0` / C≈D; mop202 tip init landed (USB re-prove pending); mop199 C≈D; mop200 tip dig
+stall);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-201](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-202](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path

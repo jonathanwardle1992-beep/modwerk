@@ -5,6 +5,7 @@
 |
 | USB runtime.json contributes sp_lfo_pmtr to ot_lfo_pmtr_dest and
 | hooks module_key / module_enc for FUNC+TRACK panel toasts (MOP-195).
+| (No init site-event — MOP-202 uses .data sp_len defaults instead.)
 | Count / formatter / SETUP beq / dest lea are base-owned after
 | #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
 | contributed words.
@@ -14,6 +15,10 @@
 | MOP-195: sp_level / sp_off toast builders (from archive unit.full.s)
 | plus sp_module_key / sp_module_enc (trig-prob track+LEVEL pattern,
 | USB core hooks — no private Detour).
+| MOP-202: sp_len lives in .data with default 16 (trig-prob pattern).
+| USB has no site-event for sp_dest_audio_init; BSS zeros left len=0
+| so sp_map .follow'd stock (mop201). Explicit sp_dest_audio_init
+| still resets lens to 16; arm paths ensure len when zero.
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
@@ -119,6 +124,7 @@ sp_ev_audio_step:
 
 | ---- contribute after_store: arm address mode for that track ----------
 | C ABI: word pointer on stack; rts. Do not claim 0x4000d07a.
+| MOP-202: if sp_len[t] is still 0, set default 16 (USB BSS / edge).
 sp_on_store:
         lea     -16(%sp),%sp
         movem.l %d0-%d1/%a0-%a1,(%sp)
@@ -137,6 +143,11 @@ sp_on_store:
         lea     sp_en,%a0
         moveq   #1,%d1
         move.b  %d1,(%a0,%d0.l)
+        lea     sp_len,%a0
+        tst.b   (%a0,%d0.l)
+        bne.s   .sp_done
+        moveq   #16,%d1
+        move.b  %d1,(%a0,%d0.l)
 .sp_done:
         movem.l (%sp),%d0-%d1/%a0-%a1
         lea     16(%sp),%sp
@@ -144,6 +155,7 @@ sp_on_store:
 
 | ---- FUNC+TRACK+LEVEL: set SPOS and enable (toast Tn SPOS nn) ----------
 | d0 = track 0..7, d1 = signed encoder delta. Ported from unit.full.s.
+| MOP-202: ensure sp_len[t] default 16 when enabling with len still 0.
 sp_level:
         lea     -20(%sp),%sp
         movem.l %d2-%d4/%a0-%a1,(%sp)
@@ -152,6 +164,12 @@ sp_level:
         lea     sp_en,%a0
         moveq   #1,%d3
         move.b  %d3,(%a0,%d0.l)
+        lea     sp_len,%a0
+        tst.b   (%a0,%d0.l)
+        bne.s   .sp_len_ok
+        moveq   #16,%d3
+        move.b  %d3,(%a0,%d0.l)
+.sp_len_ok:
         lea     sp_pos_w,%a1
         move.w  (%a1,%d0.l*2),%d2
         lsr.l   #8,%d2
@@ -320,6 +338,10 @@ sp_lfo_pmtr:
         .long   sp_lbl_spos
         .long   sp_pos_w
         .long   sp_on_store
+| MOP-202: default length 16 in .data so USB image load is honest init
+| (no site-event for sp_dest_audio_init; BSS would stay 0 → mop201).
+sp_len:
+        .byte   16, 16, 16, 16, 16, 16, 16, 16
 
         .bss
         .align 2
@@ -328,8 +350,6 @@ sp_pos_w:
 sp_dest_sink:
         .space  2
 sp_en:
-        .space  8
-sp_len:
         .space  8
         .align 2
 sp_toast:

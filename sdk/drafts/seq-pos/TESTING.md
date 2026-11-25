@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-202 sp_len USB init tip wire
+
+Tip-only after mop201 peeked `sp_len[0]=0`: move `sp_len` to `.data`
+default **16**; arm paths ensure when len still 0; keep
+`sp_dest_audio_init`. Tip package **892**/**52** = **944**. Remapper /
+dual unchanged. Jump-colour still **Open** (USB re-prove after tip).
+Catalog **SHUT**. No twin / Accept. Evidence:
+[`evidence/sp-len-init-tip-mop202-2026-11-25.md`](evidence/sp-len-init-tip-mop202-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp-len-usb-init-tip-mop-202).
+
 ### MOP-201 jump-colour USB fixture dig (Open)
 
 Keep tip24. Tip twin tip remapper + tip dual. Engineered TRIG1 vs TRIG16

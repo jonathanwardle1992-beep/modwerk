@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — tip wire 2026-11-25 (MOP-202)
+
+- Tip wire after mop201 USB dig (`sp_len[0]=0` → remapper follow): move
+  `sp_len` into `.data` with default **16** (trig-prob pattern; no
+  site-event for `sp_dest_audio_init`); `sp_on_store` / `sp_level` ensure
+  len when still 0. Tip package image **892** + bss **52** = **944**.
+  Remapper / dual / contribute / `module_key`/`module_enc` unchanged.
+  Jump-colour still **Open** until USB re-prove. Catalog **SHUT**. Hub
+  MOP-202; evidence `sp-len-init-tip-mop202-2026-11-25.md`. No Accept /
+  force-list; no invented Proven.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-201)
 
 - Keep-safe USB engineered jump-colour fixture after mop200 tip stall: tip
