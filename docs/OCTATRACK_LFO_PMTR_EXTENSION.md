@@ -3084,6 +3084,15 @@ coordinator allocation lock before any USB package. Peer
 `compatibility.conflicts` and `npm run drafts:park-check` include
 `tempo-lfo`.
 
+### Tempo LFO USB smoke (MOP-205)
+
+Keep-safe Undo twin smoke after [#174](https://github.com/jonathanwardle1992-beep/modwerk/pull/174)
+tip package `643b46c3…`. Coexist MWMS (PROB…TEMPO) dial max **39**; SETUP
+PMTR → TEMPO; PLAY peeks `tm_bpm_w` T1 unique **16** and `PROJECT_BPM24`
+unique **25** (≈30–163 BPM). Undo `[]`. **No Accept.** Catalog still
+**SHUT** — smoke is not Proven / WAV / cycles. Evidence:
+[`sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md).
+
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
