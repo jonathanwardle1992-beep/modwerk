@@ -403,6 +403,21 @@
       "bytes": 2978,
       "sha256": "d71e3cc5c4fc16e0caf04ca9241cb76f8e7aee911c767e0f2ec7e37523d5ce17",
       "path": "octatrack-modules/micro-timing/0.1.0-experimental.mwrm"
+    },
+    {
+      "id": "seq-pos",
+      "machine": true,
+      "abi": 8,
+      "features": 128,
+      "sites": 0,
+      "copies": 0,
+      "fills": 0,
+      "version": "0.1.0-experimental",
+      "name": "Seq Pos",
+      "module": "f7bb3258",
+      "bytes": 1224,
+      "sha256": "9bb78c6395635cf7bf1531cdf587b381ac62e3081f7f1342dedfee1b21e8f7e2",
+      "path": "octatrack-modules/seq-pos/0.1.0-experimental.mwrm"
     }
   ]
 }

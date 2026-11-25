@@ -25,14 +25,17 @@ MOP-245 Keep used tip package `97de37e698ac88a7…` (1224 B, module
 
 ## Published USB package (MOP-248)
 
-Catalogue display name is **Seq Pos** (≤15 printable ASCII). Published row
-lands under `public/octatrack-modules/seq-pos/0.1.0-experimental.mwrm` once
-`build.py --octabam` / `octatrack:module-packages` records it.
+Catalogue display name is **Seq Pos** (≤15 printable ASCII). Published row:
+
+- path `public/octatrack-modules/seq-pos/0.1.0-experimental.mwrm`
+- ABI 8 (`machine`), 1224 B, module `f7bb3258`, sha256 `9bb78c63…`
+- features **128** (site-event subscriber); sites/copies/fills **0**
+- tip Keep package `97de37e6…` is the same size/module id (title / remapper lineage)
 
 Rebuild alone:
 
 ```sh
-python3 -B sdk/runtime/loader/build.py --octabam seq-pos \
+python3 -B sdk/runtime/loader/build.py --octabam-machine seq-pos \
   --upstream ~/.cache/modwerk-upstream/elekloader \
   -o public/octatrack-modules/seq-pos/0.1.0-experimental.mwrm
 ```
