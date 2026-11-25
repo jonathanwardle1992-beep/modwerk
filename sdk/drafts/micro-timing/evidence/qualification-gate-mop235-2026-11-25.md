@@ -1,15 +1,16 @@
-# Qualification publish gate — MOP-235 Micro Timing (honest tip)
+# Qualification publish gate — MOP-235 / fill attempt MOP-236 Micro Timing
 
 Tip-only after mop230 Keep Accept + reboot **PASS** and mop234 measured /
 load / stress **PASS**. **No** twin / Accept / lifecycle /
 `sdk/catalog.json` force-list from this note. Do **not** invent Proven,
-qualification readiness, place `tests.qualification`, or a catalog pin.
+qualification readiness, or a catalog pin.
 
 Lineage: mop25 USB Undo → mop207/210/215 LEVEL+Shape **PASS** → mop214
 `cycles.static` → mop220/222 stock opens **PASS** → mop225 catalog honesty
 → mop228 Keep gate + cycles/qual hooks → mop230 Keep Accept + reboot
 **PASS** → mop232 measured/qual honesty → mop233 cloud ceiling → mop234
-ot_emu measured **12688** + load/stress → **this qualification honesty**.
+ot_emu measured **12688** + load/stress → mop235 honesty tip → **this
+fill attempt (MOP-236)**.
 
 ## Proven vs Open (cite only — no invent)
 
@@ -25,41 +26,50 @@ ot_emu measured **12688** + load/stress → **this qualification honesty**.
 | Keep Accept (inventory + card save) | **Proven** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) |
 | Keep reboot persistence (physical PC) | **Proven** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) |
 | `cycles.measured` / load / ≥60 s stress | **Filled** (MOP-234) — measured **12688**; load 287.8/287.8; stress REACHED — [otemu-cycles-mop234](otemu-cycles-mop234-2026-11-25.md) / [`performance.json`](performance.json) |
-| `tests.qualification` + owner review | **Open** — object **absent**; recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md) (retargeted here) |
+| `tests.qualification` + owner review | **Open** — object **absent**; fill attempt **blocked** (below) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 Keep PASS ≠ qualification place. Measured fill ≠ qualification place.
 Stock / LEVEL / Undo digs ≠ qualification Proven. Do not force-list.
+
+## MOP-236 fill / place attempt (recipe A–G)
+
+Ordered audit citing only Proven / Filled gates. Tip-only AFK.
+
+| Step | Status | Honest result |
+| --- | --- | --- |
+| A. Preconditions | **Ready to cite** | `TESTING.md` + evidence sheets; static **12720**; measured **12688** + load/stress; unit + emu screenshots under `evidence/media/` / `media/` |
+| B. Identity | **Open — blocks place** | `sourceSha256` computable from tree; `imageSha256` needs the **local** stress/functional image — never invent; Undo twin / Keep package digest alone is not enough; private mop234 images not in-repo |
+| C. ColdFire `cycles[]` | **Numbers known (example stub)** | One `processor: "coldfire"`; unit `cycles/event`; worstCase **12688** (cite mop234); static **12720** (cite mop214); method → [`performance.json`](performance.json); **budget stays null** until owner peer review |
+| D. Memory regions | **Named / totals Open — blocks place** | Battery table named (`0x100f9000`–`0x100f97ff` + magic); package / flash / shared totals stay **null** until a linked image accounts them — null totals fail publication |
+| E. Hardware functional | **Cite prior; checks Open — blocks place** | Functional prose may **cite** mop25–222, mop230 Keep, mop234 stress — checks stay failed/pending until a real qualification report / owner functional fill |
+| F. Documentation / screenshots | **Paths exist** | List only in-repo / declared paths; do not invent OCR Proven |
+| G. Place + owner review | **Blocked — stop for Jon** | Recipe requires owner (or scoped author) review before place. This tip does **not** invent that review. Object stays **absent**. Catalog still **SHUT**. |
+
+### Verdict
+
+| Question | Answer |
+| --- | --- |
+| Place `tests.qualification` in `octamod.module.json`? | **No** — owner-review gate (G) + Open B/D/E/budget |
+| Fill `qualification.example.json` cycles stub? | **Yes** — ColdFire record from mop234 **12688**; budget **null**; memory named/null; hardware **pending**; placeholders for identity |
+| Invented Proven / Accept / measured / budget / memory totals / `imageSha256`? | **No** |
+| Catalog force-list? | **No** |
+| Stop for Jon? | **Yes** — needs owner review + linked-image identity/memory before place |
+
+Anti-patterns unchanged: no DSP scaffold copy into the manifest; no zeros /
+peer integers for nulls; no Accept / lifecycle from tip-only AFK; no
+force-list.
 
 ## Why catalog stays SHUT
 
 Keep cleared mop230. Measured / load / stress cleared mop234. The
 **only** remaining publication blocker named here:
 
-1. **`tests.qualification`** — recipe A–G hooked; object stays **absent**
-   until A–G are honest **and** owner (or scoped author) reviews.
+1. **`tests.qualification`** — recipe A–G audited; place **blocked** until
+   B/D/E/budget honest **and** owner (or scoped author) reviews.
 
 Catalog pin / migration to `sdk/octabam/modules/` only after qual lands —
 **not** this tip.
-
-## Clear next steps (non-invented; cite Proven only)
-
-Ordered path already authorized by the mop228 recipe. Status after
-mop234:
-
-| Step | Status | Action (separate dig; not this tip) |
-| --- | --- | --- |
-| A. Preconditions | **Ready to cite** | `TESTING.md` + evidence sheets exist; static **12720**; measured **12688** + load/stress filled; unit + emu screenshots under `evidence/media/` / `media/` |
-| B. Identity | **Open** | Run `moduleNativeSourceSha256` on the exact tested tree; set `imageSha256` from the **local** stress/functional image — never invent; Undo twin digest alone is not enough |
-| C. ColdFire `cycles[]` | **Numbers known** | One `processor: "coldfire"` record; unit `cycles/event`; method → [`performance.json`](performance.json); worstCase from measured **12688** (cite mop234); static **12720** (cite mop214); budget stays **null** until owner peer review |
-| D. Memory regions | **Named / totals Open** | Cite source-visible battery table (`0x100f9000`–`0x100f97ff` + magic); package / flash / shared totals stay **null** until a linked image accounts them |
-| E. Hardware functional | **Cite prior; checks Open** | Functional prose may **cite** mop25–222 Undo digs, mop230 Keep, mop234 stress — checks stay failed/pending until a real qualification report is written |
-| F. Documentation / screenshots | **Paths exist** | List only in-repo / declared paths; do not invent OCR Proven |
-| G. Place + owner review | **Open** | Place `tests.qualification` **only** after A–F honest + owner/scoped-author review; until then object **absent**; catalog still **SHUT** even after place |
-
-Anti-patterns unchanged: no DSP scaffold copy into the manifest; no zeros /
-peer integers for nulls; no Accept / lifecycle from tip-only AFK; no
-force-list.
 
 ## What this tip does **not** authorize
 
@@ -68,11 +78,11 @@ force-list.
 - AFK Accept / `device_keep` / `device lifecycle` (mop230 Accept was
   one-shot Jon auth)
 - A new USB Undo twin dig (stock opens + Keep already Proven)
-- Inventing `sourceSha256` / `imageSha256` / memory totals / budget /
-  hardware check pass marks
+- Inventing `imageSha256` / memory package totals / budget /
+  hardware check pass marks / owner review
 
-**No new USB protocol.** Next dig is qualification fill / place per the
-recipe — tip-docs or owner-scoped, not invented USB Accept.
+**No new USB protocol.** Next dig needs Jon owner review (and linked-image
+identity/memory) before place — not invented USB Accept.
 
 ## Cross links
 
@@ -86,8 +96,9 @@ recipe — tip-docs or owner-scoped, not invented USB Accept.
 
 ## Docs touched
 
-- This sheet; recipe + mop232 next-dig retarget; catalog-gate pointer;
-  `TESTING.md`, `README.md`, `BUILDABILITY.md`, `octamod.module.json`,
+- This sheet; recipe G stop line; `qualification.example.json` cycles stub;
+  `TESTING.md`, `README.md`, `BUILDABILITY.md`, `octamod.module.json`
+  (`resources.impact.cpu.basis` → `measured-comparison`),
   `CHANGELOG.json`, `evidence/README.md`,
   `docs/OCTATRACK_HARDWARE_TRAPS.md`, app `CHANGELOG.md`
 

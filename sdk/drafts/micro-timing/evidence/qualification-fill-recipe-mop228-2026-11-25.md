@@ -107,12 +107,16 @@ Tutorial steps already in presentation. Unit frames under
 `evidence/media/`; emu frames under `../media/`. List only when paths are
 in-repo or declared; do not invent OCR Proven beyond recorded sheets.
 
-### G. Place `tests.qualification` + owner review — **Open**
+### G. Place `tests.qualification` + owner review — **Blocked (MOP-236)**
 
 Only after A–F are honest and an owner (or scoped author) reviews.
-Until then the object stays **absent**. Catalog pin remains **SHUT**
-even after place — migration remains separate (Keep already **PASS**
-mop230; measured already **Filled** mop234).
+MOP-236 fill attempt: A ready; C cycles stubbed in
+`qualification.example.json` (worstCase **12688**; budget **null**);
+B `imageSha256` / D memory package totals / E hardware checks /
+budget / owner review still **Open** → place **blocked**; object stays
+**absent**; **stop for Jon**. Catalog pin remains **SHUT** even after
+place — migration remains separate (Keep already **PASS** mop230;
+measured already **Filled** mop234).
 
 ## Cross links
 

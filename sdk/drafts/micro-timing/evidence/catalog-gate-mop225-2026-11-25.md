@@ -25,7 +25,7 @@ stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
 | Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
 | ColdFire `cycles.static` / measured | **Filled** static **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured **12688** + load/stress ([mop234](otemu-cycles-mop234-2026-11-25.md)) |
 | Keep of this package | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) — [Keep gate MOP-228](keep-publish-gate-mop228-2026-11-25.md); catalog still **SHUT** |
-| `tests.qualification` + owner review | **Open** / object **absent** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop235](qualification-gate-mop235-2026-11-25.md); example only |
+| `tests.qualification` + owner review | **Open** / object **absent** — mop236 cycles stub in example; place **blocked** (owner review + Open B/D/E/budget); stop for Jon — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop235/236](qualification-gate-mop235-2026-11-25.md) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 LEVEL+Shape LCD PASSes, stock MICRO TIMING opens, and Keep Accept/reboot

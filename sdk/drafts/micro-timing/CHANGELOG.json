@@ -27,7 +27,8 @@
       "Documentation only (2026-11-25, MOP-232): measured + qualification publish-gate honesty after mop230 Keep PASS — Proven vs Open; cycles plan + qual recipe retargeted; no new USB protocol (host ot_emu/cfmeter only); catalog still shut; no Accept / Proven invent / force-list.",
       "Documentation / evidence only (2026-11-25, MOP-233): host measured dig cloud ceiling — no private MAIN OS / ot_emu binary / m68k-elf remix on tip host; cycles.measured / load / stress stay null; plan B–C remains self-hosted DESKTOP; catalog still shut; no Accept / Proven invent / force-list.",
       "Documentation / evidence only (2026-11-25, MOP-234): DESKTOP ot_emu PC-watch + cfmeter — cycles.measured 12688 (793×16); load stock/module 287.8/287.8 µs; ≥60 s stress REACHED hangs=0; catalog still shut (qual Open); no Accept / Proven invent / force-list.",
-      "Documentation only (2026-11-25, MOP-235): qualification publish-gate honesty after mop230 Keep PASS + mop234 measured PASS — Proven vs Open; only tests.qualification Open; recipe A–G next steps retargeted; no place / Accept / Proven invent / force-list."
+      "Documentation only (2026-11-25, MOP-235): qualification publish-gate honesty after mop230 Keep PASS + mop234 measured PASS — Proven vs Open; only tests.qualification Open; recipe A–G next steps retargeted; no place / Accept / Proven invent / force-list.",
+      "Documentation only (2026-11-25, MOP-236): qualification fill/place attempt — A–G audited; cycles stub in qualification.example.json (worstCase 12688; budget null); place blocked (owner review + Open imageSha256 / memory totals / hardware checks); object absent; catalog shut; stop for Jon; no Accept / Proven invent / force-list; cpu.basis measured-comparison fix."
     ]
   }
 ]

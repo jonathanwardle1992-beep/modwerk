@@ -46,5 +46,5 @@ npm run modules:check -- --base origin/main
 **measured** **12688** + load/stress (MOP-234 —
 [otemu-cycles](evidence/otemu-cycles-mop234-2026-11-25.md)). Keep of this
 package is **PASS** (mop230 Accept + reboot). Catalog stays **SHUT**
-(qual Open) — see
+(qual place blocked mop236; stop for Jon) — see
 [`evidence/qualification-gate-mop235-2026-11-25.md`](evidence/qualification-gate-mop235-2026-11-25.md).

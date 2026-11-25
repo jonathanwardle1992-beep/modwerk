@@ -1,22 +1,22 @@
 {
-  "moduleVersion": "0.1.0",
-  "sourceSha256": "REPLACE_WITH_NATIVE_SOURCE_SHA256",
-  "imageSha256": "REPLACE_WITH_LOCAL_TESTED_IMAGE_SHA256",
+  "moduleVersion": "0.1.0-experimental",
+  "sourceSha256": "ae41a93de71b026d5574d075ac0de296f346e8b99185854718f36250027d09ba",
+  "imageSha256": "REPLACE_WITH_LOCAL_STRESS_OR_FUNCTIONAL_IMAGE_SHA256",
   "cycles": [
     {
-      "processor": "dsp",
-      "worstCase": null,
-      "maxConfiguration": null,
-      "maxInstances": null,
+      "processor": "coldfire",
+      "worstCase": 12688,
+      "maxConfiguration": 12688,
+      "maxInstances": 1,
       "budget": null,
-      "unit": "cycles/sample",
+      "unit": "cycles/event",
       "method": "emulator",
       "conditions": {
-        "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
-        "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
-        "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-        "maxLoad": "Describe maximum voices/instances, both cores, FX slots, streaming and USB/MIDI load.",
-        "inputConditions": "Describe silence, impulses, full-scale inputs, feedback and other worst-case signal conditions."
+        "parameterExtremes": "One LEVEL rewrite on MICRO T (64-step walk); MIDI/audio side; clamp endpoints ±40 and ±23; on-grid d2=0. MOP-234 ot_emu PC-watch: rewrite_alt23 782; rewrite_reset23 782; clamp_pm40 782–783; ongrid 7; cold_then_warm 2322/41 (init, not LEVEL bound). Worst warm LEVEL = 793 authored ×16 = 12688. Static MOP-214 = 795 ×16 = 12720.",
+        "parameterModulation": "LEVEL is the only MICRO T control path. No LFO / p-lock / scene / CC matrix on this row — cite LEVEL extremes only (mop234).",
+        "modeSwitching": "MIDI button selects audio vs MIDI track side; other TRACK TRIG EDIT rows jump back to stock. FUNC+BANK open/close and Part / Undo not claimed as qualification stress this stub.",
+        "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop234 stress 62 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). cfmeter load stock/module longest 287.8/287.8 µs under matched flood (LEVEL not swept).",
+        "inputConditions": "ot_emu card-backed project; warm magic at 0x100f8ffc; DRAM trampoline into mt_apply. Emulator instruction counts ≠ chip wall-clock. Budget null — LEVEL-event cost, not per-audio-frame; leave until owner peer review."
       },
       "report": "TESTING.md"
     }
@@ -24,10 +24,26 @@
   "memory": {
     "regions": [
       {
-        "name": "Replace with each code, state, table, buffer, stack/heap and padding allocation",
-        "space": "dsp-p",
+        "name": "mt_ensure battery table (0x100f9000–0x100f97ff; 0x200 longs)",
+        "space": "cpu-ram",
         "words": null,
-        "wordBits": 24,
+        "wordBits": 8,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "mt magic word (0x100f8ffc)",
+        "space": "cpu-ram",
+        "words": null,
+        "wordBits": 8,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "Authored ColdFire unit (code + data + detours) — linked image",
+        "space": "cpu-flash",
+        "words": null,
+        "wordBits": 8,
         "bytes": null,
         "scope": "shared"
       }
@@ -36,28 +52,28 @@
     "sharedBytes": null,
     "maxInstances": null,
     "totalBytes": null,
-    "conditions": "State exact build options, alignment, accounting convention, allocator/stack bounds and reused stock/shared memory; justify every absent allocation class.",
+    "conditions": "Source-visible battery table: mt_ensure clears 0x200 longs (2048 bytes) at 0x100f9000–0x100f97ff plus 4-byte magic at 0x100f8ffc (named in octamod / TESTING). Package / flash / shared totals stay null until a linked image accounts them. No DSP. Do not invent zeros or peer integers.",
     "report": "TESTING.md"
   },
   "hardware": {
     "status": "pending",
     "model": "MKII",
     "testedOn": "YYYY-MM-DD",
-    "tester": "Your credited tester handle; no email",
+    "tester": "jonathanwardle1992-beep",
     "project": {
-      "name": "Your local stress project",
+      "name": "REPLACE_WITH_LOCAL_STRESS_OR_FUNCTIONAL_PROJECT",
       "sha256": "REPLACE_WITH_PROJECT_FINGERPRINT",
-      "recipe": "Record generator/tool revision and command, local source template fingerprint, sample recipe, all settings and modifications needed to reproduce this stress project. Keep the project/card/firmware local."
+      "recipe": "Pending owner functional fill. Prior evidence only (cite, not upgrade): mop25–222 Undo digs; mop230 Keep Accept + reboot Proven; mop234 emulator stress/load. Do not invent pass marks."
     },
     "durationMinutes": null,
-    "audioTracks": 8,
+    "audioTracks": null,
     "midiTracks": null,
     "conditions": {
-      "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
-      "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
-      "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-      "maxLoad": "Describe maximum voices/instances, both cores, FX slots, streaming and USB/MIDI load.",
-      "inputConditions": "Describe silence, impulses, full-scale inputs, feedback and other worst-case signal conditions."
+      "parameterExtremes": "Pending owner functional fill — cite mop207/210/215 LEVEL endpoints and mop234 clamp cases as prior only.",
+      "parameterModulation": "Pending — LEVEL-only control; no invented LFO/scene matrix.",
+      "modeSwitching": "Pending — cite MIDI-side selection and TRACK TRIG EDIT open from USB digs as prior only.",
+      "maxLoad": "Pending hardware — mop234 emulator stress/load is not a hardware stress pass.",
+      "inputConditions": "Pending — do not invent."
     },
     "checks": {
       "audioContinuity": "failed",
@@ -73,12 +89,15 @@
     "tutorial": {
       "title": "Quick tutorial",
       "steps": [
-        "Explain setup and exactly where to select or enable the module.",
-        "Demonstrate the main controls with a useful example setting.",
-        "Explain what to hear/observe and how to stop, reset or bypass."
+        "Grid record, then FUNC+BANK (FUNCTION on MKI). Highlight MICRO T, under TRIGS.",
+        "Turn LEVEL. The footer fraction moves, and every step on this track takes that micro timing.",
+        "Press the MIDI button and turn LEVEL again to set the MIDI track. The audio track keeps the value it already had."
       ]
     },
-    "screenshots": [],
+    "screenshots": [
+      "media/ot-micro-t.png",
+      "media/ot-rec-trg.png"
+    ],
     "screenshotStyle": "black-and-white"
   }
 }

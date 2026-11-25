@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Docs (MOP-236): Micro Timing `tests.qualification` fill/place attempt
+  after mop235 honesty — recipe A–G audited; cycles stub in
+  `qualification.example.json` (worstCase **12688**; budget **null**);
+  place **blocked** (owner review + Open `imageSha256` / memory package
+  totals / hardware checks); object stays absent; catalog still
+  **SHUT**; stop for Jon; no Accept / twin / force-list / Proven invent.
+  Also fix `resources.impact.cpu.basis` → `measured-comparison`. Evidence
+  `sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md`
+  + recipe / TESTING / README / BUILDABILITY / octamod / HARDWARE_TRAPS.
+  Tip-docs only.
+
 - Docs (MOP-235): Micro Timing qualification publish-gate honesty after
   mop230 Keep **PASS** + mop234 measured **PASS** — Proven vs Open; only
   `tests.qualification` remains Open; recipe A–G next steps retargeted;
