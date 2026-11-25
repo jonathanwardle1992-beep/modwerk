@@ -27,8 +27,9 @@ measure + **MOP-194** toast alt source stall + **MOP-195** toast tip wire
 **MOP-197** `tests.qualification` **Placed** in manifest (publication parse
 OK; catalog still **SHUT**) + **MOP-198** hub sync after mop197 place +
 mop196 toast Proven + **MOP-199** jump-colour USB dig Open (C≈D) +
-**MOP-200** tip dig (remapper found; no clear code fix; fixture stall;
-catalog still **SHUT**).
+**MOP-200** tip dig (remapper found; no clear code fix; fixture stall) +
+**MOP-201** engineered USB dig (`sp_len=0` → remapper follow; C≈D; still
+**Open**; catalog still **SHUT**).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
@@ -50,7 +51,7 @@ Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 | FUNC+TRACK toast pages | USB **Proven** ([mop196](usb-toasts-prove-mop196-2026-11-25.md) — `T1 SPOS 127` / `T1 SPOS OFF`; tip wire [mop195](toast-tip-wire-mop195-2026-11-25.md); prior miss/stall [mop175](usb-toasts-miss-mop175-2026-11-24.md) / [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) / [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | **Proven** ([mop188](playmodes-runtime-mop188-2026-11-24.md) tip + [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB — inventory dual; remapper match; PMTR **37**; words unique **25**); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); recipe [mop183](playmodes-runtime-mop183-2026-11-24.md) |
 | `tests.qualification` filled + owner review | **Placed** ([mop197](qualification-place-mop197-2026-11-25.md)) — cycles + functional + memory tip-wired **908** (mop192 **372** lineage) + toast Proven mop196; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
-| Jump-colour under address mode | Still **Open** ([mop199](usb-jump-colour-open-mop199-2026-11-25.md) C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md) — remapper OK; fixture stall; mop157 peaks near-null cited) |
+| Jump-colour under address mode | Still **Open** ([mop201](usb-jump-colour-open-mop201-2026-11-25.md) — `sp_len=0` → remapper follow; C≈D; mop199 C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md); mop157 peaks near-null cited) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
@@ -58,7 +59,7 @@ bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
 **Proven** (mop184). Memory **Measured** (mop192/195). SETUP label Proven
 ≠ toast USB Proven ≠ filled example ≠ filled `tests.qualification` in the
 manifest ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-200](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-201](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
