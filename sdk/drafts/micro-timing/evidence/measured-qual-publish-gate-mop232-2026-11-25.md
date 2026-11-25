@@ -62,12 +62,13 @@ claim `perf:audit` green from static alone.
 **Measured / load / stress cleared by MOP-234** (cite
 [otemu-cycles-mop234](otemu-cycles-mop234-2026-11-25.md)). Current
 blocker honesty:
-[MOP-235 qualification gate](qualification-gate-mop235-2026-11-25.md).
+[MOP-235/236 qualification gate](qualification-gate-mop235-2026-11-25.md).
 
-Next dig is **`tests.qualification` fill / place** per
-[recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) + owner
-review — object stays **absent** until A–G are honest. That dig does
-**not** authorize:
+MOP-236 fill attempt: A–G audited; cycles stub in
+`qualification.example.json` (worstCase **12688**; budget **null**);
+place **blocked** (owner review + Open `imageSha256` / memory package
+totals / hardware checks); object **absent**; **stop for Jon**. That
+dig does **not** authorize:
 
 - A new USB Undo twin dig (stock opens + Keep already Proven)
 - AFK Accept / `device_keep` / `device lifecycle` (mop230 Accept was

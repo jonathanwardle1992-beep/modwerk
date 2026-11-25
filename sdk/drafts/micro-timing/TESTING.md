@@ -1,16 +1,18 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-235)
+## Tip readiness vs mop25 ceiling (MOP-236)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
 **SHUT**; no Accept; no Proven invent. No twin. After mop230 Keep Accept
 + reboot **PASS** and mop234 measured / load / stress **PASS**,
-`tests.qualification` remains the blocker — see
+MOP-236 audited recipe A–G: cycles stub in `qualification.example.json`
+(worstCase **12688**; budget **null**); place **blocked** (owner review
++ Open `imageSha256` / memory package totals / hardware checks) — see
 [qualification publish gate](evidence/qualification-gate-mop235-2026-11-25.md).
 Measured dig done on DESKTOP ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md);
 cloud tip historically blocked
 [MOP-233](evidence/host-measured-blocker-mop233-2026-11-25.md)). **No new
-USB protocol**.
+USB protocol**. **Stop for Jon** (owner review before place).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
@@ -22,7 +24,7 @@ USB protocol**.
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
 | LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset **PASS** (MOP-207); MIDI LEVEL− **PASS** (MOP-210 Shape A); Shape B MIDI LEVEL+ **PASS** (MOP-215); audio stock MICRO TIMING open **PASS** (MOP-220); MIDI stock open **PASS** + field 0 vs 2 **PASS** (MOP-222) |
 | Keep of this package | Blocks promotion | **PASS** Accept + reboot ([mop230](evidence/usb-hw-mop230-keep-2026-11-25.md); [mop228](evidence/keep-publish-gate-mop228-2026-11-25.md)) |
-| Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); **measured 12688** + load/stress **PASS** ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)); `tests.qualification` absent ([recipe](evidence/qualification-fill-recipe-mop228-2026-11-25.md)); honesty [mop235](evidence/qualification-gate-mop235-2026-11-25.md) |
+| Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); **measured 12688** + load/stress **PASS** ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)); example cycles stub; `tests.qualification` absent / place blocked ([recipe](evidence/qualification-fill-recipe-mop228-2026-11-25.md); [mop235/236](evidence/qualification-gate-mop235-2026-11-25.md)) |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
 MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
@@ -73,12 +75,12 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 
 1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo behavioural digs done (MOP-25 / mop207–222); Keep Accept + reboot **PASS** (mop230).
 2. ColdFire cost in `evidence/performance.json` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234). Budget null (LEVEL-event).
-3. Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review — object absent until honest ([MOP-235](evidence/qualification-gate-mop235-2026-11-25.md)).
-4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that ([MOP-235](evidence/qualification-gate-mop235-2026-11-25.md) / [MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) / [MOP-228](evidence/keep-publish-gate-mop228-2026-11-25.md) / [MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
+3. Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review — mop236 stubbed cycles in example; place **blocked** / object absent until B/D/E/budget + owner review ([MOP-235/236](evidence/qualification-gate-mop235-2026-11-25.md)).
+4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that ([MOP-235/236](evidence/qualification-gate-mop235-2026-11-25.md) / [MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) / [MOP-228](evidence/keep-publish-gate-mop228-2026-11-25.md) / [MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215; audio stock MICRO TIMING open PASS in MOP-220; MIDI stock open + field 0 vs 2 PASS in MOP-222; Keep Accept + reboot PASS in MOP-230; measured + load/stress PASS in MOP-234 (see Hardware / evidence). `tests.qualification` remains **Open** (MOP-235); catalog still shut.
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215; audio stock MICRO TIMING open PASS in MOP-220; MIDI stock open + field 0 vs 2 PASS in MOP-222; Keep Accept + reboot PASS in MOP-230; measured + load/stress PASS in MOP-234 (see Hardware / evidence). `tests.qualification` remains **Open** / place blocked (MOP-236); catalog still shut.
 
 ## What was reported
 
@@ -238,5 +240,14 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
 - Qualification publish-gate honesty after mop230 Keep **PASS** + mop234
   measured **PASS**: Proven vs Open; only `tests.qualification` remains;
   recipe A–G next steps retargeted; **no** place / Accept / force-list.
+- See [`evidence/qualification-gate-mop235-2026-11-25.md`](evidence/qualification-gate-mop235-2026-11-25.md).
+
+## MOP-236 tip (25 Nov 2026)
+
+- Qualification fill/place attempt: A–G audited; cycles stub in
+  `qualification.example.json` (worstCase **12688**; budget **null**);
+  place **blocked** (owner review + Open `imageSha256` / memory package
+  totals / hardware checks); object **absent**; catalog **SHUT**;
+  **stop for Jon**. No Accept / Proven invent / force-list.
 - See [`evidence/qualification-gate-mop235-2026-11-25.md`](evidence/qualification-gate-mop235-2026-11-25.md).
 
