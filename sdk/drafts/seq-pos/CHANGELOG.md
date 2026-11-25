@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs / evidence note 2026-11-25 (MOP-245)
+
+- Documentation / evidence only: Jon-authorized Keep Accept **PASS** on
+  tip24 — tip package `97de37e698ac88a7…` / 1224 B; self-test PASS;
+  inventory 25→26 with `SEQ POS`; companions preserved (incl. Micro
+  Timing); card save true; reboot persistence **PENDING** Jon PC;
+  catalog still **SHUT**; no Proven invent beyond observed. Evidence
+  `usb-hw-mop245-keep-2026-11-25.md` (mop244 protocol).
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-244)
 
 - Tip-docs Keep of Seq Pos publish-gate honesty + authorized Keep USB
@@ -12,7 +21,7 @@ added when the module is catalog-listed.
   Accept; catalog still **SHUT**; no twin / Proven invent. Hub MOP-244;
   evidence `keep-publish-gate-mop244-2026-11-25.md`,
   `protocol-mop244-keep-usb-2026-11-25.md`,
-  `publishability-gates-hub-mop244-2026-11-25.md`.
+  `publishability-gates-hub-mop244-2026-11-25.md`. (USB Accept: mop245.)
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-243)
 
