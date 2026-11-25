@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-244)
+
+- Tip-docs Keep of Seq Pos publish-gate honesty + authorized Keep USB
+  protocol (pattern: Micro Timing mop228): cite Proven gates from mop242;
+  jump-colour **Unproven/waived** (mop243 / #211); Keep still **Open** —
+  needs Jon Accept / `device_keep` auth before USB; tip must **not**
+  Accept; catalog still **SHUT**; no twin / Proven invent. Hub MOP-244;
+  evidence `keep-publish-gate-mop244-2026-11-25.md`,
+  `protocol-mop244-keep-usb-2026-11-25.md`,
+  `publishability-gates-hub-mop244-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-243)
 
 - Tip-docs hub honesty after Jon owner waive of jump-colour publish gate:
@@ -13,7 +24,8 @@ added when the module is catalog-listed.
   pin path honest; catalog still **SHUT** until Keep/qual/pin authorized
   separately; tip-only; no new USB fixture; no Accept / Proven invent.
   Hub MOP-243; evidence
-  `publishability-gates-hub-mop243-2026-11-25.md`.
+  `publishability-gates-hub-mop243-2026-11-25.md`. Historical; current
+  checklist MOP-244.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-242)
 
@@ -29,7 +41,7 @@ added when the module is catalog-listed.
   waive / authorize distinct sample / authorize new named protocol. No
   twin / Accept / force-list; no invented Proven. Hub MOP-242; evidence
   `publishability-gates-hub-mop242-2026-11-25.md`. Historical; current
-  checklist MOP-243.
+  checklist MOP-244.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-241)
 

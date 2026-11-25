@@ -553,6 +553,8 @@ hub honesty after MT resume (park vs Jon decision; catalog SHUT)
 [MOP-242](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242);
 hub honesty after jump-colour owner waive (Unproven/waived; Keep/qual/pin still SHUT)
 [MOP-243](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243);
+Keep of Seq Pos publish tip (Open; needs Accept/`device_keep` auth before USB)
+[MOP-244](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-keep-publish-tip-mop-244);
 tip closeout honesty (pending-USB limitation fixed; still Open/SHUT)
 [MOP-241](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md);
 catalog still **SHUT**).

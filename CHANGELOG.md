@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-244): SPOS Keep of Seq Pos publish-gate honesty + authorized
+  Keep USB protocol (pattern: Micro Timing mop228) — cite Proven from
+  mop242; jump-colour **Unproven/waived** (mop243 / #211); Keep still
+  **Open** (needs Jon Accept / `device_keep` auth before USB); catalog
+  still **SHUT**; tip-only; no Accept / Proven invent. Evidence
+  `sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md` +
+  `protocol-mop244-keep-usb-2026-11-25.md` +
+  `publishability-gates-hub-mop244-2026-11-25.md` + HARDWARE_TRAPS /
+  TESTING / README / INVESTIGATION / catalog-gate.
 - Docs (MOP-243): SPOS hub honesty after Jon owner waive of jump-colour
   publish gate — jump-colour **Unproven/waived** (not Proven); cite
   mop219/227/242; remaining Keep / qual / catalog path honest; catalog

@@ -128,7 +128,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-243: hub honesty after Jon owner waive of jump-colour \u2014 toast/sp_len Proven; jump-colour Unproven/waived (not Proven; mop219 Open fixture retained; cite mop227/242); remaining Keep/qual/catalog pin need separate auth; catalog SHUT (drafts-only). Tip-only; no new USB fixture; no Accept.",
+    "summary": "MOP-244: Keep of Seq Pos publish-gate honesty + Keep USB protocol (pattern mop228) \u2014 cite Proven mop242; jump-colour Unproven/waived mop243; Keep Open (needs Jon Accept/device_keep auth before USB); catalog SHUT (drafts-only). Tip-only; no Accept invent.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
@@ -236,7 +236,7 @@
           "Memory integers tip-wired after MOP-202 sp_len .data init: linked image 892 + bss 52 = 944 sharedBytes (mop195 was 908; mop192 was 372). Detours omitted (sites 0; tip remapper unevented).",
           "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60\u2026) on tip twin 775d9322\u2026 lineage. Tip subscribe package digest 97de37e6\u2026 (1224 B file; 892+52 payload) measured mop202; mop195 digest 5c1b28d9\u2026 was pre-sp_len-init; mop192 digest 2c56e500\u2026 was pre-toast-wire.",
           "FUNC+TRACK toast USB Proven (mop196 / #166) after tip wire mop195 \u2014 T1 SPOS 127 / T1 SPOS OFF publication PNGs. TRACK page key compare remains AMP SETUP (mop185; not the recipe gesture).",
-          "Jump-colour / distinct-step colour under address mode Unproven/waived (mop243 owner waive — not Proven). mop219 Open fixture retained (SLICE/STRT S0\u2248S15; abort C/D); mop211 PTCH mute-isolation Open (S0\u2248S15); mop216 shared-Flex-attr-lock dead-end; mop223 protocol consumed; mop209 remapper-colour not reached; mop203 sp_len=16 + toast bound / C\u2248D cited; mop157 peaks near-null / timing-lag audible only. Cite mop227/mop242 decision path. Remaining Keep / qual / catalog pin need separate Jon auth. Catalog stays SHUT. Tip-only; no new USB fixture; no Accept invent.",
+          "Jump-colour / distinct-step colour under address mode Unproven/waived (mop243 owner waive — not Proven). mop219 Open fixture retained (SLICE/STRT S0\u2248S15; abort C/D); mop211 PTCH mute-isolation Open (S0\u2248S15); mop216 shared-Flex-attr-lock dead-end; mop223 protocol consumed; mop209 remapper-colour not reached; mop203 sp_len=16 + toast bound / C\u2248D cited; mop157 peaks near-null / timing-lag audible only. Cite mop227/mop242 decision path. Keep of Seq Pos still Open (mop244 — needs Jon Accept / device_keep auth before USB; Undo dual-install \u2260 Keep). Qual / catalog pin need separate Jon auth. Catalog stays SHUT. Tip-only; no Accept invent.",
           "Enable / SPOS are DRAM-only in 0.1.0 \u2014 reboot survival is an expected gap until a store is designed.",
           "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
           "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189/196, not that twin.",
