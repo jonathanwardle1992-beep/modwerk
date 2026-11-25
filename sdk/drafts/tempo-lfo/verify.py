@@ -6,5 +6,6 @@ print(
 )
 print(
     "tempo-lfo: lea-free; base owns 0x4000d042 and 0x4000d07a; "
-    "catalog pin SHUT (MOP-204 tip scaffold; no Accept / force-list)"
+    "catalog pin SHUT (MOP-226 honesty after mop205 smoke + mop213 "
+    "static/qual hooks; no Accept / force-list)"
 )

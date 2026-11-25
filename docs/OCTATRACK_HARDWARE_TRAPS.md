@@ -564,15 +564,19 @@ and do not jmp to `0x40039240` (skips `move.l d5,-(sp)`). Do not invent
 other addresses.
 Drafts stay under `sdk/drafts/` until catalog/`modules:compat` and the other
 publication gates are met. Honest catalog-eligibility (MOP-113 / MOP-152 /
-MOP-155 / MOP-156 / MOP-158 / MOP-161 / MOP-162 / **MOP-173**): SWING / TSPD / SLIC /
-TLEN / TSTR / RST / PHAS / SPOS Keep-safe Undo **audibleProven** (8/9
-after #130 / #131); #9 PROB USB ran (mop160 / #132) — toast LCD OK, T1
-words stuck `4000`, WAV peaks null → **audibleProven false** (**not**
-9/9); every catalog pin stays **SHUT** — coexist dial-max for dest
-31–38, Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under
-empty twin inventory all still apply. Do **not** force-list
-`sdk/catalog.json`. See
-[Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+MOP-155 / MOP-156 / MOP-158 / MOP-161 / MOP-162 / **MOP-173** / **MOP-226**):
+SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS / SPOS Keep-safe Undo
+**audibleProven** (8/9 after #130 / #131); #9 PROB USB ran (mop160 / #132)
+— toast LCD OK, T1 words stuck `4000`, WAV peaks null → **audibleProven
+false** (**not** 9/9); **TEMPO** (index 39, outside the nine) has USB smoke
+PASS + static cycles **624** + qual hooks only — still **not**
+audibleProven / not catalogued (**MOP-226**); every catalog pin stays
+**SHUT** — coexist dial-max for dest 31–39, Keep-safe Undo + power-cycle,
+and Screen Off `UP+NO` soft under empty twin inventory all still apply. Do
+**not** force-list `sdk/catalog.json`. See
+[Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113)
+and
+[Tempo LFO catalog-gate honesty (MOP-226)](OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226).
 PERSONALIZE row growth has the same class of problem for Mute Modes vs Play
 Start: [OCTATRACK_PERSONALIZE_TABLE.md](OCTATRACK_PERSONALIZE_TABLE.md).
 

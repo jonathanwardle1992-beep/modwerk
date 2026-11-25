@@ -34,3 +34,11 @@ listed in `sdk/catalog.json`.
   `evidence/cycles-performance-plan-mop213-2026-11-25.md`,
   `evidence/qualification-fill-recipe-mop213-2026-11-25.md`,
   `evidence/catalog-gate-mop213-2026-11-25.md`. Hub MOP-213.
+
+### Docs / evidence note — MOP-226 catalog-gate honesty (same version, 25 Nov 2026)
+
+- Tip-docs restatement: USB smoke PASS (mop205) + static **624** + qual
+  hooks (mop213) do **not** open `sdk/catalog.json`. Measured / WAV /
+  `tests.qualification` place still open. No Accept. No Proven invent.
+- Current stamp: `evidence/catalog-gate-mop226-2026-11-25.md` + hub
+  MOP-226 (checklist TEMPO row + HARDWARE_TRAPS pointer).

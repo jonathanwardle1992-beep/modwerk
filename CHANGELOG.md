@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-226): Tempo LFO catalog-gate honesty after mop205 USB smoke
+  PASS + mop213 static cycles **624** / qual hooks — TEMPO index **39**
+  stays **SHUT** (outside audible queue #1–#9); measured / WAV /
+  `tests.qualification` place still open; no Accept / force-list /
+  Proven invent. Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (checklist
+  TEMPO row + MOP-226 stamp) + HARDWARE_TRAPS pointer + draft
+  `sdk/drafts/tempo-lfo/` evidence / README / TESTING / CHANGELOG /
+  INVESTIGATION / octamod. Tip-docs only; no USB twin.
+
 - Docs (MOP-225): Micro Timing catalog-gate honesty after LEVEL+Shape
   LCD **PASS** (MOP-207/210/215), audio stock MICRO TIMING open **PASS**
   (MOP-220), MIDI stock/trig **Open** parts (MOP-221 tip), and

@@ -64,11 +64,11 @@
     "uiClaims": [],
     "limitations": [
       "USB packages contribute ot_lfo_pmtr_dest (TEMPO index 39) and drop base-owned count/formatter/beq/lea alone-sink sites. Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
-      "Draft under sdk/drafts/: not in the configurator (no force-list). Catalog SHUT until audible TEMPO=39 WAV, measured cycles, and owner-reviewed tests.qualification exist (MOP-213 catalog-gate).",
+      "Draft under sdk/drafts/: not in the configurator (no force-list). Catalog SHUT until audible TEMPO=39 WAV, measured cycles, and owner-reviewed tests.qualification exist (MOP-226 catalog-gate honesty after MOP-213).",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Publishes global PROJECT_BPM24; last writing track wins. Does not own per-track scale/speed (use TSPD).",
       "Does not claim ev_audio_step / Play Modes / SPOS remapper sites.",
-      "MOP-205 USB smoke PASS (SETUP TEMPO + words/BPM24); not Proven. MOP-213: cycles.static=624; measured/load/stress null; tests.qualification absent (recipe only). No Accept."
+      "MOP-205 USB smoke PASS (SETUP TEMPO + words/BPM24); not Proven. MOP-213: cycles.static=624; measured/load/stress null; tests.qualification absent (recipe only). MOP-226: catalog still SHUT. No Accept."
     ]
   },
   "resources": {
