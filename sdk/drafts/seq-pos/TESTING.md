@@ -20,6 +20,19 @@ Prior stamp:
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
+Closeout honesty:
+[MOP-241](#mop-241-tip-closeout-honesty-pointer-tip-only).
+
+### MOP-241 tip closeout honesty (pointer, tip-only)
+
+After Micro Timing #207/#208 pin+mwrm: fix leftover SPOS limitation that
+still said mop209 SAMPLE/PTCH mute-isolation tip was **pending USB**.
+USB path already ran (mop211/216/219/223); mop242 is current hub (after mop227) —
+jump-colour **Open**; catalog **SHUT**; no tip-named next USB lever; no
+Accept / Proven invent. Evidence:
+[`evidence/publish-closeout-honesty-mop241-2026-11-25.md`](evidence/publish-closeout-honesty-mop241-2026-11-25.md).
+Prior stamp: [MOP-242](#mop-242-hub-sync-after-mt-resume-pointer-tip-only).
+Current hub remains mop242 (park / SHUT).
 
 ### MOP-227 hub sync after SLICE/STRT consumed (pointer, tip-only)
 
@@ -43,6 +56,8 @@ Prior stamp:
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
+Closeout honesty after this stamp:
+[MOP-241](#mop-241-tip-closeout-honesty-pointer-tip-only).
 
 ### MOP-224 hub sync after jump-colour dead-end (pointer, tip-only)
 

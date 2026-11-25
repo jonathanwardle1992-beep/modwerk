@@ -559,6 +559,18 @@ catalog; **no** tip-named next USB lever — tip default **park** (catalog
 authorize new named protocol; `sdk/catalog.json` absent. Current checklist:
 [MOP-242](#spos-publishability-gates-after-mt-resume-mop-242).
 
+**MOP-241 honesty (tip closeout after Micro Timing #207/#208; no USB):**
+Fix leftover SPOS limitation that still said mop209 SAMPLE/PTCH
+mute-isolation tip was **pending USB** — cite mop211/216/219/223 consumed
+Open path; mop242 remains current publishability checklist; jump-colour
+still **Open**; catalog still **SHUT**; no Accept / Proven invent.
+Evidence
+[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md).
+Current checklist:
+[MOP-242](#spos-publishability-gates-after-mt-resume-mop-242)
+([section](#spos-tip-closeout-honesty-mop-241)).
+
+
 **MOP-227 honesty (tip-docs hub sync after mop219 SLICE/STRT USB Open; no
 USB):** Remaining vs catalog **SHUT**: all prior gates **Proven** —
 remapper+words-move (mop167/184), stress ≥60 s (mop181), SETUP (mop172),
@@ -574,6 +586,7 @@ Play Modes Detours → runtime (mop188/189; 0.1.1 `.mwrm` still Detours /
 catalog; **no** tip-named next USB lever (owner decision unblock only);
 `sdk/catalog.json` absent. Historical stamp; current checklist:
 [MOP-242](#spos-publishability-gates-after-mt-resume-mop-242).
+Closeout honesty: [MOP-241](#spos-tip-closeout-honesty-mop-241).
 
 **MOP-224 honesty (tip-docs hub sync after mop216 dead-end + mop223 SLICE/STRT protocol; no USB):**
 Remaining vs catalog **SHUT**: all prior gates **Proven** — remapper+words-
@@ -2544,6 +2557,18 @@ toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 `sp_len` [MOP-202](#spos-sp-len-usb-init-tip-mop-202) /
 [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+### SPOS tip closeout honesty (MOP-241)
+
+Tip-docs only. After Micro Timing catalog pin #207 + USB `.mwrm` #208:
+fix leftover SPOS `octamod` / `qualification.example` limitation that still
+said mop209 SAMPLE/PTCH mute-isolation tip was **pending USB**. That USB
+path already ran (mop211 Open; mop216 dead-end; mop223 tip; mop219 Open /
+consumed). Jump-colour still **Open**; catalog still **SHUT**; mop242
+remains the publishability checklist; **no** Accept / Proven invent /
+force-list. Evidence:
+[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md).
+Current checklist:
+[MOP-242](#spos-publishability-gates-after-mt-resume-mop-242).
 
 ### SPOS publishability gates after SLICE/STRT consumed (MOP-227)
 
