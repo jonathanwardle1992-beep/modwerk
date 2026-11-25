@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-233): Micro Timing host measured dig **cloud ceiling** —
+  tip host has no private MAIN OS / ot_emu binary / m68k-elf remix;
+  `cycles.measured` / load / stress stay **null**; plan B–C remains
+  self-hosted DESKTOP. Catalog still **SHUT**; no Accept / twin /
+  force-list / Proven invent. Evidence
+  `sdk/drafts/micro-timing/evidence/host-measured-blocker-mop233-2026-11-25.md`
+  + performance.json method / cycles plan / mop232 gate / TESTING /
+  README / BUILDABILITY / octamod / HARDWARE_TRAPS. Tip-docs only.
+
 - Docs (MOP-232): Micro Timing measured + qualification publish-gate
   honesty after mop230 Keep Accept + reboot **PASS** — Proven vs Open;
   cycles plan + qual recipe retargeted; **no new USB protocol** (host

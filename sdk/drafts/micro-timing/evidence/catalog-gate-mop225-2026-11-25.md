@@ -56,8 +56,10 @@ measured/qual stamp:
    Open-abort cited; Jon PC post-reboot tip24 + Micro Timing still in inv).
 3. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
    ([plan mop228](cycles-performance-plan-mop228-2026-11-25.md); honesty
-   [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); static alone
-   is MOP-214). **No AFK USB** for this dig.
+   [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); cloud tip
+   **blocked** [mop233](host-measured-blocker-mop233-2026-11-25.md);
+   static alone is MOP-214). **No AFK USB** for this dig — needs
+   self-hosted DESKTOP.
 4. Fill `tests.qualification` per
    [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
    owner review — object stays absent until honest.

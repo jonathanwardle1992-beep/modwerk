@@ -9,6 +9,10 @@ Retargeted by [MOP-232 measured/qual gate](measured-qual-publish-gate-mop232-202
 Keep is **Proven**; measured / load / stress remain the host dig that
 blocks catalog. **No USB protocol** from this plan — ot_emu / cfmeter only.
 
+[MOP-233 cloud ceiling](host-measured-blocker-mop233-2026-11-25.md):
+plan B–C **not** runnable on the cloud tip host (no MAIN OS / ot_emu
+binary). Leave nulls; DESKTOP self-hosted dig is the real next step.
+
 ## Goal
 
 Fill [`performance.json`](performance.json) as far as honest evidence
@@ -26,7 +30,9 @@ See [`cycles-static-mop214-2026-11-25.md`](cycles-static-mop214-2026-11-25.md).
 - `cycles.static = authored_worst × 16`
 - **Filled:** static **12720** (795 × 16)
 
-### B. Measured (host later — leave null until run)
+### B. Measured (self-hosted host — leave null until run)
+
+Cloud tip **blocked** ([mop233](host-measured-blocker-mop233-2026-11-25.md)).
 
 PROB / SPOS shape (cite method only):
 
@@ -41,11 +47,12 @@ PROB / SPOS shape (cite method only):
 
 Do **not** invent a measured number to match static.
 
-### C. Load / stress (host later — leave null)
+### C. Load / stress (self-hosted host — leave null)
 
 cfmeter stock-vs-module under matched flood (mop57 / mop179 shape) and
 ≥60 s stress without hang. Until then leave `load.*` / `stress.*` null
-with honest method text in `performance.json` (already stalled MOP-214).
+with honest method text in `performance.json` (stalled MOP-214; cloud
+ceiling restated MOP-233).
 
 ### D. Budget
 
@@ -67,6 +74,7 @@ LEVEL-event cost, not per-audio-frame — state that in method prose.
 - Static dig: [`cycles-static-mop214-2026-11-25.md`](cycles-static-mop214-2026-11-25.md)
 - Qual recipe: [`qualification-fill-recipe-mop228-2026-11-25.md`](qualification-fill-recipe-mop228-2026-11-25.md)
 - Measured/qual gate: [`measured-qual-publish-gate-mop232-2026-11-25.md`](measured-qual-publish-gate-mop232-2026-11-25.md)
+- Cloud ceiling: [`host-measured-blocker-mop233-2026-11-25.md`](host-measured-blocker-mop233-2026-11-25.md)
 - Keep gate: [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
 - Keep evidence: [`usb-hw-mop230-keep-2026-11-25.md`](usb-hw-mop230-keep-2026-11-25.md)
 - Catalog gate: [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md)

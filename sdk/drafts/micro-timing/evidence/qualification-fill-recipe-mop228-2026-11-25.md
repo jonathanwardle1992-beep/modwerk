@@ -41,7 +41,8 @@ the hook; filling it later is a separate dig.
 2. `tests.evidenceRevision` will name the exact tested source commit.
 3. Cycles: static filled ([mop214](cycles-static-mop214-2026-11-25.md));
    measured stays null until ot_emu
-   ([plan](cycles-performance-plan-mop228-2026-11-25.md)).
+   ([plan](cycles-performance-plan-mop228-2026-11-25.md);
+   cloud tip blocked [mop233](host-measured-blocker-mop233-2026-11-25.md)).
 4. Screenshots: unit USB/LCD under `evidence/media/` (mop207–222) + emu
    `media/`; tutorial / black-and-white style still need publication
    listing when promoting.
