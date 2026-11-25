@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-234): Micro Timing DESKTOP ot_emu / cfmeter measured dig —
+  `cycles.measured` **12688** (793 authored ×16); load stock/module
+  longest **287.8** / **287.8** µs; ≥60 s stress **REACHED** (hangs=0).
+  Catalog still **SHUT** (qual Open); no Accept / twin / force-list /
+  Proven invent. Evidence
+  `sdk/drafts/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md`
+  + `performance.json` + TESTING / README / BUILDABILITY / octamod /
+  gates. Tip-docs only.
+
 - Docs (MOP-233): Micro Timing host measured dig **cloud ceiling** —
   tip host has no private MAIN OS / ot_emu binary / m68k-elf remix;
   `cycles.measured` / load / stress stay **null**; plan B–C remains

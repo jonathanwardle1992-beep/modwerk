@@ -75,7 +75,7 @@ JS
 | --- | --- |
 | Count | Exactly one: `processor: "coldfire"` |
 | Unit | `cycles/event` |
-| Method | Point at [`performance.json`](performance.json); static **12720** now; measured null until plan B |
+| Method | Point at [`performance.json`](performance.json); static **12720**; measured **12688** (MOP-234) |
 | Conditions | One LEVEL rewrite on MICRO T (64-step walk); MIDI/audio side; clamp endpoints |
 | Report | `TESTING.md` |
 

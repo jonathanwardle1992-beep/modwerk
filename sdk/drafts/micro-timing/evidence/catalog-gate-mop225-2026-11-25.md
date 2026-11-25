@@ -23,7 +23,7 @@ stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
 | Audio stock MICRO TIMING open | **PASS** ON GRID / `+1/384` ([mop220](usb-hw-mop220-2026-11-25.md)) |
 | MIDI stock MICRO TIMING open | **PASS** `+23/384` ([mop222](usb-hw-mop222-2026-11-25.md); tip [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md)) |
 | Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
-| ColdFire `cycles.static` | **Filled** **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured / load / stress **null** |
+| ColdFire `cycles.static` / measured | **Filled** static **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured **12688** + load/stress ([mop234](otemu-cycles-mop234-2026-11-25.md)) |
 | Keep of this package | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) — [Keep gate MOP-228](keep-publish-gate-mop228-2026-11-25.md); catalog still **SHUT** |
 | `tests.qualification` + owner review | **Not started** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); example only |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
@@ -54,17 +54,14 @@ measured/qual stamp:
 2. ~~Keep inventory/card-save + reboot persistence~~ — **PASS**
    [mop230](usb-hw-mop230-keep-2026-11-25.md) (authorized Accept; mop229
    Open-abort cited; Jon PC post-reboot tip24 + Micro Timing still in inv).
-3. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
-   ([plan mop228](cycles-performance-plan-mop228-2026-11-25.md); honesty
-   [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); cloud tip
-   **blocked** [mop233](host-measured-blocker-mop233-2026-11-25.md);
-   static alone is MOP-214). **No AFK USB** for this dig — needs
-   self-hosted DESKTOP.
+3. ~~Host ot_emu / cfmeter → measured + load / stress~~ — **PASS**
+   [mop234](otemu-cycles-mop234-2026-11-25.md) (measured **12688**;
+   load 287.8/287.8; stress REACHED).
 4. Fill `tests.qualification` per
    [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
    owner review — object stays absent until honest.
-5. Catalog pin / migration to `sdk/octabam/modules/` only after
-   measured / qual — **not** this tip. Catalog remains **SHUT**.
+5. Catalog pin / migration to `sdk/octabam/modules/` only after qual —
+   **not** this tip. Catalog remains **SHUT**.
 
 ## Docs touched
 
