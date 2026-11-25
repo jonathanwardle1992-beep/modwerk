@@ -97,3 +97,4 @@ stays **SHUT**; no queued SPOS USB dig from this tip.
 - Prior hub: [`publishability-gates-hub-mop224-2026-11-25.md`](publishability-gates-hub-mop224-2026-11-25.md)
 - Gate sheet: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-242](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242)
+- Current checklist after owner waive: [MOP-243](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243)

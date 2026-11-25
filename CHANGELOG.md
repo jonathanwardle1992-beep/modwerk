@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-243): SPOS hub honesty after Jon owner waive of jump-colour
+  publish gate — jump-colour **Unproven/waived** (not Proven); cite
+  mop219/227/242; remaining Keep / qual / catalog path honest; catalog
+  still **SHUT** until Keep/qual/pin authorized separately; tip-only; no
+  new USB fixture; no Accept invent. Evidence
+  `sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md`
+  + HARDWARE_TRAPS / TESTING / README / INVESTIGATION / catalog-gate.
 - Docs (MOP-242): SPOS hub honesty after MT distraction — restate
   Proven vs Open vs catalog **SHUT** unchanged from mop227; jump-colour
   still **Open**; tip default **park**; Jon decision for waive /

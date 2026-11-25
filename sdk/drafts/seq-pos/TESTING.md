@@ -1,5 +1,27 @@
 # Seq Pos testing
 
+### MOP-243 hub sync after jump-colour owner waive (pointer, tip-only)
+
+Jon **AUTHORIZES** owner waive of the SPOS jump-colour publish gate
+(tip-only; **not** a new USB fixture unless Jon corrects). Cite mop219
+Open fixture, mop227 decision unblock, mop242 park-vs-waive menu.
+Jump-colour **Unproven/waived** — mop219 Open fixture retained; **do not**
+invent **Proven**. Remapper+words-move **Proven** (mop167/184); stress ≥60 s
+**Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours →
+runtime **Proven**; memory tip-wired **944** (mop202); FUNC+TRACK toast
+**Proven** (mop196); `sp_len` default **16** **Proven** (mop202/203);
+`tests.qualification` **Placed** (mop197). Remaining Keep / qual / catalog
+pin path honest; catalog still **SHUT** until Keep/qual/pin authorized
+separately; no Accept invent. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243).
+Evidence:
+[`evidence/publishability-gates-hub-mop243-2026-11-25.md`](evidence/publishability-gates-hub-mop243-2026-11-25.md).
+Prior stamp:
+[MOP-242](#mop-242-hub-sync-after-mt-resume-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-242 hub sync after MT resume (pointer, tip-only)
 
 Resume SPOS after Micro Timing mop225–240 distraction. Gates unchanged from
@@ -11,7 +33,10 @@ toast **Proven** (mop196); `sp_len` default **16** **Proven** (mop202/203);
 `tests.qualification` **Placed** (mop197); jump-colour still **Open**
 blocking catalog; **no** tip-named next USB lever — tip default **park**
 (catalog **SHUT**); Jon decision for waive / authorize distinct sample /
-authorize new named protocol; catalog **SHUT**. Hub:
+authorize new named protocol; catalog **SHUT**. Historical stamp; current
+checklist:
+[MOP-243](#mop-243-hub-sync-after-jump-colour-owner-waive-pointer-tip-only).
+Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242).
 Evidence:
 [`evidence/publishability-gates-hub-mop242-2026-11-25.md`](evidence/publishability-gates-hub-mop242-2026-11-25.md).
@@ -27,12 +52,12 @@ Closeout honesty:
 
 After Micro Timing #207/#208 pin+mwrm: fix leftover SPOS limitation that
 still said mop209 SAMPLE/PTCH mute-isolation tip was **pending USB**.
-USB path already ran (mop211/216/219/223); mop242 is current hub (after mop227) —
-jump-colour **Open**; catalog **SHUT**; no tip-named next USB lever; no
-Accept / Proven invent. Evidence:
+USB path already ran (mop211/216/219/223); mop243 is current hub (after
+mop242 waive) — jump-colour **Unproven/waived**; catalog **SHUT**; no
+tip-named next USB lever; no Accept / Proven invent. Evidence:
 [`evidence/publish-closeout-honesty-mop241-2026-11-25.md`](evidence/publish-closeout-honesty-mop241-2026-11-25.md).
 Prior stamp: [MOP-242](#mop-242-hub-sync-after-mt-resume-pointer-tip-only).
-Current hub remains mop242 (park / SHUT).
+Current hub: [MOP-243](#mop-243-hub-sync-after-jump-colour-owner-waive-pointer-tip-only).
 
 ### MOP-227 hub sync after SLICE/STRT consumed (pointer, tip-only)
 
@@ -46,7 +71,7 @@ toast **Proven** (mop196); `sp_len` default **16** **Proven** (mop202/203);
 `tests.qualification` **Placed** (mop197); jump-colour still **Open**
 blocking catalog; **no** tip-named next USB lever (owner decision unblock
 only); catalog **SHUT**. Historical stamp; current checklist:
-[MOP-242](#mop-242-hub-sync-after-mt-resume-pointer-tip-only).
+[MOP-243](#mop-243-hub-sync-after-jump-colour-owner-waive-pointer-tip-only).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227).
 Evidence:

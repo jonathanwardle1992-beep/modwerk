@@ -551,6 +551,8 @@ hub honesty after SLICE/STRT consumed (no next USB lever; decision unblock)
 [MOP-227](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227);
 hub honesty after MT resume (park vs Jon decision; catalog SHUT)
 [MOP-242](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242);
+hub honesty after jump-colour owner waive (Unproven/waived; Keep/qual/pin still SHUT)
+[MOP-243](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243);
 tip closeout honesty (pending-USB limitation fixed; still Open/SHUT)
 [MOP-241](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md);
 catalog still **SHUT**).

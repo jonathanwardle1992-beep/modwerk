@@ -86,4 +86,5 @@ Until one of those lands: jump-colour stays **Open**; catalog stays
 - Prior hub: [`publishability-gates-hub-mop224-2026-11-25.md`](publishability-gates-hub-mop224-2026-11-25.md)
 - Gate sheet: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-227](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227)
+- Current checklist after owner waive: [MOP-243](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243)
 - Current hub honesty (after MT resume): [MOP-242](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242)

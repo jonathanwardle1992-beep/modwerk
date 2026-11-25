@@ -43,7 +43,10 @@ hub honesty after mop219 (`slice-strt-mute-isolation` / mop223 protocol
 **consumed**; **no** tip-named next USB lever; owner decision unblock only;
 catalog still **SHUT**) + **MOP-242** hub honesty after MT distraction
 (same Proven/Open as mop227; tip default **park**; Jon decision for waive /
-authorize; catalog still **SHUT**).
+authorize; catalog still **SHUT**) + **MOP-243** hub honesty after Jon
+owner waive of jump-colour (jump-colour **Unproven/waived** — not Proven;
+remaining Keep / qual / catalog pin still need separate auth; catalog still
+**SHUT**; tip-only; no new USB fixture; no Accept invent).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
@@ -65,7 +68,8 @@ Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 | FUNC+TRACK toast pages | USB **Proven** ([mop196](usb-toasts-prove-mop196-2026-11-25.md) — `T1 SPOS 127` / `T1 SPOS OFF`; tip wire [mop195](toast-tip-wire-mop195-2026-11-25.md); prior miss/stall [mop175](usb-toasts-miss-mop175-2026-11-24.md) / [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) / [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | **Proven** ([mop188](playmodes-runtime-mop188-2026-11-24.md) tip + [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB — inventory dual; remapper match; PMTR **37**; words unique **25**); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); recipe [mop183](playmodes-runtime-mop183-2026-11-24.md) |
 | `tests.qualification` filled + owner review | **Placed** ([mop197](qualification-place-mop197-2026-11-25.md)) — cycles + functional + memory tip-wired **944** (mop202; mop195 **908** / mop192 **372** lineage) + toast Proven mop196; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
-| Jump-colour under address mode | Still **Open** ([mop242](publishability-gates-hub-mop242-2026-11-25.md) hub after MT — tip default **park**; Jon decision for waive / authorize; [mop227](publishability-gates-hub-mop227-2026-11-25.md); [mop219](usb-jump-colour-open-mop219-2026-11-25.md) SLICE/STRT USB S0≈S15 `slice-strt-mute-isolation` after [mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) protocol **consumed** / [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md) `shared-Flex-attr-lock` / [mop211](usb-jump-colour-open-mop211-2026-11-25.md) PTCH S0≈S15; mop209 remapper-colour **not** reached; [mop203](usb-jump-colour-open-mop203-2026-11-25.md) toast+len OK / C≈D; LEVEL/filter exhausted; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md); mop201 `sp_len=0`; tip init [mop202](sp-len-init-tip-mop202-2026-11-25.md); mop199 C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md); mop157 peaks near-null cited) |
+| Jump-colour under address mode | **Unproven/waived** ([mop243](publishability-gates-hub-mop243-2026-11-25.md) owner waive — not Proven; [mop242](publishability-gates-hub-mop242-2026-11-25.md) park-vs-waive menu; [mop227](publishability-gates-hub-mop227-2026-11-25.md); [mop219](usb-jump-colour-open-mop219-2026-11-25.md) SLICE/STRT USB S0≈S15 `slice-strt-mute-isolation` Open fixture retained after [mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) protocol **consumed** / [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md) `shared-Flex-attr-lock` / [mop211](usb-jump-colour-open-mop211-2026-11-25.md) PTCH S0≈S15; mop209 remapper-colour **not** reached; [mop203](usb-jump-colour-open-mop203-2026-11-25.md) toast+len OK / C≈D; LEVEL/filter exhausted; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md); mop201 `sp_len=0`; tip init [mop202](sp-len-init-tip-mop202-2026-11-25.md); mop199 C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md); mop157 peaks near-null cited) |
+| Keep of Seq Pos / qual pin-bound review / catalog pin | Still need **separate** Jon authorization — catalog **SHUT** until then |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
@@ -73,7 +77,7 @@ bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
 **Proven** (mop184). Memory **Measured** (mop192/195). SETUP label Proven
 ≠ toast USB Proven ≠ filled example ≠ filled `tests.qualification` in the
 manifest ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-242](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-243](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -155,10 +159,11 @@ still **Open**; catalog still **SHUT**).
    [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB; published
    0.1.1 `.mwrm` still Detours; recipe
    [mop183](playmodes-runtime-mop183-2026-11-24.md).
-5. Jump-colour under address mode — still **Open**
-   ([mop242](publishability-gates-hub-mop242-2026-11-25.md) — tip default
-   **park**; Jon decision for waive / authorize;
-   [mop227](publishability-gates-hub-mop227-2026-11-25.md);
+5. Jump-colour under address mode — **Unproven/waived**
+   ([mop243](publishability-gates-hub-mop243-2026-11-25.md) owner waive —
+   not Proven; mop219 Open fixture retained;
+   [mop242](publishability-gates-hub-mop242-2026-11-25.md) /
+   [mop227](publishability-gates-hub-mop227-2026-11-25.md) decision path;
    [mop219](usb-jump-colour-open-mop219-2026-11-25.md) SLICE/STRT USB S0≈S15
    `slice-strt-mute-isolation` after
    [mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) protocol
@@ -167,9 +172,10 @@ still **Open**; catalog still **SHUT**).
    PTCH S0≈S15; mop209 remapper-colour **not** reached;
    [mop203](usb-jump-colour-open-mop203-2026-11-25.md)
    toast+len OK / C≈D; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md);
-   mop157 cited). Do **not** invent a dig or re-run exhausted fixtures.
-6. Catalog pin / migration — only after remaining honesty gaps; never
-   force-list.
+   mop157 cited). Do **not** invent Proven or a dig.
+6. Keep of Seq Pos / qualification pin-bound owner review / catalog pin —
+   each needs **separate** Jon authorization; never force-list; no Accept
+   invent.
 
 Audible fixture retained:
 [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md).
@@ -183,7 +189,7 @@ Audible fixture retained:
   MOP-186 / MOP-187 / MOP-188 / MOP-189 / MOP-190 / MOP-191 / MOP-192 /
   MOP-193 / MOP-194 / MOP-195 / MOP-196 / MOP-197 / MOP-198 / MOP-199 /
   MOP-200 / MOP-201 / MOP-202 / MOP-203 / MOP-209 / MOP-211 / MOP-216 /
-  MOP-219 / MOP-223 / MOP-224 / MOP-227 / **MOP-242**)
+  MOP-219 / MOP-223 / MOP-224 / MOP-227 / MOP-242 / **MOP-243**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.
