@@ -1,5 +1,14 @@
 # Seq Pos testing
 
+### MOP-211 jump-colour SAMPLE/PTCH USB (Open fixture)
+
+Keep tip24. Tip twin + tip remapper/`97de37e6…`; dial-max **37** (audio
+LFO SETUP after MIDI off). Extreme PTCH TRIG1/− vs TRIG16/+ attempted;
+stock mute-isolation **S0≈S15** (envCorr **0.99999**) → abort before
+SPOS C/D per mop209. Jump-colour still **Open** (fixture); remapper OK.
+Undo `[]`. No Accept. Catalog **SHUT**. ASK JON PC. Evidence:
+[`evidence/usb-jump-colour-open-mop211-2026-11-25.md`](evidence/usb-jump-colour-open-mop211-2026-11-25.md).
+
 ### MOP-209 jump-colour stronger fixture tip (Open)
 
 Tip-only after mop203 C≈D Open (`sp_len=16` + toast bound; remapper OK):
@@ -10,7 +19,7 @@ still **Open**; catalog **SHUT**. Evidence:
 [`evidence/jump-colour-fixture-tip-mop209-2026-11-25.md`](evidence/jump-colour-fixture-tip-mop209-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209).
-**No twin / Accept / force-list**; no invented Proven.
+**No twin / Accept / force-list**; no invented Proven. Ran as MOP-211 USB.
 
 ### MOP-203 jump-colour USB re-prove (Open)
 
