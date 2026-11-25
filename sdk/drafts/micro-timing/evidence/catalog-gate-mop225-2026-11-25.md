@@ -24,7 +24,7 @@ stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
 | MIDI stock MICRO TIMING open | **PASS** `+23/384` ([mop222](usb-hw-mop222-2026-11-25.md); tip [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md)) |
 | Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
 | ColdFire `cycles.static` | **Filled** **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured / load / stress **null** |
-| Keep of this package | **Open** — [Keep publish gate MOP-228](keep-publish-gate-mop228-2026-11-25.md) |
+| Keep of this package | Inventory/card-save **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md)); reboot persistence **PENDING** — [Keep gate MOP-228](keep-publish-gate-mop228-2026-11-25.md) |
 | `tests.qualification` + owner review | **Not started** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); example only |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
@@ -55,13 +55,11 @@ qualification still Open. Do not force-list. Current Keep stamp:
 3. Fill `tests.qualification` per
    [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
    owner review — object stays absent until honest.
-4. **Authorized** Keep of the tip-matched package —
-   [protocol mop228](protocol-mop228-keep-usb-2026-11-25.md) /
-   [Keep gate](keep-publish-gate-mop228-2026-11-25.md). Tip-only AFK
-   must not Accept. USB [mop229](usb-hw-mop229-2026-11-25.md): tip24
-   PASS; Keep still **Open** (Accept not authorized).
-5. Catalog pin / migration to `sdk/octabam/modules/` only after the
-   above — **not** this tip.
+4. Keep inventory/card-save — **PASS**
+   [mop230](usb-hw-mop230-keep-2026-11-25.md) (authorized Accept; mop229
+   Open-abort cited). Reboot persistence still **PENDING** Jon PC.
+5. Catalog pin / migration to `sdk/octabam/modules/` only after reboot
+   persistence + measured / qual — **not** this tip.
 
 ## Docs touched
 
