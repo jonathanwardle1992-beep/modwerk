@@ -58,7 +58,7 @@
       "screen:TRACK TRIG EDIT"
     ],
     "limitations": [
-      "OS 1.40C. The reported pass is a private MICRO T9 card, not a build of this package. USB Keep/Undo is untested. Headless ot_emu captured TRACK TRIG EDIT only, from a private image built before commit 13d33940.",
+      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25) with mid-trial MICRO T on grid; Keep and LEVEL offset / MIDI-side LCD still open. Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
       "One byte is kept per bank, the pattern on the screen, and track. Audio and MIDI share it. It is battery RAM, so power-off clears it. It is not stored in the project. Rewritten trigs stay in the pattern.",
       "The next LEVEL turn sets all 64 steps, including empty ones. An individual trig edit does not move the row."
     ]
@@ -107,9 +107,9 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This package has not been flashed or tried over USB.",
+    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip's private package was USB Undo'd (MOP-25) with mid-trial MICRO T / MT1:ON GRID; LEVEL offset / MIDI-side LCD and Keep remain open (MOP-206 protocol).",
     "hardwareStatus": "reported",
-    "evidenceRevision": "3220ad034c7c55a356ee8ab1d7118495d85ec279",
+    "evidenceRevision": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
     "gates": [
       "modules/micro-timing/verify.py"
     ]

@@ -577,8 +577,12 @@ both counts at five left REC.TRG outside it on early private cards. LEVEL
 must write only the side the MIDI button selects (audio or MIDI), and the
 lane cursor must sit on the centre mark when the value is on grid. Reported
 from private MICRO T card iterations (pass on MICRO T9,
-`be88f199…`), not yet as a USB trial of the `sdk/drafts/micro-timing`
-package.
+`be88f199…`). USB Undo of the `sdk/drafts/micro-timing` private package
+`53a3e55d…` (MOP-25) showed mid-trial MICRO T / `MT1:ON GRID` on a twin;
+LEVEL offset fraction and MIDI-side write separation are still open — tip
+sheet
+[`sdk/drafts/micro-timing/evidence/protocol-mop206-level-offset-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop206-level-offset-usb-2026-11-25.md)
+(MOP-206; Undo-only; catalog shut; Jon PC done — prove after tip24 idle).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
