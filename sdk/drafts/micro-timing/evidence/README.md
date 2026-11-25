@@ -18,6 +18,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | `protocol-mop212-shape-b-usb-2026-11-25.md` | Tip sheet that MOP-215 ran |
 | `usb-hw-mop215-2026-11-25.md` | MOP-215: Shape B ON GRID→MIDI LEVEL+ PASS; trig separation Open |
 | `media/hw-shapeB-*-mop215.png` | Unit USB/LCD: TRACK +23 / ON GRID / MIDI ON GRID / MIDI +23 |
+| `protocol-mop217-trig-byte-usb-2026-11-25.md` | Tip sheet for next USB: stock MICRO TIMING field 0 vs 2 |
 | `media/` | Unit USB/LCD PNGs + capture provenance (not `ot_emu`) |
 
 `../media/` already holds headless emulator frames only. `../BUILDABILITY.md`

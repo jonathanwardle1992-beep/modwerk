@@ -131,3 +131,9 @@ fill `performance.json` measured fields, forge Keep, or list
   [`protocol-mop208-midi-side-usb-2026-11-25.md`](protocol-mop208-midi-side-usb-2026-11-25.md)
 - mop210 Shape A PASS / Shape B Open:
   [`usb-hw-mop210-2026-11-25.md`](usb-hw-mop210-2026-11-25.md)
+
+## Follow-up
+
+Shape B closed by MOP-215. Trig-byte audio/MIDI remains Open — next USB:
+[`protocol-mop217-trig-byte-usb-2026-11-25.md`](protocol-mop217-trig-byte-usb-2026-11-25.md)
+(GRID RECORDING + hold written TRIG + LEFT/RIGHT).
