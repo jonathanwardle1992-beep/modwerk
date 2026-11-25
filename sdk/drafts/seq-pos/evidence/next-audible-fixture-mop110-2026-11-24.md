@@ -95,7 +95,11 @@ Optional dbg (twin-diagnostic only, not a publish gate): base
 Prefer a **single-track pattern with clearly distinct steps** (different
 locks / samples / LEVEL per step) where changing SPOS is heard as a jump
 to a different step body vs the stock marching playhead — not a mute gate
-and not a PROB drop counter.
+and not a PROB drop counter. **Jump-colour C/D** (mop199 Open → mop200 tip
+dig): park toast-bound `Tn SPOS 0` vs `Tn SPOS 127` on engineered step **0**
+vs **len−1** bodies; peek `sp_len`; envCorr≈1 on mop199’s project is a
+fixture stall, not a remapper miss — see
+[`jump-colour-tip-dig-mop200-2026-11-25.md`](jump-colour-tip-dig-mop200-2026-11-25.md).
 
 1. Keep-safe inventory check; tip-matched `seq-pos` package only (or MWMS
    that still leaves SPOS as the exercised lever). For coexistence peeks,

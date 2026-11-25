@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-200): SPOS jump-colour tip dig after mop199 USB Open (C≈D
+  envCorr ≈1; words moved) — remapper path found (Play Modes 40 → SPOS 50
+  `sp_ev_audio_step` → `sp_map`); **no** clear code fix; stall =
+  fixture/project step-body non-separation; next USB fixture documented.
+  Jump-colour still **Open**; catalog still **SHUT**. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-200 remaining-gate) + draft
+  seq-pos evidence / catalog-gate / TESTING / CHANGELOG. Tip-docs only; no
+  USB twin / Accept / catalog force-list; no invented Proven.
+
 - Docs (MOP-198): hub sync SPOS publishability gates after mop197
   `tests.qualification` **Placed** (#167) + mop196 FUNC+TRACK toast USB
   **Proven** (#166) — remapper+words-move **Proven** (mop167/184); stress

@@ -523,6 +523,10 @@ toast USB Proven
 [MOP-197](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
 hub sync after qualification place
 [MOP-198](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198);
+jump-colour USB Open
+[MOP-199](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-open-mop-199);
+jump-colour tip dig (fixture stall)
+[MOP-200](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-tip-dig-mop-200);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

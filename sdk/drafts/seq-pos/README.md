@@ -22,10 +22,11 @@ measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
-`lagsBehind`); jump-colour still **Open**);
+`lagsBehind`); jump-colour still **Open** — mop199 C≈D; mop200 tip dig
+stall + next USB);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-200](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path

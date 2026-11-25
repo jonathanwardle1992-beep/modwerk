@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-200 jump-colour tip dig (stall + next USB)
+
+Tip-only after mop199 C≈D Open: remapper path Play Modes 40 → SPOS 50
+`sp_ev_audio_step` → `sp_map` (tip-matched Proven mop167); **no** clear
+firmware fix. Stall = fixture/project non-separation. Jump-colour still
+**Open**; catalog **SHUT**. Next USB: distinct step 0 vs len−1 bodies;
+toast `Tn SPOS 0` / `127`; peek `sp_len`. Evidence:
+[`evidence/jump-colour-tip-dig-mop200-2026-11-25.md`](evidence/jump-colour-tip-dig-mop200-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-tip-dig-mop-200).
+**No twin / Accept / force-list**; no invented Proven.
+
 ### MOP-199 jump-colour USB dig (Open)
 
 Keep tip24. Tip twin `775d9322…` tip remapper `4ef940ac7942` + tip dual.

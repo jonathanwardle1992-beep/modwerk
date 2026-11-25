@@ -10,7 +10,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
 | `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-198**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop196 FUNC+TRACK toast USB **Proven**; mop197 `tests.qualification` **Placed**; mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; memory tip-wired **908**; jump-colour Open; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-200**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop196 FUNC+TRACK toast USB **Proven**; mop197 `tests.qualification` **Placed**; mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; memory tip-wired **908**; mop199 jump-colour USB Open; mop200 tip dig (fixture stall); pin still **SHUT** |
+| `jump-colour-tip-dig-mop200-2026-11-25.md` | MOP-200: tip dig after mop199 C≈D — remapper path found; no clear code fix; next USB fixture; catalog **SHUT** |
 | `qualification-place-mop197-2026-11-25.md` | MOP-197: tip place complete `tests.qualification` after toast Proven + memory 908; publication parse OK; Keep tip24 free; catalog **SHUT**; no Accept |
 | `qualification-memory-mop192-2026-11-24.md` | MOP-192: tip-only linked measure — image **336** + bss **36** = **372**; Detours omitted (sites 0); filled example memory; object still absent; Keep tip24; no Accept |
 | `toast-tip-wire-mop195-2026-11-25.md` | MOP-195: tip toast wire — `sp_level`/`sp_off` + `module_key`/`module_enc`; nm shows symbols; package **848**/**60** = **908**; USB re-proved mop196; no Accept |
@@ -85,7 +86,9 @@ prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishabi
 [MOP-195](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195);
 [MOP-196](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196);
 [MOP-197](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
-current [MOP-198](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
+[MOP-198](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198);
+[MOP-199](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-open-mop-199);
+current [MOP-200](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-tip-dig-mop-200).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)

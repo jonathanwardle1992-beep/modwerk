@@ -169,7 +169,8 @@ no behaviour change in this tip.
 - Published standalone Play Modes 0.1.1 `.mwrm` still Detours
   (`lagsBehind` 0.2.1) after tip-recipe `runtime.json` land + USB dual
   **Proven** (mop188 / mop189; recipe mop183).
-- Jump-colour under address mode — still **Open** (mop157 peaks near-null).
+- Jump-colour under address mode — still **Open** (mop199 C≈D; mop200 tip
+  dig: remapper path OK, fixture stall + next USB; mop157 peaks near-null).
 
 ## Open questions
 
