@@ -523,18 +523,23 @@ prior gates **Proven** — remapper+words-move (mop167/184), stress ≥60 s
 blocking catalog; `sdk/catalog.json` absent. Historical stamp; current
 [MOP-201](#spos-jump-colour-usb-fixture-open-mop-201).
 
+**MOP-202 honesty (tip wire after mop201 `sp_len=0`; Keep tip24; no twin /
+Accept):** `sp_len` `.data` default 16 + arm-path ensure; package **944**.
+Jump-colour still **Open** until USB re-prove. Catalog **SHUT**. Current
+checklist: [MOP-202](#spos-sp-len-usb-init-tip-mop-202).
+
 **MOP-201 honesty (Keep-safe USB engineered jump-colour fixture; Keep tip24;
 Undo `[]`; no Accept):** Tip twin tip remapper + tip dual; TRIG locks;
 toast-bind `127` OK / `0` partial; peek `sp_len[0]=0` → `sp_map` follows
 stock; WAV C≈D (envCorr ≈1) → jump-colour still **Open**. Catalog **SHUT**.
-ASK JON PC. Current checklist:
-[MOP-201](#spos-jump-colour-usb-fixture-open-mop-201).
+ASK JON PC. Historical stamp; tip fix
+[MOP-202](#spos-sp-len-usb-init-tip-mop-202).
 
 **MOP-200 honesty (tip dig after mop199 C≈D; Keep tip24; no twin / Accept):**
 Remapper path found (Play Modes 40 → SPOS 50 → `sp_map`); **no** clear code
 fix — fixture/project stall + next USB. Jump-colour still **Open**. Catalog
 **SHUT**. Historical stamp; current checklist:
-[MOP-201](#spos-jump-colour-usb-fixture-open-mop-201).
+[MOP-202](#spos-sp-len-usb-init-tip-mop-202).
 
 **MOP-199 honesty (Keep-safe USB jump-colour dig; Keep tip24; Undo `[]`; no
 Accept):** Tip twin tip remapper + tip dual; WAV C (SPOS low) ≈ D (SPOS high)
@@ -1793,7 +1798,8 @@ Evidence:
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall [MOP-175](#spos-functrack-toast-usb-miss-mop-175) / [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) / [MOP-194](#spos-functrack-toast-alt-stall-mop-194)) |
 | Standalone Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) tip + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) USB (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
-| Jump-colour under address mode | Still **Open** [MOP-201](#spos-jump-colour-usb-fixture-open-mop-201) (`sp_len=0`; C≈D); mop199 C≈D; tip dig [MOP-200](#spos-jump-colour-tip-dig-mop-200) |
+| Jump-colour under address mode | Still **Open** [MOP-201](#spos-jump-colour-usb-fixture-open-mop-201) (`sp_len=0`; C≈D); tip init [MOP-202](#spos-sp-len-usb-init-tip-mop-202) landed — USB re-prove pending; mop199 C≈D; tip dig [MOP-200](#spos-jump-colour-tip-dig-mop-200) |
+| Memory integers | Tip-wired **944** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) (mop195 **908** / mop192 **372** lineage) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
@@ -1803,7 +1809,7 @@ remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102
 hub [MOP-161](#ordered-remaining-audible-levers) /
 [MOP-162](#catalog-gate-checklist-mop-113);
 current remaining-gate stamp
-[MOP-201](#spos-jump-colour-usb-fixture-open-mop-201).
+[MOP-202](#spos-sp-len-usb-init-tip-mop-202).
 Eligibility fill path after this tip:
 [MOP-168](#spos-qualification-stub-fill-path-mop-168).
 SETUP provenance recipe:
@@ -2183,6 +2189,7 @@ no init subscribe) → `sp_map` `.follow` stock playhead → WAV C≈D
 (envCorr **0.99977**). Jump-colour still **Open**. Do **not** invent
 Proven. Undo `[]`. ASK JON PC. Catalog **SHUT**. Evidence:
 [`usb-jump-colour-open-mop201-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md).
+Tip fix: [MOP-202](#spos-sp-len-usb-init-tip-mop-202).
 
 | Gate | Status after mop201 |
 | --- | --- |
@@ -2195,6 +2202,31 @@ Proven. Undo `[]`. ASK JON PC. Catalog **SHUT**. Evidence:
 tip [MOP-200](#spos-jump-colour-tip-dig-mop-200);
 mop199 [mop199](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
+### SPOS sp_len USB init tip (MOP-202)
+
+Tip wire after [MOP-201](#spos-jump-colour-usb-fixture-open-mop-201)
+peeked `sp_len[0]=0`. Move `sp_len` into `.data` with default **16**
+(trig-prob pattern; no site-event for `sp_dest_audio_init`);
+`sp_on_store` / `sp_level` ensure len when still 0. Tip package image
+**892** + bss **52** = **944**. Remapper / dual-install /
+`module_key`/`module_enc` / contribute order **unchanged**. Jump-colour
+still **Open** until USB re-prove. Do **not** invent Proven. Catalog
+**SHUT**. No twin / Accept / lifecycle / force-list. Evidence:
+[`sp-len-init-tip-mop202-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/sp-len-init-tip-mop202-2026-11-25.md).
+
+| Gate | Status after mop202 |
+| --- | --- |
+| Tip `sp_len` default 16 on USB image | **Landed** (this tip) |
+| Jump-colour under address mode | Still **Open** — USB re-prove pending |
+| Tip remapper / dual / words-move / toast / qual | Unchanged **Proven** / **Placed** |
+| Memory integers | **Re-counted tip-only** — **944** |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+**Sources:** mop201
+[mop201](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+hub remaining-gate table above.
 
 ### SPOS publishability gates after qualification place (MOP-198)
 
