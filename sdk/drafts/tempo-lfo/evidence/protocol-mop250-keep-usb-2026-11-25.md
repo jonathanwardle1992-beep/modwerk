@@ -21,11 +21,10 @@ binds those published rules to Tempo LFO **without inventing that Keep
 already ran** and **without inventing Accept authorization**.
 
 **Accept auth (25 Nov 2026 Europe/London):** Jon authorized Accept /
-`device_keep` for **TEMPO Keep only**. That session's USB dig was
-**parked** before audible PASS ([mop251 park](usb-park-mop251-2026-11-25.md)),
-so Keep was **not** executed. Do **not** invent Keep PASS from the auth
-alone. Reconfirm Accept if resuming in a later session without that
-authorization in scope. Never use `device lifecycle` accident paths.
+`device_keep` for **TEMPO Keep only**. Keep inventory **PASS** after
+audible ([mop253](usb-hw-mop253-keep-2026-11-25.md)); reboot persistence
+still needs Jon PC. Never use `device lifecycle` accident paths. Do **not**
+invent catalog from Keep alone.
 
 ## Envelope (authorized Keep session only)
 
