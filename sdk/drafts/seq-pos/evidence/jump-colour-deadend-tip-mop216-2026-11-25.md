@@ -89,4 +89,6 @@ USB protocol tip for this exit lever:
 - Toast+len OK / C≈D: [`usb-jump-colour-open-mop203-2026-11-25.md`](usb-jump-colour-open-mop203-2026-11-25.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216)
-- Current: [MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223)
+- Hub: [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216)
+- Protocol tip: [MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223)
+- Current hub honesty: [MOP-224](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224)

@@ -3,6 +3,18 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-224)
+
+- Tip-docs hub honesty after mop216 jump-colour dead-end: consolidate
+  remaining publishability gates vs catalog **SHUT** — remapper+words-move
+  **Proven**; stress **Proven**; SETUP **Proven**; Play Modes runtime
+  **Proven**; memory tip-wired **944**; FUNC+TRACK toast **Proven**
+  (mop196); `sp_len` default **16** **Proven** (mop202/203);
+  `tests.qualification` **Placed** (mop197); jump-colour still **Open**
+  (`shared-Flex-attr-lock`; SLICE/STRT exit). No twin / Accept /
+  force-list; no invented Proven. Hub MOP-224; evidence
+  `publishability-gates-hub-mop224-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-223)
 
 - Tip protocol after mop216 `shared-Flex-attr-lock` dead-end: land Keep-safe
@@ -24,6 +36,7 @@ added when the module is catalog-listed.
   still **Open**; catalog **SHUT**. No twin / Accept / force-list; no
   invented Proven. Hub MOP-216; evidence
   `jump-colour-deadend-tip-mop216-2026-11-25.md`. Protocol tip: MOP-223.
+  Current hub honesty: MOP-224.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-211)
 

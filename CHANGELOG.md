@@ -20,6 +20,15 @@
   no Accept / twin / force-list / Proven invent. Next USB still MOP-221
   MIDI stock after Keep tip24 confirm.
 
+- Docs (MOP-224): hub honesty SPOS publishability gates after mop216
+  jump-colour dead-end — toast **Proven** (mop196); `sp_len` **16**
+  **Proven** (mop202/203); jump-colour still **Open**
+  (`shared-Flex-attr-lock`; SLICE/STRT exit); catalog still **SHUT**
+  (never force-list). Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`
+  (MOP-224 stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate /
+  evidence / TESTING / CHANGELOG. Tip-docs only; no USB twin / Accept;
+  no invented Proven.
+
 - Tip (MOP-206): Micro Timing tip readiness vs mop25 ceiling — honesty
   sync after MOP-25 USB Undo (README / manifest / octamod limitations),
   `BUILDABILITY.md` (Detour-only CF_PATCH → no forged `runtime.json`),

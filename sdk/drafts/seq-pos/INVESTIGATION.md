@@ -113,7 +113,7 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-198). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-224). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
@@ -125,10 +125,11 @@ ColdFire cycles **Filled (emulator)** (`static`/`measured` **752**
 mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181 /#152).
 Play Modes Detours → `runtime.json` **Proven** mop188 tip + mop189 USB
 (published 0.1.1 `.mwrm` still Detours / `lagsBehind`). SETUP PMTR=SPOS
-label **Proven** mop172; FUNC+TRACK toast USB **Proven** mop196. Catalog
-still **SHUT** (jump-colour gap; mop223 SLICE/STRT USB protocol tip after
-mop216 `shared-Flex-attr-lock`; mop211 S0≈S15 abort C/D; mop203 toast+len
-OK / C≈D; mop209 SAMPLE/PTCH tip cited; drafts-only). See
+label **Proven** mop172; FUNC+TRACK toast USB **Proven** mop196; `sp_len`
+default **16** **Proven** mop202/203. Catalog still **SHUT** (jump-colour
+gap; mop211 S0≈S15 abort C/D; mop216 `shared-Flex-attr-lock` dead-end + mop223 SLICE/STRT protocol +
+SLICE/STRT exit; mop203 toast+len OK / C≈D; mop209 SAMPLE/PTCH tip cited;
+hub honesty mop224 (after mop223 protocol); drafts-only). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
@@ -169,7 +170,7 @@ no behaviour change in this tip.
 @ `0x4000`). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
-  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-198.
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-224.
 - ~~FUNC+TRACK toast USB pages~~ — **Proven** mop196 after tip wire mop195
   (SETUP Proven mop172; prior miss/stall mop175/185/194 cited).
 - Published standalone Play Modes 0.1.1 `.mwrm` still Detours
