@@ -7,7 +7,8 @@ Accept / lifecycle / `sdk/catalog.json` force-list from this note. Do
 Lineage: mop25 USB Undo → mop206 tip → mop207 LEVEL ±offset **PASS** →
 mop208 tip → mop210 Shape A **PASS** → mop212 tip → mop214
 `cycles.static` → mop215 Shape B **PASS** → mop217 tip → mop220 audio
-stock open **PASS** → mop221 MIDI stock tip → **this honesty sheet**.
+stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
+**PASS** + field 0 vs 2 **PASS** → **this honesty sheet** (still SHUT).
 
 ## Why catalog stays closed
 
@@ -20,16 +21,16 @@ stock open **PASS** → mop221 MIDI stock tip → **this honesty sheet**.
 | MIDI Shape A LEVEL− | **PASS** `+23/384` → `-23/384` ([mop210](usb-hw-mop210-2026-11-25.md)) |
 | MIDI Shape B ON GRID → LEVEL+ | **PASS** → `+23/384` ([mop215](usb-hw-mop215-2026-11-25.md)) |
 | Audio stock MICRO TIMING open | **PASS** ON GRID / `+1/384` ([mop220](usb-hw-mop220-2026-11-25.md)) |
-| MIDI stock MICRO TIMING open | **Open** — tip sheet [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md); hardware not claimed |
-| Trig-byte field 0 vs 2 separation | **Open** until MIDI page opens (same mop221 sheet) |
+| MIDI stock MICRO TIMING open | **PASS** `+23/384` ([mop222](usb-hw-mop222-2026-11-25.md); tip [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md)) |
+| Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
 | ColdFire `cycles.static` | **Filled** **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured / load / stress **null** |
 | Keep of this package | **Open** |
 | `tests.qualification` + owner review | **Not started** (example only) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
-LEVEL+Shape LCD PASSes and audio stock open are **not** a catalog pin.
-Static cycles are **not** measured Proven. MIDI stock / trig separation
-stay Open parts. Do not force-list.
+LEVEL+Shape LCD PASSes and stock MICRO TIMING opens are **not** a catalog
+pin. Static cycles are **not** measured Proven. Keep / measured /
+qualification still Open. Do not force-list.
 
 ## Shared session traps (still required)
 
@@ -45,9 +46,8 @@ stay Open parts. Do not force-list.
 
 ## Honest next publication steps
 
-1. Keep tip24 confirm (ASK JON PC if twin still on RAM) → Undo twin →
-   run [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md) MIDI stock
-   MICRO TIMING open + field 2.
+1. ~~MIDI stock MICRO TIMING open + field 2~~ — **PASS**
+   [mop222](usb-hw-mop222-2026-11-25.md).
 2. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
    (static alone is MOP-214).
 3. Fill `tests.qualification` from the example with real numbers +

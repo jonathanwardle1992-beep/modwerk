@@ -142,10 +142,11 @@ stays **SHUT**.
 
 ## After hardware
 
-Write `usb-hw-mop221-YYYY-MM-DD.md` + frames under `evidence/media/` with
-provenance. Update `TESTING.md` with what was actually observed. Do **not**
-fill `performance.json` measured fields, forge Keep, or list
-`sdk/catalog.json`.
+USB consumer: [`usb-hw-mop222-2026-11-25.md`](usb-hw-mop222-2026-11-25.md)
+— MIDI stock MICRO TIMING open **PASS** (+23/384); field 0 vs 2 **PASS**.
+Write frames under `evidence/media/` with provenance. Update `TESTING.md`
+with what was actually observed. Do **not** fill `performance.json`
+measured fields, forge Keep, or list `sdk/catalog.json`.
 
 ## Out of scope this tip / this sheet
 
