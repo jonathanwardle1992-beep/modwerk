@@ -4,7 +4,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
-| `host-measured-blocker-mop233-2026-11-25.md` | MOP-233: cloud tip cannot run ot_emu/cfmeter; measured nulls retained |
+| `otemu-cycles-mop234-2026-11-25.md` | MOP-234: DESKTOP ot_emu PC-watch measured **12688** + cfmeter load/stress |
+| `host-measured-blocker-mop233-2026-11-25.md` | MOP-233: cloud tip cannot run ot_emu/cfmeter (superseded for numbers by mop234) |
 | `measured-qual-publish-gate-mop232-2026-11-25.md` | MOP-232: Proven vs Open after Keep PASS; measured/qual blockers; no new USB |
 | `keep-publish-gate-mop228-2026-11-25.md` | MOP-228: Keep vs Proven / Open; what Keep of this package requires |
 | `protocol-mop228-keep-usb-2026-11-25.md` | Authorized Keep / `device_keep` USB protocol (not AFK Undo) |
@@ -13,7 +14,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent; retarget mop232) |
 | `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 (host ot_emu; retarget mop232) |
 | `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep PASS mop230; measured/qual → mop232 |
-| `performance.json` | ColdFire `schema: 1` — **static 12720** (MOP-214); measured / load / stress still null (mop233 cloud ceiling) |
+| `performance.json` | ColdFire `schema: 1` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234); budget null; catalog **SHUT** |
 | `cycles-static-mop214-2026-11-25.md` | MOP-214 object-dump LEVEL walk + honest ot_emu/cfmeter stall |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
 | `usb-hw-mop25-2026-11-23.md` | MOP-25: private `53a3e55d…` Undo + mid-trial MICRO T on grid |
@@ -40,11 +41,11 @@ explains private package rebuild and why there is no `runtime.json`
 (Detour-only CF_PATCH). Catalog-gate honesty (MOP-225): LEVEL+Shape LCD
 **PASS**; audio + MIDI stock MICRO TIMING open **PASS**; field 0 vs 2
 **PASS** (mop222); `cycles.static` filled. Keep Accept + reboot **PASS**
-(mop230). Measured/qual publish gate (MOP-232): measured / load / stress
-+ `tests.qualification` still block promotion — Keep PASS ≠ measured /
-qual place. Cloud tip ot_emu dig **blocked** (MOP-233). Never force-list
-`sdk/catalog.json`. See
-[`host-measured-blocker-mop233-2026-11-25.md`](host-measured-blocker-mop233-2026-11-25.md),
+(mop230). Measured / load / stress **filled** (MOP-234:
+[`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md)).
+`tests.qualification` still blocks promotion — Keep + measured ≠ qual
+place. Catalog **SHUT**. Never force-list `sdk/catalog.json`. See
+[`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md),
 [`measured-qual-publish-gate-mop232-2026-11-25.md`](measured-qual-publish-gate-mop232-2026-11-25.md),
 [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
 and

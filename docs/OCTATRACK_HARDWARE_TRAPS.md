@@ -610,13 +610,13 @@ without REC opens ARR). Keep Accept + reboot persistence **PASS** (MOP-230;
 [`usb-hw-mop230-keep-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/usb-hw-mop230-keep-2026-11-25.md);
 [`keep-publish-gate-mop228-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md)
 — never Accept during Keep-safe Undo AFK; mop230 Accept was one-shot Jon
-auth). Catalog stays **SHUT** (measured / `tests.qualification` Open) —
+auth). Measured **12688** + load/stress **PASS** (MOP-234;
+[`otemu-cycles-mop234-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md)).
+Catalog stays **SHUT** (`tests.qualification` Open) —
 [`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
 /
 [`catalog-gate-mop225-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md)
-(no force-list). Cloud tip cannot run plan B–C
-([`host-measured-blocker-mop233-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/host-measured-blocker-mop233-2026-11-25.md));
-next real dig is self-hosted DESKTOP ot_emu / cfmeter, not AFK USB.
+(no force-list).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles

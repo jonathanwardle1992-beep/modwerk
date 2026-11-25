@@ -58,13 +58,13 @@
       "screen:TRACK TRIG EDIT"
     ],
     "limitations": [
-      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot persistence PASS (MOP-230). Catalog SHUT (measured/qual Open — MOP-232; cloud tip ot_emu blocked MOP-233). Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
+      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot persistence PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234). Catalog SHUT (qual Open). Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
       "One byte is kept per bank, the pattern on the screen, and track. Audio and MIDI share it. It is battery RAM, so power-off clears it. It is not stored in the project. Rewritten trigs stay in the pattern.",
       "The next LEVEL turn sets all 64 steps, including empty ones. An individual trig edit does not move the row."
     ]
   },
   "resources": {
-    "recorded": "25 November 2026; static cycles MOP-214; Keep PASS MOP-230; measured load/stress open MOP-232; cloud tip blocked MOP-233",
+    "recorded": "25 November 2026; static 12720 MOP-214; measured 12688 + load/stress MOP-234; Keep PASS MOP-230; qual Open",
     "storage": {
       "label": "ROM unit, menu detours and row-index pokes",
       "display": "Unmeasured",
@@ -76,19 +76,19 @@
     },
     "processing": {
       "label": "ColdFire, while LEVEL turns on MICRO T",
-      "display": "12720 cycles/event (static)",
-      "value": 12720,
+      "display": "12688 cycles/event (measured)",
+      "value": 12688,
       "unit": "cycles/event",
-      "method": "authored-x16",
-      "conditions": "MOP-214 object dump: one LEVEL rewrite on MICRO T, 795 authored ×16 envelope. Measured / cfmeter still open (cloud tip blocked MOP-233). Nothing per sample.",
+      "method": "ot_emu-pcwatch-x16",
+      "conditions": "MOP-234 ot_emu PC-watch: worst warm LEVEL rewrite 793 authored ×16 = 12688 (static 12720 / 795). Load stock/module 287.8 µs; ≥60 s stress REACHED. Nothing per sample.",
       "source": "evidence/performance.json"
     },
     "impact": {
       "conditions": "LEVEL on the MICRO T row writes 64 trigs through the stock setter. Other rows jump back to stock.",
       "cpu": {
         "level": "low",
-        "basis": "source-estimate",
-        "rationale": "Static 12720 cycles/event (795 authored ×16, MOP-214 object dump) for one LEVEL 64-step walk; not a per-audio-frame cost. Measured / load still open (MOP-233 cloud ceiling).",
+        "basis": "measured",
+        "rationale": "Measured 12688 cycles/event (793 authored ×16, MOP-234 ot_emu PC-watch) for one LEVEL 64-step walk; static 12720. Not a per-audio-frame cost. Load Δ ISR 0 under matched flood.",
         "source": "evidence/performance.json"
       },
       "dsp": {
@@ -107,7 +107,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip's private package was USB Undo'd (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot persistence PASS (MOP-230). Catalog SHUT (measured/qual Open — MOP-232).",
+    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip's private package was USB Undo'd (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot persistence PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234). Catalog SHUT (qual Open).",
     "hardwareStatus": "reported",
     "evidenceRevision": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
     "gates": [

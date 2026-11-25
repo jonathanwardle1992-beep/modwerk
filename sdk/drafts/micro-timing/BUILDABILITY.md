@@ -42,12 +42,9 @@ npm run modules:check -- --base origin/main
 ```
 
 `verify.py` only prints readiness notes; it is not a behavioural pass.
-`evidence/performance.json` has **static** ColdFire cycles from an object
-dump (MOP-214); `measured` / load / stress stay null until ot_emu /
-cfmeter on a host with a private package
-([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md);
-[mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md);
-cloud tip **blocked** [mop233](evidence/host-measured-blocker-mop233-2026-11-25.md)).
-Keep of this package is **PASS** (mop230 Accept + reboot). Catalog stays
-**SHUT** (measured / qual Open) — see
+`evidence/performance.json` has **static** **12720** (MOP-214) and
+**measured** **12688** + load/stress (MOP-234 —
+[otemu-cycles](evidence/otemu-cycles-mop234-2026-11-25.md)). Keep of this
+package is **PASS** (mop230 Accept + reboot). Catalog stays **SHUT**
+(qual Open) — see
 [`evidence/measured-qual-publish-gate-mop232-2026-11-25.md`](evidence/measured-qual-publish-gate-mop232-2026-11-25.md).

@@ -24,7 +24,7 @@ mop230 Keep Accept + reboot **PASS** → **this measured/qual honesty**.
 | ColdFire `cycles.static` | **Filled** **12720** (MOP-214) |
 | Keep Accept (inventory + card save) | **Proven** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) |
 | Keep reboot persistence (physical PC) | **Proven** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) — inventory survival; not a second `savedOnCard` bit |
-| `cycles.measured` / load / ≥60 s stress | **Open** — plan [mop228](cycles-performance-plan-mop228-2026-11-25.md); cloud tip **blocked** [mop233](host-measured-blocker-mop233-2026-11-25.md); nulls in [`performance.json`](performance.json) |
+| `cycles.measured` / load / ≥60 s stress | **Filled** (MOP-234) — measured **12688**; load 287.8/287.8; stress REACHED — [otemu-cycles-mop234](otemu-cycles-mop234-2026-11-25.md) / [`performance.json`](performance.json) |
 | `tests.qualification` + owner review | **Open** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); object **absent** |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
@@ -34,17 +34,13 @@ Qualification hooks are **not** a placed object. Do not force-list.
 
 ## Why catalog stays SHUT
 
-Keep of this package cleared mop230. The remaining publication blockers
-are honest nulls:
+Keep of this package cleared mop230. Measured / load / stress cleared
+mop234. The remaining publication blocker:
 
-1. **Measured / load / stress** — cloud tip has Cross assemble only; no
-   private MAIN OS / ot_emu binary on this host (mop214 stall; mop233
-   probe restated — [blocker](host-measured-blocker-mop233-2026-11-25.md)).
-   Plan B–C needs self-hosted DESKTOP.
-2. **`tests.qualification`** — recipe hooked; object stays absent until
+1. **`tests.qualification`** — recipe hooked; object stays absent until
    A–G are honest and owner (or scoped author) reviews.
 
-Catalog pin / migration to `sdk/octabam/modules/` only after both land —
+Catalog pin / migration to `sdk/octabam/modules/` only after qual lands —
 **not** this tip.
 
 ## Cycles + qualification hooks (already present; retargeted)
@@ -52,10 +48,11 @@ Catalog pin / migration to `sdk/octabam/modules/` only after both land —
 | Hook | Path | Role |
 | --- | --- | --- |
 | Static dig | [`cycles-static-mop214-2026-11-25.md`](cycles-static-mop214-2026-11-25.md) | **Done** — static **12720** |
-| Measured / load / stress plan | [`cycles-performance-plan-mop228-2026-11-25.md`](cycles-performance-plan-mop228-2026-11-25.md) | Host ot_emu PC-watch + cfmeter; leave nulls until run |
-| Cloud ceiling | [`host-measured-blocker-mop233-2026-11-25.md`](host-measured-blocker-mop233-2026-11-25.md) | MOP-233: tip host cannot run plan B–C |
+| Measured / load / stress plan | [`cycles-performance-plan-mop228-2026-11-25.md`](cycles-performance-plan-mop228-2026-11-25.md) | Host ot_emu PC-watch + cfmeter |
+| DESKTOP dig | [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md) | MOP-234: measured **12688** + load/stress **PASS** |
+| Cloud ceiling (historical) | [`host-measured-blocker-mop233-2026-11-25.md`](host-measured-blocker-mop233-2026-11-25.md) | MOP-233: tip host could not run plan B–C |
 | Qual fill recipe | [`qualification-fill-recipe-mop228-2026-11-25.md`](qualification-fill-recipe-mop228-2026-11-25.md) | QLR-shaped ColdFire fill; object absent until A–G |
-| Performance object | [`performance.json`](performance.json) | `measured` / load / stress **null** with honest method text |
+| Performance object | [`performance.json`](performance.json) | measured **12688**; load/stress filled (MOP-234) |
 
 This tip does **not** invent numbers, place `tests.qualification`, or
 claim `perf:audit` green from static alone.

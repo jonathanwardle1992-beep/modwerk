@@ -5,19 +5,16 @@ reboot **PASS**. **Docs only** — no twin, no Accept, no invented measured
 / load / stress. Cite TEMPO mop213 / PROB mop55 / SPOS mop179 **method
 shape** only; never copy their integers into Micro Timing.
 
-Retargeted by [MOP-232 measured/qual gate](measured-qual-publish-gate-mop232-2026-11-25.md):
-Keep is **Proven**; measured / load / stress remain the host dig that
-blocks catalog. **No USB protocol** from this plan — ot_emu / cfmeter only.
-
-[MOP-233 cloud ceiling](host-measured-blocker-mop233-2026-11-25.md):
-plan B–C **not** runnable on the cloud tip host (no MAIN OS / ot_emu
-binary). Leave nulls; DESKTOP self-hosted dig is the real next step.
+Retargeted by [MOP-232 measured/qual gate](measured-qual-publish-gate-mop232-2026-11-25.md)
+and filled by [MOP-234](otemu-cycles-mop234-2026-11-25.md): Keep is
+**Proven**; measured / load / stress **filled**. Qual remains the
+catalog blocker. **No USB protocol** from this plan — ot_emu / cfmeter only.
 
 ## Goal
 
 Fill [`performance.json`](performance.json) as far as honest evidence
-allows, then leave remaining nulls until a host with ot_emu + tip-matched
-private package can run PC-watch / cfmeter passes.
+allows. **Done for measured / load / stress (MOP-234).** Budget stays
+null (LEVEL-event). Qual separate.
 
 ## Ordered recipe
 
@@ -30,35 +27,21 @@ See [`cycles-static-mop214-2026-11-25.md`](cycles-static-mop214-2026-11-25.md).
 - `cycles.static = authored_worst × 16`
 - **Filled:** static **12720** (795 × 16)
 
-### B. Measured (self-hosted host — leave null until run)
+### B. Measured (**done — MOP-234**)
 
-Cloud tip **blocked** ([mop233](host-measured-blocker-mop233-2026-11-25.md)).
+See [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md).
+`cycles.measured = 12688` (793 ×16). Worst warm LEVEL rewrite under
+ot_emu PC-watch (d2 trampoline; table reset for clamp cases).
 
-PROB / SPOS shape (cite method only):
+### C. Load / stress (**done — MOP-234**)
 
-1. Private tip-matched remix / USB package that links this `microtiming.s`.
-2. `ot_emu --mkii` with `--watch-pc` on the LEVEL rewrite path
-   (`mt_level` → `mt_apply` → `mt_rewrite` / `mt_steps` — PCs from the
-   linked image).
-3. Cases: ON GRID; ±23 clamp; audio vs MIDI side; cold vs warm
-   `mt_ensure`.
-4. Worst event authored + compare to static **795**.
-5. Write `cycles.measured`; keep method prose bound to the exact image.
-
-Do **not** invent a measured number to match static.
-
-### C. Load / stress (self-hosted host — leave null)
-
-cfmeter stock-vs-module under matched flood (mop57 / mop179 shape) and
-≥60 s stress without hang. Until then leave `load.*` / `stress.*` null
-with honest method text in `performance.json` (stalled MOP-214; cloud
-ceiling restated MOP-233).
+cfmeter stock-vs-module under matched flood: longest **287.8** / **287.8**
+µs; idle 0/0. ≥60 s stress **REACHED** (hangs=0; no Part call).
 
 ### D. Budget
 
-Optional once measured exists: peer envelope `4790` ≈ 10% of 362.8 µs
-frame at 132 MHz. Leave **null** until measured is real. Micro Timing is
-LEVEL-event cost, not per-audio-frame — state that in method prose.
+Optional peer envelope `4790` ≈ 10% of 362.8 µs frame at 132 MHz.
+Leave **null** — Micro Timing is LEVEL-event cost, not per-audio-frame.
 
 ## Anti-patterns
 

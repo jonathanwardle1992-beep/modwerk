@@ -20,9 +20,9 @@ field 0 vs 2 **PASS** → mop225 catalog honesty → **this Keep gate**.
 | MIDI stock MICRO TIMING open | **Proven** (MOP-222) |
 | Trig-byte field 0 vs 2 separation | **Proven** (MOP-222) |
 | ColdFire `cycles.static` | **Filled** **12720** (MOP-214) |
-| `cycles.measured` / load / ≥60 s stress | **Open** — plan [mop228](cycles-performance-plan-mop228-2026-11-25.md); honesty [mop232](measured-qual-publish-gate-mop232-2026-11-25.md) |
+| `cycles.measured` / load / ≥60 s stress | **Filled** (MOP-234) — measured **12688**; load 287.8/287.8; stress REACHED — [mop234](otemu-cycles-mop234-2026-11-25.md) |
 | `tests.qualification` + owner review | **Open** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); object **absent** |
-| **Keep of this package** (`device_keep` / Accept-save) | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md); mop229 Open-abort cited) — catalog still **SHUT** (measured / qual Open) |
+| **Keep of this package** (`device_keep` / Accept-save) | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md); mop229 Open-abort cited) — catalog still **SHUT** (qual Open; measured filled mop234) |
 | Keep tip24 (Mute Modes + Screen Off, inv **24**) | Session restore gate — **not** Keep of Micro Timing |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
@@ -64,8 +64,9 @@ HARDWARE_TRAPS — cite only):
    inventory before/after, self-test outcome, reboot result. Never commit
    Keep dumps or firmware.
 
-Keep of this package (Accept + reboot) is **PASS** mop230. Catalog stays
-**SHUT** until measured / qualification also land — do not force-list.
+Keep of this package (Accept + reboot) is **PASS** mop230. Measured /
+load / stress **PASS** mop234. Catalog stays **SHUT** until qualification
+lands — do not force-list.
 
 ## Shared session traps (still required)
 
@@ -82,15 +83,14 @@ Keep of this package (Accept + reboot) is **PASS** mop230. Catalog stays
 1. ~~**Authorized** Keep of the tip-matched package~~ — **PASS**
    [mop230](usb-hw-mop230-keep-2026-11-25.md) (Accept + reboot; mop229
    Open-abort cited). Tip-only AFK must **not** re-Accept without new auth.
-2. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
-   ([plan](cycles-performance-plan-mop228-2026-11-25.md); honesty
-   [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); static =
-   MOP-214). **No new USB protocol** for measured.
+2. ~~Host ot_emu / cfmeter → measured + load / stress~~ — **PASS**
+   [mop234](otemu-cycles-mop234-2026-11-25.md) (measured **12688**;
+   load 287.8/287.8; stress REACHED).
 3. Fill `tests.qualification` per
    [recipe](qualification-fill-recipe-mop228-2026-11-25.md) + owner review
    — object stays **absent** until A–G are honest.
-4. Catalog pin / migration to `sdk/octabam/modules/` only after measured
-   / qual — **not** this tip.
+4. Catalog pin / migration to `sdk/octabam/modules/` only after qual —
+   **not** this tip.
 
 Prior catalog sheet:
 [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md)
