@@ -1,12 +1,24 @@
 # Seq Pos testing
 
+### MOP-203 jump-colour USB re-prove (Open)
+
+Keep tip24. Tip twin + mop202 package `97de37e6…`. Engineered TRIG locks;
+toast-bind `T1 SPOS 0` / `127` **both bound**; peek `sp_len[0]=**16**`
+(mop202 `.data` live). WAV C≈D (envCorr **0.99969**) → jump-colour still
+**Open** (fixture/sample non-separation; remapper OK). Undo `[]`. No Accept.
+Catalog **SHUT**. ASK JON PC. Evidence:
+[`evidence/usb-jump-colour-open-mop203-2026-11-25.md`](evidence/usb-jump-colour-open-mop203-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-reprove-open-mop-203).
+
 ### MOP-202 sp_len USB init tip wire
 
 Tip-only after mop201 peeked `sp_len[0]=0`: move `sp_len` to `.data`
 default **16**; arm paths ensure when len still 0; keep
 `sp_dest_audio_init`. Tip package **892**/**52** = **944**. Remapper /
-dual unchanged. Jump-colour still **Open** (USB re-prove after tip).
-Catalog **SHUT**. No twin / Accept. Evidence:
+dual unchanged. Jump-colour still **Open** (USB re-prove
+[MOP-203](#mop-203-jump-colour-usb-re-prove-open)). Catalog **SHUT**. No
+twin / Accept. Evidence:
 [`evidence/sp-len-init-tip-mop202-2026-11-25.md`](evidence/sp-len-init-tip-mop202-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp-len-usb-init-tip-mop-202).

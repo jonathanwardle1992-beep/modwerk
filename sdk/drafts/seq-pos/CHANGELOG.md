@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-203)
+
+- Keep-safe USB jump-colour re-prove after mop202 tip (#172): tip twin +
+  package `97de37e6…`; toast-bind `T1 SPOS 0`/`127` both bound; peek
+  `sp_len[0]=16` (mop202 `.data` live); engineered TRIG locks; WAV C≈D
+  envCorr **0.99969** — jump-colour still **Open** (fixture/sample
+  non-separation; remapper OK). Undo `[]`; no Accept; catalog **SHUT**.
+  ASK JON PC. Hub MOP-203; evidence
+  `usb-jump-colour-open-mop203-2026-11-25.md`.
+
 ## 0.1.0-experimental — tip wire 2026-11-25 (MOP-202)
 
 - Tip wire after mop201 USB dig (`sp_len[0]=0` → remapper follow): move
@@ -10,7 +20,7 @@ added when the module is catalog-listed.
   site-event for `sp_dest_audio_init`); `sp_on_store` / `sp_level` ensure
   len when still 0. Tip package image **892** + bss **52** = **944**.
   Remapper / dual / contribute / `module_key`/`module_enc` unchanged.
-  Jump-colour still **Open** until USB re-prove. Catalog **SHUT**. Hub
+  Jump-colour still **Open** (USB re-prove mop203). Catalog **SHUT**. Hub
   MOP-202; evidence `sp-len-init-tip-mop202-2026-11-25.md`. No Accept /
   force-list; no invented Proven.
 
