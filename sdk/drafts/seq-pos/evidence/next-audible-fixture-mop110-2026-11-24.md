@@ -92,15 +92,17 @@ Optional dbg (twin-diagnostic only, not a publish gate): base
 
 ## Candidate fixture (when twin is allowed)
 
-Prefer a **single-track pattern with clearly distinct steps** (different
-**samples** or extreme **PTCH** per step — LEVEL/filter alone is exhausted
-after mop203) where changing SPOS is heard as a jump to a different step
-body vs the stock marching playhead — not a mute gate and not a PROB drop
-counter. **Jump-colour C/D** (mop199→mop203 Open; mop209 tip): park
-toast-bound `Tn SPOS 0` vs `Tn SPOS 127` on engineered step **0** vs
-**len−1** bodies; peek `sp_len`; require stock mute-isolation S0≠S15
-**before** C/D; envCorr≈1 under LEVEL locks is a fixture stall, not a
-remapper miss — see
+Prefer a **single-track pattern with clearly distinct steps** where
+changing SPOS is heard as a jump to a different step body vs the stock
+marching playhead — not a mute gate and not a PROB drop counter.
+**LEVEL/filter** (mop203) and **PTCH** extremes on shared Flex one-shot
+(mop211 S0≈S15) are **exhausted**; Flex SAMPLE is track-level — see
+dead-end tip
+[`jump-colour-deadend-tip-mop216-2026-11-25.md`](jump-colour-deadend-tip-mop216-2026-11-25.md)
+(`shared-Flex-attr-lock`). Next USB lever: **SLICE** first vs last (or
+**STRT** min vs max) on a multi-slice / long sample, then mute-isolation
+S0≠S15 **before** toast-bound C/D (`sp_len` peek). Do not re-run
+LEVEL/filter or PTCH-only recipes — see also
 [`jump-colour-fixture-tip-mop209-2026-11-25.md`](jump-colour-fixture-tip-mop209-2026-11-25.md)
 (+ [`jump-colour-tip-dig-mop200-2026-11-25.md`](jump-colour-tip-dig-mop200-2026-11-25.md)).
 

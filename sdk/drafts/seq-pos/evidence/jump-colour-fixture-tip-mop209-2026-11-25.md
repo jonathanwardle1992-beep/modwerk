@@ -107,6 +107,11 @@ waive the colour gate or park the draft; this tip does not waive.
 - That SAMPLE/PTCH locks were run on hardware this pass.
 - That the mute-isolation gate already passed.
 
+USB consumer: [mop211](usb-jump-colour-open-mop211-2026-11-25.md) (PTCH;
+S0≈S15 → abort C/D). Dead-end tip after that fail:
+[mop216](jump-colour-deadend-tip-mop216-2026-11-25.md)
+(`shared-Flex-attr-lock`; SLICE/STRT exit).
+
 ## Cross links
 
 - USB Open (toast+len OK, C≈D): [`usb-jump-colour-open-mop203-2026-11-25.md`](usb-jump-colour-open-mop203-2026-11-25.md)
@@ -116,3 +121,4 @@ waive the colour gate or park the draft; this tip does not waive.
 - Audible fixture base: [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-209](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209)
+- Current: [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216)

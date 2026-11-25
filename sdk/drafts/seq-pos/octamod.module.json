@@ -128,7 +128,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-209: jump-colour stronger fixture tip — mop203 sp_len=16 + toast bound OK but C≈D; LEVEL/filter exhausted; next USB SAMPLE/PTCH + mute-isolation S0/S15. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
+    "summary": "MOP-216: jump-colour fixture dead-end tip — mop211 mute-isolation S0≈S15 aborted C/D; declare shared-Flex-attr-lock exhausted; next USB SLICE/STRT on multi-region sample. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [

@@ -49,7 +49,10 @@ Per mop209: **Fail → stop. Do not capture SPOS C/D.**
 Honest class: **Open (fixture)** — bodies still not engineered under stock
 on this project (PTCH locks did not yield audible/spectral separation;
 same one-shot family). Not a remapper miss (`dialMax` 37; remapper tip-matched;
-`sp_len=16`). Not a dead-end class (that requires S0≠S15 then C≈D).
+`sp_len=16`). Not the mop209 remapper-colour dead-end (that requires
+S0≠S15 then C≈D). Later tip [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md)
+declares the broader `shared-Flex-attr-lock` mute-isolation dead-end and the
+SLICE/STRT exit lever.
 
 ## Leave
 
@@ -63,6 +66,7 @@ Frames/WAV: `evidence/media/hw-*-mop211.*`
 
 ## Cross links
 
+- Dead-end tip: [`jump-colour-deadend-tip-mop216-2026-11-25.md`](jump-colour-deadend-tip-mop216-2026-11-25.md)
 - Tip: [`jump-colour-fixture-tip-mop209-2026-11-25.md`](jump-colour-fixture-tip-mop209-2026-11-25.md)
 - Prior USB Open: [`usb-jump-colour-open-mop203-2026-11-25.md`](usb-jump-colour-open-mop203-2026-11-25.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
