@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Docs (MOP-228): Micro Timing Keep publish-gate honesty after mop222
+  MIDI stock / field **PASS** — Proven vs Open; what Keep of this
+  package requires (explicit `device_keep`, not Undo / tip24 restore);
+  qualification fill recipe + cycles measured plan hooked; authorized
+  Keep USB protocol tip-ready (AFK must not Accept). Catalog still
+  **SHUT**; no twin / force-list / Proven invent. Evidence
+  `sdk/drafts/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md`
+  + protocol / recipe / plan + TESTING / README / octamod /
+  HARDWARE_TRAPS. Tip-docs only.
+
 - Docs (MOP-227): hub honesty SPOS publishability gates after mop219
   SLICE/STRT USB Open — toast **Proven** (mop196); `sp_len` **16**
   **Proven** (mop202/203); jump-colour still **Open**
