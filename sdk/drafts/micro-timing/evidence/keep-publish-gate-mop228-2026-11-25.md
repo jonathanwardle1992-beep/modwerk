@@ -22,7 +22,7 @@ field 0 vs 2 **PASS** → mop225 catalog honesty → **this Keep gate**.
 | ColdFire `cycles.static` | **Filled** **12720** (MOP-214) |
 | `cycles.measured` / load / ≥60 s stress | **Open** — plan [mop228](cycles-performance-plan-mop228-2026-11-25.md) |
 | `tests.qualification` + owner review | **Open** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); object **absent** |
-| **Keep of this package** (`device_keep` / Accept-save) | Inventory/card-save **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md); mop229 Open-abort cited); reboot persistence **PENDING** — catalog still **SHUT** |
+| **Keep of this package** (`device_keep` / Accept-save) | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md); mop229 Open-abort cited) — catalog still **SHUT** (measured / qual Open) |
 | Keep tip24 (Mute Modes + Screen Off, inv **24**) | Session restore gate — **not** Keep of Micro Timing |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
@@ -64,7 +64,8 @@ HARDWARE_TRAPS — cite only):
    inventory before/after, self-test outcome, reboot result. Never commit
    Keep dumps or firmware.
 
-Until those results exist, Keep stays **Open**. Catalog stays **SHUT**.
+Keep of this package (Accept + reboot) is **PASS** mop230. Catalog stays
+**SHUT** until measured / qualification also land — do not force-list.
 
 ## Shared session traps (still required)
 
@@ -83,11 +84,11 @@ Until those results exist, Keep stays **Open**. Catalog stays **SHUT**.
 2. Fill `tests.qualification` per
    [recipe](qualification-fill-recipe-mop228-2026-11-25.md) + owner review
    — object stays **absent** until A–G are honest.
-3. **Authorized** Keep of the tip-matched package —
-   [protocol](protocol-mop228-keep-usb-2026-11-25.md). Tip-only AFK must
-   **not** run it.
-4. Catalog pin / migration to `sdk/octabam/modules/` only after the
-   above — **not** this tip.
+3. ~~**Authorized** Keep of the tip-matched package~~ — **PASS**
+   [mop230](usb-hw-mop230-keep-2026-11-25.md) (Accept + reboot; mop229
+   Open-abort cited). Tip-only AFK must **not** re-Accept without new auth.
+4. Catalog pin / migration to `sdk/octabam/modules/` only after measured
+   / qual — **not** this tip.
 
 Prior catalog sheet:
 [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md)
