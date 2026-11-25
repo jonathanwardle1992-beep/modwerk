@@ -128,7 +128,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-203: jump-colour USB re-prove Open — sp_len=16 (mop202 tip) + toast 0/127 bound; C≈D envCorr≈1; remapper OK. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
+    "summary": "MOP-209: jump-colour stronger fixture tip — mop203 sp_len=16 + toast bound OK but C≈D; LEVEL/filter exhausted; next USB SAMPLE/PTCH + mute-isolation S0/S15. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
@@ -236,7 +236,7 @@
           "Memory integers tip-wired after MOP-202 sp_len .data init: linked image 892 + bss 52 = 944 sharedBytes (mop195 was 908; mop192 was 372). Detours omitted (sites 0; tip remapper unevented).",
           "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60\u2026) on tip twin 775d9322\u2026 lineage. Tip subscribe package digest 97de37e6\u2026 (1224 B file; 892+52 payload) measured mop202; mop195 digest 5c1b28d9\u2026 was pre-sp_len-init; mop192 digest 2c56e500\u2026 was pre-toast-wire.",
           "FUNC+TRACK toast USB Proven (mop196 / #166) after tip wire mop195 \u2014 T1 SPOS 127 / T1 SPOS OFF publication PNGs. TRACK page key compare remains AMP SETUP (mop185; not the recipe gesture).",
-          "Jump-colour / distinct-step colour under address mode still Open (mop201 sp_len=0 root cause; mop202 tip init landed \u2014 USB re-prove pending; mop199 C\u2248D; mop200 tip dig; mop157 peaks near-null / timing-lag audible only). Catalog stays SHUT while that gap and drafts-only parking remain.",
+          "Jump-colour / distinct-step colour under address mode still Open (mop203 sp_len=16 + toast bound; C\u2248D LEVEL/filter exhausted; mop209 SAMPLE/PTCH + mute-isolation tip pending USB; mop201 sp_len=0 cited; mop199 C\u2248D; mop200 tip dig; mop157 peaks near-null / timing-lag audible only). Catalog stays SHUT while that gap and drafts-only parking remain.",
           "Enable / SPOS are DRAM-only in 0.1.0 \u2014 reboot survival is an expected gap until a store is designed.",
           "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
           "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189/196, not that twin.",

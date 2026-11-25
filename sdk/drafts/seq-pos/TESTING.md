@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-209 jump-colour stronger fixture tip (Open)
+
+Tip-only after mop203 C≈D Open (`sp_len=16` + toast bound; remapper OK):
+LEVEL/filter locks **exhausted**. Stronger next USB: SAMPLE-slot or
+extreme PTCH bodies on TRIG1 vs TRIG16 + stock mute-isolation S0/S15
+preflight before SPOS C/D; dead-end class if S0≠S15 but C≈D. Jump-colour
+still **Open**; catalog **SHUT**. Evidence:
+[`evidence/jump-colour-fixture-tip-mop209-2026-11-25.md`](evidence/jump-colour-fixture-tip-mop209-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209).
+**No twin / Accept / force-list**; no invented Proven.
+
 ### MOP-203 jump-colour USB re-prove (Open)
 
 Keep tip24. Tip twin + mop202 package `97de37e6…`. Engineered TRIG locks;

@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-209)
+
+- Tip dig after mop203 USB Open (`sp_len=16` + toast 0/127 bound; C≈D
+  envCorr **0.99969**): LEVEL/filter fixture **exhausted**; remapper OK;
+  stronger next USB = SAMPLE-slot or extreme PTCH bodies on step 0 vs
+  len−1 plus mandatory stock mute-isolation S0/S15 preflight; dead-end
+  class if S0≠S15 but C≈D. Jump-colour still **Open**; catalog **SHUT**.
+  Hub MOP-209; evidence
+  `jump-colour-fixture-tip-mop209-2026-11-25.md`. No twin / Accept /
+  force-list; no invented Proven.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-203)
 
 - Keep-safe USB jump-colour re-prove after mop202 tip (#172): tip twin +

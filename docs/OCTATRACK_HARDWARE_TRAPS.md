@@ -533,6 +533,8 @@ jump-colour USB fixture Open (`sp_len=0` → remapper follow)
 [MOP-202](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp-len-usb-init-tip-mop-202);
 jump-colour USB re-prove Open (`sp_len=16` + toast bound; C≈D)
 [MOP-203](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-reprove-open-mop-203);
+jump-colour stronger SAMPLE/PTCH fixture tip
+[MOP-209](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
