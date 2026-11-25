@@ -1882,7 +1882,7 @@ Evidence:
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall [MOP-175](#spos-functrack-toast-usb-miss-mop-175) / [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) / [MOP-194](#spos-functrack-toast-alt-stall-mop-194)) |
 | Standalone Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) tip + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) USB (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
-| Jump-colour under address mode | Still **Open** [MOP-224](#spos-publishability-gates-after-jump-deadend-mop-224) / [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223) / [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216) (`shared-Flex-attr-lock` after [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211) S0≈S15; exit SLICE/STRT; [MOP-209](#spos-jump-colour-stronger-fixture-tip-mop-209) SAMPLE/PTCH tip; [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) toast+len OK / C≈D); mop201 `sp_len=0`; tip init [MOP-202](#spos-sp-len-usb-init-tip-mop-202); mop199 C≈D; tip dig [MOP-200](#spos-jump-colour-tip-dig-mop-200) |
+| Jump-colour under address mode | Still **Open** [MOP-224](#spos-publishability-gates-after-jump-deadend-mop-224) / [MOP-219](#spos-jump-colour-slice-mute-isolation-open-mop-219) SLICE/STRT S0≈S15 / [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223) / [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216) (`shared-Flex-attr-lock` after [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211) S0≈S15; exit SLICE/STRT; [MOP-209](#spos-jump-colour-stronger-fixture-tip-mop-209) SAMPLE/PTCH tip; [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) toast+len OK / C≈D); mop201 `sp_len=0`; tip init [MOP-202](#spos-sp-len-usb-init-tip-mop-202); mop199 C≈D; tip dig [MOP-200](#spos-jump-colour-tip-dig-mop-200) |
 | Memory integers | Tip-wired **944** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) (mop195 **908** / mop192 **372** lineage) |
 | FUNC+TRACK toast / `sp_len` | Toast **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196); `sp_len` **16** **Proven** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) / [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
@@ -2444,8 +2444,32 @@ mop209
 [mop209](../sdk/drafts/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub remaining-gate table above.
+USB consumer: [MOP-219](#spos-jump-colour-slice-mute-isolation-open-mop-219).
 Historical dead-end tip; current checklist:
 [MOP-224](#spos-publishability-gates-after-jump-deadend-mop-224).
+
+### SPOS jump-colour SLICE/STRT mute-isolation Open (MOP-219)
+
+Keep-safe USB after [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223).
+Keep tip24. Twin `775d9322…`. STRT≈min TRIG1 / STRT≈max TRIG16 + LEVEL↓
+middles on Jon-confirmed T1 multi-slice/long (`LxnnGin 32` Flex). Mute-isolation
+S0≈S15 (peakΔ≈0; rmsRatio≈0.994; envCorr **0.970**) → abort C/D. Jump-colour
+still **Open** (fixture). Catalog **SHUT**. No Accept / Proven invent.
+Evidence:
+[`usb-jump-colour-open-mop219-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md).
+
+| Gate | Status after mop219 |
+| --- | --- |
+| Tip remapper / dual / dial-max / `sp_len` | Matched / dual / **37** / **16** |
+| Mute-isolation S0≠S15 | **Fail** (S0≈S15) |
+| SPOS C/D | **Aborted** (protocol) |
+| Jump-colour under address mode | Still **Open** (fixture) |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+**Sources:** protocol tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223);
+dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
+prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS publishability gates after jump-colour dead-end (MOP-224)
 
@@ -2469,11 +2493,12 @@ catalog pin. Do **not** boot twin, Accept, lifecycle, or force-list
 | FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall mop175/185/194) |
 | `sp_len` `.data` default 16 | USB **Proven** [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) peek `sp_len[0]=16` after tip [MOP-202](#spos-sp-len-usb-init-tip-mop-202) |
 | `tests.qualification` + owner review | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197) — cycles + functional + memory tip-wired **944** + toast Proven; recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
-| Jump-colour under address mode | Still **Open** [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216) / [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223) (`shared-Flex-attr-lock` after [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211) S0≈S15; exit SLICE/STRT; [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) toast+len OK / C≈D) — blocks catalog |
+| Jump-colour under address mode | Still **Open** [MOP-219](#spos-jump-colour-slice-mute-isolation-open-mop-219) SLICE/STRT S0≈S15 / [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216) / [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223) (`shared-Flex-attr-lock` after [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211) S0≈S15; exit SLICE/STRT; [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) toast+len OK / C≈D) — blocks catalog |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** dead-end
 [mop216](../sdk/drafts/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md);
+USB Open [mop219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 `sp_len` [MOP-202](#spos-sp-len-usb-init-tip-mop-202) /
 [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203);
