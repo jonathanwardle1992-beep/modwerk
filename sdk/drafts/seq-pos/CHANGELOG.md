@@ -3,6 +3,21 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-242)
+
+- Tip-docs hub honesty after MT distraction: restate publishability gates
+  vs catalog **SHUT** unchanged from mop227 — remapper+words-move
+  **Proven**; stress **Proven**; SETUP **Proven**; Play Modes runtime
+  **Proven**; memory tip-wired **944**; FUNC+TRACK toast **Proven**
+  (mop196); `sp_len` default **16** **Proven** (mop202/203);
+  `tests.qualification` **Placed** (mop197); jump-colour still **Open**
+  (`slice-strt-mute-isolation` — mop223 protocol **consumed**;
+  `shared-Flex-attr-lock`; mop209 remapper-colour **not** reached);
+  **no** tip-named next USB lever — tip default **park**; Jon decision for
+  waive / authorize distinct sample / authorize new named protocol. No
+  twin / Accept / force-list; no invented Proven. Hub MOP-242; evidence
+  `publishability-gates-hub-mop242-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-227)
 
 - Tip-docs hub honesty after mop219 SLICE/STRT USB Open: consolidate

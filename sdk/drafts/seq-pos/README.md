@@ -23,10 +23,11 @@ inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
 `lagsBehind`); jump-colour still **Open** — mop219 SLICE/STRT S0≈S15 (`slice-strt-mute-isolation`; mop223 protocol **consumed**); mop216 `shared-Flex-attr-lock`; mop211 S0≈S15 abort C/D; mop203 `sp_len=16` + toast bound / C≈D; mop209 SAMPLE/PTCH tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig
-stall; **no** tip-named next USB lever — owner decision unblock only);
+stall; **no** tip-named next USB lever — tip default **park**; Jon decision
+for waive / authorize; MT distraction did not change gates);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-227](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-242](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -90,7 +91,9 @@ jump-colour SLICE/STRT mute-isolation Open
 hub honesty after jump dead-end
 [MOP-224](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224);
 hub honesty after SLICE/STRT consumed (no next USB lever)
-[MOP-227](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227).
+[MOP-227](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227);
+hub honesty after MT resume (park vs Jon decision)
+[MOP-242](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

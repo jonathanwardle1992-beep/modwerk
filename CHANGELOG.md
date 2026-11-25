@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-242): SPOS hub honesty after MT distraction — restate
+  Proven vs Open vs catalog **SHUT** unchanged from mop227; jump-colour
+  still **Open**; tip default **park**; Jon decision for waive /
+  authorize; no tip-named next USB lever; no Accept / twin / force-list /
+  Proven invent. Evidence
+  `sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md`
+  + HARDWARE_TRAPS / TESTING / README / INVESTIGATION / catalog-gate.
+
 - Module (MOP-238): Micro Timing first catalog release — Jon-authorized
   `sdk/catalog.json` pin + promote `sdk/octabam/modules/micro-timing/` →
   `sdk/octabam/modules/micro-timing/` after mop237 `tests.qualification`
