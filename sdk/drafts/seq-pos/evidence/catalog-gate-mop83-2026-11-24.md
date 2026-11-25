@@ -34,11 +34,11 @@ mop196 toast Proven + **MOP-199** jump-colour USB dig Open (C≈D) +
 still **Open**) + **MOP-209** stronger SAMPLE/PTCH fixture tip (LEVEL/filter
 exhausted; mute-isolation preflight) + **MOP-211** PTCH mute-isolation USB
 (S0≈S15; abort C/D; still **Open**) + **MOP-216** fixture dead-end tip
-(S0≈S15; abort C/D; still **Open**) + **MOP-216** fixture dead-end tip
 (`shared-Flex-attr-lock`; SLICE/STRT exit; catalog still **SHUT**) +
 **MOP-223** SLICE/STRT fixture tip (Open; catalog still **SHUT**) +
 **MOP-224** hub honesty after mop216/mop223 (toast/`sp_len` **Proven**; jump-colour
-still **Open**; catalog still **SHUT**).
+still **Open**; catalog still **SHUT**) + **MOP-219** SLICE/STRT mute-isolation
+USB (S0≈S15; abort C/D; still **Open**; catalog still **SHUT**).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
@@ -60,7 +60,7 @@ Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 | FUNC+TRACK toast pages | USB **Proven** ([mop196](usb-toasts-prove-mop196-2026-11-25.md) — `T1 SPOS 127` / `T1 SPOS OFF`; tip wire [mop195](toast-tip-wire-mop195-2026-11-25.md); prior miss/stall [mop175](usb-toasts-miss-mop175-2026-11-24.md) / [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) / [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | **Proven** ([mop188](playmodes-runtime-mop188-2026-11-24.md) tip + [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB — inventory dual; remapper match; PMTR **37**; words unique **25**); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); recipe [mop183](playmodes-runtime-mop183-2026-11-24.md) |
 | `tests.qualification` filled + owner review | **Placed** ([mop197](qualification-place-mop197-2026-11-25.md)) — cycles + functional + memory tip-wired **944** (mop202; mop195 **908** / mop192 **372** lineage) + toast Proven mop196; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
-| Jump-colour under address mode | Still **Open** ([mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) — SLICE/STRT USB protocol after [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md) `shared-Flex-attr-lock` / [mop211](usb-jump-colour-open-mop211-2026-11-25.md) S0≈S15; [mop203](usb-jump-colour-open-mop203-2026-11-25.md) toast+len OK / C≈D; LEVEL/filter exhausted; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md); mop201 `sp_len=0`; tip init [mop202](sp-len-init-tip-mop202-2026-11-25.md); mop199 C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md); mop157 peaks near-null cited) |
+| Jump-colour under address mode | Still **Open** ([mop219](usb-jump-colour-open-mop219-2026-11-25.md) SLICE/STRT USB S0≈S15 abort C/D after [mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) protocol / [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md) `shared-Flex-attr-lock` / [mop211](usb-jump-colour-open-mop211-2026-11-25.md) PTCH S0≈S15; [mop203](usb-jump-colour-open-mop203-2026-11-25.md) toast+len OK / C≈D; LEVEL/filter exhausted; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md); mop201 `sp_len=0`; tip init [mop202](sp-len-init-tip-mop202-2026-11-25.md); mop199 C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md); mop157 peaks near-null cited) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
@@ -150,10 +150,12 @@ still **Open**; catalog still **SHUT**).
    [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB; published
    0.1.1 `.mwrm` still Detours; recipe
    [mop183](playmodes-runtime-mop183-2026-11-24.md).
-5. Jump-colour under address mode — still **Open** ([mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md)
-   SLICE/STRT protocol after [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md)
+5. Jump-colour under address mode — still **Open**
+   ([mop219](usb-jump-colour-open-mop219-2026-11-25.md) SLICE/STRT USB S0≈S15
+   after [mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) protocol /
+   [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md)
    `shared-Flex-attr-lock` / [mop211](usb-jump-colour-open-mop211-2026-11-25.md)
-   S0≈S15; [mop203](usb-jump-colour-open-mop203-2026-11-25.md)
+   PTCH S0≈S15; [mop203](usb-jump-colour-open-mop203-2026-11-25.md)
    toast+len OK / C≈D; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md);
    mop157 cited).
 6. Catalog pin / migration — only after remaining honesty gaps; never
@@ -171,7 +173,7 @@ Audible fixture retained:
   MOP-186 / MOP-187 / MOP-188 / MOP-189 / MOP-190 / MOP-191 / MOP-192 /
   MOP-193 / MOP-194 / MOP-195 / MOP-196 / MOP-197 / MOP-198 / MOP-199 /
   MOP-200 / MOP-201 / MOP-202 / MOP-203 / MOP-209 / MOP-211 / MOP-216 /
-  MOP-223 / **MOP-224**)
+  MOP-219 / MOP-223 / **MOP-224**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.
