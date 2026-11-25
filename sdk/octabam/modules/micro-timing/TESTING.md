@@ -17,6 +17,7 @@ mop237. No Accept invent; no Proven invent. See
 | No `sdk/catalog.json` pin | Was required | **PINNED** MOP-238 — [catalog-pin](evidence/catalog-pin-mop238-2026-11-25.md) |
 | `runtime.json` | n/a (Detour-only) | **Honestly absent** — see [BUILDABILITY.md](BUILDABILITY.md) |
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI / Keep sheets |
+| Published USB `.mwrm` | Soft after pin | **Published** MOP-240 — `octatrack-module-packages.json` ABI-7 row (2978 B, module `36200ffc`, `d71e3cc5…`); catalogue name **Micro Timing** (≤15). Tip Keep title `Micro Timing pe` (`53a3e55d…`) differs only in the title field; no Accept / Proven invent |
 | USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 / MOP-215 / MOP-220 / MOP-222 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
 | LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset **PASS** (MOP-207); MIDI LEVEL− **PASS** (MOP-210 Shape A); Shape B MIDI LEVEL+ **PASS** (MOP-215); audio stock MICRO TIMING open **PASS** (MOP-220); MIDI stock open **PASS** + field 0 vs 2 **PASS** (MOP-222) |

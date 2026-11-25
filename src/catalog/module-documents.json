@@ -8192,7 +8192,7 @@
       "schemaVersion": 2,
       "id": "micro-timing",
       "key": "MICRO T",
-      "name": "Micro Timing per track",
+      "name": "Micro Timing",
       "version": "0.1.0-experimental",
       "category": "system",
       "access": {

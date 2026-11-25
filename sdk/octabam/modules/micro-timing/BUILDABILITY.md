@@ -31,7 +31,27 @@ MOP-25 built package `53a3e55d…` (2978 B, module id `36200ffc`) by:
 Tip-matched rebuilds for later USB sheets (MOP-206 LEVEL / MOP-208 MIDI /
 MOP-212 Shape B / MOP-217 trig-byte protocols) should repeat that path from
 the current tip commit and record the new digest in `evidence/`. Unchanged
-source may reuse `53a3e55d…`.
+source may reuse `53a3e55d…` (title `Micro Timing pe`, the 15-char truncate
+of the pre-MOP-240 catalogue name).
+
+## Published USB package (MOP-240)
+
+Catalogue display name is **Micro Timing** (≤15 printable ASCII) so
+`npm run octatrack:module-packages` / `build.py --octabam` can fill the
+package header without `--name`. Published row:
+
+- path `public/octatrack-modules/micro-timing/0.1.0-experimental.mwrm`
+- ABI 7, 2978 B, module `36200ffc`, sha256 `d71e3cc5…`
+- tip Keep package `53a3e55d…` differs only in the 16-byte title field
+
+Rebuild alone (full `octatrack:module-packages` may stop on unrelated
+standalone recipe pins):
+
+```sh
+python3 -B sdk/runtime/loader/build.py --octabam micro-timing \
+  --upstream ~/.cache/modwerk-upstream/elekloader \
+  -o public/octatrack-modules/micro-timing/0.1.0-experimental.mwrm
+```
 
 ## Cloud-safe checks
 
