@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-200)
+
+- Tip dig after mop199 USB Open (C≈D envCorr ≈1; words moved): remapper path
+  found (Play Modes 40 → SPOS 50 `sp_ev_audio_step` → `sp_map`); **no** clear
+  code fix — tip remapper Proven; stall = fixture/project step-body
+  non-separation. Jump-colour still **Open**; catalog **SHUT**. Next USB
+  fixture: engineered distinct steps 0 vs len−1, toast-bind `Tn SPOS 0` /
+  `127`, peek `sp_len`. Hub MOP-200; evidence
+  `jump-colour-tip-dig-mop200-2026-11-25.md`. No twin / Accept / force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-199)
 
 - Keep-safe USB jump-colour dig after mop197/mop198: tip twin tip remapper + tip

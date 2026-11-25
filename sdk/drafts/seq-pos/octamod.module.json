@@ -127,7 +127,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-199: jump-colour USB dig Open (C≈D envCorr≈1; words moved). MOP-197: tests.qualification placed after toast Proven (#166) + memory tip-wired 908. Cycles 752/4790; SETUP+toast PNGs. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
+    "summary": "MOP-200: jump-colour tip dig — remapper path OK (PM40→SPOS50 sp_map); no clear code fix; fixture stall after mop199 C≈D Open. MOP-197: tests.qualification placed after toast Proven + memory tip-wired 908. Cycles 752/4790; SETUP+toast PNGs. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
@@ -243,7 +243,7 @@
           "Memory integers tip-wired after MOP-195 toast builders: linked image 848 + bss 60 = 908 sharedBytes (mop192 was 372 pre-wire). Detours omitted (sites 0; tip remapper unevented).",
           "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60…) on tip twin 775d9322… lineage. Tip subscribe package digest 5c1b28d9… (1172 B file; 848+60 payload) measured mop195/mop196; mop192 digest 2c56e500… was pre-toast-wire.",
           "FUNC+TRACK toast USB Proven (mop196 / #166) after tip wire mop195 — T1 SPOS 127 / T1 SPOS OFF publication PNGs. TRACK page key compare remains AMP SETUP (mop185; not the recipe gesture).",
-          "Jump-colour / distinct-step colour under address mode was not separately verified (mop157 peaks near-null; timing-lag audible only). Catalog stays SHUT while that gap and drafts-only parking remain.",
+          "Jump-colour / distinct-step colour under address mode still Open (mop199 C≈D envCorr≈1; mop200 tip dig — remapper OK, fixture stall; mop157 peaks near-null / timing-lag audible only). Catalog stays SHUT while that gap and drafts-only parking remain.",
           "Enable / SPOS are DRAM-only in 0.1.0 — reboot survival is an expected gap until a store is designed.",
           "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
           "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189/196, not that twin.",
