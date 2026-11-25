@@ -517,22 +517,28 @@ prior gates **Proven** — remapper+words-move (mop167/184), stress ≥60 s
 `.mwrm` still Detours / `lagsBehind`), memory tip-wired **908** (mop192
 **372** lineage → mop195), FUNC+TRACK toast **Proven** (mop196),
 `tests.qualification` **Placed** (mop197); jump-colour still **Open**
-(mop157) blocking catalog; `sdk/catalog.json` absent. Current checklist:
-[MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
+(mop157; later [MOP-199](#spos-jump-colour-usb-open-mop-199) dig Open)
+blocking catalog; `sdk/catalog.json` absent. Historical stamp; current
+[MOP-199](#spos-jump-colour-usb-open-mop-199).
+
+**MOP-199 honesty (Keep-safe USB jump-colour dig; Keep tip24; Undo `[]`; no
+Accept):** Tip twin tip remapper + tip dual; WAV C (SPOS low) ≈ D (SPOS high)
+(envCorr ≈1; peakΔ≈0) while words move → jump-colour still **Open**. Catalog
+**SHUT**. ASK JON PC. Current checklist:
+[MOP-199](#spos-jump-colour-usb-open-mop-199).
 
 **MOP-197 honesty (tip-docs place `tests.qualification` after mop196 toast
 Proven + memory tip-wired 908; Keep tip24 free; no Accept):** Complete
 ColdFire object in example + manifest; publication parse OK; toast **Proven**;
 catalog still **SHUT** (jump-colour gap; drafts-only). Historical stamp;
-current checklist:
-[MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
+current [MOP-199](#spos-jump-colour-usb-open-mop-199).
 
 **MOP-196 honesty (Keep-safe USB toast re-prove after tip wire #165 /
 `8816abca1`; Keep tip24; Undo `[]`; no Accept):** FUNC+track-pad (T1)+LEVEL
 → toast **`T1 SPOS 127`**; T1+FUNC+NO → **`T1 SPOS OFF`**. Publication PNGs
 + capture provenance. TRACK page compare stays AMP SETUP (mop185). Catalog
 **SHUT**. ASK JON PC. Historical stamp; current checklist:
-[MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
+[MOP-199](#spos-jump-colour-usb-open-mop-199).
 
 **MOP-195 honesty (tip toast wire after mop194; Keep tip24; no twin):** port
 `sp_level` / `sp_off` / `sp_toast` into linked `unit.s`; wire `runtime.json`
@@ -1772,7 +1778,7 @@ Evidence:
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall [MOP-175](#spos-functrack-toast-usb-miss-mop-175) / [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) / [MOP-194](#spos-functrack-toast-alt-stall-mop-194)) |
 | Standalone Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) tip + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) USB (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
-| Jump-colour under address mode | Still **Open** (mop157 peaks near-null) |
+| Jump-colour under address mode | Still **Open** [MOP-199](#spos-jump-colour-usb-open-mop-199) (C≈D; mop157 peaks near-null cited) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
@@ -1782,7 +1788,7 @@ remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102
 hub [MOP-161](#ordered-remaining-audible-levers) /
 [MOP-162](#catalog-gate-checklist-mop-113);
 current remaining-gate stamp
-[MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
+[MOP-199](#spos-jump-colour-usb-open-mop-199).
 Eligibility fill path after this tip:
 [MOP-168](#spos-qualification-stub-fill-path-mop-168).
 SETUP provenance recipe:
@@ -2086,7 +2092,7 @@ Catalog stays **SHUT** (jump-colour gap; drafts-only parking). Evidence:
 | FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) |
 | Memory integers | Tip-wired **908** (mop195; mop192 **372** lineage) |
 | `tests.qualification` + owner review | **Placed** (this tip) — object in manifest |
-| Jump-colour under address mode | Still **Open** (mop157) |
+| Jump-colour under address mode | Historical: **Open** (mop157); USB dig [MOP-199](#spos-jump-colour-usb-open-mop-199) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** place sheet
@@ -2094,6 +2100,31 @@ Catalog stays **SHUT** (jump-colour gap; drafts-only parking). Evidence:
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 memory [MOP-192](#spos-qualification-memory-mop-192);
 recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+jump-colour dig [MOP-199](#spos-jump-colour-usb-open-mop-199).
+
+### SPOS jump-colour USB dig Open (MOP-199)
+
+Keep-safe USB dig after [MOP-197](#spos-tests-qualification-place-mop-197)
+left jump-colour **Open**. Tip twin `775d9322…` tip remapper
+`4ef940ac7942` + tip dual; dial-max / PMTR **37**. WAV A stock vs C
+(address ON, SPOS low via FUNC+track-pad+LEVEL) vs D (SPOS high). Words
+uniqueT1 moved (11 / 16). C≈D body metrics (envCorr **0.99986**, peakΔ≈0,
+rmsRatio ≈1) → **jump-colour still Open**. Do **not** invent Proven. Undo
+`[]`. No Accept. Catalog **SHUT**. ASK JON PC. Evidence:
+[`usb-jump-colour-open-mop199-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md).
+
+| Gate | Status after mop199 |
+| --- | --- |
+| Jump-colour under address mode | Still **Open** (this dig — C≈D; mop157 cited) |
+| Tip remapper / dual / words-move / toast / qual | Unchanged **Proven** / **Placed** |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+**Sources:** mop197 place
+[mop197](../sdk/drafts/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
+mop157 gap
+[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+fixture [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical place stamp; current checklist:
 [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).

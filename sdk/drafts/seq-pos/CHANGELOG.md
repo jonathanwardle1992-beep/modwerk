@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-199)
+
+- Keep-safe USB jump-colour dig after mop197/mop198: tip twin tip remapper + tip
+  dual; WAV C (SPOS low) vs D (SPOS high) bodies **indistinguishable**
+  (envCorr ≈1; peakΔ≈0) while words move — jump-colour still **Open**.
+  Undo `[]`; no Accept; catalog **SHUT**. ASK JON PC. Hub MOP-199; evidence
+  `usb-jump-colour-open-mop199-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-198)
 
 - Tip-docs hub sync after mop197 `tests.qualification` **Placed** (#167) +
@@ -12,8 +20,8 @@ added when the module is catalog-listed.
   runtime **Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still
   Detours / `lagsBehind`); memory tip-wired **908** (mop192 **372** lineage);
   toast **Proven** (mop196); `tests.qualification` **Placed** (mop197);
-  jump-colour still **Open** (mop157) blocking catalog; catalog still
-  **SHUT**. Hub MOP-198; evidence `catalog-gate-mop83-2026-11-24.md`
+  jump-colour still **Open** (mop157; later mop199 dig Open) blocking catalog;
+  catalog still **SHUT**. Hub MOP-198; evidence `catalog-gate-mop83-2026-11-24.md`
   (+ cross-links). No USB / Accept / force-list; no invented readiness.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-197)

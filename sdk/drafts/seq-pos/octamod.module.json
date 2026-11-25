@@ -127,7 +127,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-197: tests.qualification placed (mop176 §G) after toast Proven (#166) + memory tip-wired 908 (mop192 372 → mop195). Cycles 752/4790; functional hardware from mop157/167/172/184/188/189/196; SETUP+toast PNGs. Catalog SHUT (jump-colour gap; drafts-only). No Accept.",
+    "summary": "MOP-199: jump-colour USB dig Open (C≈D envCorr≈1; words moved). MOP-197: tests.qualification placed after toast Proven (#166) + memory tip-wired 908. Cycles 752/4790; SETUP+toast PNGs. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
