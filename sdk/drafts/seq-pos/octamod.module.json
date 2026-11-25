@@ -61,6 +61,7 @@
       "seq-reset",
       "slice-num",
       "swing-lfo",
+      "tempo-lfo",
       "time-stretch",
       "track-len",
       "track-phase-offset",

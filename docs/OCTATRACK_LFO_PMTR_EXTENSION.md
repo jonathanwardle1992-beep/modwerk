@@ -15,7 +15,7 @@ coordinator index lock in the Project store (`lfo-pmtr-index-allocation.md`).
 
 ## Why
 
-Stock audio LFO PMTR destinations are indexes **0–29**. Nine parked drafts each
+Stock audio LFO PMTR destinations are indexes **0–29**. Parked drafts each
 add one extended destination:
 
 | Index | Label | Draft |
@@ -29,11 +29,12 @@ add one extended destination:
 | 36 | PHAS | `track-phase-offset` |
 | 37 | SPOS | `seq-pos` |
 | 38 | TSTR | `time-stretch` |
+| 39 | TEMPO | `tempo-lfo` |
 
 After MOP-40/48 source ports, each parked draft **contributes** one
 `ot_lfo_pmtr_dest` record and no longer pokes count / formatter / beq. They
 are lea-free after MOP-49/61 (base claims the destination **lea** in source).
-Catalogue coexistence of PROB…TSTR still needs a **flashed** base that owns
+Catalogue coexistence of PROB…TEMPO still needs a **flashed** base that owns
 the extension sites, tip-matched private packages, and `modules:compat`
 proof before conflict-list cleanup.
 
@@ -134,12 +135,22 @@ drop alone-sink count/formatter/beq:
 | `track-phase-offset` | 36 | PHAS | `po_lfo_pmtr` | 70 |
 | `seq-pos` | 37 | SPOS | `sp_lfo_pmtr` | 80 |
 | `time-stretch` | 38 | TSTR | `xs_lfo_pmtr` | 90 |
+| `tempo-lfo` | 39 | TEMPO | `tm_lfo_pmtr` | 100 |
 
 MOP-61 drops private dest lea from peers (lea-free contribute, same shape as
 trig-prob after #25/#28). Deferred store/fire symbols may remain in `unit.s`
 unwired. Peer `compatibility.conflicts` stay until `modules:compat` proves
 coexistence on a rebuilt flashed base. Source-only; no private package rebuild
 or twin re-trial in this park.
+
+**Tempo LFO (MOP-204 tip scaffold):** parked draft `sdk/drafts/tempo-lfo/`
+claims the next clear unused index **39 TEMPO** (loader room 16). Contribute
+`tm_lfo_pmtr` (order 100); `after_store` → `tm_on_store` publishes stock
+`PROJECT_BPM24` at `0x8000181c` (30–300 BPM × 24). Global/project tempo only
+— does **not** own track scale (**TSPD** / `tr+0x51`) and does **not** claim
+`ev_audio_step` / Play Modes / SPOS remapper sites. Catalog **SHUT**. No
+Accept / force-list / USB trial in this tip. Do not invent Proven. See
+[MOP-204](#tempo-lfo-tip-scaffold-mop-204).
 
 MOP-65: `swing-lfo` and `track-speed-lfo` store handlers used illegal
 ColdFire `move.b #1,(%a0,%d0.l)` (assembler `operands mismatch`). Both now
@@ -3054,6 +3065,25 @@ executable SPOS trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133)
 handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 
+### Tempo LFO tip scaffold (MOP-204)
+
+New parked draft [`sdk/drafts/tempo-lfo/`](../sdk/drafts/tempo-lfo/):
+
+| Field | Value |
+| --- | --- |
+| Index / label | **39** / **TEMPO** |
+| Record / order | `tm_lfo_pmtr` / **100** |
+| Publish | `after_store` → `tm_on_store` → `PROJECT_BPM24` (`0x8000181c`, 30–300 BPM × 24) |
+| Out of scope | Track scale (**TSPD** / `tr+0x51`); `ev_audio_step` / Play Modes / SPOS remappers |
+| Catalog | **SHUT** — no Accept / force-list / invented Proven |
+| USB this tip | **None** (scaffold only) |
+
+Defaulted to the next clear unused slot after 30–38 (loader room 16). If
+the dial/PMTR slot needs a different assignment, reassign via the
+coordinator allocation lock before any USB package. Peer
+`compatibility.conflicts` and `npm run drafts:park-check` include
+`tempo-lfo`.
+
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
@@ -3062,7 +3092,7 @@ queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
    (`trig-prob` is MOP-40/49 lea-free; peers 31–32 + 35–38 Undo alone→30 on
    MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after
    #38/#39 assemble. Contiguous coexist 30–38 Undo on MOP-68.)
-4. Keep-safe SETUP label capture (PROB…TSTR) and audible destination where needed.
+4. Keep-safe SETUP label capture (PROB…TEMPO) and audible destination where needed.
    (MOP-68 coexist labels; MOP-70 words move; MOP-71 peer after_store publishes
    swing/scale track bytes under Undo; **#1–#8
    SWING/TSPD/SLIC/TLEN/TSTR/RST/PHAS/SPOS audibleProven** on coexist

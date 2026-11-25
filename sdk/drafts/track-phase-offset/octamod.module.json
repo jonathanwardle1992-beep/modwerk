@@ -15,24 +15,24 @@
   "presentation": {
     "label": "PHASE OFF",
     "family": "Sequencer",
-    "summary": "Per-track sequencer phase offset (−64..+63) that LFOs can modulate through a new PMTR destination, PHAS.",
-    "overview": "Track Phase Offset gives each audio track a bipolar timing offset relative to the master pattern. PMTR gains PHAS so any audio-track LFO can advance or delay when that track’s trigs fire, with stock depth, waves, locks and scenes. Default centre (0) leaves stock timing unchanged until you edit or modulate it.",
+    "summary": "Per-track sequencer phase offset (\u221264..+63) that LFOs can modulate through a new PMTR destination, PHAS.",
+    "overview": "Track Phase Offset gives each audio track a bipolar timing offset relative to the master pattern. PMTR gains PHAS so any audio-track LFO can advance or delay when that track\u2019s trigs fire, with stock depth, waves, locks and scenes. Default centre (0) leaves stock timing unchanged until you edit or modulate it.",
     "highlights": [
-      "Per-track phase offset −64..+63 (centred default 0)",
+      "Per-track phase offset \u221264..+63 (centred default 0)",
       "LFO SETUP: PMTR = PHAS (index 36)",
-      "FUNC + TRACK + A edits the track’s base offset",
+      "FUNC + TRACK + A edits the track\u2019s base offset",
       "Default 0: installing the module alone changes nothing"
     ],
     "usage": [
-      "Hold FUNC + TRACK n and turn encoder A to set that track’s phase offset.",
+      "Hold FUNC + TRACK n and turn encoder A to set that track\u2019s phase offset.",
       "In LFO SETUP set PMTR to PHAS and raise DEP to modulate the offset."
     ]
   },
   "access": {
-    "location": "FUNC + TRACK + A for the base; LFO SETUP → PMTR = PHAS for modulation",
+    "location": "FUNC + TRACK + A for the base; LFO SETUP \u2192 PMTR = PHAS for modulation",
     "steps": [
       "Select an audio track with a clear rhythmic pattern beside an unshifted track.",
-      "Hold FUNC and the TRACK key, turn encoder A (toast Tn PHAS ±nn).",
+      "Hold FUNC and the TRACK key, turn encoder A (toast Tn PHAS \u00b1nn).",
       "Hold FUNC and press LFO; set PMTR to PHAS and adjust DEP / WAVE / TRIG."
     ],
     "screenshots": []
@@ -42,7 +42,7 @@
       "name": "PHAS",
       "default": 64,
       "count": 128,
-      "doc": "Per-track sequencer phase offset. 64 = 0 (stock timing), 0 = −64, 127 = +63. Edited with FUNC+TRACK+A; LFO PMTR PHAS writes the live word. Units are provisional sub-step ticks until hardware confirms the scale.",
+      "doc": "Per-track sequencer phase offset. 64 = 0 (stock timing), 0 = \u221264, 127 = +63. Edited with FUNC+TRACK+A; LFO PMTR PHAS writes the live word. Units are provisional sub-step ticks until hardware confirms the scale.",
       "labels": null
     }
   ],
@@ -55,6 +55,7 @@
       "seq-reset",
       "slice-num",
       "swing-lfo",
+      "tempo-lfo",
       "time-stretch",
       "track-len",
       "track-speed-lfo",
@@ -108,7 +109,7 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }

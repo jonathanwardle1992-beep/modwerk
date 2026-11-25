@@ -16,21 +16,21 @@
     "label": "TIME STRETCH",
     "family": "Playback",
     "summary": "Exposes SRC SETUP timestretch (TSTR) as an LFO PMTR destination (TSTR, index 38) so LFOs can address stretch mode.",
-    "overview": "Time Stretch makes the stock Flex/Static SRC SETUP TSTR row writable as LFO PMTR = TSTR. The live high byte maps to OFF / AUTO / NORM / BEAT and publishes into the live SRC SETUP TSTR byte. Shadows sync from the project’s existing TSTR until an LFO targets it. Index 38 follows the coordinator PMTR map after PROB/RST/SLIC/SWING/TSPD/TLEN/PHAS/SPOS.",
+    "overview": "Time Stretch makes the stock Flex/Static SRC SETUP TSTR row writable as LFO PMTR = TSTR. The live high byte maps to OFF / AUTO / NORM / BEAT and publishes into the live SRC SETUP TSTR byte. Shadows sync from the project\u2019s existing TSTR until an LFO targets it. Index 38 follows the coordinator PMTR map after PROB/RST/SLIC/SWING/TSPD/TLEN/PHAS/SPOS.",
     "highlights": [
       "LFO SETUP: PMTR = TSTR (index 38) addresses timestretch mode",
-      "Maps LFO high byte 0–127 → OFF / AUTO / NORM / BEAT",
-      "Base edit stays on stock SRC SETUP → TSTR (no new gesture)",
+      "Maps LFO high byte 0\u2013127 \u2192 OFF / AUTO / NORM / BEAT",
+      "Base edit stays on stock SRC SETUP \u2192 TSTR (no new gesture)",
       "ColdFire only: no DSP, no effect slot; not catalog-listed until evidence"
     ],
     "usage": [
       "On a Flex or Static track open SRC SETUP and note TSTR (OFF / AUTO / NORM / BEAT).",
       "In LFO SETUP set PMTR to TSTR and raise DEP so the LFO steps stretch mode.",
-      "Edit the base again from SRC SETUP → TSTR when no LFO is targeting it."
+      "Edit the base again from SRC SETUP \u2192 TSTR when no LFO is targeting it."
     ]
   },
   "access": {
-    "location": "SRC SETUP → TSTR for the base; LFO SETUP → PMTR = TSTR for modulation",
+    "location": "SRC SETUP \u2192 TSTR for the base; LFO SETUP \u2192 PMTR = TSTR for modulation",
     "steps": [
       "Select a Flex or Static audio track.",
       "Hold FUNC and press SRC; set TSTR with encoder E if you want a starting mode.",
@@ -43,7 +43,7 @@
       "name": "TSTR",
       "default": 0,
       "count": 128,
-      "doc": "LFO-addressable timestretch amount 0–127, mapped to OFF/AUTO/NORM/BEAT (0..3) and published to live SRC SETUP TSTR. Base edit is stock SRC SETUP → TSTR.",
+      "doc": "LFO-addressable timestretch amount 0\u2013127, mapped to OFF/AUTO/NORM/BEAT (0..3) and published to live SRC SETUP TSTR. Base edit is stock SRC SETUP \u2192 TSTR.",
       "labels": null
     }
   ],
@@ -56,6 +56,7 @@
       "seq-reset",
       "slice-num",
       "swing-lfo",
+      "tempo-lfo",
       "track-len",
       "track-phase-offset",
       "track-speed-lfo",
@@ -66,11 +67,11 @@
       "USB packages contribute ot_lfo_pmtr_dest (TSTR index 38) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
       "Draft under sdk/drafts/: not catalog-listed (no force-list). Linked unit.s is a pad_to=8 dest stub at production TSTR=38; full publish draft remains in unit.full.s; index-31 stub archived as unit.evidence-stub.s.",
       "Audio tracks only; MIDI LFOs unwired in 0.1.0.",
-      "Maps to stock modes 0..3 only; Repitch’s RPCH (4) is not selected by the LFO map in 0.1.0.",
+      "Maps to stock modes 0..3 only; Repitch\u2019s RPCH (4) is not selected by the LFO map in 0.1.0.",
       "Pickup and other machines without SRC SETUP TSTR are unwired.",
       "Live SRC SETUP byte only in the full draft; Part/battery copies not rewritten.",
       "Shadow words are DRAM-only and do not survive reboot.",
-      "Private USB Undo of production-index package e8d00ee0479fd276… observed on --dev twin a7227df2… (MOP-16/18/22). Audible TSTR, panel, Keep and ot_emu are not observed / not forged."
+      "Private USB Undo of production-index package e8d00ee0479fd276\u2026 observed on --dev twin a7227df2\u2026 (MOP-16/18/22). Audible TSTR, panel, Keep and ot_emu are not observed / not forged."
     ]
   },
   "resources": {
@@ -110,14 +111,14 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track state plus a sink word.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1) bytes of per-track state plus a sink word.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-72: after_store xs_on_store → live SRC SETUP TSTR (base owns store). MOP-107 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TSTR 38. Audible / Keep / catalog open. Drafts-only.",
+    "summary": "MOP-72: after_store xs_on_store \u2192 live SRC SETUP TSTR (base owns store). MOP-107 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TSTR 38. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "1be0ad573cc45ae1843d0da1bbed61578f53eabf",
     "gates": [

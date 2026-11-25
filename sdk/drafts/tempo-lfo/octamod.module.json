@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "id": "tempo-lfo",
+  "key": "TEMPO",
+  "name": "Tempo LFO",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep: project/global tempo as LFO PMTR TEMPO destination, ColdFire unit, documentation and thumbnail."
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "TEMPO",
+    "family": "Sequencer",
+    "summary": "Maps project/global tempo to a new LFO PMTR destination, TEMPO, so LFOs can address BPM.",
+    "overview": "Tempo LFO exposes the stock project tempo (BPM × 24 at 0x8000181c, 30–300 BPM) as LFO SETUP PMTR = TEMPO (index 39). Any audio-track LFO can then modulate global tempo with stock depth, waves, locks and scenes. The TEMPO key / LEVEL tempo edit remains the base editor; when an LFO writes TEMPO, the module publishes the mapped BPM into the same project word REPITCH and the frame builder already follow. Index 39 follows the coordinated map 30 PROB … 38 TSTR / 39 TEMPO. This tip does not own track speed (TSPD exists) and does not claim SPOS or Play Modes remapper sites.",
+    "highlights": [
+      "LFO SETUP: PMTR = TEMPO (index 39)",
+      "Publishes into stock PROJECT_BPM24 (30–300 BPM)",
+      "Base edit stays the TEMPO key / LEVEL tempo",
+      "Does not own TSPD or SPOS / Play Modes remappers"
+    ],
+    "usage": [
+      "Set a clear project tempo so BPM changes are audible.",
+      "In LFO SETUP set PMTR to TEMPO and raise DEP to modulate global tempo."
+    ]
+  },
+  "access": {
+    "location": "TEMPO key for the base; LFO SETUP → PMTR = TEMPO for modulation",
+    "steps": [
+      "Select an audio track with a clear rhythm.",
+      "Hold the TEMPO key and set a known BPM (for example 120).",
+      "Hold FUNC and press LFO; set PMTR to TEMPO and adjust DEP / WAVE / TRIG."
+    ],
+    "screenshots": []
+  },
+  "controls": [
+    {
+      "name": "TEMPO",
+      "default": 42,
+      "count": 128,
+      "doc": "Project/global tempo published for LFO PMTR TEMPO. High byte 0–127 maps onto 30–300 BPM (stock PROJECT_BPM24). Base edited with the TEMPO key; LFO writes the live shadow word.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "effectId": null,
+    "location": "Audio tracks (publishes global project tempo)",
+    "conflicts": [
+      "seq-pos",
+      "seq-reset",
+      "slice-num",
+      "swing-lfo",
+      "time-stretch",
+      "track-len",
+      "track-phase-offset",
+      "track-speed-lfo",
+      "trig-prob"
+    ],
+    "uiClaims": [],
+    "limitations": [
+      "USB packages contribute ot_lfo_pmtr_dest (TEMPO index 39) and drop base-owned count/formatter/beq/lea alone-sink sites. Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "Draft under sdk/drafts/: not in the configurator (no force-list). Catalog SHUT until audible TEMPO=39 checks and measured performance exist (MOP-204 tip scaffold).",
+      "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
+      "Publishes global PROJECT_BPM24; last writing track wins. Does not own per-track scale/speed (use TSPD).",
+      "Does not claim ev_audio_step / Play Modes / SPOS remapper sites.",
+      "MOP-204: after_store tm_on_store publishes PROJECT_BPM24; base owns 0x4000d07a. No USB / Accept this tip. Audible / Keep / catalog open."
+    ]
+  },
+  "resources": {
+    "recorded": "25 November 2026; source draft, unmeasured",
+    "storage": {
+      "label": "DRAM unit and per-track state",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "bytes",
+      "method": "unmeasured",
+      "conditions": "One ColdFire DRAM unit, 8 halfwords and 8 dirty bytes. No DSP memory.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "ColdFire, per LFO frame when PMTR=TEMPO",
+      "display": "Unmeasured",
+      "value": null,
+      "unit": "instructions/event",
+      "method": "unmeasured",
+      "conditions": "Destination lea redirect when PMTR is TEMPO; short map/publish after the dest store into PROJECT_BPM24.",
+      "source": "TESTING.md"
+    },
+    "impact": {
+      "conditions": "Eight audio tracks; up to three LFOs per track on TEMPO (global publish).",
+      "cpu": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "A compare on the LFO destination lea when PMTR is TEMPO and a short BPM map plus one longword publish. No per-sample DSP work.",
+        "source": "TESTING.md"
+      },
+      "dsp": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "No DSP code.",
+        "source": "manifest.py"
+      },
+      "memory": {
+        "level": "minimal",
+        "basis": "source-estimate",
+        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track shadow state.",
+        "source": "TESTING.md"
+      }
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "MOP-204 tip scaffold: TEMPO=39 contribute + after_store → PROJECT_BPM24. No USB / Accept / catalog force-list. Audible / Keep / catalog open. Drafts-only.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "unmeasured-tip-scaffold",
+    "gates": [
+      "modules/tempo-lfo/verify.py"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Original work by jonathanwardle1992-beep, MIT (LICENSE). Site plan uses published addresses and SHA-256 guards only. No Elektron firmware, extracted routines or tables."
+  },
+  "media": []
+}

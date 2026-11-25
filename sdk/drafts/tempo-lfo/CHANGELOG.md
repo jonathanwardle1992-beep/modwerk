@@ -1,0 +1,18 @@
+# Tempo LFO — draft release notes
+
+Catalog `src/community/module-changelogs/` entries are for listed modules
+only. Keep this file until the module is promoted out of `sdk/drafts/` and
+listed in `sdk/catalog.json`.
+
+## 0.1.0-experimental — tip scaffold 2026-11-25 (MOP-204)
+
+- New parked draft `sdk/drafts/tempo-lfo/`: LFO PMTR **TEMPO** index **39**,
+  contribute `tm_lfo_pmtr` (order 100), `after_store` → `tm_on_store`
+  publishes stock `PROJECT_BPM24` (`0x8000181c`, 30–300 BPM).
+- Does not own track speed (TSPD) and does not claim SPOS / Play Modes
+  remapper sites.
+- Catalog **SHUT**. No Accept / force-list / USB trial in this tip. Do not
+  invent Proven.
+- Peer LFO drafts list `tempo-lfo` in `compatibility.conflicts`;
+  `drafts:park-check` includes the draft; hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` notes the index.
