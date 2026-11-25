@@ -14,7 +14,7 @@ PC; next USB runs the trig-byte sheet (this tip does not twin).
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI sheets |
 | USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 / MOP-215 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); MIDI LEVEL− PASS (MOP-210 Shape A); Shape B MIDI LEVEL+ PASS (MOP-215); trig-byte still **Open** |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); MIDI LEVEL− PASS (MOP-210 Shape A); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock / field 0 vs 2 still **Open** |
 | Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress still null |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
@@ -37,6 +37,11 @@ MIDI NOTE / SRC FLEX / ARR). Evidence
 MOP-217 tip: stock MICRO TIMING trig-byte A/B. Sheet
 [`evidence/protocol-mop217-trig-byte-usb-2026-11-25.md`](evidence/protocol-mop217-trig-byte-usb-2026-11-25.md).
 
+MOP-220 USB (mop217 trig-byte): audio stock **MICRO TIMING** open **PASS**
+(ON GRID / +1/384) with REC + hold TRIG + LEFT=`0x34`; MIDI stock still
+**MIDI NOTE**; field 0 vs 2 separation **Open**. Evidence
+[`evidence/usb-hw-mop220-2026-11-25.md`](evidence/usb-hw-mop220-2026-11-25.md).
+
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
 Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.com/jonathanwardle1992-beep/modwerk/pull/12) / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into `sdk/catalog.json`, move into `sdk/octabam/modules/`, build public packages, or forge Keep / qualification / cycle records.
@@ -47,7 +52,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B PASS MOP-215; trig-byte still open (MOP-217 protocol) |
+| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B PASS MOP-215; audio stock MICRO TIMING open PASS MOP-220; MIDI stock / field 0 vs 2 still open |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
