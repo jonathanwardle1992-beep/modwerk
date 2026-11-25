@@ -25,7 +25,7 @@ FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 `lagsBehind`); jump-colour still **Open**);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-197](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -46,6 +46,8 @@ toast USB Proven
 [MOP-196](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196);
 `tests.qualification` place
 [MOP-197](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
+hub sync after qualification place
+[MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198);
 words dig (tip remapper afterStore live / words frozen `0x4000`)
 [MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md);
 cycles recipe
@@ -70,7 +72,8 @@ prior [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishabilit
 [MOP-191](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191);
 [MOP-192](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
 [MOP-193](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193);
-current [MOP-197](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197).
+[MOP-197](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
+current [MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

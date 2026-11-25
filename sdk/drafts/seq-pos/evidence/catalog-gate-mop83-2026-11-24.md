@@ -25,11 +25,12 @@ measure + **MOP-194** toast alt source stall + **MOP-195** toast tip wire
 (builders + `module_key`/`module_enc`; package **848**/**60** = **908**) +
 **MOP-196** FUNC+TRACK toast USB **Proven** (publication PNGs; Undo `[]`) +
 **MOP-197** `tests.qualification` **Placed** in manifest (publication parse
-OK; catalog still **SHUT**).
+OK; catalog still **SHUT**) + **MOP-198** hub sync after mop197 place +
+mop196 toast Proven (jump-colour Open; catalog still **SHUT**).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
-#163 / #164 / #165 / #166;
+#163 / #164 / #165 / #166 / #167;
 **no** Accept / lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
@@ -55,7 +56,7 @@ bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
 **Proven** (mop184). Memory **Measured** (mop192/195). SETUP label Proven
 ≠ toast USB Proven ≠ filled example ≠ filled `tests.qualification` in the
 manifest ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-197](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-198](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -93,6 +94,8 @@ Toast USB Proven:
 [MOP-196](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196).
 `tests.qualification` place:
 [MOP-197](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197).
+Hub sync after qualification place:
+[MOP-198](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
 
 ## Shared session traps (still required)
 
@@ -134,7 +137,7 @@ Audible fixture retained:
   MOP-170 / MOP-171 / MOP-172 / MOP-173 / MOP-174 / MOP-175 / MOP-177 /
   MOP-178 / MOP-179 / MOP-180 / MOP-182 / MOP-183 / MOP-184 / MOP-185 /
   MOP-186 / MOP-187 / MOP-188 / MOP-189 / MOP-190 / MOP-191 / MOP-192 /
-  MOP-193 / MOP-194 / MOP-195 / MOP-196 / **MOP-197**)
+  MOP-193 / MOP-194 / MOP-195 / MOP-196 / MOP-197 / **MOP-198**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.
