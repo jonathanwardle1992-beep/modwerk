@@ -101,8 +101,9 @@ dead-end tip
 [`jump-colour-deadend-tip-mop216-2026-11-25.md`](jump-colour-deadend-tip-mop216-2026-11-25.md)
 (`shared-Flex-attr-lock`). Next USB lever: **SLICE** first vs last (or
 **STRT** min vs max) on a multi-slice / long sample, then mute-isolation
-S0≠S15 **before** toast-bound C/D (`sp_len` peek). Do not re-run
-LEVEL/filter or PTCH-only recipes — see also
+S0≠S15 **before** toast-bound C/D (`sp_len` peek) — full protocol
+[`jump-colour-slice-fixture-tip-mop223-2026-11-25.md`](jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
+Do not re-run LEVEL/filter or PTCH-only recipes — see also
 [`jump-colour-fixture-tip-mop209-2026-11-25.md`](jump-colour-fixture-tip-mop209-2026-11-25.md)
 (+ [`jump-colour-tip-dig-mop200-2026-11-25.md`](jump-colour-tip-dig-mop200-2026-11-25.md)).
 

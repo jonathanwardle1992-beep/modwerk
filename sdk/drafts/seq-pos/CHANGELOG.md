@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-223)
+
+- Tip protocol after mop216 `shared-Flex-attr-lock` dead-end: land Keep-safe
+  USB recipe for **SLICE** first vs last (preferred; STRT PLAYBACK p-lock on
+  multi-slice Flex/Static) or **STRT** min vs max (long sample fallback) +
+  mandatory mute-isolation S0/S15 before toast C/D. Not SLIC / slice-num.
+  Refuse LEVEL/filter / PTCH re-runs. Jump-colour still **Open**; catalog
+  **SHUT**. No twin / Accept / force-list; no invented Proven. Hub MOP-223;
+  evidence `jump-colour-slice-fixture-tip-mop223-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-216)
 
 - Tip honesty after mop211 mute-isolation fail (S0≈S15; C/D aborted):
@@ -13,7 +23,7 @@ added when the module is catalog-listed.
   min vs max) on a multi-slice / long sample after Jon loads it. Jump-colour
   still **Open**; catalog **SHUT**. No twin / Accept / force-list; no
   invented Proven. Hub MOP-216; evidence
-  `jump-colour-deadend-tip-mop216-2026-11-25.md`.
+  `jump-colour-deadend-tip-mop216-2026-11-25.md`. Protocol tip: MOP-223.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-211)
 

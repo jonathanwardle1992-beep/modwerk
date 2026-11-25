@@ -110,7 +110,8 @@ waive the colour gate or park the draft; this tip does not waive.
 USB consumer: [mop211](usb-jump-colour-open-mop211-2026-11-25.md) (PTCH;
 S0≈S15 → abort C/D). Dead-end tip after that fail:
 [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md)
-(`shared-Flex-attr-lock`; SLICE/STRT exit).
+(`shared-Flex-attr-lock`; SLICE/STRT exit). SLICE/STRT protocol tip:
+[mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
 
 ## Cross links
 
@@ -121,4 +122,5 @@ S0≈S15 → abort C/D). Dead-end tip after that fail:
 - Audible fixture base: [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-209](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209)
-- Current: [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216)
+- Dead-end: [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216)
+- Current: [MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223)

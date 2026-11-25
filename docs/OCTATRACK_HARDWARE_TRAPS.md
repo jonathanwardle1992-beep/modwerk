@@ -539,6 +539,8 @@ jump-colour PTCH mute-isolation Open (S0≈S15)
 [MOP-211](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
 jump-colour fixture dead-end tip (`shared-Flex-attr-lock`)
 [MOP-216](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216);
+jump-colour SLICE/STRT fixture tip
+[MOP-223](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

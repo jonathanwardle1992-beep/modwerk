@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-223 jump-colour SLICE/STRT fixture tip (Open)
+
+Tip-only after mop216 `shared-Flex-attr-lock` dead-end: land Keep-safe USB
+protocol for **SLICE** first vs last (STRT PLAYBACK p-lock on multi-slice
+Flex/Static) or **STRT** min vs max (long sample) + mute-isolation S0/S15
+before toast C/D. Not SLIC / slice-num. Refuse LEVEL/filter / PTCH re-runs.
+Jump-colour still **Open**; catalog **SHUT**. Evidence:
+[`evidence/jump-colour-slice-fixture-tip-mop223-2026-11-25.md`](evidence/jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223).
+**No twin / Accept / force-list**; no invented Proven.
+
 ### MOP-216 jump-colour fixture dead-end tip (Open)
 
 Tip-only after mop211 mute-isolation **S0≈S15** (C/D aborted): declare
@@ -11,6 +23,7 @@ sample. Jump-colour still **Open**; catalog **SHUT**. Evidence:
 [`evidence/jump-colour-deadend-tip-mop216-2026-11-25.md`](evidence/jump-colour-deadend-tip-mop216-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216).
+Protocol tip: [MOP-223](#mop-223-jump-colour-slicestrt-fixture-tip-open).
 **No twin / Accept / force-list**; no invented Proven.
 
 ### MOP-211 jump-colour SAMPLE/PTCH USB (Open fixture)

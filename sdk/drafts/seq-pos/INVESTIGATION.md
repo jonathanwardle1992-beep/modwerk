@@ -126,9 +126,9 @@ mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181 /#152).
 Play Modes Detours → `runtime.json` **Proven** mop188 tip + mop189 USB
 (published 0.1.1 `.mwrm` still Detours / `lagsBehind`). SETUP PMTR=SPOS
 label **Proven** mop172; FUNC+TRACK toast USB **Proven** mop196. Catalog
-still **SHUT** (jump-colour gap; mop211 S0≈S15 abort C/D; mop216
-`shared-Flex-attr-lock` dead-end + SLICE/STRT exit; mop203 toast+len OK /
-C≈D; mop209 SAMPLE/PTCH tip cited; drafts-only). See
+still **SHUT** (jump-colour gap; mop223 SLICE/STRT USB protocol tip after
+mop216 `shared-Flex-attr-lock`; mop211 S0≈S15 abort C/D; mop203 toast+len
+OK / C≈D; mop209 SAMPLE/PTCH tip cited; drafts-only). See
 `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
 UP+NO until Keep returns (MOP-76).
 
@@ -156,7 +156,8 @@ no behaviour change in this tip.
   (`tests.qualification` already **Placed** mop197 — cycles + functional +
   memory tip-wired **944** mop202; toast Proven mop196; audible half mop157;
   mop202 `sp_len` init + mop203 USB re-prove still C≈D; mop211 S0≈S15;
-  mop216 `shared-Flex-attr-lock` dead-end — next USB SLICE/STRT only);
+  mop216 `shared-Flex-attr-lock`; mop223 SLICE/STRT protocol tip — next
+  USB against that recipe only);
   fill path tip MOP-168 / recipe MOP-176; cycles **Filled**
   (mop178/179/181); audible protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
