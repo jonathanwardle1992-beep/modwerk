@@ -1642,7 +1642,7 @@
      "fn": "sp_ev_audio_step",
      "order": 50,
      "does": "when sp_en[t], address-remaps *step via sp_map; else leaves it; returns 0 to chain",
-     "evidence": "sdk/drafts/seq-pos/unit.s sp_map; runtime.json subscribe replaces sp_audio_step (MOP-102); draft, not catalog-listed"
+     "evidence": "sdk/octabam/modules/seq-pos/unit.s sp_map; runtime.json subscribe replaces sp_audio_step (MOP-102); draft, not catalog-listed"
     }
    ],
    "orderEvidence": "MOP-101: Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped step. PHAS stays off this list (MOP-99 / #71). Nonzero take reserved for a future exclusive remapper."

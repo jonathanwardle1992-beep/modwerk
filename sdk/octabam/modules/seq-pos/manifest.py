@@ -6,7 +6,7 @@ USB (MOP-48 / MOP-61): runtime.json contributes sp_lfo_pmtr to ot_lfo_pmtr_dest
 MOP-73: after_store arms address mode; Detour sp_audio_step at 0x400a2d6a
 (playmodes class) remaps the tick audio step. Conflicts with playmodes.
 MOP-195: toast builders + module_key/module_enc in runtime.json (USB tip;
-no private Detour). Parked under sdk/drafts/; not catalog-listed (no force-list).
+no private Detour). Catalog-pinned MOP-248 under sdk/octabam/modules/seq-pos/.
 """
 
 import os
@@ -29,7 +29,7 @@ MODULE = Module(
         "Guards filled from local 1.40C. MOP-73: sp_on_store arms enable; "
         "Detour 0x400a2d6a → sp_audio_step (same stock_guard as playmodes). "
         "MOP-61 lea-free contribute (SPOS 37). Conflicts: playmodes. "
-        "Not catalog-listed."
+        "Catalog-pinned MOP-248; jump-colour Unproven/waived mop243."
     ),
     linked=(Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),),
     detours=(
@@ -41,5 +41,5 @@ MODULE = Module(
             "tick audio step load → address remap when SPOS enabled (playmodes class)",
         ),
     ),
-    gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
+    gates=(Gate("modules/seq-pos/verify.py", remix_arg=False),),
 )

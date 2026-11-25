@@ -1,16 +1,24 @@
 # Seq Pos changelog
 
-Draft notes only. Community `src/community/module-changelogs/` entries are
-added when the module is catalog-listed.
+## 0.1.0-experimental — 2026-11-25 (MOP-248 catalog pin)
+
+- First Modwerk catalog release: promote `sdk/drafts/seq-pos/` →
+  `sdk/octabam/modules/seq-pos/`; pin `0.1.0-experimental` in
+  `sdk/catalog.json` (Jon AUTHORIZES; no new semver). Cite Keep Accept +
+  reboot mop245/247 (`97de37e6…`); jump-colour remains **Unproven/waived**
+  (mop243 — not Proven); qual place mop197. Community release notes at
+  `src/community/module-changelogs/seq-pos.json`. Evidence
+  `catalog-pin-mop248-2026-11-25.md`. No Accept invent; no jump-colour
+  Proven invent.
 
 ## 0.1.0-experimental — docs / evidence note 2026-11-25 (MOP-247)
 
 - Documentation / evidence only: post-PC reboot persistence **PASS** after
   mop245 Keep Accept — tip24 `eb667962…`; inventory **26** with `SEQ POS`
   (`f7bb3258`); companions preserved (Mute Modes + Screen Off + Micro
-  Timing + tip24 set); catalog still **SHUT**; qual pin / jump-colour
-  invent none. Evidence `usb-hw-mop245-keep-2026-11-25.md` (mop244 step 7 /
-  mop230-reboot pattern).
+  Timing + tip24 set); catalog still **SHUT** at that stamp; qual pin /
+  jump-colour invent none. Evidence `usb-hw-mop245-keep-2026-11-25.md`
+  (mop244 step 7 / mop230-reboot pattern). Catalog pin: mop248.
 
 ## 0.1.0-experimental — docs / evidence note 2026-11-25 (MOP-245)
 

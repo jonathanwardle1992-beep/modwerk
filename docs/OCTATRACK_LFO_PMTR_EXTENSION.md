@@ -230,7 +230,7 @@ playmodes). `track-phase-offset` Detours `0x400a2e12` pad_to=10 → `po_fire`
 MOP-92 (tip after #62 / MOP-89): `seq-pos` records the exact Keep Play Modes
 `0x400a2d6a` stock_guard clash and a base-owned `ev_audio_step` coexistence
 design under
-`sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`;
+`sdk/octabam/modules/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`;
 `verify.py` locks the shared hash. Tip-only — no twin / Accept / catalog pin;
 no audible address-mode claim.
 
@@ -244,7 +244,7 @@ twin / Accept / catalog pin; no audible bias-energy claim.
 MOP-101 (tip after #71 / MOP-99): `seq-pos` pins the smallest base
 `ev_audio_step` change for **SPOS + Play Modes only** — `call` event at
 `0x400a2d6a` (rejoin `0x400a2d74`), ABI like `ev_play_increment`, orders 40
-then 50 (`sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`).
+then 50 (`sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md`).
 Links MOP-99 (PHAS off list). Tip-only — no twin / Accept / catalog pin; no
 audible address-mode claim; no behaviour change.
 
@@ -252,7 +252,7 @@ MOP-102 (tip after #72 / MOP-101): base implements `ev_audio_step` (index 32,
 room 8). Play Modes order 40 via `machine-ports.json` (replaces
 `pm_audio_step`; native sources unchanged). Draft `seq-pos` order 50
 (`sp_ev_audio_step`). Tip assemble evidence
-`sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md`.
+`sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md`.
 No twin / Accept / catalog pin; standalone Play Modes `.mwrm` still Detours
 until an owner-approved `runtime.json` version.
 
@@ -342,7 +342,7 @@ canonicalizes [MOP-159](#final-prob-undo-tip-ready-mop-159) /
 
 | Status | Levers | Note |
 | --- | --- | --- |
-| **audibleProven** | #1 **SWING**, #2 **TSPD**, #3 **SLIC**, #4 **TLEN**, #5 **TSTR**, #6 **RST**, #7 **PHAS**, #8 **SPOS** | Coexist Keep-safe Undo WAV only — [#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) / [mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md) (onset Δ +2113); [#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) / [mop127](../sdk/drafts/track-speed-lfo/evidence/usb-audible-mop127-2026-11-24.md) (onset Δ +574; peaks/ZC near-null); [#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114) / [mop135](../sdk/drafts/slice-num/evidence/usb-audible-mop135-2026-11-24.md) (onset Δ +860; peaks near-null); [#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116) / [mop145](../sdk/drafts/track-len/evidence/usb-audible-mop145-2026-11-24.md) (onset Δ +526; peaks near-null); [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; peaks/ZC near-null); [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) / [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) (onset Δ +571; peaks/edges near-null); [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) / [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) (onset Δ +707; peaks near-null); [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) / [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) (onset Δ −254; peaks near-null). Catalog gates still **SHUT**. |
+| **audibleProven** | #1 **SWING**, #2 **TSPD**, #3 **SLIC**, #4 **TLEN**, #5 **TSTR**, #6 **RST**, #7 **PHAS**, #8 **SPOS** | Coexist Keep-safe Undo WAV only — [#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) / [mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md) (onset Δ +2113); [#101](https://github.com/jonathanwardle1992-beep/modwerk/pull/101) / [mop127](../sdk/drafts/track-speed-lfo/evidence/usb-audible-mop127-2026-11-24.md) (onset Δ +574; peaks/ZC near-null); [#114](https://github.com/jonathanwardle1992-beep/modwerk/pull/114) / [mop135](../sdk/drafts/slice-num/evidence/usb-audible-mop135-2026-11-24.md) (onset Δ +860; peaks near-null); [#116](https://github.com/jonathanwardle1992-beep/modwerk/pull/116) / [mop145](../sdk/drafts/track-len/evidence/usb-audible-mop145-2026-11-24.md) (onset Δ +526; peaks near-null); [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; peaks/ZC near-null); [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) / [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) (onset Δ +571; peaks/edges near-null); [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) / [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) (onset Δ +707; peaks near-null); [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) / [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) (onset Δ −254; peaks near-null). Catalog gates still **SHUT**. |
 | **USB ran — dead-end honestNull** | #9 **PROB** | [MOP-160](#queue-9-prob-undo-ran-mop-160) dig / [mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md): five fixtures; gate pass; USB peaks never move; RECORDING1 stick fail. Undo `[]` → ASK JON PC. Catalog **SHUT**. **Not** 9/9. |
 
 **Shared USB envelope (every remaining lever):** Keep tip24 → prefer
@@ -356,7 +356,7 @@ force-list. #9 PROB Keep-safe Undo **ran**
 toast LCD OK; T1 words stuck `4000`; WAV peaks null → **audibleProven
 false** (**not** 9/9). #1–#8 already **audibleProven** (SPOS
 [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)).
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)).
 No invented audible claims beyond cited PRs. Catalog still **SHUT**.
 
 | # | Lever | Proven (not enough) | Catalog gate (still closed) | Next Undo proof |
@@ -368,7 +368,7 @@ No invented audible claims beyond cited PRs. Catalog still **SHUT**.
 | 5 | **TSTR** | MOP-72 TSTR mode | [MOP-84 TSTR](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md) | **audibleProven** coexist WAV [#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119) / [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) (onset Δ +1903; peaks/ZC near-null); fixture [MOP-107](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md); trial [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130) (coexist dest **38**); post-TLEN handoff [MOP-146](#post-tlen-handoff-to-queue-5-tstr-mop-146); post-TSTR handoff [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149) |
 | 6 | **RST** | MOP-72 rising-edge | [MOP-84 RST](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md) | **audibleProven** coexist WAV [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) / [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) (onset Δ +571; peaks/edges near-null); fixture [MOP-108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md); trial [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131) (coexist dest **31**); post-TSTR handoff [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149); post-RST handoff [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | **PHAS** | MOP-74 bias counters | [MOP-83 PHAS](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md) | **audibleProven** coexist WAV [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) / [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) (onset Δ +707; peaks near-null); fixture [MOP-109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) (elevates [MOP-89](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop89-2026-11-24.md)); trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132) (coexist dest **36**); post-RST handoff [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144); post-PHAS handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); **link only** [MOP-99 remapper relation](../sdk/drafts/track-phase-offset/evidence/audio-step-remapper-relation-mop99-2026-11-24.md) (PHAS stays off `ev_audio_step`; consumes post-remap fire) |
-| 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | **audibleProven** coexist WAV [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) / [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) (onset Δ −254; peaks near-null; jump-colour gap; Detour-on-twin); fixture [MOP-110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) (coexist dest **37**); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); jump-colour USB Open [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203); stronger SAMPLE/PTCH fixture tip [MOP-209](#spos-jump-colour-stronger-fixture-tip-mop-209); PTCH mute-isolation Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211); fixture dead-end tip [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216); SLICE/STRT fixture tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223); hub honesty after jump dead-end [MOP-224](#spos-publishability-gates-after-jump-deadend-mop-224); post-PHAS handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); post-SPOS handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151); remapper lineage [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) + [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) |
+| 8 | **SPOS** | MOP-73 arm + remap | [MOP-83 SPOS](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) | **audibleProven** coexist WAV [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) / [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) (onset Δ −254; peaks near-null; jump-colour gap; Detour-on-twin); fixture [MOP-110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) (coexist dest **37**); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); jump-colour USB Open [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203); stronger SAMPLE/PTCH fixture tip [MOP-209](#spos-jump-colour-stronger-fixture-tip-mop-209); PTCH mute-isolation Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211); fixture dead-end tip [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216); SLICE/STRT fixture tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223); hub honesty after jump dead-end [MOP-224](#spos-publishability-gates-after-jump-deadend-mop-224); post-PHAS handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); post-SPOS handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151); remapper lineage [MOP-92](../sdk/octabam/modules/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) + [MOP-101](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) + [MOP-102](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) |
 | 9 | **PROB** | toast + FLEX drops | [MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md) | **USB ran — dead-end honestNull** ([MOP-160](#queue-9-prob-undo-ran-mop-160) / [mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md)): five fixtures; gate pass; peaks never move. Undo `[]`. **Not** 9/9. No force-list |
 
 Field after_store peers (1–8) stay ahead of PROB’s stuck-sample /
@@ -387,7 +387,7 @@ hold separate **audibleProven** USB notes
 [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) /
 [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) /
 [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md));
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md));
 #9 tip sheet stays protocol only — **no** invented audible claim, and
 no catalog pin opens from this index (MOP-137 / [MOP-113](#catalog-gate-checklist-mop-113)).
 Leave mop98 twin alone.
@@ -401,7 +401,7 @@ Leave mop98 twin alone.
 | 5 | TSTR | [#82](https://github.com/jonathanwardle1992-beep/modwerk/pull/82) | [`next-audible-fixture-mop107-2026-11-24.md`](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md) |
 | 6 | RST | [#77](https://github.com/jonathanwardle1992-beep/modwerk/pull/77) | [`next-audible-fixture-mop108-2026-11-24.md`](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md) |
 | 7 | PHAS | [#80](https://github.com/jonathanwardle1992-beep/modwerk/pull/80) | [`next-audible-fixture-mop109-2026-11-24.md`](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md) (elevates mop89) |
-| 8 | SPOS | [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) | [`next-audible-fixture-mop110-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) |
+| 8 | SPOS | [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) | [`next-audible-fixture-mop110-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md) |
 | 9 | PROB | [#85](https://github.com/jonathanwardle1992-beep/modwerk/pull/85) | [`next-audible-fixture-mop111-2026-11-24.md`](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md) (consolidates mop91/#67 + mop97/#69 + drop-preflight) |
 
 ### Catalog gate checklist (MOP-113)
@@ -430,7 +430,7 @@ RST ([#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) /
 PHAS ([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) /
 [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md)),
 and SPOS ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)).
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)).
 **`sdk/catalog.json` stays unlisted for all nine peers** — audibleProven is
 not a catalog pin. Tip fixtures / Undo trial sheets are protocols only. Do
 **not** force-list. Leave mop98 twin alone. Cross-link:
@@ -452,10 +452,10 @@ draft ColdFire left alone.
 
 **MOP-173 honesty (tip-docs hub sync after mop167–171; no USB):** #8 SPOS
 dual-install **inventory + tip-matched remapper Proven**
-([mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md)
+([mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md)
 — `4ef940ac7942`; no private Detour); **words-move still Open** / frozen
 unique=1 @ `0x4000` on tip remapper
-([mop169](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md)
+([mop169](../sdk/octabam/modules/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md)
 — afterStore Δ 7543). Qualification / cycles / SETUP tip **paths** landed
 ([MOP-168](#spos-qualification-stub-fill-path-mop-168) /
 [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) /
@@ -466,7 +466,7 @@ nine peers — do **not** force-list. Stamp:
 
 **MOP-174 honesty (tip-docs hub sync after mop172 SETUP capture; no USB):**
 SETUP PMTR=SPOS monochrome label **Proven** on tip twin
-([mop172](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md)
+([mop172](../sdk/octabam/modules/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md)
 — dial/PMTR **37**; `ot-setup-pmtr-spos.png` + `capture.json`; toasts still
 open at that stamp). Remaining vs catalog **SHUT**: dual-install
 **words-move** Open (mop169), `tests.qualification` not started (mop168),
@@ -476,7 +476,7 @@ cycles **Unmeasured** (mop170), Play Modes Detours → `runtime.json`,
 
 **MOP-177 honesty (tip-docs hub sync after mop175 toast miss + mop176
 qualification recipe; no USB):** FUNC+TRACK toast USB **miss**
-([mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md)
+([mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md)
 — SRC/LEV / DISARM ALL; no `Tn SPOS` glyphs; no publication toast PNGs).
 QLR-shaped `tests.qualification` **recipe** tip landed
 ([MOP-176](#spos-qualification-stub-fill-recipe-mop-176)) — object still
@@ -488,7 +488,7 @@ Open (mop169), cycles **Unmeasured** at that stamp (mop170), SETUP label
 
 **MOP-180 honesty (tip-docs hub sync after mop178 cycles static 752; no
 USB):** ColdFire `cycles.static = 752` object dump
-([mop178](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md)
+([mop178](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md)
 — 39+8 ×16; tip remapper `4ef940ac7942`); measured / cfmeter / stress
 still **null** at that stamp. Remaining vs catalog **SHUT**: dual-install
 **words-move** Open (mop169), `tests.qualification` **Not started**
@@ -501,7 +501,7 @@ checklist after mop188 tip + mop189 USB prove:
 **MOP-182 honesty (tip-docs hub sync after mop179 cycles measured; no
 USB):** ColdFire `cycles.measured = 752` (matches static), load stock/
 module longest **287.8** / **287.8** µs (idle 0), stress **incomplete**
-ILLEGAL ~30.8 s ([mop179](../sdk/drafts/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md)
+ILLEGAL ~30.8 s ([mop179](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md)
 / [#150](https://github.com/jonathanwardle1992-beep/modwerk/pull/150)).
 Remaining vs catalog **SHUT** at that stamp: dual-install **words-move**
 Open (mop169), `tests.qualification` **Not started** (mop168/mop176),
@@ -513,13 +513,13 @@ stamp; current checklist after mop216 jump dead-end + toast/`sp_len` Proven:
 
 **MOP-187 honesty (tip-docs hub sync after mop185 toast re-probe miss +
 mop186 qual stub; no USB):** FUNC+TRACK toast still **Open/miss**
-([mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md)
+([mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md)
 + TRACK re-probe
-[mop185](../sdk/drafts/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md)
+[mop185](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md)
 / [#156](https://github.com/jonathanwardle1992-beep/modwerk/pull/156) —
 AMP SETUP / RELOAD PAGE; no publication toast PNGs). Qualification
 **Partial stub** / `tests.qualification` **pending owner**
-([mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md)
+([mop186](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md)
 / [#155](https://github.com/jonathanwardle1992-beep/modwerk/pull/155)).
 Remaining vs catalog **SHUT** at that stamp: dual-install remapper +
 words-move **Proven** (mop167/mop184), stress ≥60 s **Proven** (mop181),
@@ -581,7 +581,7 @@ mute-isolation tip was **pending USB** — cite mop211/216/219/223 consumed
 Open path; mop243 is current publishability checklist after mop242;
 jump-colour **Unproven/waived** (mop243); catalog still **SHUT**; no
 Accept / Proven invent. Evidence
-[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md).
+[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md).
 Current checklist:
 [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243)
 ([section](#spos-tip-closeout-honesty-mop-241)).
@@ -738,10 +738,10 @@ then (later [MOP-192](#spos-qualification-memory-mop-192));
 
 **MOP-190 honesty (tip-docs hub sync after mop188 tip + mop189 USB prove;
 no USB):** Play Modes Detours → `runtime.json` **Proven**
-([mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md)
+([mop188](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md)
 / [#158](https://github.com/jonathanwardle1992-beep/modwerk/pull/158) tip
 land +
-[mop189](../sdk/drafts/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md)
+[mop189](../sdk/octabam/modules/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md)
 / [#159](https://github.com/jonathanwardle1992-beep/modwerk/pull/159) USB
 dual-install; published 0.1.1 `.mwrm` still Detours / `lagsBehind`).
 Remaining vs catalog **SHUT**: dual-install remapper + words-move
@@ -782,7 +782,7 @@ current [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 | 5 | TSTR | **audibleProven** (onset Δ +1903; peaks/ZC near-null) | **SHUT** ([MOP-84](../sdk/drafts/time-stretch/evidence/catalog-gate-mop84-2026-11-24.md)) | Fixture [mop107](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md); claim [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) ([#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119)); trial [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130); handoffs [MOP-146](#post-tlen-handoff-to-queue-5-tstr-mop-146) / [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149) |
 | 6 | RST | **audibleProven** (onset Δ +571; peaks/edges near-null) | **SHUT** ([MOP-84](../sdk/drafts/seq-reset/evidence/catalog-gate-mop84-2026-11-24.md)) | Fixture [mop108](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md); claim [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) ([#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123)); trial [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131); handoffs [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149) / [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | PHAS | **audibleProven** (onset Δ +707; peaks near-null) | **SHUT** ([MOP-83](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md); claim [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) ([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126)); trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132); handoffs [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) / [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) |
-| 8 | SPOS | **audibleProven** (onset Δ −254; peaks near-null; jump-colour gap; Detour-on-twin) | **SHUT** ([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); measured/load [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); handoffs [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) / [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
+| 8 | SPOS | **audibleProven** (onset Δ −254; peaks near-null; jump-colour gap; Detour-on-twin) | **SHUT** ([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); claim [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); measured/load [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); handoffs [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) / [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
 | 9 | PROB | USB ran — **dead-end honestNull** ([MOP-160](#queue-9-prob-undo-ran-mop-160) dig) | **SHUT** ([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md)) | [mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md) (5 fixtures; peaks never move); lineage [mop87](../sdk/drafts/trig-prob/evidence/usb-audible-mop87-2026-11-24.md) / [mop98](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md) / [#134](https://github.com/jonathanwardle1992-beep/modwerk/pull/134) |
 | — | **TEMPO** (index **39**, outside audible queue #1–#9) | USB smoke **PASS**; `cycles.static` **624**; qual hooks only — **not** audibleProven | **SHUT** ([MOP-226](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop226-2026-11-25.md)) | Smoke [mop205](../sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md) / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175); static + qual [mop213](../sdk/drafts/tempo-lfo/evidence/usb-cycles-static-mop213-2026-11-25.md) / [#183](https://github.com/jonathanwardle1992-beep/modwerk/pull/183); stamp [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226) |
 
@@ -854,7 +854,7 @@ stayed on RAM twin / inventory 0 — Project store note
    [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) /
    [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md);
    [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-   [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)).
+   [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)).
    **Next USB after Jon PC:** queue #9 **PROB** —
    [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
    [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143**
@@ -905,7 +905,7 @@ inventory: [HARDWARE_TRAPS](OCTATRACK_HARDWARE_TRAPS.md) MOP-76 + MOP-118;
 | 5 | **TSTR** | **38** `TSTR` | `xs_on_store` → live SRC TSTR `0x80000830+72·t+4` (0..3); `xs_tstr_w` | [mop107 peeks](../sdk/drafts/time-stretch/evidence/next-audible-fixture-mop107-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-TLEN [MOP-146](#post-tlen-handoff-to-queue-5-tstr-mop-146); trial [MOP-130](#queue-5-undo-trial-tstr-after-tlen-tip-mop-130); **audibleProven** [mop147](../sdk/drafts/time-stretch/evidence/usb-audible-mop147-2026-11-24.md) ([#119](https://github.com/jonathanwardle1992-beep/modwerk/pull/119)); post-TSTR [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149) |
 | 6 | **RST** | **31** `RST` | `sr_on_store` / `sr_prev` rising-edge; step clear `0x800064d0[t]` / `0x800064f0[t]` | [mop108 peeks](../sdk/drafts/seq-reset/evidence/next-audible-fixture-mop108-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-TSTR [MOP-149](#post-tstr-handoff-to-queue-6-rst-mop-149); trial [MOP-131](#queue-6-undo-trial-rst-after-tstr-peeks-mop-131); **audibleProven** [mop153](../sdk/drafts/seq-reset/evidence/usb-audible-mop153-2026-11-24.md) ([#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123)); post-RST [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) |
 | 7 | **PHAS** | **36** `PHAS` | `po_fire` Detour `0x400a2e12`; bias `po_bias_last` / `po_pre` / `po_post` (−64..0); remapper site **not** claimed | [mop109 peeks](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-RST [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144); trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132); **audibleProven** [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) ([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126)); post-PHAS [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) |
-| 8 | **SPOS** | **37** `SPOS` | `sp_on_store` / `sp_en`; remapper owner `0x400a2d6a` (`ev_audio_step`); `sp_pos_w` | [mop110 peeks](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-PHAS [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); **audibleProven** [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); post-SPOS [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
+| 8 | **SPOS** | **37** `SPOS` | `sp_on_store` / `sp_en`; remapper owner `0x400a2d6a` (`ev_audio_step`); `sp_pos_w` | [mop110 peeks](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-PHAS [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); **audibleProven** [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); post-SPOS [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
 | 9 | **PROB** | **30** `PROB` | `tp_trig` @ `0x40006844`; toast words; FLEX drop/hit counters; histogram + stuck-sample preflight (mop98 abort honesty) | [mop111 peeks](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim); post-SPOS [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151); **tip-ready** trial [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) (**MOP-143**) |
 
 Every row still requires Keep preflight, base `mw_lfo_pmtr_store` at
@@ -1012,7 +1012,7 @@ RST [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) /
 PHAS [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) /
 [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md),
 and SPOS [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
 also **audibleProven**. **Next USB after Jon PC:** queue #9 **PROB** —
 [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
 [MOP-134 trial](#queue-9-undo-trial-prob-after-spos-tip-mop-134).
@@ -1106,7 +1106,7 @@ RST [#123](https://github.com/jonathanwardle1992-beep/modwerk/pull/123) /
 PHAS [#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126) /
 [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md),
 and SPOS [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
 also **audibleProven**. **Next USB after Jon PC:** queue #9 **PROB** —
 [MOP-151 handoff](#post-spos-handoff-to-queue-9-prob-mop-151) →
 [MOP-134 trial](#queue-9-undo-trial-prob-after-spos-tip-mop-134).
@@ -1757,10 +1757,10 @@ is queue #8 **SPOS**:
 tip-matched **coexist MWMS** so SETUP reaches PMTR dest **37** (alone
 dial-max **30** vs record **37** —
 [MOP-122](#alone-dial-max-30-vs-dest-33-mop-122)). Peeks/WAV from
-[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md).
+[mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md).
 Do **not** invent SPOS address-mode audible claims here. Catalog gate stays
 **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). No Accept / lifecycle /
 force-list `sdk/catalog.json`. Leave sibling drafts alone. Queue lineage:
 [MOP-158 status](#ordered-remaining-audible-levers) (canonicalizes
@@ -1803,10 +1803,10 @@ onset Δ +707; tip [#103](https://github.com/jonathanwardle1992-beep/modwerk/pul
 [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150)); cite only — no
 invented extras. Stitches
 [MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117) row #8 +
-[mop110 fixture](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md)
+[mop110 fixture](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md)
 (remapper peeks + WAV) + the coexist MWMS path. Do **not** invent WAV /
 address-mode energy deltas here. Catalog gate stays **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json` from this tip. Leave PHAS /
 TLEN / TSTR / RST / PROB siblings alone.
@@ -1851,7 +1851,7 @@ blocks dest **37**.
    | Store | `0x4000d07a` = base `mw_lfo_pmtr_store` only |
 
    Full table:
-   [mop110 peeks](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim).
+   [mop110 peeks](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md#preflight-peeks-must-pass-before-any-energy-claim).
    Fail → stop; do not compare WAV. Prior structural arm + remap (MOP-73)
    and remapper impl (MOP-102) are **not** audible claims.
 4. **Fixture + WAV plan** — follow mop110 candidate fixture (**distinct
@@ -1868,11 +1868,11 @@ blocks dest **37**.
 
 **Sources (do not reorder):** resume [MOP-114](#keep-safe-twin-resume-after-power-cycle-mop-114);
 peeks [MOP-117](#keep-safe-undo-peeks-sheet-mop-117) #8; full protocol
-[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
+[mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
 handoff [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150);
-remapper lineage [MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) /
-[MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) /
-[MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md);
+remapper lineage [MOP-92](../sdk/octabam/modules/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md) /
+[MOP-101](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) /
+[MOP-102](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md);
 SWING audibleProven [#97](https://github.com/jonathanwardle1992-beep/modwerk/pull/97) /
 [mop125](../sdk/drafts/swing-lfo/evidence/usb-audible-mop125-2026-11-24.md);
 PHAS tip [#103](https://github.com/jonathanwardle1992-beep/modwerk/pull/103) /
@@ -1881,7 +1881,7 @@ coexist pattern [#95](https://github.com/jonathanwardle1992-beep/modwerk/pull/95
 dial why [#96](https://github.com/jonathanwardle1992-beep/modwerk/pull/96);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).
 Claim landed [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
 honesty + dual-install tip [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 
 ### SPOS tip strengthen — mop157 honesty and dual-install (MOP-166)
@@ -1890,7 +1890,7 @@ Tip-docs only. After hub sync [#131](https://github.com/jonathanwardle1992-beep/
 [#133](https://github.com/jonathanwardle1992-beep/modwerk/pull/133) lists #8
 SPOS as **audibleProven**, strengthen the publishability tip stack — do
 **not** invent dual-install peeks / WAV / readiness. Catalog stays
-**SHUT** ([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+**SHUT** ([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
@@ -1906,7 +1906,7 @@ alone. No USB this pass.
 3. Peeks (words / `sp_en`) are **not** the audible claim; audibleProven is
    **not** a catalog pin and **not** dual-install Keep proof.
 4. Cite claim only:
-   [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
+   [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
    ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)).
 
 **Dual-install Keep proof protocol (tip sheet):**
@@ -1915,14 +1915,14 @@ Executable Keep-safe Undo sheet for Play Modes order **40** + SPOS order
 **50** on a tip-matched `ev_audio_step` base (inventory includes both; **no**
 private Detour; refuse standalone Play Modes Detour `.mwrm` on a site-owning
 base — loader rule 4). Full peeks table + optional WAV honesty:
-[`dual-install-keep-proof-mop166-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/dual-install-keep-proof-mop166-2026-11-24.md).
+[`dual-install-keep-proof-mop166-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/dual-install-keep-proof-mop166-2026-11-24.md).
 
 **MOP-167 ran that sheet** on tip-matched twin `775d9322…` (mop71 twin
 lacked the site — subscribe packages malformed). Inventory dual + remapper
 `4ef940ac7942` = base ownership; dial-max / PMTR **37**; enArmed; **words
 did not move**; WAV onset Δ −2878 recorded without dual-install audible
 claim; Undo `[]`; no Accept. Evidence:
-[`usb-dual-install-mop167-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md).
+[`usb-dual-install-mop167-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md).
 
 **MOP-169 dug the frozen words** on the same tip twin: tip dual still
 tip-matched remapper + PMTR **37** + **enArmed**, and `mw_lfo_dbg`
@@ -1931,7 +1931,7 @@ tip-matched remapper + PMTR **37** + **enArmed**, and `mw_lfo_dbg`
 this twin → **refusal 9** (owned site) — Detour control not runnable here.
 Words-move remains Detour-path-only (mop157). Undo `[]`; no Accept.
 Evidence:
-[`usb-words-dig-mop169-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md).
+[`usb-words-dig-mop169-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md).
 
 **Remaining gates vs Keep catalog SHUT (cite only — no invented claims):**
 
@@ -1950,10 +1950,10 @@ Evidence:
 | FUNC+TRACK toast / `sp_len` | Toast **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196); `sp_len` **16** **Proven** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) / [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
-**Sources:** claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+**Sources:** claim [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133);
-remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md);
+remapper [MOP-102](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md);
 hub [MOP-161](#ordered-remaining-audible-levers) /
 [MOP-162](#catalog-gate-checklist-mop-113);
 current remaining-gate stamp
@@ -1969,7 +1969,7 @@ Tip-docs only. After [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-inst
 cites remaining publishability gates, document the **fill path** for three
 of them — do **not** invent numbers, SETUP label PNGs, or readiness.
 Catalog stays **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
@@ -1981,9 +1981,9 @@ alone. No USB this pass.
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172); recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); toast **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) |
 
 Full sheet:
-[`qualification-fill-path-mop168-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-fill-path-mop168-2026-11-24.md).
+[`qualification-fill-path-mop168-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-path-mop168-2026-11-24.md).
 Dual-install inventory+remapper **Proven** (mop167); words-move **Proven**
-([mop184](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md)).
+([mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md)).
 AudibleProven ≠ qualification ≠ catalog pin.
 Qualification fill recipe:
 [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
@@ -1994,10 +1994,10 @@ Cycles recipe after this tip:
 SETUP provenance recipe after this tip:
 [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171).
 
-**Sources:** claim [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
-cycles stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
-qualification scaffold [qualification.example.json](../sdk/drafts/seq-pos/qualification.example.json);
+**Sources:** claim [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+cycles stub [performance.json](../sdk/octabam/modules/seq-pos/evidence/performance.json);
+qualification scaffold [qualification.example.json](../sdk/octabam/modules/seq-pos/qualification.example.json);
 field reference [MODULE_QUALIFICATION.md](MODULE_QUALIFICATION.md);
 UI provenance [MODULE_UI_CAPTURES.md](MODULE_UI_CAPTURES.md);
 hub [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
@@ -2010,7 +2010,7 @@ outlines the cycles fill targets, expand them into a **PROB-shaped
 recipe** for later self-hosted measurement — do **not** invent cycle
 counts, ISR µs, idle %, stress outcomes, or readiness. Catalog stays
 **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
@@ -2025,15 +2025,15 @@ alone. No USB this pass.
 | `evidence/performance.json` | static/measured **752**; load filled; stress incomplete — dig [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179) |
 
 Full sheet:
-[`cycles-performance-plan-mop170-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/cycles-performance-plan-mop170-2026-11-24.md).
+[`cycles-performance-plan-mop170-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/cycles-performance-plan-mop170-2026-11-24.md).
 Cite PROB [mop55](../sdk/drafts/trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md) /
 [mop57](../sdk/drafts/trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md)
 pattern only — never copy PROB numbers into Seq Pos. Measured cycles ≠
 qualification ≠ catalog pin.
 
-**Sources:** stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
+**Sources:** stub [performance.json](../sdk/octabam/modules/seq-pos/evidence/performance.json);
 parent outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 guide [module-guides Performance](module-guides/README.md#performance);
 hub [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 SETUP provenance recipe after this tip:
@@ -2046,7 +2046,7 @@ outlines the SETUP provenance path, expand it into a **PROB-shaped
 capture recipe** for later self-hosted fill — do **not** invent SETUP
 labels, PNG hashes, image/emulator SHA-256 values, or readiness. Catalog
 stays **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
@@ -2061,7 +2061,7 @@ alone. No USB this pass.
 | Draft `media/capture.json` / publication PNGs | **Absent** in this tip — filled by [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 
 Full sheet:
-[`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md).
+[`setup-pmtr-provenance-plan-mop171-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md).
 Cite PROB [`capture.json`](../sdk/drafts/trig-prob/media/capture.json) /
 [mop49](../sdk/drafts/trig-prob/evidence/usb-undo-mop49-2026-11-23.md)
 pattern only — never copy PROB hashes into Seq Pos. Label confirmation ≠
@@ -2074,7 +2074,7 @@ outlines the `tests.qualification` stub path, expand §1 into a
 **QLR-shaped ordered fill recipe** for later self-hosted fill — do **not**
 invent cycle counts, memory bytes, hardware pass marks, toast PNGs, or
 readiness. Catalog stays **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass.
@@ -2090,7 +2090,7 @@ alone. No USB this pass.
 | Place `tests.qualification` + owner review | **Owner fill (example)** [MOP-191](#spos-qualification-owner-fill-mop-191) + memory [MOP-192](#spos-qualification-memory-mop-192); object still **absent** (toast Open / mop176 §G); stub [MOP-186](#spos-qualification-stub-fill-mop-186) |
 
 Full sheet:
-[`qualification-fill-recipe-mop176-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md).
+[`qualification-fill-recipe-mop176-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md).
 Cite QLR
 [`octamod.module.json`](../sdk/octabam/modules/quantize-live-rec-toggle/octamod.module.json)
 `tests.qualification` **structure** only — never copy QLR numbers into
@@ -2098,7 +2098,7 @@ Seq Pos. Filling the recipe ≠ catalog pin.
 
 **Sources:** parent outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
 fill [MOP-186](#spos-qualification-stub-fill-mop-186);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 field reference [MODULE_QUALIFICATION.md](MODULE_QUALIFICATION.md);
 cycles [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
 SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172).
@@ -2107,11 +2107,11 @@ SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172).
 
 **MOP-172 ran the mop171 recipe** on tip twin `775d9322…`: tip dual
 coexist → dial-max / PMTR **37**; hardware LCD
-[`ot-setup-pmtr-spos.png`](../sdk/drafts/seq-pos/media/ot-setup-pmtr-spos.png)
-shows **PMTR = SPOS**; [`capture.json`](../sdk/drafts/seq-pos/media/capture.json)
+[`ot-setup-pmtr-spos.png`](../sdk/octabam/modules/seq-pos/media/ot-setup-pmtr-spos.png)
+shows **PMTR = SPOS**; [`capture.json`](../sdk/octabam/modules/seq-pos/media/capture.json)
 written; Undo `[]`; no Accept. Toast pages still open (USB key path
 unproven). Catalog stays **SHUT**. Evidence:
-[`usb-setup-pmtr-mop172-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md).
+[`usb-setup-pmtr-mop172-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md).
 
 ### SPOS FUNC+TRACK toast USB miss (MOP-175)
 
@@ -2121,11 +2121,11 @@ recorded gestures were **T1+FUNC** (+LEVEL / +NO) without TRACK — LCD
 OFF`). FUNC-first retry unchanged for LEVEL. Undo `[]`; no Accept. Toast
 USB path remains **unproven** — do not publish miss frames as toast
 evidence. Catalog **SHUT**. Evidence:
-[`usb-toasts-miss-mop175-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md).
+[`usb-toasts-miss-mop175-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md).
 TRACK-held re-probe: [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185).
 
 **Sources:** parent outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 UI contract [MODULE_UI_CAPTURES.md](MODULE_UI_CAPTURES.md);
 qualification docs [MODULE_QUALIFICATION.md](MODULE_QUALIFICATION.md);
 hub [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166) /
@@ -2140,11 +2140,11 @@ T1+FUNC+TRACK+NO → stock **RELOAD PAGE** (no `Tn SPOS OFF`). mop175-shaped
 no-TRACK compare still SRC+FLEX/LEV +63 / DISARM ALL. Undo `[]`; no Accept.
 Toast USB path remains **unproven** — do not publish miss frames as toast
 evidence. Catalog **SHUT**. Evidence:
-[`usb-toasts-reprobe-mop185-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md).
+[`usb-toasts-reprobe-mop185-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md).
 Source-structure stall: [MOP-194](#spos-functrack-toast-alt-stall-mop-194).
 
 **Sources:** prior miss [MOP-175](#spos-functrack-toast-usb-miss-mop-175);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 UI contract [MODULE_UI_CAPTURES.md](MODULE_UI_CAPTURES.md);
 recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
 gates [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182).
@@ -2160,7 +2160,7 @@ Address mode on tip arms via `sp_on_store`, not FUNC+TRACK+LEVEL. Further
 USB key digs without wiring panel handlers into the linked unit stay
 misses. Toast **Open/miss** / **stalled at source**. Closed by tip wire
 [MOP-195](#spos-toast-tip-wire-mop-195). Catalog **SHUT**. Evidence:
-[`usb-toasts-alt-stall-mop194-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-alt-stall-mop194-2026-11-24.md).
+[`usb-toasts-alt-stall-mop194-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-alt-stall-mop194-2026-11-24.md).
 
 | Gate | Status after mop194 |
 | --- | --- |
@@ -2172,7 +2172,7 @@ misses. Toast **Open/miss** / **stalled at source**. Closed by tip wire
 **Sources:** prior [MOP-175](#spos-functrack-toast-usb-miss-mop-175) /
 [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185);
 recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 
 ### SPOS toast tip wire (MOP-195)
@@ -2185,7 +2185,7 @@ Tip nm shows toast symbols; package image **848** + bss **60** = **908**.
 USB FUNC+TRACK toast pages re-proved by
 [MOP-196](#spos-functrack-toast-usb-prove-mop-196). Catalog **SHUT**. No
 Accept / lifecycle / force-list. Evidence:
-[`toast-tip-wire-mop195-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/toast-tip-wire-mop195-2026-11-25.md).
+[`toast-tip-wire-mop195-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/toast-tip-wire-mop195-2026-11-25.md).
 
 | Gate | Status after mop195 |
 | --- | --- |
@@ -2200,7 +2200,7 @@ Accept / lifecycle / force-list. Evidence:
 prior [MOP-175](#spos-functrack-toast-usb-miss-mop-175) /
 [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185);
 recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198);
 USB prove [MOP-196](#spos-functrack-toast-usb-prove-mop-196).
 
@@ -2216,7 +2216,7 @@ toasts **`T1 SPOS 127`** (T1+FUNC+LEVEL) and **`T1 SPOS OFF`**
 `media/ot-toast-spos-off.png` + `capture.json` / media provenance. Undo
 inventory **`[]`**. No Accept / lifecycle / catalog force-list. ASK JON
 power-cycle before next twin / Keep soft (MOP-76). Evidence:
-[`usb-toasts-prove-mop196-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-prove-mop196-2026-11-25.md).
+[`usb-toasts-prove-mop196-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-prove-mop196-2026-11-25.md).
 Historical toast-prove stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2234,7 +2234,7 @@ prior miss/stall [MOP-175](#spos-functrack-toast-usb-miss-mop-175) /
 [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) /
 [MOP-194](#spos-functrack-toast-alt-stall-mop-194);
 recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 remaining-gate table above.
 
 ### SPOS `tests.qualification` place (MOP-197)
@@ -2249,7 +2249,7 @@ mop195). Follow [mop176 §G](#spos-qualification-stub-fill-recipe-mop-176).
 `requireModuleQualificationForPublication` OK on the filled object.
 Keep tip24 free; **no** twin / Accept / lifecycle / catalog force-list.
 Catalog stays **SHUT** (jump-colour gap; drafts-only parking). Evidence:
-[`qualification-place-mop197-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/qualification-place-mop197-2026-11-25.md).
+[`qualification-place-mop197-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/qualification-place-mop197-2026-11-25.md).
 
 | Gate | Status after mop197 |
 | --- | --- |
@@ -2265,11 +2265,11 @@ Catalog stays **SHUT** (jump-colour gap; drafts-only parking). Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** place sheet
-[mop197](../sdk/drafts/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
+[mop197](../sdk/octabam/modules/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 memory [MOP-192](#spos-qualification-memory-mop-192);
 recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 jump-colour dig [MOP-199](#spos-jump-colour-usb-open-mop-199).
 
 ### SPOS jump-colour USB dig Open (MOP-199)
@@ -2281,7 +2281,7 @@ left jump-colour **Open**. Tip twin `775d9322…` tip remapper
 uniqueT1 moved (11 / 16). C≈D body metrics (envCorr **0.99986**, peakΔ≈0,
 rmsRatio ≈1) → **jump-colour still Open**. Do **not** invent Proven. Undo
 `[]`. No Accept. Catalog **SHUT**. ASK JON PC. Evidence:
-[`usb-jump-colour-open-mop199-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md).
+[`usb-jump-colour-open-mop199-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md).
 
 | Gate | Status after mop199 |
 | --- | --- |
@@ -2290,11 +2290,11 @@ rmsRatio ≈1) → **jump-colour still Open**. Do **not** invent Proven. Undo
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** mop197 place
-[mop197](../sdk/drafts/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
+[mop197](../sdk/octabam/modules/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
 mop157 gap
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
-fixture [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+fixture [mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical dig stamp; current checklist:
 [MOP-201](#spos-jump-colour-usb-fixture-open-mop-201).
 
@@ -2309,7 +2309,7 @@ Seq Pos order **50** `sp_ev_audio_step` → `sp_map` when `sp_en[t]`
 words + tip remapper already prove the path; C≈D is fixture/project
 step-body non-separation. Do **not** invent Proven. Catalog **SHUT**. No
 twin / Accept / lifecycle / force-list. Evidence:
-[`jump-colour-tip-dig-mop200-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/jump-colour-tip-dig-mop200-2026-11-25.md).
+[`jump-colour-tip-dig-mop200-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/jump-colour-tip-dig-mop200-2026-11-25.md).
 
 | Gate | Status after mop200 |
 | --- | --- |
@@ -2319,10 +2319,10 @@ twin / Accept / lifecycle / force-list. Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** mop199
-[mop199](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md);
-mop157 [mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
-mop110 [mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[mop199](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md);
+mop157 [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+mop110 [mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub remaining-gate table above. Later USB:
 [MOP-201](#spos-jump-colour-usb-fixture-open-mop-201).
 
@@ -2336,7 +2336,7 @@ bound / `0` partial (LFO on SPOS fought park); peek **`sp_len[0]=0`**
 no init subscribe) → `sp_map` `.follow` stock playhead → WAV C≈D
 (envCorr **0.99977**). Jump-colour still **Open**. Do **not** invent
 Proven. Undo `[]`. ASK JON PC. Catalog **SHUT**. Evidence:
-[`usb-jump-colour-open-mop201-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md).
+[`usb-jump-colour-open-mop201-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md).
 Tip fix: [MOP-202](#spos-sp-len-usb-init-tip-mop-202).
 
 | Gate | Status after mop201 |
@@ -2346,10 +2346,10 @@ Tip fix: [MOP-202](#spos-sp-len-usb-init-tip-mop-202).
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** dig
-[mop201](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
+[mop201](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
 tip [MOP-200](#spos-jump-colour-tip-dig-mop-200);
-mop199 [mop199](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+mop199 [mop199](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop199-2026-11-25.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS sp_len USB init tip (MOP-202)
 
@@ -2362,7 +2362,7 @@ peeked `sp_len[0]=0`. Move `sp_len` into `.data` with default **16**
 still **Open** (USB re-prove [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203)).
 Do **not** invent Proven. Catalog **SHUT**. No twin / Accept / lifecycle /
 force-list. Evidence:
-[`sp-len-init-tip-mop202-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/sp-len-init-tip-mop202-2026-11-25.md).
+[`sp-len-init-tip-mop202-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/sp-len-init-tip-mop202-2026-11-25.md).
 
 | Gate | Status after mop202 |
 | --- | --- |
@@ -2373,8 +2373,8 @@ force-list. Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** mop201
-[mop201](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[mop201](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub remaining-gate table above.
 
 ### SPOS jump-colour USB re-prove Open (MOP-203)
@@ -2388,7 +2388,7 @@ LEVEL/filter locks; toast-bind `T1 SPOS 0` / `127` **both bound**; peek
 jump-colour still **Open** (fixture/sample non-separation; remapper OK).
 Do **not** invent Proven. Undo `[]`. ASK JON PC. Catalog **SHUT**.
 Evidence:
-[`usb-jump-colour-open-mop203-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop203-2026-11-25.md).
+[`usb-jump-colour-open-mop203-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop203-2026-11-25.md).
 
 | Gate | Status after mop203 |
 | --- | --- |
@@ -2397,10 +2397,10 @@ Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** dig
-[mop203](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop203-2026-11-25.md);
+[mop203](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop203-2026-11-25.md);
 tip [MOP-202](#spos-sp-len-usb-init-tip-mop-202);
-mop201 [mop201](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+mop201 [mop201](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop201-2026-11-25.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Next fixture tip (historical):
 [MOP-209](#spos-jump-colour-stronger-fixture-tip-mop-209); current
 [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223).
@@ -2415,7 +2415,7 @@ bodies on step 0 vs len−1, plus mandatory stock mute-isolation S0/S15
 preflight before SPOS C/D. Dead-end class if S0≠S15 but C≈D under
 toast+len. Do **not** invent Proven. Catalog **SHUT**. No twin / Accept /
 lifecycle / force-list. Evidence:
-[`jump-colour-fixture-tip-mop209-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md).
+[`jump-colour-fixture-tip-mop209-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md).
 
 | Gate | Status after mop209 |
 | --- | --- |
@@ -2424,10 +2424,10 @@ lifecycle / force-list. Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** mop203
-[mop203](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop203-2026-11-25.md);
+[mop203](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop203-2026-11-25.md);
 mop200
-[mop200](../sdk/drafts/seq-pos/evidence/jump-colour-tip-dig-mop200-2026-11-25.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[mop200](../sdk/octabam/modules/seq-pos/evidence/jump-colour-tip-dig-mop200-2026-11-25.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 USB consumer [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 dead-end tip [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 hub remaining-gate table above.
@@ -2439,7 +2439,7 @@ Tip remapper + dial-max **37**; extreme PTCH TRIG1/− vs TRIG16/+;
 mute-isolation **S0≈S15** (envCorr **0.99999**) → abort SPOS C/D. Jump-colour
 still **Open** (fixture; remapper OK). Undo `[]`; no Accept; catalog
 **SHUT**. ASK JON PC. Evidence:
-[`usb-jump-colour-open-mop211-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md).
+[`usb-jump-colour-open-mop211-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md).
 
 | Gate | Status after mop211 |
 | --- | --- |
@@ -2449,7 +2449,7 @@ still **Open** (fixture; remapper OK). Undo `[]`; no Accept; catalog
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** tip [MOP-209](#spos-jump-colour-stronger-fixture-tip-mop-209);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 dead-end tip [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216).
 
 ### SPOS jump-colour fixture dead-end tip (MOP-216)
@@ -2463,7 +2463,7 @@ reached. One concrete next USB lever: **SLICE** first vs last (or STRT min
 vs max) on a multi-slice / long sample after Jon loads it — then mute-
 isolation → toast C/D. Do **not** invent Proven. Catalog **SHUT**. No twin /
 Accept / lifecycle / force-list. Evidence:
-[`jump-colour-deadend-tip-mop216-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md).
+[`jump-colour-deadend-tip-mop216-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md).
 
 | Gate | Status after mop216 |
 | --- | --- |
@@ -2473,11 +2473,11 @@ Accept / lifecycle / force-list. Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** mop211
-[mop211](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
+[mop211](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
 mop209
-[mop209](../sdk/drafts/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md);
+[mop209](../sdk/octabam/modules/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md);
 protocol tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub remaining-gate table above.
 
 ### SPOS jump-colour SLICE/STRT fixture tip (MOP-223)
@@ -2489,7 +2489,7 @@ on a multi-slice Flex/Static) or **STRT** min vs max on a long sample —
 then mute-isolation S0/S15 → toast-bound C/D. Not SLIC / `slice-num`.
 Refuse LEVEL/filter / PTCH re-runs. Do **not** invent Proven. Catalog
 **SHUT**. No twin / Accept / lifecycle / force-list. Evidence:
-[`jump-colour-slice-fixture-tip-mop223-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
+[`jump-colour-slice-fixture-tip-mop223-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
 
 | Gate | Status after mop223 |
 | --- | --- |
@@ -2500,12 +2500,12 @@ Refuse LEVEL/filter / PTCH re-runs. Do **not** invent Proven. Catalog
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** mop216
-[mop216](../sdk/drafts/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md);
+[mop216](../sdk/octabam/modules/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md);
 mop211
-[mop211](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
+[mop211](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
 mop209
-[mop209](../sdk/drafts/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[mop209](../sdk/octabam/modules/seq-pos/evidence/jump-colour-fixture-tip-mop209-2026-11-25.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub remaining-gate table above.
 USB consumer: [MOP-219](#spos-jump-colour-slice-mute-isolation-open-mop-219).
 Historical dead-end tip; current checklist:
@@ -2519,7 +2519,7 @@ middles on Jon-confirmed T1 multi-slice/long (`LxnnGin 32` Flex). Mute-isolation
 S0≈S15 (peakΔ≈0; rmsRatio≈0.994; envCorr **0.970**) → abort C/D. Jump-colour
 still **Open** (fixture). Catalog **SHUT**. No Accept / Proven invent.
 Evidence:
-[`usb-jump-colour-open-mop219-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md).
+[`usb-jump-colour-open-mop219-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md).
 
 | Gate | Status after mop219 |
 | --- | --- |
@@ -2532,7 +2532,40 @@ Evidence:
 **Sources:** protocol tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223);
 dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
+### SPOS catalog pin (MOP-248)
+
+Jon AUTHORIZES catalog pin for Seq Pos after Keep Accept mop245 + reboot
+persistence mop247 + jump-colour owner waive mop243 +
+`tests.qualification` place mop197. Promote `sdk/drafts/seq-pos/` →
+`sdk/octabam/modules/seq-pos/`; pin current draft version
+`0.1.0-experimental` (no new semver). Jump-colour stays
+**Unproven/waived** — **do not** invent Proven. No Accept invent. Pattern:
+Micro Timing mop238/239/240. Evidence:
+[`catalog-pin-mop248-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md).
+
+| Gate | Status after mop248 |
+| --- | --- |
+| Tip-matched base remapper + dual-install inventory | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) |
+| Measured cycles / stress ≥60 s (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
+| Play Modes Detours → `runtime.json` | **Proven** mop188/189 (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
+| Memory integers | Tip-wired **944** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) |
+| FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) |
+| `sp_len` `.data` default 16 | USB **Proven** [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) |
+| `tests.qualification` structure | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197); pin-bound honesty on this release |
+| Jump-colour under address mode | **Unproven/waived** — [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243); mop219 Open fixture retained; **not** Proven |
+| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop245/247](../sdk/octabam/modules/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md)) |
+| `sdk/catalog.json` | **PINNED** `seq-pos` @ `0.1.0-experimental` (MOP-248) |
+
+**Sources:** pin sheet
+[mop248](../sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md);
+Keep [mop245/247](../sdk/octabam/modules/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md);
+jump waive [mop243](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md);
+qual [mop197](../sdk/octabam/modules/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
+MT pattern mop238/239/240.
 
 ### SPOS publishability gates after Keep publish tip (MOP-244)
 
@@ -2544,14 +2577,14 @@ jump-colour **Unproven/waived** from
 [#211](https://github.com/jonathanwardle1992-beep/modwerk/pull/211). Keep
 of Seq Pos Accept inventory **PASS** mop245 + reboot persistence **PASS**
 mop247 (mop244 protocol); tip-only AFK must **not** re-Accept without new
-auth. Do **not** invent jump-colour Proven, lifecycle, or a catalog pin.
-Catalog stays **SHUT** (qual pin still Open). Leave PROB / sibling drafts
-alone. Historical tip stamp; USB Accept/reboot evidence:
-[`usb-hw-mop245-keep-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md).
+auth. Do **not** invent jump-colour Proven or lifecycle. Historical tip
+stamp (catalog pin is [MOP-248](#spos-catalog-pin-mop-248)); USB
+Accept/reboot evidence:
+[`usb-hw-mop245-keep-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md).
 Also:
-[`keep-publish-gate-mop244-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md),
-[`protocol-mop244-keep-usb-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md),
-[`publishability-gates-hub-mop244-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop244-2026-11-25.md).
+[`keep-publish-gate-mop244-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md),
+[`protocol-mop244-keep-usb-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md),
+[`publishability-gates-hub-mop244-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop244-2026-11-25.md).
 
 | Gate | Status after mop244 |
 | --- | --- |
@@ -2563,24 +2596,24 @@ Also:
 | Memory integers | Tip-wired **944** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) (mop195 **908** / mop192 **372** lineage) |
 | FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall mop175/185/194) |
 | `sp_len` `.data` default 16 | USB **Proven** [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) peek `sp_len[0]=16` after tip [MOP-202](#spos-sp-len-usb-init-tip-mop-202) |
-| `tests.qualification` structure | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197) — pin-bound owner review still separate |
+| `tests.qualification` structure | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197) — pin-bound owner review still separate at that stamp |
 | Jump-colour under address mode | **Unproven/waived** — [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243); mop219 Open fixture retained; **not** Proven |
-| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](../sdk/drafts/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md)) + reboot persistence **PASS** (mop247); Undo dual-install ≠ Keep |
-| Qualification pin-bound owner review | Still needs **separate** auth (structure Placed mop197) |
+| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](../sdk/octabam/modules/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md)) + reboot persistence **PASS** (mop247); Undo dual-install ≠ Keep |
+| Qualification pin-bound owner review | Historical: still needed separate auth — superseded by [MOP-248](#spos-catalog-pin-mop-248) |
 | Next tip-named Keep-safe USB dig | **None** — Keep Accept+reboot done; no Undo dig invented |
-| `sdk/catalog.json` | **Must stay absent** / **SHUT** until qual / pin authorized separately |
+| `sdk/catalog.json` | Historical: **SHUT** at mop244 — **PINNED** [MOP-248](#spos-catalog-pin-mop-248) |
 
 **Sources:** Keep gate
-[mop244](../sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md);
+[mop244](../sdk/octabam/modules/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md);
 protocol
-[mop244](../sdk/drafts/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md);
+[mop244](../sdk/octabam/modules/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md);
 prior hub
-[mop243](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md);
+[mop243](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md);
 Proven cite
-[mop242](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md);
+[mop242](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md);
 MT pattern
 [mop228](../sdk/octabam/modules/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS publishability gates after jump-colour owner waive (MOP-243)
 
@@ -2596,7 +2629,7 @@ Keep / qual / catalog path honestly; catalog still **SHUT** until Keep /
 qual / pin authorized **separately**. No Accept invent. Do **not** boot
 twin, Accept, lifecycle, force-list `sdk/catalog.json`, or invent a dig.
 Leave PROB / sibling drafts alone. No USB this pass. Evidence:
-[`publishability-gates-hub-mop243-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md).
+[`publishability-gates-hub-mop243-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md).
 Historical hub stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2618,16 +2651,16 @@ Historical hub stamp; current checklist:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** until Keep / qual / pin authorized separately |
 
 **Sources:** prior hub
-[mop242](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md);
-[mop227](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md);
+[mop242](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md);
+[mop227](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md);
 USB Open
-[mop219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
+[mop219](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 protocol tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223);
 dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 `sp_len` [MOP-202](#spos-sp-len-usb-init-tip-mop-202) /
 [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS publishability gates after MT resume (MOP-242)
 
@@ -2641,7 +2674,7 @@ jump-colour: **park** (Open documented; catalog **SHUT**). Any other path
 needs Jon waive / authorize distinct sample / authorize new named protocol.
 Do **not** boot twin, Accept, lifecycle, or force-list `sdk/catalog.json`.
 Leave PROB / sibling drafts alone. No USB this pass. Evidence:
-[`publishability-gates-hub-mop242-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md).
+[`publishability-gates-hub-mop242-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md).
 Historical hub stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2661,15 +2694,15 @@ Historical hub stamp; current checklist:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** prior hub
-[mop227](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md);
+[mop227](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md);
 USB Open
-[mop219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
+[mop219](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 protocol tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223);
 dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 `sp_len` [MOP-202](#spos-sp-len-usb-init-tip-mop-202) /
 [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 ### SPOS tip closeout honesty (MOP-241)
 
 Tip-docs only. After Micro Timing catalog pin #207 + USB `.mwrm` #208:
@@ -2679,7 +2712,7 @@ path already ran (mop211 Open; mop216 dead-end; mop223 tip; mop219 Open /
 consumed). Jump-colour still **Open**; catalog still **SHUT**; mop242
 remains the publishability checklist; **no** Accept / Proven invent /
 force-list. Evidence:
-[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md).
+[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md).
 Current checklist:
 [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
 
@@ -2694,7 +2727,7 @@ remaining gates vs catalog **SHUT**; cite toast **Proven** and `sp_len`
 or a new USB dig lever. Do **not** boot twin, Accept, lifecycle, or
 force-list `sdk/catalog.json`. Leave PROB / sibling drafts alone. No USB
 this pass. Evidence:
-[`publishability-gates-hub-mop227-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md).
+[`publishability-gates-hub-mop227-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md).
 Historical hub stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2714,14 +2747,14 @@ Historical hub stamp; current checklist:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** USB Open
-[mop219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
+[mop219](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 protocol tip [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223);
 dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior hub [MOP-224](#spos-publishability-gates-after-jump-deadend-mop-224);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 `sp_len` [MOP-202](#spos-sp-len-usb-init-tip-mop-202) /
 [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS publishability gates after jump-colour dead-end (MOP-224)
 
@@ -2732,7 +2765,7 @@ consolidate remaining gates vs catalog **SHUT**; cite toast **Proven** and
 catalog pin. Do **not** boot twin, Accept, lifecycle, or force-list
 `sdk/catalog.json`. Leave PROB / sibling drafts alone. No USB this pass
 (Jon further without unit). Evidence:
-[`publishability-gates-hub-mop224-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop224-2026-11-25.md).
+[`publishability-gates-hub-mop224-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop224-2026-11-25.md).
 Historical hub stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2751,13 +2784,13 @@ Historical hub stamp; current checklist:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** dead-end
-[mop216](../sdk/drafts/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md);
-USB Open [mop219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
+[mop216](../sdk/octabam/modules/seq-pos/evidence/jump-colour-deadend-tip-mop216-2026-11-25.md);
+USB Open [mop219](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 `sp_len` [MOP-202](#spos-sp-len-usb-init-tip-mop-202) /
 [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203);
 prior hub [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical hub stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2786,10 +2819,10 @@ drafts alone. No USB this pass.
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** place
-[mop197](../sdk/drafts/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
+[mop197](../sdk/octabam/modules/seq-pos/evidence/qualification-place-mop197-2026-11-25.md);
 toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 prior memory hub [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical hub stamp; current checklist:
 [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
@@ -2803,14 +2836,14 @@ authored → **`cycles.static = 752`** (×16). Object-only unlinked — not a
 linked remix objdump. ot_emu PC-watch / cfmeter load / stress filled by
 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179). Undo `[]`;
 no Accept. Catalog **SHUT**. Evidence:
-[`usb-cycles-mop178-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md).
+[`usb-cycles-mop178-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md).
 
 **Sources:** recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
-stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
-tip remapper [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
+stub [performance.json](../sdk/octabam/modules/seq-pos/evidence/performance.json);
+tip remapper [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
 PROB pattern cite-only
 [mop55](../sdk/drafts/trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 gates [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182);
 dig [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179).
 
@@ -2826,15 +2859,15 @@ load (block-dump T8 silent on this NOPROJ): stock/module longest **287.8** /
 `callAsMain` ended **ILLEGAL** at ~30.8 s (`hangs=1`) — not a ≥60 s REACHED
 soak (closed by [MOP-181](#spos-coldfire-stress-reached-mop-181) without
 Part). No Accept. Catalog **SHUT**. Evidence:
-[`usb-cycles-mop179-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md);
-[`performance.json`](../sdk/drafts/seq-pos/evidence/performance.json).
+[`usb-cycles-mop179-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md);
+[`performance.json`](../sdk/octabam/modules/seq-pos/evidence/performance.json).
 
 **Sources:** recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
 static dig [MOP-178](#spos-coldfire-cycles-usb-dig-mop-178);
 PROB cite-only
 [mop55](../sdk/drafts/trig-prob/evidence/otemu-cycles-mop55-2026-11-23.md) /
 [mop57](../sdk/drafts/trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 gates [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182).
 
 ### SPOS ColdFire stress REACHED (MOP-181)
@@ -2847,14 +2880,14 @@ Keep-safe re-run of the mop57-shaped ≥60 s soak after
 frames (**62.0** s) **REACHED**; MIDI IN queued **0**; MIDI OUT 3 bytes;
 watch-pc **191960**; hangs **0**; stuckNotes **0**; dropped **0**.
 `performance.json` stress filled. Catalog **SHUT**. Evidence:
-[`usb-stress-mop181-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
-[`performance.json`](../sdk/drafts/seq-pos/evidence/performance.json).
+[`usb-stress-mop181-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
+[`performance.json`](../sdk/octabam/modules/seq-pos/evidence/performance.json).
 
 **Sources:** recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170);
 prior dig [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179);
 PROB cite-only
 [mop57](../sdk/drafts/trig-prob/evidence/cfmeter-load-stress-mop57-2026-11-23.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 gates [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180).
 
 ### SPOS publishability gates after tip fan-out (MOP-173)
@@ -2863,7 +2896,7 @@ Tip-docs only. Hub sync after mop167 dual-install /
 mop169 words dig / mop168 qualification / mop170 cycles / mop171 SETUP —
 consolidate the gate checklist; do **not** invent readiness or measured
 numbers. Catalog stays **SHUT**
-([MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
+([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md) /
 [MOP-113](#catalog-gate-checklist-mop-113)). Do **not** boot twin, Accept,
 lifecycle, or force-list `sdk/catalog.json`. Leave PROB / sibling drafts
 alone. No USB this pass. Historical stamp (SETUP still **Open** here);
@@ -2882,11 +2915,11 @@ current checklist after mop179 measured:
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** dual-install
-[mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
+[mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
 words dig
-[mop169](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md);
+[mop169](../sdk/octabam/modules/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 strengthen
 [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
@@ -2916,10 +2949,10 @@ mop179 measured:
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** SETUP capture
-[mop172](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
+[mop172](../sdk/octabam/modules/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
 prior stamp [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 strengthen
 [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
@@ -2950,15 +2983,15 @@ this pass. Historical stamp (cycles still **Unmeasured** here); current checklis
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** toast miss
-[mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
+[mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 qualification recipe
 [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) /
-[mop176 sheet](../sdk/drafts/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);
+[mop176 sheet](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);
 SETUP capture
-[mop172](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
+[mop172](../sdk/octabam/modules/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
 prior stamp [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 strengthen
 [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
@@ -2990,18 +3023,18 @@ current checklist after mop191 owner fill + mop192 memory measure:
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** cycles dig
-[mop178](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md);
-stub [performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
+[mop178](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md);
+stub [performance.json](../sdk/octabam/modules/seq-pos/evidence/performance.json);
 toast miss
-[mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
+[mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 qualification recipe
 [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) /
-[mop176 sheet](../sdk/drafts/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);
+[mop176 sheet](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);
 SETUP capture
-[mop172](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
+[mop172](../sdk/octabam/modules/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
 prior stamp [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 strengthen
 [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
@@ -3035,21 +3068,21 @@ checklist after mop188 tip + mop189 USB prove:
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** cycles dig
-[mop179](../sdk/drafts/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md) /
-[mop178](../sdk/drafts/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md) /
-[mop181](../sdk/drafts/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
-words-move [mop184](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md);
-[performance.json](../sdk/drafts/seq-pos/evidence/performance.json);
+[mop179](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md) /
+[mop178](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop178-2026-11-24.md) /
+[mop181](../sdk/octabam/modules/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
+words-move [mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md);
+[performance.json](../sdk/octabam/modules/seq-pos/evidence/performance.json);
 toast miss
-[mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
+[mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 qualification recipe
 [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) /
-[mop176 sheet](../sdk/drafts/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);
+[mop176 sheet](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-recipe-mop176-2026-11-24.md);
 SETUP capture
-[mop172](../sdk/drafts/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
+[mop172](../sdk/octabam/modules/seq-pos/evidence/usb-setup-pmtr-mop172-2026-11-24.md);
 prior stamp [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 strengthen
 [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 paths [MOP-168](#spos-qualification-stub-fill-path-mop-168) /
@@ -3077,46 +3110,46 @@ lifecycle / catalog force-list.**
 | `sdk/catalog.json` | **Must stay absent** |
 
 **Sources:** tip evidence
-[mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md)
-(recipe) / [mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md)
+[mop183](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md)
+(recipe) / [mop188](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md)
 (land);
-prior remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) /
-[MOP-101](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) /
-[MOP-92](../sdk/drafts/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md);
-stress [mop181](../sdk/drafts/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
+prior remapper [MOP-102](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md) /
+[MOP-101](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-remapper-mop101-2026-11-24.md) /
+[MOP-92](../sdk/octabam/modules/seq-pos/evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md);
+stress [mop181](../sdk/octabam/modules/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
 words-move [MOP-184](#spos-dual-install-words-move-mop-184);
 qual fill [MOP-186](#spos-qualification-stub-fill-mop-186);
 prior stamp [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS dual-install words-move (MOP-184)
 
-Keep-safe USB dig after [mop169](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md)
+Keep-safe USB dig after [mop169](../sdk/octabam/modules/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md)
 tip remapper stall (unique=1 @ `0x4000` / afterStore live). Keep tip24 →
 tip twin `775d9322…` tip dual remapper `4ef940ac7942`. Alt fixture: max
 LFO-page encoders A–F (+ FUNC+enc) then mid-PLAY A–D wiggle → T1
 `sp_pos_w` unique **33** (words-move **PASS**); FUNC+TRACK+LEVEL hold also
 wrote T1 (`3237` → `32381`) without claiming toast glyphs. Undo `[]`;
 **ASK JON PC**. No Accept. Catalog **SHUT**. Evidence:
-[`usb-words-move-mop184-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md).
+[`usb-words-move-mop184-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md).
 
 **Sources:** protocol [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
-inventory+remapper [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
-stall [mop169](../sdk/drafts/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md);
+inventory+remapper [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md);
+stall [mop169](../sdk/octabam/modules/seq-pos/evidence/usb-words-dig-mop169-2026-11-24.md);
 gates [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS qualification stub fill (MOP-186)
 
 Tip-docs only. Follow
 [mop176 recipe](#spos-qualification-stub-fill-recipe-mop-176) + measured
-[`performance.json`](../sdk/drafts/seq-pos/evidence/performance.json)
+[`performance.json`](../sdk/octabam/modules/seq-pos/evidence/performance.json)
 (mop179/181). Fill `qualification.example.json` ColdFire cycles
 (worstCase/budget **752**/**4790**); compute `sourceSha256`; leave memory
 null; hardware **pending**; **do not** place `tests.qualification` in the
 manifest (incomplete records fail publication; pending owner). **No USB /
 Accept / lifecycle / catalog force-list.** Evidence:
-[`qualification-fill-mop186-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md).
+[`qualification-fill-mop186-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md).
 
 | Gate | Status after mop186 |
 | --- | --- |
@@ -3134,14 +3167,14 @@ Historical stub-fill stamp; current checklist:
 [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 
 **Sources:** fill sheet
-[mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
+[mop186](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
 recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
 outline [MOP-168](#spos-qualification-stub-fill-path-mop-168);
-cycles [mop179](../sdk/drafts/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md) /
-[mop181](../sdk/drafts/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
+cycles [mop179](../sdk/octabam/modules/seq-pos/evidence/usb-cycles-mop179-2026-11-24.md) /
+[mop181](../sdk/octabam/modules/seq-pos/evidence/usb-stress-mop181-2026-11-24.md);
 words-move [MOP-184](#spos-dual-install-words-move-mop-184);
 Detours stall [MOP-183](#spos-play-modes-detours-runtime-mop-183);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS publishability gates after toast re-probe miss and qual stub (MOP-187)
 
@@ -3168,11 +3201,11 @@ Leave PROB / sibling drafts alone. No USB this pass. Historical stamp
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** toast re-probe
-[mop185](../sdk/drafts/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md);
+[mop185](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md);
 prior miss
-[mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
+[mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 qual stub
-[mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
+[mop186](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
 Detours tip [MOP-188](#spos-play-modes-detours-runtime-mop-188) /
 stall recipe [MOP-183](#spos-play-modes-detours-runtime-mop-183);
 words-move [MOP-184](#spos-dual-install-words-move-mop-184);
@@ -3180,7 +3213,7 @@ stress [MOP-181](#spos-coldfire-stress-reached-mop-181);
 SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172);
 prior stamp [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS Play Modes Detours → `runtime.json` land (MOP-188)
 
@@ -3205,11 +3238,11 @@ restored; Undo-only).
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** tip evidence
-[mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md);
-recipe [mop183](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md);
+[mop188](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md);
+recipe [mop183](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mop183-2026-11-24.md);
 USB verify [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189);
 prior stamp [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS Play Modes 0.2.1 dual-install USB (MOP-189)
 
@@ -3219,12 +3252,12 @@ Keep-safe Undo USB after [MOP-188](#spos-play-modes-detours-runtime-mop-188)
 Inventory dual; remapper `4ef940ac7942`; dial/PMTR **37**; words unique
 **25** / afterStoreCalls **35664**; runtime path **live**. Undo `[]`; no
 Accept. Catalog **SHUT**. Evidence:
-[`usb-playmodes-dual-mop189-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md).
+[`usb-playmodes-dual-mop189-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md).
 
 **Sources:** tip [MOP-188](#spos-play-modes-detours-runtime-mop-188);
-prior dual [mop167](../sdk/drafts/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md) /
-[mop184](../sdk/drafts/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+prior dual [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md) /
+[mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md);
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS publishability gates after Play Modes tip + USB prove (MOP-190)
 
@@ -3252,21 +3285,21 @@ Historical Play Modes prove stamp; current checklist:
 [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 
 **Sources:** tip
-[mop188](../sdk/drafts/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md);
+[mop188](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mop188-2026-11-24.md);
 USB dual
-[mop189](../sdk/drafts/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md);
+[mop189](../sdk/octabam/modules/seq-pos/evidence/usb-playmodes-dual-mop189-2026-11-24.md);
 toast re-probe
-[mop185](../sdk/drafts/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md);
+[mop185](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-reprobe-mop185-2026-11-24.md);
 prior miss
-[mop175](../sdk/drafts/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
+[mop175](../sdk/octabam/modules/seq-pos/evidence/usb-toasts-miss-mop175-2026-11-24.md);
 qual stub
-[mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
+[mop186](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
 words-move [MOP-184](#spos-dual-install-words-move-mop-184);
 stress [MOP-181](#spos-coldfire-stress-reached-mop-181);
 SETUP [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172);
 prior stamp [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS qualification owner fill (MOP-191)
 
@@ -3281,7 +3314,7 @@ SETUP OS image `34695b60…`; leave memory **null** then; **do not** place
 `tests.qualification` in the manifest (incomplete records fail
 publication). Toast stays **Open/miss**. **No USB / Accept / lifecycle /
 catalog force-list.** Keep tip24 free. Evidence:
-[`qualification-owner-fill-mop191-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md).
+[`qualification-owner-fill-mop191-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md).
 Memory later: [MOP-192](#spos-qualification-memory-mop-192).
 Historical owner-fill stamp; current checklist:
 [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
@@ -3294,15 +3327,15 @@ Historical owner-fill stamp; current checklist:
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
 | Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
 | FUNC+TRACK toast pages | **Open/miss** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) + [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) (no publication toast PNGs) |
-| `tests.qualification` + owner review | **Owner fill (example)** — cycles + functional hardware from landed digs; memory **null** then (later [MOP-192](#spos-qualification-memory-mop-192)); object **absent**; sheet [mop191](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md) |
+| `tests.qualification` + owner review | **Owner fill (example)** — cycles + functional hardware from landed digs; memory **null** then (later [MOP-192](#spos-qualification-memory-mop-192)); object **absent**; sheet [mop191](../sdk/octabam/modules/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** owner-fill sheet
-[mop191](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md);
-stub [mop186](../sdk/drafts/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
+[mop191](../sdk/octabam/modules/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md);
+stub [mop186](../sdk/octabam/modules/seq-pos/evidence/qualification-fill-mop186-2026-11-24.md);
 recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
 Play Modes prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
 ### SPOS qualification memory (MOP-192)
 
@@ -3316,7 +3349,7 @@ spaces **`sdram`** (`dram=True`). Fill
 **Do not** place `tests.qualification` (mop176 §G / toast still
 **Open/miss**). **No twin / Accept / lifecycle / catalog force-list.**
 Evidence:
-[`qualification-memory-mop192-2026-11-24.md`](../sdk/drafts/seq-pos/evidence/qualification-memory-mop192-2026-11-24.md).
+[`qualification-memory-mop192-2026-11-24.md`](../sdk/octabam/modules/seq-pos/evidence/qualification-memory-mop192-2026-11-24.md).
 
 | Gate | Status after mop192 |
 | --- | --- |
@@ -3331,10 +3364,10 @@ Evidence:
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** memory sheet
-[mop192](../sdk/drafts/seq-pos/evidence/qualification-memory-mop192-2026-11-24.md);
+[mop192](../sdk/octabam/modules/seq-pos/evidence/qualification-memory-mop192-2026-11-24.md);
 owner fill [MOP-191](#spos-qualification-owner-fill-mop-191);
 recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176);
-gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical memory-measure stamp; current checklist:
 [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 
@@ -3362,12 +3395,12 @@ catalog pin. Do **not** boot twin, Accept, lifecycle, or force-list
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** owner fill
-[mop191](../sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md);
+[mop191](../sdk/octabam/modules/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md);
 memory
-[mop192](../sdk/drafts/seq-pos/evidence/qualification-memory-mop192-2026-11-24.md);
+[mop192](../sdk/octabam/modules/seq-pos/evidence/qualification-memory-mop192-2026-11-24.md);
 prior Play Modes prove stamp [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190);
 gate
-[MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+[MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical memory-measure stamp; current checklist:
 [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 
@@ -3391,7 +3424,7 @@ Undo `[]` → **ASK JON PC**. Catalog stays **SHUT**.
 
 Tip-docs only. Short hub stamp: after queue #8 **SPOS** Keep-safe Undo
 audible ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md);
 onset Δ −254) + Undo `[]` + **Jon PC**, the **last** MOP-100 lever /
 **next USB** is queue #9 **PROB**. Tip stack already landed — do not invent
 a PROB audible claim here; catalog stays **SHUT**. Live USB result:
@@ -3413,7 +3446,7 @@ or null WAV is valid; Undo → ASK JON PC. Never Accept / lifecycle.
 Tip-docs only. One short **handoff** so the USB operator cannot miss the
 **last** lever after queue #8 **SPOS**. SPOS is **audibleProven** on
 [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
 (onset Δ −254; hub [MOP-161](#ordered-remaining-audible-levers)). Once that
 session’s Undo → inventory `[]` → **ASK JON power-cycle** completes —
 the **next USB** is queue #9 **PROB**
@@ -3446,7 +3479,7 @@ re-run the mop98 twin slot.
 
 **Sources:** SPOS tip [#105](https://github.com/jonathanwardle1992-beep/modwerk/pull/105) /
 [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133) /
-[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
+[mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
 PROB tip [#104](https://github.com/jonathanwardle1992-beep/modwerk/pull/104) /
 [MOP-134](#queue-9-undo-trial-prob-after-spos-tip-mop-134) /
 [#113](https://github.com/jonathanwardle1992-beep/modwerk/pull/113) /
@@ -3460,11 +3493,11 @@ Tip-docs only. **Executable** one-page checklist so the next USB pass
 **after the SPOS tip** can run queue #9 **PROB** (last MOP-100 lever).
 SPOS queue #8 tip fixture already landed
 ([#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) /
-[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md));
+[mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md));
 executable after-PHAS SPOS trial sheet
 [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133);
 SPOS is **audibleProven** on [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-[mop157](../sdk/drafts/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
+[mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md)
 (onset Δ −254) — do **not** invent further SPOS claims here. Stitches
 [MOP-117 peeks](#keep-safe-undo-peeks-sheet-mop-117) row #9 +
 [mop111 fixture](../sdk/drafts/trig-prob/evidence/next-audible-fixture-mop111-2026-11-24.md)
@@ -3548,7 +3581,7 @@ histogram [MOP-97 / #69](../sdk/drafts/trig-prob/evidence/tp-trig-histogram-plan
 stuck-sample [MOP-91 / #67](../sdk/drafts/trig-prob/evidence/protocol-mop91-stuck-sample-2026-11-24.md);
 stick-abort honesty [mop98 / #92](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md);
 SPOS tip fixture [#78](https://github.com/jonathanwardle1992-beep/modwerk/pull/78) /
-[mop110](../sdk/drafts/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
+[mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md);
 executable SPOS trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133);
 handoff [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151);
 queue [MOP-100](#audible-usb-queue-after-store-wire-tip-mop-100).

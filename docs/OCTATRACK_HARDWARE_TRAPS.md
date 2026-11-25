@@ -536,7 +536,7 @@ jump-colour USB re-prove Open (`sp_len=16` + toast bound; C≈D)
 jump-colour stronger SAMPLE/PTCH fixture tip
 [MOP-209](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209);
 jump-colour PTCH mute-isolation Open (S0≈S15)
-[MOP-211](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
+[MOP-211](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop211-2026-11-25.md);
 jump-colour fixture dead-end tip (`shared-Flex-attr-lock`)
 [MOP-216](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216);
 jump-colour fixture dead-end tip (`shared-Flex-attr-lock`)
@@ -546,18 +546,21 @@ jump-colour SLICE/STRT fixture tip (Open)
 hub honesty after jump dead-end (toast/`sp_len` Proven; jump-colour Open)
 [MOP-224](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224);
 jump-colour SLICE/STRT mute-isolation Open (S0≈S15; protocol consumed)
-[MOP-219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
+[MOP-219](../sdk/octabam/modules/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 hub honesty after SLICE/STRT consumed (no next USB lever; decision unblock)
 [MOP-227](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227);
 hub honesty after MT resume (park vs Jon decision; catalog SHUT)
 [MOP-242](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242);
 hub honesty after jump-colour owner waive (Unproven/waived; Keep/qual/pin still SHUT)
 [MOP-243](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243);
-Keep of Seq Pos publish tip (Open; needs Accept/`device_keep` auth before USB)
+Keep of Seq Pos publish tip (Accept+reboot PASS mop245/247)
 [MOP-244](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-keep-publish-tip-mop-244);
-tip closeout honesty (pending-USB limitation fixed; still Open/SHUT)
-[MOP-241](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md);
-catalog still **SHUT**).
+tip closeout honesty (pending-USB limitation fixed)
+[MOP-241](../sdk/octabam/modules/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md);
+catalog **PINNED** (MOP-248 Jon auth; cite Keep mop245/247 + jump-colour
+Unproven/waived mop243 + qual place mop197) —
+[`catalog-pin-mop248-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md).
+Jump-colour remains **Unproven/waived** — do not invent Proven).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

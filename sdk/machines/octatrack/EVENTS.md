@@ -109,7 +109,7 @@ stock runs at once. With no taker stock runs. A **table** has no site: modules c
 | `ot_sequencer_rows` | quantizer | `mw_sequencer_rows` | 50 | SCALE, ROOT, GLIDE rows | sdk/octabam/modules/quantizer/upstream/quantizer/quantizer.s qz_lbl_*, qz_get*, qz_set* |
 | `ev_tail_kill` | bbd | `bbd_tail_kill` | 50 | while the kill holds a track whose FX2 is BBD (id 0x0e), zeroes its slot 11 (+53): BBD plays the input exactly and clears its line until the track's next trig | sdk/octabam/modules/bbd/stopkill.s bbd_kill_hook (the card build's detour at the same site); on the owner's MKII 15 Oct 2026 (dev twin e429b787): slot 11 0 while held, 127 after T1's next trig, the tail cut to -132 dBFS |
 | `ev_audio_step` | playmodes | `pm_ev_audio_step` | 40 | maps the raw (or prior) step through the current play mode; returns 0 to chain | sdk/octabam/modules/playmodes/hooks.s pm_ev_audio_step under MODWERK_EVENTS via pm_step_entry / pm_seq_step; runtime.json subscribe order 40 replaces pm_audio_step (MOP-188; Mute Modes/Repitch pattern; MOP-102 callWrappers body) |
-| `ev_audio_step` | seq-pos | `sp_ev_audio_step` | 50 | when sp_en[t], address-remaps *step via sp_map; else leaves it; returns 0 to chain | sdk/drafts/seq-pos/unit.s sp_map; runtime.json subscribe replaces sp_audio_step (MOP-102); draft, not catalog-listed |
+| `ev_audio_step` | seq-pos | `sp_ev_audio_step` | 50 | when sp_en[t], address-remaps *step via sp_map; else leaves it; returns 0 to chain | sdk/octabam/modules/seq-pos/unit.s sp_map; runtime.json subscribe replaces sp_audio_step (MOP-102); draft, not catalog-listed |
 
 ## Reviewed raisers
 
