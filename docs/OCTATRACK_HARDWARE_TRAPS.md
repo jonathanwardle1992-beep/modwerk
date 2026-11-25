@@ -549,6 +549,8 @@ jump-colour SLICE/STRT mute-isolation Open (S0≈S15; protocol consumed)
 [MOP-219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
 hub honesty after SLICE/STRT consumed (no next USB lever; decision unblock)
 [MOP-227](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227);
+hub honesty after MT resume (park vs Jon decision; catalog SHUT)
+[MOP-242](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

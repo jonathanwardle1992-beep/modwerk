@@ -67,5 +67,6 @@ Frames/WAV: `evidence/media/hw-*-mop219.*`
 - Dead-end tip: [`jump-colour-deadend-tip-mop216-2026-11-25.md`](jump-colour-deadend-tip-mop216-2026-11-25.md)
 - Prior PTCH Open: [`usb-jump-colour-open-mop211-2026-11-25.md`](usb-jump-colour-open-mop211-2026-11-25.md)
 - Hub honesty (post-mop219): [`publishability-gates-hub-mop227-2026-11-25.md`](publishability-gates-hub-mop227-2026-11-25.md)
+- Current hub honesty (after MT resume): [`publishability-gates-hub-mop242-2026-11-25.md`](publishability-gates-hub-mop242-2026-11-25.md)
 - Prior hub: [`publishability-gates-hub-mop224-2026-11-25.md`](publishability-gates-hub-mop224-2026-11-25.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
