@@ -127,7 +127,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-202: tip wire sp_len .data default 16 (USB BSS init); package 892+52=944. Jump-colour still Open until USB re-prove (mop201 sp_len=0 root cause). Catalog SHUT. No Accept.",
+    "summary": "MOP-203: jump-colour USB re-prove Open — sp_len=16 (mop202 tip) + toast 0/127 bound; C≈D envCorr≈1; remapper OK. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
