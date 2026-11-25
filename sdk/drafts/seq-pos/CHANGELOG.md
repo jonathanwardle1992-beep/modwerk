@@ -17,6 +17,13 @@ added when the module is catalog-listed.
   waive / authorize distinct sample / authorize new named protocol. No
   twin / Accept / force-list; no invented Proven. Hub MOP-242; evidence
   `publishability-gates-hub-mop242-2026-11-25.md`.
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-241)
+
+- Tip-docs closeout honesty: octamod / qualification.example no longer claim
+  mop209 SAMPLE/PTCH mute-isolation tip is **pending USB** — cite mop211 /
+  mop216 / mop219 / mop223 consumed Open path; mop227 remains current hub;
+  jump-colour still **Open**; catalog still **SHUT**; no Accept / Proven
+  invent. Evidence `publish-closeout-honesty-mop241-2026-11-25.md`.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-227)
 

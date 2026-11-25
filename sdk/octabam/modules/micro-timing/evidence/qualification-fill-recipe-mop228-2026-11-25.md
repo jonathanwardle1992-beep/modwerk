@@ -114,7 +114,9 @@ in-repo or declared; do not invent OCR Proven beyond recorded sheets.
 Jon AUTHORIZES owner-review (G). MOP-237 places the object from Proven
 only — see
 [`qualification-place-mop237-2026-11-25.md`](qualification-place-mop237-2026-11-25.md).
-Catalog pin remains **SHUT** (place ≠ force-list; migration separate).
+Catalog pin followed separately as **PINNED** (MOP-238 / #207; cite Keep
+mop230 + measured mop234 + this place). Tip closeout
+[mop241](publish-closeout-honesty-mop241-2026-11-25.md).
 
 ## Cross links
 

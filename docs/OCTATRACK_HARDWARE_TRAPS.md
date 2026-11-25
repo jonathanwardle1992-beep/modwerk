@@ -551,6 +551,8 @@ hub honesty after SLICE/STRT consumed (no next USB lever; decision unblock)
 [MOP-227](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227);
 hub honesty after MT resume (park vs Jon decision; catalog SHUT)
 [MOP-242](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242);
+tip closeout honesty (pending-USB limitation fixed; still Open/SHUT)
+[MOP-241](../sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
@@ -618,6 +620,9 @@ auth). Measured **12688** + load/stress **PASS** (MOP-234;
 [`qualification-place-mop237-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/qualification-place-mop237-2026-11-25.md)).
 Catalog **PINNED** (MOP-238 Jon auth; cite Keep mop230 + measured mop234 + qual place mop237) —
 [`catalog-pin-mop238-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/catalog-pin-mop238-2026-11-25.md);
+published USB `.mwrm` (MOP-240);
+tip closeout honesty after #207/#208 (MOP-241) —
+[`publish-closeout-honesty-mop241-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/publish-closeout-honesty-mop241-2026-11-25.md);
 prior shut stamps
 [`qualification-gate-mop235-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md)
 /

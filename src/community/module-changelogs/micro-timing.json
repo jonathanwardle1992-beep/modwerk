@@ -6,6 +6,7 @@
       "First Modwerk catalog release: TRACK TRIG EDIT gains MICRO T under TRIGS. LEVEL rewrites every step on the selected audio or MIDI track through the stock micro-timing writer; MIDI button selects the side. The four-row window keeps REC.TRG scrolling in below SWING.",
       "Publication cites Keep Accept + reboot persistence on tip package 53a3e55d… (MOP-230), ot_emu measured 12688 cycles/event with matched load/stress (MOP-234), and owner-reviewed tests.qualification place with budget 47900 and battery table 2052 bytes (MOP-237). Catalog pin authorized separately (MOP-238).",
       "USB package (MOP-240): published ABI-7 .mwrm in octatrack-module-packages.json (2978 B, module 36200ffc, sha256 d71e3cc5…). Catalogue display name shortened to Micro Timing so the package header fits 15 printable ASCII. Tip Keep evidence remains on private tip title Micro Timing pe (53a3e55d…); ColdFire image and module id match; title field only differs. No Accept invent; no Proven invent.",
+      "Documentation only (MOP-241): publish closeout honesty after catalog pin #207 and USB .mwrm #208 — current summaries match PINNED + packages + native verify; no Accept invent; no Proven invent; catalog left pinned.",
       "Limitations remain honest: battery table clears on power-off; flash/code size unmeasured on tip; emulator instruction counts are not chip wall-clock; LEVEL rewrite covers all 64 steps including empty ones."
     ]
   }

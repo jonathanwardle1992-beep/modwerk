@@ -1,5 +1,11 @@
 # Keep publish gate — MOP-228 Micro Timing (honest tip furtherance)
 
+**Superseded for catalog / qual status:** Keep **PASS** mop230; measured
+mop234; `tests.qualification` **placed** mop237; catalog **PINNED** mop238
+(#207); USB `.mwrm` mop240 (#208). Tip closeout
+[mop241](publish-closeout-honesty-mop241-2026-11-25.md). Body below keeps
+the Keep-vs-Undo honesty; “qual Open / catalog SHUT” rows are historical.
+
 Tip-only after mop222 MIDI stock / field **PASS** and mop225 catalog-gate.
 **No** twin / Accept / lifecycle / `sdk/catalog.json` force-list from this
 note. Do **not** invent Proven, Keep, measured cycles, or a catalog pin.

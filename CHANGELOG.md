@@ -9,6 +9,15 @@
   Proven invent. Evidence
   `sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md`
   + HARDWARE_TRAPS / TESTING / README / INVESTIGATION / catalog-gate.
+- Docs (MOP-241): Micro Timing + SPOS tip publish closeout honesty after
+  catalog pin #207 + USB `.mwrm` #208 — MT current summaries no longer
+  claim catalog **SHUT** / qual Open / `module:verify` unrun; SPOS
+  octamod/example no longer claim mop209 mute-isolation tip **pending
+  USB** (cite mop211/216/219/223/227); catalog left pinned; SPOS catalog
+  still **SHUT**; no Accept invent; no Proven invent. Evidence
+  `sdk/octabam/modules/micro-timing/evidence/publish-closeout-honesty-mop241-2026-11-25.md`
+  + `sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md`
+  + HARDWARE_TRAPS / TESTING / CHANGELOGs.
 
 - Module (MOP-238): Micro Timing first catalog release — Jon-authorized
   `sdk/catalog.json` pin + promote `sdk/octabam/modules/micro-timing/` →

@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
+| `publish-closeout-honesty-mop241-2026-11-25.md` | MOP-241: tip closeout after #207/#208 — current summaries match PINNED + mwrm; no Accept / Proven invent |
 | `catalog-pin-mop238-2026-11-25.md` | MOP-238: Jon-authorized `sdk/catalog.json` pin + promote (cite mop230 / mop234 / mop237) |
 | `qualification-place-mop237-2026-11-25.md` | MOP-237: Jon owner-review (G) **places** `tests.qualification` (12688/47900; battery 2052; Keep package image) |
 | `qualification-gate-mop235-2026-11-25.md` | MOP-235/236: Proven vs Open; A–G fill attempt — place then blocked; superseded by mop237 place |
@@ -47,7 +48,11 @@ explains private package rebuild and why there is no `runtime.json`
 (mop230). Measured / load / stress **filled** (MOP-234:
 [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md)).
 `tests.qualification` **placed** (MOP-237 owner review G). Catalog
-**SHUT** (place ≠ force-list). Never force-list `sdk/catalog.json`. See
+**PINNED** (MOP-238 / #207; cite Keep mop230 + measured mop234 + qual
+place mop237). Published USB `.mwrm` (MOP-240 / #208). Tip closeout
+honesty: [`publish-closeout-honesty-mop241-2026-11-25.md`](publish-closeout-honesty-mop241-2026-11-25.md).
+Prior shut stamps remain historical —
+[`catalog-pin-mop238-2026-11-25.md`](catalog-pin-mop238-2026-11-25.md),
 [`qualification-place-mop237-2026-11-25.md`](qualification-place-mop237-2026-11-25.md),
 [`qualification-gate-mop235-2026-11-25.md`](qualification-gate-mop235-2026-11-25.md),
 [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md),

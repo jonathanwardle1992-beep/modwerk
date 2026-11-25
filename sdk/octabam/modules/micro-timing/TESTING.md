@@ -81,7 +81,7 @@ Proven.
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215; audio stock MICRO TIMING open PASS in MOP-220; MIDI stock open + field 0 vs 2 PASS in MOP-222; Keep Accept + reboot PASS in MOP-230; measured + load/stress PASS in MOP-234 (see Hardware / evidence). `tests.qualification` remains **Open** / place blocked (MOP-236); catalog still shut.
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` **ran** MOP-239 (142 selections; 68 match / 74 refuse / **0 mismatches** — `sdk/native-comparisons/micro-timing.json`). A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215; audio stock MICRO TIMING open PASS in MOP-220; MIDI stock open + field 0 vs 2 PASS in MOP-222; Keep Accept + reboot PASS in MOP-230; measured + load/stress PASS in MOP-234 (see Hardware / evidence). `tests.qualification` **placed** (MOP-237); catalog **PINNED** (MOP-238); published USB `.mwrm` (MOP-240).
 
 ## What was reported
 
@@ -116,8 +116,8 @@ Not tested on a module build. Intended checks once a package or card of this sou
 stress **REACHED** (hangs=0) — see
 [`evidence/otemu-cycles-mop234-2026-11-25.md`](evidence/otemu-cycles-mop234-2026-11-25.md)
 and [`evidence/performance.json`](evidence/performance.json). Budget
-null (LEVEL-event, not per-frame). Promotion still needs
-`tests.qualification` (Keep **PASS** mop230; measured filled mop234).
+**47900** (MOP-237 owner-reviewed full-frame LEVEL-event envelope).
+`tests.qualification` **placed** (mop237); catalog **PINNED** (mop238).
 
 ## Resources
 
@@ -127,7 +127,7 @@ detours, one LEVEL pointer and the row-index pokes. No DSP memory.
 
 ## Hardware
 
-Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); LEVEL+Shape LCD PASS (MOP-207/210/215); audio stock open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured cycles + cfmeter load/stress PASS (MOP-234). Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent qualification readiness or catalogue pins — [mop235](evidence/qualification-gate-mop235-2026-11-25.md); [mop234](evidence/otemu-cycles-mop234-2026-11-25.md); [mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md). Catalog **SHUT**.
+Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); LEVEL+Shape LCD PASS (MOP-207/210/215); audio stock open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured cycles + cfmeter load/stress PASS (MOP-234); `tests.qualification` **placed** (MOP-237); catalog **PINNED** (MOP-238); published USB `.mwrm` (MOP-240). Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent Accept / Proven beyond cited — [mop238](evidence/catalog-pin-mop238-2026-11-25.md); [mop237](evidence/qualification-place-mop237-2026-11-25.md); [mop234](evidence/otemu-cycles-mop234-2026-11-25.md).
 
 ## OT UI capture evidence
 
@@ -257,6 +257,17 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
 - Jon-authorized owner-review (G) **places** `tests.qualification`:
   cycles **12688** / budget **47900**; memory battery **2048+4=2052**;
   hardware functional citing mop230 Keep + mop234 measured/load/stress;
-  `imageSha256` Keep package `53a3e55d…`. Catalog still **SHUT**.
+  `imageSha256` Keep package `53a3e55d…`. Catalog still **SHUT** at this
+  stamp (pin follows mop238).
 - See [`evidence/qualification-place-mop237-2026-11-25.md`](evidence/qualification-place-mop237-2026-11-25.md).
+
+## MOP-238 / MOP-240 / MOP-241 tip (25 Nov 2026)
+
+- Catalog **PINNED** + promote (mop238 / #207); packages + native verify
+  (mop239); published USB `.mwrm` row (mop240 / #208).
+- Tip closeout honesty (MOP-241): current summary sections no longer say
+  catalog **SHUT** / qual Open / `module:verify` unrun after those lands;
+  historical dig stamps stay as-written. No Accept invent; no Proven invent.
+- See [`evidence/catalog-pin-mop238-2026-11-25.md`](evidence/catalog-pin-mop238-2026-11-25.md)
+  and [`evidence/publish-closeout-honesty-mop241-2026-11-25.md`](evidence/publish-closeout-honesty-mop241-2026-11-25.md).
 

@@ -1,5 +1,12 @@
 # Catalog gate — MOP-225 Micro Timing (honest tip furtherance)
 
+**Superseded for catalog status:** MOP-238 **PINNED** the module
+([catalog-pin](catalog-pin-mop238-2026-11-25.md); #207) after mop237 place;
+MOP-240 published the USB `.mwrm` (#208). Tip closeout
+[mop241](publish-closeout-honesty-mop241-2026-11-25.md). Body below is the
+historical SHUT stamp (partially updated through mop237) — do not read
+its “must stay absent / catalog still SHUT” rows as current.
+
 Tip-only after LEVEL / Shape / cycles / MIDI-stock tips. **No** twin /
 Accept / lifecycle / `sdk/catalog.json` force-list from this note. Do
 **not** invent Proven, Keep, measured cycles, or a catalog pin.
