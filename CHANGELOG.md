@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-225): Micro Timing catalog-gate honesty after LEVEL+Shape
+  LCD **PASS** (MOP-207/210/215), audio stock MICRO TIMING open **PASS**
+  (MOP-220), MIDI stock/trig **Open** parts (MOP-221 tip), and
+  `cycles.static` **12720** (MOP-214). Evidence
+  `sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md`
+  + TESTING / README / octamod / HARDWARE_TRAPS. Catalog still **SHUT**;
+  no Accept / twin / force-list / Proven invent. Next USB still MOP-221
+  MIDI stock after Keep tip24 confirm.
+
 - Tip (MOP-206): Micro Timing tip readiness vs mop25 ceiling — honesty
   sync after MOP-25 USB Undo (README / manifest / octamod limitations),
   `BUILDABILITY.md` (Detour-only CF_PATCH → no forged `runtime.json`),

@@ -1,0 +1,65 @@
+# Catalog gate — MOP-225 Micro Timing (honest tip furtherance)
+
+Tip-only after LEVEL / Shape / cycles / MIDI-stock tips. **No** twin /
+Accept / lifecycle / `sdk/catalog.json` force-list from this note. Do
+**not** invent Proven, Keep, measured cycles, or a catalog pin.
+
+Lineage: mop25 USB Undo → mop206 tip → mop207 LEVEL ±offset **PASS** →
+mop208 tip → mop210 Shape A **PASS** → mop212 tip → mop214
+`cycles.static` → mop215 Shape B **PASS** → mop217 tip → mop220 audio
+stock open **PASS** → mop221 MIDI stock tip → **this honesty sheet**.
+
+## Why catalog stays closed
+
+| Gate | Status |
+| --- | --- |
+| Parked in `sdk/drafts/` only | Yes — no `sdk/octabam/modules/` promote |
+| Private tip package `53a3e55d…` USB Undo | **Done** (MOP-25); tip-matched for LEVEL / Shape sheets |
+| TRACK TRIG EDIT MICRO T on grid | **PASS** mid-trial (MOP-25) |
+| LEVEL ±offset LCD (audio MICRO T) | **PASS** `ON GRID` → `+23/384` → `-23/384` ([mop207](usb-hw-mop207-2026-11-25.md)) |
+| MIDI Shape A LEVEL− | **PASS** `+23/384` → `-23/384` ([mop210](usb-hw-mop210-2026-11-25.md)) |
+| MIDI Shape B ON GRID → LEVEL+ | **PASS** → `+23/384` ([mop215](usb-hw-mop215-2026-11-25.md)) |
+| Audio stock MICRO TIMING open | **PASS** ON GRID / `+1/384` ([mop220](usb-hw-mop220-2026-11-25.md)) |
+| MIDI stock MICRO TIMING open | **Open** — tip sheet [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md); hardware not claimed |
+| Trig-byte field 0 vs 2 separation | **Open** until MIDI page opens (same mop221 sheet) |
+| ColdFire `cycles.static` | **Filled** **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured / load / stress **null** |
+| Keep of this package | **Open** |
+| `tests.qualification` + owner review | **Not started** (example only) |
+| Configurator / `sdk/catalog.json` | **Must stay absent** |
+
+LEVEL+Shape LCD PASSes and audio stock open are **not** a catalog pin.
+Static cycles are **not** measured Proven. MIDI stock / trig separation
+stay Open parts. Do not force-list.
+
+## Shared session traps (still required)
+
+- Keep tip24 idle; Prefer Undo-only twin proofs. Never Accept /
+  `device lifecycle` during Keep-safe twin work.
+- Undo → `[]`; ASK JON power-cycle before the next twin or before
+  judging Keep soft.
+- MIDI stock dig: MIDI on + home **not** already MIDI NOTE + written
+  trig LED + GRID RECORDING + hold then LEFT=`0x34` / RIGHT=`0x21`
+  (bare hold → SRC FLEX / MIDI NOTE; LEFT without REC → ARR).
+- Do not invent Keep, WAV audible, measured cycles, or a catalog pin
+  from this tip alone.
+
+## Honest next publication steps
+
+1. Keep tip24 confirm (ASK JON PC if twin still on RAM) → Undo twin →
+   run [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md) MIDI stock
+   MICRO TIMING open + field 2.
+2. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
+   (static alone is MOP-214).
+3. Fill `tests.qualification` from the example with real numbers +
+   owner review.
+4. Keep of the tip-matched package under empty twin leave.
+5. Catalog pin / migration to `sdk/octabam/modules/` only after the
+   above — **not** this tip.
+
+## Docs touched
+
+- `TESTING.md`, `README.md`, `CHANGELOG.json`, `octamod.module.json`,
+  `evidence/README.md`, this sheet, `docs/OCTATRACK_HARDWARE_TRAPS.md`,
+  app `CHANGELOG.md`
+
+No catalog entry, no public package, no Accept from this note alone.
