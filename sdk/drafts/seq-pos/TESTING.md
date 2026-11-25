@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-197 place `tests.qualification` (tip — mop176 §G)
+
+Jon push: place complete ColdFire `tests.qualification` into
+`qualification.example.json` + `octamod.module.json` after toast USB
+**Proven** (#166 / mop196) and memory tip-wired **908** (mop192 **372**
+lineage → mop195). Cycles **752**/**4790**; functional hardware from
+mop157/167/172/184/188/189/196; SETUP + toast PNGs. Publication
+`requireModuleQualificationForPublication` OK. Keep tip24 free; no twin /
+Accept. Catalog **SHUT** (jump-colour gap; drafts-only). Evidence:
+[`evidence/qualification-place-mop197-2026-11-25.md`](evidence/qualification-place-mop197-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197).
+
 ### MOP-196 FUNC+TRACK toast USB Proven (after tip wire)
 
 Keep tip24. Tip twin `775d9322…` tip dual after [#165](https://github.com/jonathanwardle1992-beep/modwerk/pull/165)

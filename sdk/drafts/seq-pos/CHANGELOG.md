@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-197)
+
+- Tip place `tests.qualification` (mop176 §G) after toast USB Proven (#166)
+  + memory tip-wired **908** (mop192 **372** lineage): complete ColdFire
+  object in example + manifest; publication parse OK; toast media
+  `otUi.shows` fixed to `controls`. Catalog still **SHUT** (jump-colour
+  gap; drafts-only). Keep tip24 free; no Accept. Hub MOP-197; evidence
+  `qualification-place-mop197-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-196)
 
 - Keep-safe USB re-prove after tip wire (#165 / `8816abca1`): FUNC+track-pad
