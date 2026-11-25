@@ -1,22 +1,22 @@
 # Tempo LFO testing
 
-### MOP-204 tip scaffold (this pass)
+### MOP-204 tip scaffold
 
 Parked draft under `sdk/drafts/tempo-lfo/`: contribute `ot_lfo_pmtr_dest`
 **TEMPO** index **39**, order **100**, `after_store` → `tm_on_store` →
 `PROJECT_BPM24` (`0x8000181c`). Hub note in
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md).
 Peer conflict lists + `drafts:park-check` updated. **No USB / Accept /
-catalog force-list** in this tip. Do not invent Proven.
+catalog force-list** in the scaffold tip. Do not invent Proven.
 
 ## Commands and exact revision
-
-Draft on branch `cursor/mop204-tempo-lfo-draft-934b`. Linked `unit.s` is
-the tip TEMPO=39 ColdFire unit (lea-free / store-free contribute).
 
 ```sh
 python3 sdk/drafts/tempo-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
 npm run drafts:park-check
+# static cycles (MOP-213)
+m68k-linux-gnu-as -mcpu=54455 -o /tmp/tempo-lfo.o sdk/drafts/tempo-lfo/unit.s
+m68k-linux-gnu-objdump -d /tmp/tempo-lfo.o
 # (optional, local with Elekloader + OS)
 # npm run module:doctor -- tempo-lfo
 ```
@@ -38,27 +38,46 @@ Keep tip24. Twin `775d9322…`. Private tip-matched package
 | PLAY `tm_bpm_w` T1 high unique | **16** (`0…63`) |
 | PLAY `PROJECT_BPM24` unique | **25** (`720…3912` ≈ 30…163 BPM) |
 | Undo | **`[]`** |
-| Catalog / Proven / WAV / cycles | **SHUT** / not claimed |
+| Catalog / Proven / WAV | **SHUT** / not claimed |
 
 Evidence: [`evidence/usb-smoke-mop205-2026-11-25.md`](evidence/usb-smoke-mop205-2026-11-25.md).
 Fixture note: first PLAY-only pass was flat unique=1; mop184-shaped
 LFO-page max + mid-PLAY wiggle moved words/BPM. `holdTrial` emptied
 inventory mid-dig — leave trial active until Undo leave.
 
+### MOP-213 tip publish gates — static cycles + qual hooks (25 Nov 2026)
+
+No USB / Accept. Catalog **SHUT**.
+
+| Gate | Result |
+| --- | --- |
+| `cycles.static` | **624** (39 authored ×16; `tm_on_store` 25 + `tm_map_bpm24` 14) |
+| `cycles.measured` / load / stress | **null** (ot_emu / cfmeter not on this tip host) |
+| `tests.qualification` | **Absent** — recipe hooked |
+| Proven / WAV / catalog | not claimed / **SHUT** |
+
+Evidence:
+[`evidence/usb-cycles-static-mop213-2026-11-25.md`](evidence/usb-cycles-static-mop213-2026-11-25.md),
+[`evidence/cycles-performance-plan-mop213-2026-11-25.md`](evidence/cycles-performance-plan-mop213-2026-11-25.md),
+[`evidence/qualification-fill-recipe-mop213-2026-11-25.md`](evidence/qualification-fill-recipe-mop213-2026-11-25.md),
+[`evidence/catalog-gate-mop213-2026-11-25.md`](evidence/catalog-gate-mop213-2026-11-25.md).
+Hub: [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213).
+
 ### Still open (not claimed)
 
 1. Alone Undo contribute → dial max 30 (ABI check).
 2. Keep-safe Undo WAV A/B for audible tempo motion.
-3. Measured cycles / `tests.qualification` before any catalog pin.
-4. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
+3. ot_emu `cycles.measured` / cfmeter load / ≥60 s stress.
+4. Place `tests.qualification` + owner review (recipe only until then).
+5. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
 
 Catalog remains **SHUT**.
 
 ## Not tested
 
 - Audible BPM WAV A/B under LFO
-- ot_emu / cfmeter cycles
+- ot_emu PC-watch / cfmeter load / stress
 - MIDI LFO / MIDI clock interaction while TEMPO is driven
 - Coexistence with TSPD on the same remix (conflict-listed until base
   table + `modules:compat`)
-- Catalog pin / Accept / Proven
+- Catalog pin / Accept / Proven / `tests.qualification` place

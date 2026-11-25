@@ -84,7 +84,14 @@ subscribe to `ev_audio_step` (SPOS / Play Modes ownership). Do not write
 | uiClaims | `[]` |
 | Modulation | LFO SETUP → PMTR = TEMPO |
 
-## Catalog / publish ceiling (MOP-204)
+## Catalog / publish ceiling
 
-Tip scaffold only. Catalog pin **SHUT**. No Accept. No force-list. No
-invented Proven. Audible / Keep / measured cycles remain open.
+| Stamp | State |
+| --- | --- |
+| MOP-204 tip scaffold | Parked draft; catalog **SHUT** |
+| MOP-205 USB smoke | SETUP TEMPO + words/BPM24 PASS; not Proven |
+| MOP-213 tip publish gates | `cycles.static` **624**; qual recipe hooked; measured / WAV / `tests.qualification` place / catalog still open |
+
+Catalog pin **SHUT**. No Accept. No force-list. No invented Proven.
+See [`evidence/catalog-gate-mop213-2026-11-25.md`](evidence/catalog-gate-mop213-2026-11-25.md)
+and hub [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213).
