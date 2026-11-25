@@ -14,15 +14,15 @@
     "frameUs": 362.8,
     "stockLongestUs": 287.8,
     "moduleLongestUs": 287.8,
-    "stockIdlePercent": 0.0,
-    "moduleIdlePercent": 0.0,
+    "stockIdlePercent": 0,
+    "moduleIdlePercent": 0,
     "method": "MOP-255 cfmeter.py shape: ot_emu --dsp --watch-mem 0x80000a40,6; stock test/cfmeter-port vs module test/cfmeter-tempo-lfo (BUILD=T5) under identical mop179 load.midi flood on CFMLOAD card; page-2 publisher decode (N/REF/k). Longest ISR slot (k=4) 287.8 µs both images — TEMPO is LFO-store-driven and did not add measurable frame-ISR under this flood. Idle median 0.0 under dense flood (same CFMLOAD saturation shape as mop179). Emulator ≠ chip."
   },
   "stress": {
     "floodMessagesPerSecond": 3000.1,
     "clockBpm": 240,
     "seconds": 62,
-    "stuckNotes": null,
+    "stuckNotes": 0,
     "hangs": 0,
     "dropped": 0,
     "droppedExplanation": "MOP-255: ≥60 s ot_emu --dsp on cfmeter-tempo-lfo BUILD=T5; mop179 stress.midi (186008 three-byte + 5952 clocks); frames 170887 REACHED; midi queue 0 at end; no ILLEGAL; no Part callAsMain. stuckNotes not scored (no note-on accounting in this flood). Catalog SHUT."

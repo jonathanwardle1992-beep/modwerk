@@ -5,8 +5,7 @@ Base owns count/formatter/beq/lea/store. MOP-204 tip scaffold: after_store →
 tm_on_store publishes PROJECT_BPM24 (0x8000181c). Does not own track speed
 (TSPD) and does not claim SPOS / Play Modes remapper sites.
 
-Coordinated map: 30 PROB … 38 TSTR, 39 TEMPO. Not listed in sdk/catalog.json
-(no force-list). Catalog SHUT.
+Coordinated map: 30 PROB … 38 TSTR, 39 TEMPO. Catalog PINNED (MOP-257).
 """
 
 import os
@@ -23,14 +22,14 @@ MODULE = Module(
     category=Category.MACHINES,
     author="jonathanwardle1992-beep",
     author_url="https://github.com/jonathanwardle1992-beep",
-    proof=Proof.UNTESTED,
-    proof_note="MOP-204 tip scaffold: contribute TEMPO=39 → PROJECT_BPM24 via "
-               "after_store tm_on_store. Lea-free / store-free (base-owned). "
-               "No USB / Accept / catalog force-list. Audible / Keep open.",
+    proof=Proof.PORT,
+    proof_note="MOP-257 catalog pin: Keep mop253/254, measured 624 mop255, "
+               "tests.qualification placed under Jon owner-review G. "
+               "Contribute TEMPO=39 → PROJECT_BPM24 via after_store tm_on_store. "
+               "Lea-free / store-free (base-owned).",
     linked=(
         Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
     detours=(),
-
-    gates=(Gate(f"{_HERE}/verify.py", remix_arg=False),),
+    gates=(Gate("modules/tempo-lfo/verify.py", remix_arg=False),),
 )

@@ -8,23 +8,12 @@ Maps **project/global tempo** to a new LFO **PMTR** destination, **TEMPO**,
 so stock LFOs can address BPM. ColdFire only (no DSP, no effect slot).
 Original OS 1.40C.
 
-**Draft** under `sdk/drafts/tempo-lfo/` (outside the publication tree).
-Linked `unit.s` is the **tip TEMPO=39** ColdFire unit. Publish uses
-contribute `after_store` → `tm_on_store` into stock `PROJECT_BPM24`
-(`0x8000181c`). This tip does **not** own track speed (use
-[TSPD](../track-speed-lfo/)) and does **not** claim SPOS / Play Modes
-`ev_audio_step` remapper sites.
-
-**Catalog SHUT.** No Accept / force-list `sdk/catalog.json`. USB smoke
-PASS (MOP-205); static cycles **624** (MOP-213); audible Undo + Keep-auth
-protocols tip-ready (MOP-250); measured / WAV result / Keep /
-`tests.qualification` place open. Do not invent Proven. Checklist:
-[MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
-gates [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213);
-current stamp [MOP-250](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-audible-and-keep-tip-mop-250)
-/[`evidence/catalog-gate-mop250-2026-11-25.md`](evidence/catalog-gate-mop250-2026-11-25.md);
-audible fixture [`evidence/next-audible-fixture-mop250-2026-11-25.md`](evidence/next-audible-fixture-mop250-2026-11-25.md).
-Release notes: [CHANGELOG.md](CHANGELOG.md). See
+**Catalog PINNED** (MOP-257). First Modwerk catalog release at
+`0.1.0-experimental`. `tests.qualification` placed under Jon owner review
+(G). Cite Keep mop253/254, measured **624** mop255, qual tip mop256.
+Evidence: [`evidence/catalog-pin-mop257-2026-11-25.md`](evidence/catalog-pin-mop257-2026-11-25.md),
+[`evidence/qualification-place-mop257-2026-11-25.md`](evidence/qualification-place-mop257-2026-11-25.md).
+Release notes: [CHANGELOG.md](CHANGELOG.md) / community `tempo-lfo.json`. See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Tempo LFO thumbnail: project BPM feeding LFO PMTR TEMPO](presentation/thumbnail.svg)
@@ -69,16 +58,14 @@ by other drafts).
 
 ## Usage
 
+Anyone with the module can point an audio-track LFO at PMTR = TEMPO to
+modulate project/global BPM. The TEMPO key remains the base editor.
+
 ### Quick tutorial
 
-1. Include Tempo LFO in a private/native build once guards are filled
-   (not yet offered in the public configurator). Put a clear rhythm on an
-   audio track and set a known project tempo (for example 120 BPM).
-2. Hold FUNC and press LFO. Set **PMTR** to **TEMPO**, raise **DEP**, pick
-   WAVE (for example TRI or SQR) and TRIG (FREE or HOLD).
-3. Press PLAY: project BPM should move with the LFO. Set DEP to 0 or
-   change PMTR away from TEMPO to leave the last published tempo; re-edit
-   with the TEMPO key after the destination is no longer driven.
+1. Include Tempo LFO in a build; set a known project tempo (for example 120 BPM) on an audio track with a clear rhythm.
+2. Hold FUNC+LFO; set PMTR=TEMPO, raise DEP, pick WAVE/TRIG; press PLAY and watch project BPM move.
+3. Set DEP to 0 or change PMTR away from TEMPO; re-edit with the TEMPO key.
 
 ## Compatibility and limitations
 
@@ -89,15 +76,15 @@ by other drafts).
 - Global publish: last writing track’s LFO wins for `PROJECT_BPM24`.
 - Does **not** write track scale (`tr+0x51`); that remains **TSPD**.
 - Does **not** detour `ev_audio_step` / Play Modes / SPOS.
-- USB smoke PASS (MOP-205). Static cycles **624** (MOP-213); measured /
-  audible WAV / qualification place **open**. Catalog pin **SHUT**
-  ([MOP-226](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226)).
+- USB smoke PASS (MOP-205); audible Undo (MOP-252); Keep + reboot
+  (MOP-253/254); measured **624** (MOP-255). `tests.qualification`
+  **Placed** and catalog **PINNED** (MOP-257).
 
 ## Tests and measurements
 
 See [TESTING.md](TESTING.md). `evidence/performance.json` has
-`cycles.static = 624`; measured / load / stress remain null until a host
-ot_emu / cfmeter pass ([plan](evidence/cycles-performance-plan-mop213-2026-11-25.md)).
+`cycles.static` = `cycles.measured` = **624**, budget **4790**, load +
+stress filled (MOP-255). Qualification placed (MOP-257).
 
 ## Authorship and licences
 
@@ -105,6 +92,16 @@ jonathanwardle1992-beep: design, ColdFire unit, documentation and
 thumbnail. MIT, [LICENSE](LICENSE). Site plan cites published REPITCH
 `PROJECT_BPM24` and peer LFO-PMTR contribute shape (addresses only; no
 stock bytes). No Elektron firmware or extracted tables are included.
+
+## Screens and audio
+
+Hardware USB LCD captures (Keep-safe Undo / mop205–252 lineage; monochrome):
+
+![LFO SETUP PMTR TEMPO](media/ot-setup-pmtr-tempo.png)
+
+![LFO PMTR TEMPO selected](media/ot-pmtr-tempo.png)
+
+![LFO page with TEMPO destination](media/ot-lfo-page-tempo.png)
 
 ## Screens and audio
 

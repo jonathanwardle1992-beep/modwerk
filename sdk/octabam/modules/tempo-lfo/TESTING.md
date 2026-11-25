@@ -2,7 +2,7 @@
 
 ### MOP-204 tip scaffold
 
-Parked draft under `sdk/drafts/tempo-lfo/`: contribute `ot_lfo_pmtr_dest`
+Parked draft under `sdk/octabam/modules/tempo-lfo/`: contribute `ot_lfo_pmtr_dest`
 **TEMPO** index **39**, order **100**, `after_store` → `tm_on_store` →
 `PROJECT_BPM24` (`0x8000181c`). Hub note in
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md).
@@ -12,10 +12,10 @@ catalog force-list** in the scaffold tip. Do not invent Proven.
 ## Commands and exact revision
 
 ```sh
-python3 sdk/drafts/tempo-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
+python3 sdk/octabam/modules/tempo-lfo/fill_guards.py --os ~/.cache/modwerk-native/section_3_MAIN_OS.bin
 npm run drafts:park-check
 # static cycles (MOP-213)
-m68k-linux-gnu-as -mcpu=54455 -o /tmp/tempo-lfo.o sdk/drafts/tempo-lfo/unit.s
+m68k-linux-gnu-as -mcpu=54455 -o /tmp/tempo-lfo.o sdk/octabam/modules/tempo-lfo/unit.s
 m68k-linux-gnu-objdump -d /tmp/tempo-lfo.o
 # (optional, local with Elekloader + OS)
 # npm run module:doctor -- tempo-lfo
@@ -139,3 +139,19 @@ Catalog remains **SHUT**.
 - Coexistence with TSPD on the same remix (conflict-listed until base
   table + `modules:compat`)
 - Catalog pin / `tests.qualification` place / OCR Proven
+
+### MOP-257 qualification place + catalog pin (25 Nov 2026)
+
+Jon AUTHORIZES owner review (G) + catalog pin. 	ests.qualification
+**Placed**; sdk/catalog.json **PINNED**; promoted to
+sdk/octabam/modules/tempo-lfo/.
+
+| Gate | Result |
+| --- | --- |
+| Place | **PASS** � cycles **624** / budget **4790** / bss **24** |
+| Catalog pin | **PINNED** |
+| Accept invent | none |
+
+Evidence:
+[evidence/qualification-place-mop257-2026-11-25.md](evidence/qualification-place-mop257-2026-11-25.md),
+[evidence/catalog-pin-mop257-2026-11-25.md](evidence/catalog-pin-mop257-2026-11-25.md).

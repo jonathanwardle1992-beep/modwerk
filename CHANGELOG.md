@@ -2,12 +2,20 @@
 
 ## Unreleased
 
+- Module (MOP-257): Tempo LFO first catalog release — Jon-authorized
+  `tests.qualification` place (owner review G) + `sdk/catalog.json` pin +
+  promote `sdk/drafts/tempo-lfo/` → `sdk/octabam/modules/tempo-lfo/` at
+  `0.1.0-experimental`. Cite Keep mop253/254 (`643b46c3…`), measured
+  **624** mop255, qual tip mop256. No Accept invent. Evidence
+  `sdk/octabam/modules/tempo-lfo/evidence/qualification-place-mop257-2026-11-25.md`
+  + `catalog-pin-mop257-2026-11-25.md`.
+
 - Docs (MOP-250): Tempo LFO audible Keep-safe Undo fixture + Keep Accept
   USB protocol (Jon auth only; AFK must not `device_keep`) + publishability
   gates hub — cite mop205 smoke / mop213 static **624** / mop226 honesty;
   audible / Keep / measured / qual / catalog still **Open**/**SHUT**; index
   **39** locked; tip-only; no Accept invent; no catalog invent. Evidence
-  `sdk/drafts/tempo-lfo/evidence/next-audible-fixture-mop250-2026-11-25.md` +
+  `sdk/octabam/modules/tempo-lfo/evidence/next-audible-fixture-mop250-2026-11-25.md` +
   `protocol-mop250-keep-usb-2026-11-25.md` +
   `publishability-gates-hub-mop250-2026-11-25.md` +
   `catalog-gate-mop250-2026-11-25.md` + HARDWARE_TRAPS / LFO_PMTR hub.

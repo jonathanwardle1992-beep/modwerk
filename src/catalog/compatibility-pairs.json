@@ -29,6 +29,7 @@
   "synth",
   "tapeecho",
   "tapehead",
+  "tempo-lfo",
   "usb-audio-out-tracks-main-cue",
   "vector"
  ],

@@ -15,7 +15,6 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const LFO_DRAFTS = [
   'trig-prob', 'seq-reset', 'swing-lfo', 'slice-num',
   'track-phase-offset', 'track-speed-lfo', 'track-len', 'time-stretch',
-  'tempo-lfo',
 ]
 const PARKED = [...LFO_DRAFTS, 'play-start']
 
