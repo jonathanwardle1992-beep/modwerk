@@ -13,7 +13,7 @@ import { selfTest } from './perf-audit-analysis.mjs'
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
 const LFO_DRAFTS = [
-  'trig-prob', 'seq-reset', 'seq-pos', 'swing-lfo', 'slice-num',
+  'trig-prob', 'seq-reset', 'swing-lfo', 'slice-num',
   'track-phase-offset', 'track-speed-lfo', 'track-len', 'time-stretch',
   'tempo-lfo',
 ]

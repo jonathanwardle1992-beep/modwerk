@@ -8,14 +8,12 @@ Exposes sequencer position as an LFO **PMTR** destination, **SPOS**, so any
 audio-track LFO can address which step plays. ColdFire only (no DSP, no
 effect slot). Original OS 1.40C.
 
-**Draft.** Source and documentation are in the tree; stock-guard hashes,
-native packages, emulator and hardware evidence for publication are not
-done yet. Keep-safe Undo coexist WAV is **USB-audibleProven**
+**Experimental.** Catalog-listed under `sdk/octabam/modules/seq-pos/`
+(MOP-248). Keep-safe Undo coexist WAV is **USB-audibleProven**
 ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130) /
-mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
-Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
-**SHUT** until publishability criteria elsewhere are met
-(`tests.qualification` **Placed** mop197 — cycles + functional + memory
+mop157 — onset Δ −254; peaks near-null; remapper Detour-on-twin ≠
+tip-matched base remapper). Publication cites
+`tests.qualification` **Placed** mop197 — cycles + functional + memory
 tip-wired **944** / mop202; mop195 **908** / mop192 **372** lineage + toast Proven mop196;
 dual-install **words-move Proven** mop184;
 measured/load/stress cycles **Filled (emulator)** mop178/179/181;
@@ -28,10 +26,11 @@ retained; mop223 protocol **consumed**; mop216 `shared-Flex-attr-lock`;
 mop211 S0≈S15 abort C/D; mop203 `sp_len=16` + toast bound / C≈D; mop209
 SAMPLE/PTCH tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig stall;
 mop227/mop242 decision path cited); Keep Accept inventory/card-save
-**PASS** + reboot persistence **PASS** (mop245 / mop247; mop244 protocol);
-remaining qual / catalog pin still need separate auth; catalog still
-**SHUT**);
-do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
+**PASS** + reboot persistence **PASS** (mop245 / mop247; mop244 protocol).
+Catalog **PINNED** (MOP-248; cite Keep mop245/247 + jump-colour
+Unproven/waived mop243 + qual place mop197) —
+[mop248](evidence/catalog-pin-mop248-2026-11-25.md). Do **not** invent
+jump-colour Proven.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
@@ -139,22 +138,21 @@ that word and sets enable.
 
 ## Usage
 
+Anyone with the module can address which step plays from FUNC+TRACK+LEVEL
+or by pointing an LFO at PMTR = SPOS. Default off leaves stock sequencing
+unchanged. Omit the module to stop using it — there is no separate Part
+store for SPOS in 0.1.0.
+
 ### Quick tutorial
 
-1. Include Seq Pos in a private/native build once guards are filled (not
-   yet offered in the public configurator). Put a pattern with distinct
-   steps on an audio track (different locks or samples per step help).
-2. Hold FUNC and the track’s TRACK key, turn LEVEL. The toast reads
-   `Tn SPOS nn` and address mode turns on; you should hear the addressed
-   step instead of the marching playhead.
-3. Hold FUNC and press LFO. Set PMTR to SPOS, raise DEP, pick a WAVE.
-   The LFO now sweeps which step plays. Hold FUNC + TRACK and press NO
-   (`Tn SPOS OFF`) to follow the stock playhead again.
+1. Include Seq Pos in a configuration (catalog-listed MOP-248). Put a pattern with distinct steps on an audio track (different locks or samples per step help).
+2. Hold FUNC and the track’s TRACK key, turn LEVEL. The toast reads `Tn SPOS nn` and address mode turns on; you should hear the addressed step instead of the marching playhead.
+3. Hold FUNC and press LFO. Set PMTR to SPOS, raise DEP, pick a WAVE. The LFO now sweeps which step plays. Hold FUNC + TRACK and press NO (`Tn SPOS OFF`) to follow the stock playhead again.
 
 ## Compatibility and limitations
 
-- Parked under `sdk/drafts/seq-pos/` (not `sdk/octabam/modules/`) until
-  stock_guard spans, packages and evidence exist. **Not** catalog-listed.
+- Catalog-listed under `sdk/octabam/modules/seq-pos/` (MOP-248). Jump-colour
+  under address mode remains **Unproven/waived** (mop243 — not Proven).
 - OS 1.40C. Audio tracks T1–T8 only in 0.1.0; MIDI tracks and MIDI LFOs
   are not wired.
 - **Conflicts with Play Modes** while the **published** standalone 0.1.1
@@ -195,20 +193,11 @@ that word and sets enable.
   qualification: **not** yet (`cycles.static=752` Partial mop178).
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). No performance record or hardware report
-yet; add `evidence/performance.json` from the coldfire perf:audit
-template when measurements exist. Qualification stub fill path (tip-only, no invented numbers):
-[evidence/qualification-fill-path-mop168-2026-11-24.md](evidence/qualification-fill-path-mop168-2026-11-24.md);
-QLR-shaped fill recipe:
-[evidence/qualification-fill-recipe-mop176-2026-11-24.md](evidence/qualification-fill-recipe-mop176-2026-11-24.md).
-ColdFire cycles / `performance.json` recipe + USB dig (`static=752`;
-measured still open):
-[evidence/cycles-performance-plan-mop170-2026-11-24.md](evidence/cycles-performance-plan-mop170-2026-11-24.md),
-[evidence/usb-cycles-mop178-2026-11-24.md](evidence/usb-cycles-mop178-2026-11-24.md).
-SETUP PMTR monochrome / `capture.json` recipe:
-[evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md](evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md);
-hardware SETUP capture (MOP-172):
-[evidence/usb-setup-pmtr-mop172-2026-11-24.md](evidence/usb-setup-pmtr-mop172-2026-11-24.md).
+See [TESTING.md](TESTING.md). `evidence/performance.json` has static/
+measured **752**, load 287.8/287.8, stress **62 s REACHED** (mop178/179/181).
+`tests.qualification` **placed** (mop197). Keep Accept + reboot **PASS**
+(mop245/247). Jump-colour **Unproven/waived** (mop243). Catalog **PINNED**
+(mop248) — [catalog-pin](evidence/catalog-pin-mop248-2026-11-25.md).
 
 ## Authorship and licences
 
@@ -219,12 +208,12 @@ bytes). No Elektron firmware or extracted tables are included.
 
 ## Screens and audio
 
-LFO SETUP with PMTR=SPOS is captured on hardware
-([`media/ot-setup-pmtr-spos.png`](media/ot-setup-pmtr-spos.png) /
-[`media/capture.json`](media/capture.json); MOP-172). FUNC+TRACK toast
-pages are **Proven** after tip wire
-([`media/ot-toast-spos-nn.png`](media/ot-toast-spos-nn.png) /
-[`media/ot-toast-spos-off.png`](media/ot-toast-spos-off.png); MOP-196 —
-FUNC+track-pad, not TRACK page key; tip wire MOP-195; prior miss/stall
-mop175/185/194 cited). Captures are real black-and-white LCD pixels. The
-module makes no sound of its own.
+Hardware USB LCD captures (black-and-white). The module makes no sound of
+its own; address mode changes which step plays.
+
+1. ![Octatrack LFO SETUP page with PMTR set to SPOS.](media/ot-setup-pmtr-spos.png)
+   LFO SETUP with PMTR = SPOS on a tip-matched twin mid-trial (MOP-172).
+2. ![Octatrack LCD toast reading T1 SPOS 127 over SRC+FLEX.](media/ot-toast-spos-nn.png)
+   FUNC+track-pad+LEVEL toast `T1 SPOS 127` after tip wire (MOP-196).
+3. ![Octatrack LCD toast reading T1 SPOS OFF over SRC+FLEX.](media/ot-toast-spos-off.png)
+   FUNC+track-pad+NO toast `T1 SPOS OFF` (MOP-196).

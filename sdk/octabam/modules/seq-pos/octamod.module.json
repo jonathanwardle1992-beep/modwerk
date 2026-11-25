@@ -57,31 +57,22 @@
     "effectId": null,
     "location": "Audio tracks",
     "conflicts": [
-      "playmodes",
-      "seq-reset",
-      "slice-num",
-      "swing-lfo",
-      "tempo-lfo",
-      "time-stretch",
-      "track-len",
-      "track-phase-offset",
-      "track-speed-lfo",
-      "trig-prob"
+      "playmodes"
     ],
     "uiClaims": [
       "key:FUNC+TRACK+LEVEL",
       "key:FUNC+TRACK+NO"
     ],
     "limitations": [
-      "USB packages contribute ot_lfo_pmtr_dest (SPOS index 37) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
-      "Also UI-claim conflict with trig-prob / track-len on FUNC+TRACK+LEVEL (and track-len on FUNC+TRACK+NO); listed in conflicts.",
-      "Draft: parked under sdk/drafts/seq-pos/ with production SPOS=37 (pad_to=8); not in the configurator until packages and fuller evidence exist.",
+      "USB packages contribute ot_lfo_pmtr_dest (SPOS index 37) and drop base-owned count/formatter/beq/lea alone-sink sites (#21/#23/#25; MOP-61). Peer LFO drafts remain parked (not catalog co-selectables) until each is pinned; dest lea dropped (MOP-61; base owns 0x4000d042 after #25). See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
+      "Also UI-claim overlap with parked trig-prob / track-len on FUNC+TRACK+LEVEL (and track-len on FUNC+TRACK+NO); those drafts list seq-pos until they pin.",
+      "Catalog-listed under sdk/octabam/modules/seq-pos/ (MOP-248 pin). Production SPOS=37 (pad_to=8). Jump-colour under address mode remains Unproven/waived (mop243; mop219 Open fixture retained) — not Proven.",
       "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
       "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
       "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
-      "Enable / SPOS words are DRAM-only in this draft and do not survive reboot.",
-      "Private USB RAM Undo load evidence exists for a pad_to=8 dest stub; audible address-mode, ot_emu and Keep are untested."
+      "Enable / SPOS words are DRAM-only in 0.1.0 and do not survive reboot (known gap; mop247 proves inventory presence only).",
+      "Keep Accept + reboot persistence Proven on tip package 97de37e6\u2026 (mop245/247). Catalog conflicts list playmodes only; peer LFO drafts stay parked."
     ]
   },
   "resources": {
@@ -128,15 +119,15 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-244: Keep of Seq Pos publish-gate honesty + Keep USB protocol (pattern mop228) \u2014 cite Proven mop242; jump-colour Unproven/waived mop243; Keep Open (needs Jon Accept/device_keep auth before USB); catalog SHUT (drafts-only). Tip-only; no Accept invent.",
+    "summary": "MOP-248: Seq Pos catalog PINNED (Jon auth) after Keep Accept+reboot mop245/247, jump-colour Unproven/waived mop243, and tests.qualification place mop197. Cite package 97de37e6\u2026; no Accept invent; no jump-colour Proven invent. Promoted to sdk/octabam/modules/seq-pos/.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
-      "verify.py"
+      "modules/seq-pos/verify.py"
     ],
     "qualification": {
       "moduleVersion": "0.1.0-experimental",
-      "sourceSha256": "427287b15a4c5a9efab370d5fceaf7e6d4759d4702269f3993b7dc719830b8f7",
+      "sourceSha256": "ddd42e78b8ca06a6325628ee1a20f2dbc0a6964ec8524d3527ec95a11e20243e",
       "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
       "cycles": [
         {
@@ -231,17 +222,18 @@
         "tester": "jonathanwardle1992-beep",
         "sourceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
         "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
-        "summary": "Owner-authorized tip placement (MOP-197 / Jon push) of landed Keep-safe Undo USB digs on tip-matched --dev twin lineage (configHash 775d9322\u2026; remapper 4ef940ac7942; OS image 34695b60\u2026 from mop172 SETUP capture; tip wire #165 / 8816abca1). Audible address-mode coexist WAV Proven (mop157 / #130 \u2014 onset \u0394 \u2212254; peaks near-null; Detour-on-twin honesty retained). Tip-matched remapper + dual-install inventory Proven (mop167). SETUP PMTR=SPOS monochrome Proven (mop172). Dual-install words-move Proven (mop184 \u2014 T1 unique 33). Play Modes 0.2.1 runtime.json dual-install Proven (mop188 tip + mop189 USB \u2014 dial/PMTR 37; words unique 25; afterStore 35664; Undo []). FUNC+TRACK toast USB Proven (mop196 / #166 \u2014 T1 SPOS 127 / T1 SPOS OFF; publication PNGs; tip wire mop195). Emulator cycles/stress Proven in performance.json (mop179/181 \u2014 752 / 62 s REACHED). Memory tip-wired 892+52=944 sharedBytes (mop202; mop195 was 908; mop192 was 372). All sessions Undo-only; no Accept / lifecycle.",
+        "summary": "Owner-authorized tip placement (MOP-197 / Jon push) of landed Keep-safe Undo USB digs on tip-matched --dev twin lineage (configHash 775d9322\u2026; remapper 4ef940ac7942; OS image 34695b60\u2026 from mop172 SETUP capture; tip wire #165 / 8816abca1). Audible address-mode coexist WAV Proven (mop157 / #130 \u2014 onset \u0394 \u2212254; peaks near-null; Detour-on-twin honesty retained). Tip-matched remapper + dual-install inventory Proven (mop167). SETUP PMTR=SPOS monochrome Proven (mop172). Dual-install words-move Proven (mop184 \u2014 T1 unique 33). Play Modes 0.2.1 runtime.json dual-install Proven (mop188 tip + mop189 USB \u2014 dial/PMTR 37; words unique 25; afterStore 35664; Undo []). FUNC+TRACK toast USB Proven (mop196 / #166 \u2014 T1 SPOS 127 / T1 SPOS OFF; publication PNGs; tip wire mop195). Emulator cycles/stress Proven in performance.json (mop179/181 \u2014 752 / 62 s REACHED). Memory tip-wired 892+52=944 sharedBytes (mop202; mop195 was 908; mop192 was 372). Keep Accept inventory/card-save + physical reboot persistence Proven (mop245/247 on tip24 eb667962\u2026; package 97de37e6\u2026). Catalog PINNED (MOP-248; cite Keep mop245/247 + jump-colour Unproven/waived mop243 + qual place mop197).",
         "limitations": [
           "Memory integers tip-wired after MOP-202 sp_len .data init: linked image 892 + bss 52 = 944 sharedBytes (mop195 was 908; mop192 was 372). Detours omitted (sites 0; tip remapper unevented).",
           "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60\u2026) on tip twin 775d9322\u2026 lineage. Tip subscribe package digest 97de37e6\u2026 (1224 B file; 892+52 payload) measured mop202; mop195 digest 5c1b28d9\u2026 was pre-sp_len-init; mop192 digest 2c56e500\u2026 was pre-toast-wire.",
           "FUNC+TRACK toast USB Proven (mop196 / #166) after tip wire mop195 \u2014 T1 SPOS 127 / T1 SPOS OFF publication PNGs. TRACK page key compare remains AMP SETUP (mop185; not the recipe gesture).",
-          "Jump-colour / distinct-step colour under address mode Unproven/waived (mop243 owner waive — not Proven). mop219 Open fixture retained (SLICE/STRT S0\u2248S15; abort C/D); mop211 PTCH mute-isolation Open (S0\u2248S15); mop216 shared-Flex-attr-lock dead-end; mop223 protocol consumed; mop209 remapper-colour not reached; mop203 sp_len=16 + toast bound / C\u2248D cited; mop157 peaks near-null / timing-lag audible only. Cite mop227/mop242 decision path. Keep of Seq Pos still Open (mop244 — needs Jon Accept / device_keep auth before USB; Undo dual-install \u2260 Keep). Qual / catalog pin need separate Jon auth. Catalog stays SHUT. Tip-only; no Accept invent.",
-          "Enable / SPOS are DRAM-only in 0.1.0 \u2014 reboot survival is an expected gap until a store is designed.",
+          "Jump-colour / distinct-step colour under address mode Unproven/waived (mop243 owner waive — not Proven). mop219 Open fixture retained (SLICE/STRT S0\u2248S15; abort C/D); mop211 PTCH mute-isolation Open (S0\u2248S15); mop216 shared-Flex-attr-lock dead-end; mop223 protocol consumed; mop209 remapper-colour not reached; mop203 sp_len=16 + toast bound / C\u2248D cited; mop157 peaks near-null / timing-lag audible only. Cite mop227/mop242 decision path. Do not invent jump-colour Proven.",
+          "Keep Accept + reboot inventory Proven (mop245/247). Enable / SPOS DRAM words still do not survive reboot in 0.1.0 — mop247 proves module inventory presence only, not address-mode state survival.",
           "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
           "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189/196, not that twin.",
           "Published Play Modes 0.1.1 .mwrm still Detours (lagsBehind 0.2.1); mop189 used the source-built 0.2.1 runtime package.",
-          "Duration / eight-track stress on hardware were not recorded as a separate qualification stress pass; mop181 is emulator-only."
+          "Duration / eight-track stress on hardware were not recorded as a separate qualification stress pass; mop181 is emulator-only.",
+          "First catalog release (MOP-248) after mop197 place + mop245/247 Keep; cite jump-colour Unproven/waived mop243; no Accept invent."
         ],
         "report": "TESTING.md"
       },
@@ -249,7 +241,7 @@
         "tutorial": {
           "title": "Quick tutorial",
           "steps": [
-            "Include Seq Pos in a private/native build once guards are filled (not yet offered in the public configurator). Put a pattern with distinct steps on an audio track (different locks or samples per step help).",
+            "Include Seq Pos in a configuration (catalog-listed MOP-248). Put a pattern with distinct steps on an audio track (different locks or samples per step help).",
             "Hold FUNC and the track\u2019s TRACK key, turn LEVEL. The toast reads `Tn SPOS nn` and address mode turns on; you should hear the addressed step instead of the marching playhead.",
             "Hold FUNC and press LFO. Set PMTR to SPOS, raise DEP, pick a WAVE. The LFO now sweeps which step plays. Hold FUNC + TRACK and press NO (`Tn SPOS OFF`) to follow the stock playhead again."
           ]
@@ -279,7 +271,7 @@
       "source": "original",
       "otUi": {
         "page": "LFO SETUP",
-        "shows": "controls",
+        "shows": "location-and-controls",
         "firmware": "1.40C",
         "moduleVersion": "0.1.0-experimental",
         "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",

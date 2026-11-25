@@ -2,12 +2,22 @@
 
 ## Unreleased
 
+- Module (MOP-248): Seq Pos first catalog release — Jon-authorized
+  `sdk/catalog.json` pin + promote `sdk/drafts/seq-pos/` →
+  `sdk/octabam/modules/seq-pos/` at current draft version
+  `0.1.0-experimental` (no new semver). Cite Keep Accept + reboot
+  mop245/247 (package `97de37e6…`); jump-colour remains
+  **Unproven/waived** (mop243 — not Proven); qual place mop197. No Accept
+  invent; no jump-colour Proven invent. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md`
+  + HARDWARE_TRAPS / TESTING / README / BUILDABILITY / park-check unpark.
+
 - Docs (MOP-244): SPOS Keep of Seq Pos publish-gate honesty + authorized
   Keep USB protocol (pattern: Micro Timing mop228) — cite Proven from
   mop242; jump-colour **Unproven/waived** (mop243 / #211); Keep still
-  **Open** (needs Jon Accept / `device_keep` auth before USB); catalog
-  still **SHUT**; tip-only; no Accept / Proven invent. Evidence
-  `sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md` +
+  **Open** at that stamp (USB Accept mop245); catalog still **SHUT**
+  until mop248; tip-only; no Accept / Proven invent. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md` +
   `protocol-mop244-keep-usb-2026-11-25.md` +
   `publishability-gates-hub-mop244-2026-11-25.md` + HARDWARE_TRAPS /
   TESTING / README / INVESTIGATION / catalog-gate.
@@ -16,23 +26,23 @@
   mop219/227/242; remaining Keep / qual / catalog path honest; catalog
   still **SHUT** until Keep/qual/pin authorized separately; tip-only; no
   new USB fixture; no Accept invent. Evidence
-  `sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md`
+  `sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md`
   + HARDWARE_TRAPS / TESTING / README / INVESTIGATION / catalog-gate.
 - Docs (MOP-242): SPOS hub honesty after MT distraction — restate
   Proven vs Open vs catalog **SHUT** unchanged from mop227; jump-colour
   still **Open**; tip default **park**; Jon decision for waive /
   authorize; no tip-named next USB lever; no Accept / twin / force-list /
   Proven invent. Evidence
-  `sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md`
+  `sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md`
   + HARDWARE_TRAPS / TESTING / README / INVESTIGATION / catalog-gate.
 - Docs (MOP-241): Micro Timing + SPOS tip publish closeout honesty after
   catalog pin #207 + USB `.mwrm` #208 — MT current summaries no longer
   claim catalog **SHUT** / qual Open / `module:verify` unrun; SPOS
   octamod/example no longer claim mop209 mute-isolation tip **pending
   USB** (cite mop211/216/219/223/227); catalog left pinned; SPOS catalog
-  still **SHUT**; no Accept invent; no Proven invent. Evidence
+  still **SHUT** at that stamp; no Accept invent; no Proven invent. Evidence
   `sdk/octabam/modules/micro-timing/evidence/publish-closeout-honesty-mop241-2026-11-25.md`
-  + `sdk/drafts/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md`
+  + `sdk/octabam/modules/seq-pos/evidence/publish-closeout-honesty-mop241-2026-11-25.md`
   + HARDWARE_TRAPS / TESTING / CHANGELOGs.
 
 - Module (MOP-238): Micro Timing first catalog release — Jon-authorized

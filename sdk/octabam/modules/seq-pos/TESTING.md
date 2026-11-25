@@ -1,13 +1,27 @@
 # Seq Pos testing
 
+### MOP-248 catalog pin (pointer)
+
+Jon AUTHORIZES `sdk/catalog.json` pin + promote to
+`sdk/octabam/modules/seq-pos/` at current draft version
+`0.1.0-experimental` (no new semver). Cite Keep Accept + reboot
+mop245/247 (package `97de37e6…`); jump-colour remains
+**Unproven/waived** (mop243 — not Proven); `tests.qualification`
+**Placed** mop197. No Accept invent; no jump-colour Proven invent.
+Evidence:
+[`evidence/catalog-pin-mop248-2026-11-25.md`](evidence/catalog-pin-mop248-2026-11-25.md).
+Prior Keep:
+[MOP-247](#mop-247-keep-reboot-persistence-usb-pointer) /
+[MOP-245](#mop-245-keep-accept-usb-pointer).
+
 ### MOP-247 Keep reboot persistence USB (pointer)
 
 Post-PC reboot persistence **PASS** after mop245 Keep Accept (mop244
 protocol step 7 / MT mop230-reboot pattern). tip24 `eb667962…`; inventory
 **26** with `SEQ POS` (`f7bb3258`); companions preserved (Mute Modes +
-Screen Off + Micro Timing + tip24 set). Catalog still **SHUT**.
-Jump-colour **Unproven/waived** (mop243) — not re-opened. SETUP PMTR /
-toast not re-checked this pass. Evidence:
+Screen Off + Micro Timing + tip24 set). Catalog still **SHUT** at that
+stamp (pin mop248). Jump-colour **Unproven/waived** (mop243) — not
+re-opened. SETUP PMTR / toast not re-checked this pass. Evidence:
 [`evidence/usb-hw-mop245-keep-2026-11-25.md`](evidence/usb-hw-mop245-keep-2026-11-25.md).
 Prior Accept:
 [MOP-245](#mop-245-keep-accept-usb-pointer).
