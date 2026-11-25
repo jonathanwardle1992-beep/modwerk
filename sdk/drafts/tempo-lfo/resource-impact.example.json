@@ -1,21 +1,21 @@
 {
-  "conditions": "Describe the active workload, expensive modes, changing controls, instance count, and whether shared/stock allocations are included.",
+  "conditions": "Eight audio tracks; up to three LFOs per track on TEMPO (global PROJECT_BPM24 publish). ColdFire after_store map only — no DSP.",
   "cpu": {
-    "level": null,
+    "level": "minimal",
     "basis": "source-estimate",
-    "rationale": "Choose minimal, low, moderate or high from source inspection or a documented workload comparison. Explain the ColdFire work and cite the record; do not invent a utilization percentage.",
+    "rationale": "Contribute after_store → tm_on_store + tm_map_bpm24. Static authored worst 39 instructions (624 cycle envelope). No per-sample DSP work.",
     "source": "TESTING.md"
   },
   "dsp": {
-    "level": null,
+    "level": "minimal",
     "basis": "source-estimate",
-    "rationale": "Choose a relative demand tier covering the expensive DSP modes and modulation. Minimal needs an explanation of the small or absent added DSP path.",
-    "source": "TESTING.md"
+    "rationale": "No DSP code.",
+    "source": "manifest.py"
   },
   "memory": {
-    "level": null,
+    "level": "minimal",
     "basis": "source-estimate",
-    "rationale": "Choose a relative footprint tier covering code, state, tables and buffers. Distinguish shared reservations and reused stock buffers from extra per-instance memory.",
+    "rationale": "Authored .bss tm_bpm_w[8]+tm_dirty[8]=24 bytes; small contribute record and TEMPO label. Package totals unmeasured.",
     "source": "TESTING.md"
   }
 }

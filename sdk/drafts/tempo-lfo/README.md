@@ -15,9 +15,12 @@ contribute `after_store` → `tm_on_store` into stock `PROJECT_BPM24`
 [TSPD](../track-speed-lfo/)) and does **not** claim SPOS / Play Modes
 `ev_audio_step` remapper sites.
 
-**Catalog SHUT.** No Accept / force-list `sdk/catalog.json`. No USB trial
-in MOP-204 (tip scaffold only). Do not invent Proven. Checklist pattern:
-[MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+**Catalog SHUT.** No Accept / force-list `sdk/catalog.json`. USB smoke
+PASS (MOP-205); static cycles **624** (MOP-213); measured / WAV /
+`tests.qualification` place open. Do not invent Proven. Checklist:
+[MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+gates [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213);
+catalog note [`evidence/catalog-gate-mop213-2026-11-25.md`](evidence/catalog-gate-mop213-2026-11-25.md).
 Release notes: [CHANGELOG.md](CHANGELOG.md). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
@@ -83,13 +86,14 @@ by other drafts).
 - Global publish: last writing track’s LFO wins for `PROJECT_BPM24`.
 - Does **not** write track scale (`tr+0x51`); that remains **TSPD**.
 - Does **not** detour `ev_audio_step` / Play Modes / SPOS.
-- USB / audible / Keep / measured cycles: **not tested** (MOP-204 tip
-  scaffold). Catalog pin **SHUT**.
+- USB smoke PASS (MOP-205). Static cycles **624** (MOP-213); measured /
+  audible WAV / qualification place **open**. Catalog pin **SHUT**.
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). `evidence/performance.json` remains a
-coldfire template placeholder (unmeasured nulls).
+See [TESTING.md](TESTING.md). `evidence/performance.json` has
+`cycles.static = 624`; measured / load / stress remain null until a host
+ot_emu / cfmeter pass ([plan](evidence/cycles-performance-plan-mop213-2026-11-25.md)).
 
 ## Authorship and licences
 
@@ -100,6 +104,6 @@ stock bytes). No Elektron firmware or extracted tables are included.
 
 ## Screens and audio
 
-UI captures of the TEMPO page and LFO SETUP with PMTR=TEMPO are not made
-yet. They must be real black-and-white LCD pixels (emulator framebuffer or
-hardware). The module makes no sound of its own; it only moves tempo.
+SETUP PMTR=TEMPO panel PNG retained from mop205 (store media); not OCR'd
+as Proven. The module makes no sound of its own; it only moves tempo.
+Audible WAV A/B remains open.

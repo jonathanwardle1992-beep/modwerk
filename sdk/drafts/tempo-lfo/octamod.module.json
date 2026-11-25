@@ -64,39 +64,39 @@
     "uiClaims": [],
     "limitations": [
       "USB packages contribute ot_lfo_pmtr_dest (TEMPO index 39) and drop base-owned count/formatter/beq/lea alone-sink sites. Peer LFO drafts stay listed in conflicts until modules:compat proves coexistence. See docs/OCTATRACK_LFO_PMTR_EXTENSION.md.",
-      "Draft under sdk/drafts/: not in the configurator (no force-list). Catalog SHUT until audible TEMPO=39 checks and measured performance exist (MOP-204 tip scaffold).",
+      "Draft under sdk/drafts/: not in the configurator (no force-list). Catalog SHUT until audible TEMPO=39 WAV, measured cycles, and owner-reviewed tests.qualification exist (MOP-213 catalog-gate).",
       "Audio tracks only; MIDI tracks and MIDI LFOs unwired in 0.1.0.",
       "Publishes global PROJECT_BPM24; last writing track wins. Does not own per-track scale/speed (use TSPD).",
       "Does not claim ev_audio_step / Play Modes / SPOS remapper sites.",
-      "MOP-204: after_store tm_on_store publishes PROJECT_BPM24; base owns 0x4000d07a. No USB / Accept this tip. Audible / Keep / catalog open."
+      "MOP-205 USB smoke PASS (SETUP TEMPO + words/BPM24); not Proven. MOP-213: cycles.static=624; measured/load/stress null; tests.qualification absent (recipe only). No Accept."
     ]
   },
   "resources": {
-    "recorded": "25 November 2026; source draft, unmeasured",
+    "recorded": "25 November 2026; static cycles MOP-213; measured load open",
     "storage": {
       "label": "DRAM unit and per-track state",
-      "display": "Unmeasured",
-      "value": null,
+      "display": "Authored 24 B .bss (package unmeasured)",
+      "value": 24,
       "unit": "bytes",
-      "method": "unmeasured",
-      "conditions": "One ColdFire DRAM unit, 8 halfwords and 8 dirty bytes. No DSP memory.",
+      "method": "static",
+      "conditions": "Authored .bss tm_bpm_w[8] halfwords + tm_dirty[8] bytes = 24. Package/flash totals unmeasured. No DSP memory.",
       "source": "TESTING.md"
     },
     "processing": {
-      "label": "ColdFire, per LFO frame when PMTR=TEMPO",
-      "display": "Unmeasured",
-      "value": null,
-      "unit": "instructions/event",
-      "method": "unmeasured",
-      "conditions": "Destination lea redirect when PMTR is TEMPO; short map/publish after the dest store into PROJECT_BPM24.",
-      "source": "TESTING.md"
+      "label": "ColdFire, per after_store when PMTR=TEMPO",
+      "display": "624 cycles/event static (measured open)",
+      "value": 624,
+      "unit": "cycles/event",
+      "method": "static",
+      "conditions": "Objdump publish tm_on_store + tm_map_bpm24 = 39 authored ×16 V4 envelope. Measured null until ot_emu.",
+      "source": "evidence/performance.json"
     },
     "impact": {
       "conditions": "Eight audio tracks; up to three LFOs per track on TEMPO (global publish).",
       "cpu": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "A compare on the LFO destination lea when PMTR is TEMPO and a short BPM map plus one longword publish. No per-sample DSP work.",
+        "rationale": "Contribute after_store map/publish only (static 39 authored / 624 envelope). No per-sample DSP work.",
         "source": "TESTING.md"
       },
       "dsp": {
@@ -108,15 +108,15 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1) bytes of per-track shadow state.",
+        "rationale": "Authored .bss 24 bytes plus small contribute record and TEMPO label; package totals unmeasured.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-204 tip scaffold: TEMPO=39 contribute + after_store → PROJECT_BPM24. No USB / Accept / catalog force-list. Audible / Keep / catalog open. Drafts-only.",
-    "hardwareStatus": "untested",
+    "summary": "MOP-205 USB smoke PASS; MOP-213 cycles.static=624 + qual recipe. Measured/WAV/tests.qualification/catalog open. No Accept. Drafts-only.",
+    "hardwareStatus": "reported",
     "evidenceRevision": "unmeasured-tip-scaffold",
     "gates": [
       "modules/tempo-lfo/verify.py"

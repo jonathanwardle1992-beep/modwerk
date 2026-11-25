@@ -42,5 +42,6 @@ npm run modules:check -- --base origin/main
 ```
 
 `verify.py` only prints readiness notes; it is not a behavioural pass.
-`evidence/performance.json` stays unmeasured until ot_emu / cfmeter on a
-real package.
+`evidence/performance.json` has **static** ColdFire cycles from an object
+dump (MOP-214); `measured` / load / stress stay null until ot_emu /
+cfmeter on a host with a private package.

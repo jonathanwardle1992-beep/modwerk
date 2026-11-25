@@ -5,10 +5,10 @@
   "kind": "coldfire",
   "cycles": {
     "unit": "cycles/event",
-    "static": null,
+    "static": 12720,
     "measured": null,
     "budget": null,
-    "method": "Unmeasured. Measure LEVEL on MICRO T (64-step stock writer walk) under ot_emu / cfmeter before publication."
+    "method": "Static (MOP-214, cloud tip, 25 Nov 2026 Europe/London): m68k-linux-gnu-as -mcpu=54455 on sdk/drafts/micro-timing/microtiming.s (Ubuntu binutils-m68k-linux-gnu 2.42; ColdFire 54455 — same CPU flag as project m68k-elf-as; object-only, unlinked). Objdump walk of one LEVEL event on MICRO T that changes the row and rewrites 64 steps (MIDI side, lo-clamp on delta and result, steady mt_ensure magic already set): mt_level 10 + mt_apply 22 + mt_current 20 + mt_ensure 4 + mt_rewrite 12 + mt_steps 706 (1+64×11+1) + mt_dirty 21 = 795 authored → ×16 ColdFire V4 envelope = 12720. Stock JSR targets (writer 0x4002d640, MIDI detect, dirty helpers) excluded from the authored count. Cold first-time mt_ensure (512× clr loop) is one-shot init, not this LEVEL bound. Emulator instruction counts ≠ chip timing. Measured / budget / load / stress: honest stall — no private MAIN OS, no ot_emu remix compose, no cfmeter on this host (m68k-elf OS extract absent; same ceiling as mop25)."
   },
   "load": {
     "frameUs": 362.8,
@@ -16,7 +16,7 @@
     "moduleLongestUs": null,
     "stockIdlePercent": null,
     "moduleIdlePercent": null,
-    "method": "Unmeasured. cfmeter.py capture, same flood on the stock image and on the image with the module."
+    "method": "Unmeasured (MOP-214 stall). Needs private stock vs module remix + cfmeter.py flood on a host with OS 1.40C and ot_emu (mop57 / mop179 shape). Cloud tip has Cross assemble only."
   },
   "stress": {
     "floodMessagesPerSecond": null,
@@ -25,6 +25,6 @@
     "stuckNotes": null,
     "hangs": null,
     "dropped": null,
-    "droppedExplanation": "Not run. Planned: LEVEL sweeps on audio then MIDI for one track; confirm the other side is unchanged; no hang; \u226560 s under ot_emu."
+    "droppedExplanation": "Not run (MOP-214 stall). Planned self-hosted: ≥60 s MIDI flood under ot_emu on a tip-matched package; LEVEL sweeps on audio then MIDI; confirm the other side unchanged; no hang. No Accept."
   }
 }
