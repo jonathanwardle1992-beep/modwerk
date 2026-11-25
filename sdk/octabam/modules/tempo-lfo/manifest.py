@@ -28,7 +28,7 @@ MODULE = Module(
                "Contribute TEMPO=39 → PROJECT_BPM24 via after_store tm_on_store. "
                "Lea-free / store-free (base-owned).",
     linked=(
-        Linked("unit", f"{_HERE}/unit.s", cpu="5475", dram=True),
+        Linked("tempo", f"{_HERE}/unit.s", cpu="5475", dram=True),
     ),
     detours=(),
     gates=(Gate("modules/tempo-lfo/verify.py", remix_arg=False),),
