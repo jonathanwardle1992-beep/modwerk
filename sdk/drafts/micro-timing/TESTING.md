@@ -15,7 +15,7 @@ PC; next USB runs the Shape B sheet (this tip does not twin).
 | USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
 | LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); **MIDI LEVEL− PASS** (MOP-210 Shape A); Shape B + trig-byte still **Open** (MOP-212 protocol tip-ready) |
-| Measured cycles / qualification | Blocks promotion | Unmeasured stub only |
+| Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress still null |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
 MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
@@ -51,7 +51,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 
 1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207 / MOP-210) — re-Undo when proving Shape B.
 2. Capture Shape B ON GRID→MIDI LEVEL+ + stock MICRO TIMING audio/MIDI trig A/B into `evidence/media/` per MOP-212 protocol (emu frames stay in `media/`). Do not LEVEL+ at an already-clamped +23 shared byte; do not claim Shape B without a verified ON GRID start.
-3. Measure ColdFire cost into `evidence/performance.json`; fill `tests.qualification` from the example only with real numbers.
+3. Finish ColdFire cost in `evidence/performance.json` (static done MOP-214; still need measured / load / stress on a host with OS + ot_emu); fill `tests.qualification` from the example only with real numbers.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
 
 ## Commands and exact revision
@@ -84,11 +84,17 @@ Not tested on a module build. Intended checks once a package or card of this sou
 
 ## Performance
 
-Not run. `evidence/performance.json` is an honest unmeasured stub (see that file). New-module performance evidence remains open.
+**Static (MOP-214):** `cycles.static = 12720` (795 authored ×16) from
+`m68k-linux-gnu-as -mcpu=54455` objdump of one LEVEL rewrite walk — see
+[`evidence/cycles-static-mop214-2026-11-25.md`](evidence/cycles-static-mop214-2026-11-25.md)
+and [`evidence/performance.json`](evidence/performance.json). **Measured /
+load / stress:** honest stall (no private MAIN OS / ot_emu / cfmeter on
+the tip host). `npm run perf:audit -- check` still fails until those fill.
+Promotion still needs the measured rows and qualification.
 
 ## Resources
 
-Unmeasured. One ColdFire unit, thirteen detours, one LEVEL pointer and the row-index pokes. No DSP memory.
+Storage still unmeasured. Processing: static **12720** cycles/event (MOP-214). One ColdFire unit, thirteen detours, one LEVEL pointer and the row-index pokes. No DSP memory.
 
 ## Hardware
 

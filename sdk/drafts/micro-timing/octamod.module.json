@@ -64,7 +64,7 @@
     ]
   },
   "resources": {
-    "recorded": "1 November 2026; source only, unmeasured",
+    "recorded": "25 November 2026; static cycles MOP-214; measured load/stress open",
     "storage": {
       "label": "ROM unit, menu detours and row-index pokes",
       "display": "Unmeasured",
@@ -76,20 +76,20 @@
     },
     "processing": {
       "label": "ColdFire, while LEVEL turns on MICRO T",
-      "display": "Unmeasured",
-      "value": null,
-      "unit": "instructions/event",
-      "method": "unmeasured",
-      "conditions": "Runs in the TRACK TRIG EDIT LEVEL handler when MICRO T is selected, then calls the stock per-trig writer for 64 steps. Nothing per sample.",
-      "source": "TESTING.md"
+      "display": "12720 cycles/event (static)",
+      "value": 12720,
+      "unit": "cycles/event",
+      "method": "authored-x16",
+      "conditions": "MOP-214 object dump: one LEVEL rewrite on MICRO T, 795 authored ×16 envelope. Measured / cfmeter still open. Nothing per sample.",
+      "source": "evidence/performance.json"
     },
     "impact": {
       "conditions": "LEVEL on the MICRO T row writes 64 trigs through the stock setter. Other rows jump back to stock.",
       "cpu": {
         "level": "low",
         "basis": "source-estimate",
-        "rationale": "One pot turn walks all 64 steps through the stock writer. No per-audio-frame work.",
-        "source": "TESTING.md"
+        "rationale": "Static 12720 cycles/event (795 authored ×16, MOP-214 object dump) for one LEVEL 64-step walk; not a per-audio-frame cost. Measured / load still open.",
+        "source": "evidence/performance.json"
       },
       "dsp": {
         "level": "minimal",
