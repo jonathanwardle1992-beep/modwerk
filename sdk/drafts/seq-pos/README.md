@@ -26,7 +26,7 @@ FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 stall);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-202](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-224](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -81,8 +81,12 @@ jump-colour PTCH mute-isolation Open
 [MOP-211](evidence/usb-jump-colour-open-mop211-2026-11-25.md);
 jump-colour fixture dead-end tip
 [MOP-216](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216);
+jump-colour fixture dead-end tip
+[MOP-216](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216);
 jump-colour SLICE/STRT fixture tip
-[MOP-223](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223).
+[MOP-223](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223);
+hub honesty after jump dead-end
+[MOP-224](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

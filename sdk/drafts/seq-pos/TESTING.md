@@ -1,5 +1,22 @@
 # Seq Pos testing
 
+### MOP-224 hub sync after jump-colour dead-end (pointer, tip-only)
+
+After mop216 `shared-Flex-attr-lock` + mop223 SLICE/STRT protocol left jump-colour **Open**: consolidate remaining gates — remapper+words-move **Proven**
+(mop167/184); stress ≥60 s **Proven** (mop181); SETUP PMTR **Proven**
+(mop172); Play Modes Detours → runtime **Proven** (tip #158 + USB #159;
+published 0.1.1 `.mwrm` still Detours / `lagsBehind`); memory tip-wired
+**944** (mop202); FUNC+TRACK toast **Proven** (mop196); `sp_len` default
+**16** **Proven** (mop202/203); `tests.qualification` **Placed** (mop197);
+jump-colour still **Open** blocking catalog; catalog **SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224).
+Evidence:
+[`evidence/publishability-gates-hub-mop224-2026-11-25.md`](evidence/publishability-gates-hub-mop224-2026-11-25.md).
+Prior stamp:
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
 ### MOP-223 jump-colour SLICE/STRT fixture tip (Open)
 
 Tip-only after mop216 `shared-Flex-attr-lock` dead-end: land Keep-safe USB
@@ -24,6 +41,8 @@ sample. Jump-colour still **Open**; catalog **SHUT**. Evidence:
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216).
 Protocol tip: [MOP-223](#mop-223-jump-colour-slicestrt-fixture-tip-open).
+Current hub honesty:
+[MOP-224](#mop-224-hub-sync-after-jump-colour-dead-end-pointer-tip-only).
 **No twin / Accept / force-list**; no invented Proven.
 
 ### MOP-211 jump-colour SAMPLE/PTCH USB (Open fixture)
@@ -120,6 +139,8 @@ blocking catalog; catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
 Prior stamp:
 [MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+Current hub honesty:
+[MOP-224](#mop-224-hub-sync-after-jump-colour-dead-end-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -406,7 +427,7 @@ Catalog stays **SHUT**.
 
 ### MOP-176 qualification stub fill recipe (pointer, tip-only)
 
-After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182 / MOP-187 / MOP-190 / MOP-193 / MOP-198: QLR-shaped ordered fill recipe for later
+After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182 / MOP-187 / MOP-190 / MOP-193 / MOP-198 / MOP-224: QLR-shaped ordered fill recipe for later
 `tests.qualification` (anti-patterns, identity command, one coldfire
 cycles record → mop170, memory region names, hardware functional shape,
 docs write-back). Leave object absent; no invented numbers; catalog still

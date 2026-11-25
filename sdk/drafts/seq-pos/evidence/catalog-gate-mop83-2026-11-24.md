@@ -34,12 +34,15 @@ mop196 toast Proven + **MOP-199** jump-colour USB dig Open (C≈D) +
 still **Open**) + **MOP-209** stronger SAMPLE/PTCH fixture tip (LEVEL/filter
 exhausted; mute-isolation preflight) + **MOP-211** PTCH mute-isolation USB
 (S0≈S15; abort C/D; still **Open**) + **MOP-216** fixture dead-end tip
-(`shared-Flex-attr-lock`; SLICE/STRT exit) + **MOP-223** SLICE/STRT USB
-protocol tip (catalog still **SHUT**).
+(S0≈S15; abort C/D; still **Open**) + **MOP-216** fixture dead-end tip
+(`shared-Flex-attr-lock`; SLICE/STRT exit; catalog still **SHUT**) +
+**MOP-223** SLICE/STRT fixture tip (Open; catalog still **SHUT**) +
+**MOP-224** hub honesty after mop216/mop223 (toast/`sp_len` **Proven**; jump-colour
+still **Open**; catalog still **SHUT**).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
-#163 / #164 / #165 / #166 / #167 / #168 / #169;
+#163 / #164 / #165 / #166 / #167 / #168 / #169 / #186;
 **no** Accept / lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
@@ -65,7 +68,7 @@ bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
 **Proven** (mop184). Memory **Measured** (mop192/195). SETUP label Proven
 ≠ toast USB Proven ≠ filled example ≠ filled `tests.qualification` in the
 manifest ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-224](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -115,8 +118,11 @@ Jump-colour PTCH mute-isolation Open:
 [MOP-211](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-ptch-mute-isolation-open-mop-211).
 Jump-colour fixture dead-end tip:
 [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216).
-Jump-colour SLICE/STRT fixture tip:
-[MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223).
+(S0≈S15; abort C/D; still **Open**) + **MOP-216** fixture dead-end tip
+(`shared-Flex-attr-lock`; SLICE/STRT exit; catalog still **SHUT**) +
+**MOP-223** SLICE/STRT fixture tip (Open; catalog still **SHUT**) +
+**MOP-224** hub honesty after mop216/mop223 (toast/`sp_len` **Proven**; jump-colour
+still **Open**; catalog still **SHUT**).
 
 ## Shared session traps (still required)
 
@@ -165,7 +171,7 @@ Audible fixture retained:
   MOP-186 / MOP-187 / MOP-188 / MOP-189 / MOP-190 / MOP-191 / MOP-192 /
   MOP-193 / MOP-194 / MOP-195 / MOP-196 / MOP-197 / MOP-198 / MOP-199 /
   MOP-200 / MOP-201 / MOP-202 / MOP-203 / MOP-209 / MOP-211 / MOP-216 /
-  **MOP-223**)
+  MOP-223 / **MOP-224**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
 No catalog entry, no public package from this note alone.

@@ -128,7 +128,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-216: jump-colour fixture dead-end tip — mop211 mute-isolation S0≈S15 aborted C/D; declare shared-Flex-attr-lock exhausted; next USB SLICE/STRT on multi-region sample. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
+    "summary": "MOP-224: hub honesty after mop216/mop223 \u2014 toast/sp_len Proven; jump-colour still Open (shared-Flex-attr-lock; SLICE/STRT protocol); catalog SHUT (drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
