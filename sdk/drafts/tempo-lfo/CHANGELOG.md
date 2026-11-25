@@ -23,3 +23,14 @@ listed in `sdk/catalog.json`.
   SETUP TEMPO, PLAY `tm_bpm_w` / `PROJECT_BPM24` moved; Undo `[]`.
 - Catalog still **SHUT**. Not Proven / WAV / cycles. Evidence
   `evidence/usb-smoke-mop205-2026-11-25.md`.
+
+### Docs / evidence note — MOP-213 tip publish gates (same version, 25 Nov 2026)
+
+- ColdFire `cycles.static = 624` from objdump (`tm_on_store` 25 +
+  `tm_map_bpm24` 14 = 39 ×16). Measured / load / stress stay null.
+- Qualification fill recipe + catalog-gate honesty hooked; `tests.qualification`
+  remains absent. Catalog still **SHUT**. No Accept. No Proven invent.
+- Evidence: `evidence/usb-cycles-static-mop213-2026-11-25.md`,
+  `evidence/cycles-performance-plan-mop213-2026-11-25.md`,
+  `evidence/qualification-fill-recipe-mop213-2026-11-25.md`,
+  `evidence/catalog-gate-mop213-2026-11-25.md`. Hub MOP-213.

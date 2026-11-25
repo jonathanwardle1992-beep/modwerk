@@ -143,13 +143,17 @@ unwired. Peer `compatibility.conflicts` stay until `modules:compat` proves
 coexistence on a rebuilt flashed base. Source-only; no private package rebuild
 or twin re-trial in this park.
 
-**Tempo LFO (MOP-204 tip scaffold):** parked draft `sdk/drafts/tempo-lfo/`
-claims the next clear unused index **39 TEMPO** (loader room 16). Contribute
-`tm_lfo_pmtr` (order 100); `after_store` → `tm_on_store` publishes stock
-`PROJECT_BPM24` at `0x8000181c` (30–300 BPM × 24). Global/project tempo only
-— does **not** own track scale (**TSPD** / `tr+0x51`) and does **not** claim
-`ev_audio_step` / Play Modes / SPOS remapper sites. Catalog **SHUT**. No
-Accept / force-list / USB trial in this tip. Do not invent Proven. See
+**Tempo LFO (MOP-204 tip scaffold → MOP-205 smoke → MOP-213 publish
+gates):** parked draft `sdk/drafts/tempo-lfo/` claims the next clear unused
+index **39 TEMPO** (loader room 16). Contribute `tm_lfo_pmtr` (order 100);
+`after_store` → `tm_on_store` publishes stock `PROJECT_BPM24` at
+`0x8000181c` (30–300 BPM × 24). Global/project tempo only — does **not**
+own track scale (**TSPD** / `tr+0x51`) and does **not** claim
+`ev_audio_step` / Play Modes / SPOS remapper sites. USB smoke **PASS**
+([MOP-205](#tempo-lfo-usb-smoke-mop-205)); ColdFire `cycles.static`
+**624** + qualification recipe hooked ([MOP-213](#tempo-lfo-tip-publish-gates-mop-213)).
+Measured / WAV / `tests.qualification` place / catalog still **SHUT**. No
+Accept / force-list. Do not invent Proven. See also
 [MOP-204](#tempo-lfo-tip-scaffold-mop-204).
 
 MOP-65: `swing-lfo` and `track-speed-lfo` store handlers used illegal
@@ -3127,6 +3131,30 @@ PMTR → TEMPO; PLAY peeks `tm_bpm_w` T1 unique **16** and `PROJECT_BPM24`
 unique **25** (≈30–163 BPM). Undo `[]`. **No Accept.** Catalog still
 **SHUT** — smoke is not Proven / WAV / cycles. Evidence:
 [`sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md).
+Current publish-gate stamp: [MOP-213](#tempo-lfo-tip-publish-gates-mop-213).
+
+### Tempo LFO tip publish gates (MOP-213)
+
+Tip-only after mop205 USB smoke PASS
+([#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175)). No
+twin / Accept / lifecycle. Catalog **SHUT**. Do not invent Proven.
+
+| Gate | Status |
+| --- | --- |
+| Contribute / SETUP PMTR=TEMPO (39) | Smoke **PASS** (mop205 coexist) |
+| `tm_on_store` → `PROJECT_BPM24` | Smoke **PASS** (words/BPM move) |
+| ColdFire `cycles.static` | **624** (39 authored ×16; objdump) |
+| `cycles.measured` / load / stress | **null** — ot_emu/cfmeter not on tip host |
+| Audible WAV A/B | **Open** |
+| `tests.qualification` + owner review | **Not started** — recipe hooked; object absent |
+| `sdk/catalog.json` | **Must stay absent** |
+
+Evidence:
+[`usb-cycles-static-mop213-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/usb-cycles-static-mop213-2026-11-25.md),
+[`cycles-performance-plan-mop213-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/cycles-performance-plan-mop213-2026-11-25.md),
+[`qualification-fill-recipe-mop213-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/qualification-fill-recipe-mop213-2026-11-25.md),
+[`catalog-gate-mop213-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop213-2026-11-25.md).
+Static ≠ measured ≠ catalog pin. Smoke ≠ Proven.
 
 ## Migration path
 

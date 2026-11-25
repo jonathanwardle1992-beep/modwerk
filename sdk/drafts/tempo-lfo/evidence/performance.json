@@ -5,10 +5,10 @@
   "kind": "coldfire",
   "cycles": {
     "unit": "cycles/event",
-    "static": null,
+    "static": 624,
     "measured": null,
     "budget": null,
-    "method": "unmeasured: fill after ot_emu / cfmeter on the PMTR=TEMPO lea redirect and post-store publish into PROJECT_BPM24"
+    "method": "Static (MOP-213): m68k-linux-gnu-as -mcpu=54455 on sdk/drafts/tempo-lfo/unit.s; objdump -d; publish tm_on_store 25 + tm_map_bpm24 14 = 39 authored ×16 V4 envelope = 624. Valid high-byte 0–127 path (BPM/BPM24 clamps do not fire). Object-only; not linked remix; not ot_emu PC-watch. Measured left null — no private remix compose / ot_emu on this tip host (plan cycles-performance-plan-mop213-2026-11-25.md). Emulator instruction counts ≠ chip timing. Budget stays null until measured exists (peer 10% frame envelope 4790 cite-only)."
   },
   "load": {
     "frameUs": 362.8,
@@ -16,7 +16,7 @@
     "moduleLongestUs": null,
     "stockIdlePercent": null,
     "moduleIdlePercent": null,
-    "method": "unmeasured: cfmeter.py on stock vs module image under the same flood"
+    "method": "unmeasured: cfmeter.py on stock vs module image under the same flood once a private tip-matched package exists (mop57/mop179 shape)"
   },
   "stress": {
     "floodMessagesPerSecond": null,
@@ -25,6 +25,6 @@
     "stuckNotes": null,
     "hangs": null,
     "dropped": null,
-    "droppedExplanation": "not-run: eight tracks, three LFOs on TEMPO, dense trigs, 60 s under ot_emu once a private package exists"
+    "droppedExplanation": "not-run: eight tracks, three LFOs on TEMPO, dense trigs, ≥60 s under ot_emu once a private package exists; avoid Part callAsMain traps (mop179)"
   }
 }

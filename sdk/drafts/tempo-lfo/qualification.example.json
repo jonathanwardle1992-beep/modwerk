@@ -1,5 +1,5 @@
 {
-  "moduleVersion": "0.1.0",
+  "moduleVersion": "0.1.0-experimental",
   "sourceSha256": "REPLACE_WITH_NATIVE_SOURCE_SHA256",
   "imageSha256": "REPLACE_WITH_LOCAL_TESTED_IMAGE_SHA256",
   "cycles": [
@@ -12,11 +12,11 @@
       "unit": "cycles/event",
       "method": "emulator",
       "conditions": {
-        "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
-        "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
-        "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-        "maxLoad": "Describe maximum voices/instances, both cores, FX slots, streaming and USB/MIDI load.",
-        "inputConditions": "Describe silence, impulses, full-scale inputs, feedback and other worst-case signal conditions."
+        "parameterExtremes": "High byte 0 / mid / 127 on tm_bpm_w; out-of-range after_store pointer early exit; PROJECT_BPM24 clamps cited from map only.",
+        "parameterModulation": "LFO DEP / WAVE / MULT / TRIG into TEMPO; p-locks and scenes that move DEP; justify MIDI CC if unused.",
+        "modeSwitching": "Part change / PMTR away from TEMPO / DEP=0; interrupted PLAY.",
+        "maxLoad": "Eight audio tracks; up to three LFOs per track on TEMPO (global last-writer); USB/MIDI load as tested.",
+        "inputConditions": "Clear rhythm project so BPM motion is audible when WAV A/B is run; silence-only is insufficient for audible gate."
       },
       "report": "TESTING.md"
     }
@@ -24,7 +24,15 @@
   "memory": {
     "regions": [
       {
-        "name": "Replace with each code, state, table, buffer, stack/heap and padding allocation",
+        "name": "cpu-flash unit text+data (tm_on_store / map / contribute record / TEMPO label)",
+        "space": "flash",
+        "words": null,
+        "wordBits": 16,
+        "bytes": null,
+        "scope": "shared"
+      },
+      {
+        "name": "cpu-ram tm_bpm_w[8] + tm_dirty[8] (.bss authored 24 B; package total null until linked)",
         "space": "dram",
         "words": null,
         "wordBits": 16,
@@ -36,7 +44,7 @@
     "sharedBytes": null,
     "maxInstances": null,
     "totalBytes": null,
-    "conditions": "State exact build options, alignment, accounting convention, allocator/stack bounds and reused stock/shared memory; justify every absent allocation class.",
+    "conditions": "Authored .bss 16+8=24 bytes from unit.s — source-visible only. Fill package/flash totals from a linked tip-matched image; no DSP regions.",
     "report": "TESTING.md"
   },
   "hardware": {
@@ -47,7 +55,7 @@
     "project": {
       "name": "Your local stress project",
       "sha256": "REPLACE_WITH_PROJECT_FINGERPRINT",
-      "recipe": "Record generator/tool revision and command, local source template fingerprint, sample recipe, all settings and modifications needed to reproduce this stress project. Keep the project/card/firmware local."
+      "recipe": "Record generator/tool revision and command, local source template fingerprint, sample recipe, all settings and modifications needed to reproduce this stress project. Keep the project/card/firmware local. mop205 smoke is prior SETUP+words evidence only — not this stress image."
     },
     "durationMinutes": null,
     "audioTracks": 8,
@@ -56,8 +64,8 @@
       "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
       "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
       "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-      "maxLoad": "Describe maximum voices/instances, both cores, FX slots, streaming and USB/MIDI load.",
-      "inputConditions": "Describe silence, impulses, full-scale inputs, feedback and other worst-case signal conditions."
+      "maxLoad": "Describe maximum voices/instances, streaming and USB/MIDI load.",
+      "inputConditions": "Describe silence, impulses, full-scale inputs and other worst-case signal conditions."
     },
     "checks": {
       "audioContinuity": "failed",
@@ -73,9 +81,9 @@
     "tutorial": {
       "title": "Quick tutorial",
       "steps": [
-        "Explain setup and exactly where to select or enable the module.",
-        "Demonstrate the main controls with a useful example setting.",
-        "Explain what to hear/observe and how to stop, reset or bypass."
+        "Include Tempo LFO in a private build; set a known project tempo (for example 120 BPM) on an audio track with a clear rhythm.",
+        "Hold FUNC+LFO; set PMTR=TEMPO, raise DEP, pick WAVE/TRIG; press PLAY and watch project BPM move.",
+        "Set DEP to 0 or change PMTR away from TEMPO; re-edit with the TEMPO key. Undo twin inventory to [] before power-cycle."
       ]
     },
     "screenshots": [],
