@@ -15,7 +15,8 @@ measured cycles, audible destination, or SETUP OCR Proven.
 | `next-audible-fixture-mop250-2026-11-25.md` | Keep-safe Undo audible WAV protocol (tip-only; USB still Open) |
 | `protocol-mop250-keep-usb-2026-11-25.md` | Keep Accept USB protocol — Jon auth recorded 25 Nov; Keep **not** run (parked) |
 | `usb-park-mop251-2026-11-25.md` | MOP-251 USB dig parked mid-twin (base update STOP); no WAV / Keep claim |
-| `usb-audible-mop252-2026-11-25.md` | MOP-252 Keep-safe Undo audibleProven (onset Δ +764); Undo `[]`; Keep pending Jon PC |
+| `usb-audible-mop252-2026-11-25.md` | MOP-252 Keep-safe Undo audibleProven (onset Δ +764); Undo `[]` |
+| `usb-hw-mop253-keep-2026-11-25.md` | MOP-253 Keep of Tempo LFO Accept PASS (inventory); reboot persistence PENDING Jon PC |
 | `publishability-gates-hub-mop250-2026-11-25.md` | Honest Open/Proven inventory + next lever |
 | `usb-smoke-mop205-2026-11-25.md` | Keep-safe SETUP TEMPO + BPM24/words smoke (Undo `[]`) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
@@ -45,3 +46,7 @@ still **SHUT**. Resume only when Jon says the unit is free.
 **MOP-252:** Keep-safe Undo audible **PASS** (onset Δ **+764**; Undo `[]`).
 Keep of Tempo LFO deferred — twin on RAM; **ASK JON PC** to restore tip24
 before Accept. Catalog still **SHUT**.
+
+**MOP-253:** Keep of Tempo LFO Accept **PASS** on tip24 (self-test +
+savedOnCard; companions preserved). Reboot persistence **ASK JON PC**.
+Catalog still **SHUT**.
