@@ -14,7 +14,7 @@ PC; next USB runs the Shape B sheet (this tip does not twin).
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI sheets |
 | USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); **MIDI LEVEL− PASS** (MOP-210 Shape A); Shape B + trig-byte still **Open** (MOP-212 protocol tip-ready) |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); MIDI LEVEL− PASS (MOP-210 Shape A); **Shape B MIDI LEVEL+ PASS** (MOP-215); trig-byte still **Open** |
 | Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress still null |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
@@ -23,16 +23,16 @@ MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
 [`evidence/usb-hw-mop207-2026-11-25.md`](evidence/usb-hw-mop207-2026-11-25.md).
 
 MOP-210 USB (mop208 Shape A): MIDI TRIG EDIT LEVEL− from `+23/384` →
-`-23/384` (MIDI LEVEL path live when off the +23 ceiling). Shared-byte
-TRACK footer follows. Shape B / audio–MIDI trig-byte separation still
-**Open** (no verified ON GRID start; TRIG hold opened SRC FLEX / MIDI
-NOTE). Evidence
+`-23/384`. Evidence
 [`evidence/usb-hw-mop210-2026-11-25.md`](evidence/usb-hw-mop210-2026-11-25.md).
 
-MOP-212 tip: Shape B + trig-byte USB protocol — require captured
-`MTn:ON GRID` before MIDI LEVEL+; open stock MICRO TIMING (not bare TRIG
-hold). Sheet
+MOP-212 tip: Shape B + trig-byte USB protocol. Sheet
 [`evidence/protocol-mop212-shape-b-usb-2026-11-25.md`](evidence/protocol-mop212-shape-b-usb-2026-11-25.md).
+
+MOP-215 USB (mop212 Shape B): TRACK/MIDI `MT1:ON GRID` then MIDI LEVEL+
+→ `+23/384`. Trig-byte separation still **Open** (hold+arrows → MIDI NOTE
+/ SRC FLEX). Evidence
+[`evidence/usb-hw-mop215-2026-11-25.md`](evidence/usb-hw-mop215-2026-11-25.md).
 
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
