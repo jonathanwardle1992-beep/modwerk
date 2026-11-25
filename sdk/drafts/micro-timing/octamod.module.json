@@ -58,7 +58,7 @@
       "screen:TRACK TRIG EDIT"
     ],
     "limitations": [
-      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); Keep and MIDI-side write separation still open (MOP-208 protocol). Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
+      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Keep and Shape B / trig-byte separation still open (MOP-212 protocol). Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
       "One byte is kept per bank, the pattern on the screen, and track. Audio and MIDI share it. It is battery RAM, so power-off clears it. It is not stored in the project. Rewritten trigs stay in the pattern.",
       "The next LEVEL turn sets all 64 steps, including empty ones. An individual trig edit does not move the row."
     ]
@@ -107,7 +107,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip's private package was USB Undo'd (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI-side write separation and Keep remain open (MOP-208 protocol).",
+    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip's private package was USB Undo'd (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B / trig-byte separation and Keep remain open (MOP-212 protocol).",
     "hardwareStatus": "reported",
     "evidenceRevision": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
     "gates": [

@@ -28,9 +28,10 @@ MOP-25 built package `53a3e55d…` (2978 B, module id `36200ffc`) by:
 3. Keeping the `.mwrm` under a private `modwerk-builds/` tree — never commit
    firmware, dumps, or packages.
 
-Tip-matched rebuilds for later USB sheets (MOP-206 LEVEL / MOP-208 MIDI
-protocols) should repeat that path from the current tip commit and record
-the new digest in `evidence/`. Unchanged source may reuse `53a3e55d…`.
+Tip-matched rebuilds for later USB sheets (MOP-206 LEVEL / MOP-208 MIDI /
+MOP-212 Shape B protocols) should repeat that path from the current tip
+commit and record the new digest in `evidence/`. Unchanged source may reuse
+`53a3e55d…`.
 
 ## Cloud-safe checks
 

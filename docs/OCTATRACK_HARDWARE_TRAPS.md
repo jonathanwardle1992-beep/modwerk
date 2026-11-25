@@ -581,10 +581,11 @@ lane cursor must sit on the centre mark when the value is on grid. Reported
 from private MICRO T card iterations (pass on MICRO T9,
 `be88f199…`). USB Undo of the `sdk/drafts/micro-timing` private package
 `53a3e55d…` (MOP-25) showed mid-trial MICRO T / `MT1:ON GRID` on a twin;
-LEVEL offset fraction and MIDI-side write separation are still open — tip
-sheet
-[`sdk/drafts/micro-timing/evidence/protocol-mop206-level-offset-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop206-level-offset-usb-2026-11-25.md)
-(MOP-206; Undo-only; catalog shut; Jon PC done — prove after tip24 idle).
+LEVEL ±offset PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B
+and audio/MIDI trig-byte separation still open — tip sheet
+[`sdk/drafts/micro-timing/evidence/protocol-mop212-shape-b-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop212-shape-b-usb-2026-11-25.md)
+(MOP-212; Undo-only; catalog shut; require verified ON GRID start — bare
+TRIG hold is SRC FLEX / MIDI NOTE, not MICRO TIMING).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
