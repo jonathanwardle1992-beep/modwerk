@@ -7,12 +7,14 @@ measured cycles, audible destination, or SETUP OCR Proven.
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` — static/measured **624**, budget **4790**, load + stress filled (MOP-255) |
 | `otemu-cycles-mop255-2026-11-25.md` | MOP-255 ot_emu PC-watch + cfmeter load + ≥60 s stress |
+| `qualification-gate-mop256-2026-11-25.md` | MOP-256 A–G honesty; place blocked; catalog **SHUT** |
+| `catalog-gate-mop256-2026-11-25.md` | Current catalog-gate stamp (still **SHUT**; ask Jon before pin) |
 | `usb-cycles-static-mop213-2026-11-25.md` | Objdump static authored dig (39 → 624) |
 | `cycles-performance-plan-mop213-2026-11-25.md` | Recipe for ot_emu / cfmeter fill (B/C done in MOP-255) |
 | `qualification-fill-recipe-mop213-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |
 | `catalog-gate-mop213-2026-11-25.md` | Why catalog stays **SHUT** after smoke + static (historical) |
 | `catalog-gate-mop226-2026-11-25.md` | Catalog-gate honesty after smoke + static + qual hooks (historical) |
-| `catalog-gate-mop250-2026-11-25.md` | Current catalog-gate honesty stamp (audible + Keep protocols tip-ready; still **SHUT**) |
+| `catalog-gate-mop250-2026-11-25.md` | Historical catalog-gate stamp (audible + Keep protocols; superseded by mop256) |
 | `next-audible-fixture-mop250-2026-11-25.md` | Keep-safe Undo audible WAV protocol (tip-only; USB still Open) |
 | `protocol-mop250-keep-usb-2026-11-25.md` | Keep Accept USB protocol — Jon auth recorded 25 Nov; Keep **not** run (parked) |
 | `usb-park-mop251-2026-11-25.md` | MOP-251 USB dig parked mid-twin (base update STOP); no WAV / Keep claim |
@@ -58,4 +60,9 @@ Jon PC. Catalog still **SHUT** (measured / qual Open).
 
 **MOP-255:** Measured cycles **624** (matches static); cfmeter load stock/
 module longest ISR **287.8** µs; ≥60 s stress REACHED (hangs 0, dropped 0).
-Catalog still **SHUT** (qual / Proven / Accept Open). No Accept invent.
+Catalog still **SHUT**. No Accept invent.
+
+**MOP-256:** Qualification A–G honesty tip — example cycles stub **624** /
+budget **4790**; `tests.qualification` still **absent**; place needs Jon
+owner review (G). Catalog still **SHUT** — **ask Jon** before any
+`sdk/catalog.json` pin. Current stamp `catalog-gate-mop256-2026-11-25.md`.

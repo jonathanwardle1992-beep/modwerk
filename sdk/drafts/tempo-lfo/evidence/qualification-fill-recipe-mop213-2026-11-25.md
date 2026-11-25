@@ -32,7 +32,7 @@ measured. This sheet is the hook; filling it later is a separate dig.
 
 1. `tests.report` → `TESTING.md`; evidence sheets declared.
 2. `tests.evidenceRevision` will name the exact tested source commit.
-3. Cycles: static filled ([mop213 static](usb-cycles-static-mop213-2026-11-25.md)); measured stays null until ot_emu ([plan](cycles-performance-plan-mop213-2026-11-25.md)).
+3. Cycles: static filled ([mop213 static](usb-cycles-static-mop213-2026-11-25.md)); measured / load / stress filled ([mop255](otemu-cycles-mop255-2026-11-25.md)).
 4. Screenshots: mop205 SETUP PNG may be listed; OCR / tutorial still open.
 5. No twin / Accept / lifecycle from this tip.
 
@@ -63,7 +63,7 @@ JS
 | --- | --- |
 | Count | Exactly one: `processor: "coldfire"` |
 | Unit | `cycles/event` |
-| Method | Point at [`performance.json`](performance.json); static **624** now; measured null until plan B |
+| Method | Point at [`performance.json`](performance.json); static **624**; measured **624** (mop255) |
 | Conditions | TEMPO endpoints: high byte 0/64/127; DEP; WAVE; eight tracks last-writer; out-of-range pointer |
 | Report | `TESTING.md` |
 
@@ -90,8 +90,11 @@ declared; do not invent OCR Proven.
 ### G. Place `tests.qualification` + owner review
 
 Only after A–F are honest and an owner (or scoped author) reviews.
-Until then the object stays **absent**. Catalog pin remains **SHUT**
-even after place — migration step 6 is separate.
+Until then the object stays **absent**. **MOP-256** audited A–G and
+**stops for Jon** — example stub filled; place not authorized from tip
+alone ([gate](qualification-gate-mop256-2026-11-25.md)). Catalog pin
+remains **SHUT** even after place — migration step 6 is separate; **ask
+Jon** before any `sdk/catalog.json` edit.
 
 ## Cross links
 
