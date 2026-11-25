@@ -4,16 +4,17 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
+| `qualification-gate-mop235-2026-11-25.md` | MOP-235: Proven vs Open after Keep + measured; only `tests.qualification` Open; clear A–G next steps |
 | `otemu-cycles-mop234-2026-11-25.md` | MOP-234: DESKTOP ot_emu PC-watch measured **12688** + cfmeter load/stress |
 | `host-measured-blocker-mop233-2026-11-25.md` | MOP-233: cloud tip cannot run ot_emu/cfmeter (superseded for numbers by mop234) |
-| `measured-qual-publish-gate-mop232-2026-11-25.md` | MOP-232: Proven vs Open after Keep PASS; measured/qual blockers; no new USB |
+| `measured-qual-publish-gate-mop232-2026-11-25.md` | MOP-232: Proven vs Open after Keep PASS; measured/qual blockers (measured later filled mop234) |
 | `keep-publish-gate-mop228-2026-11-25.md` | MOP-228: Keep vs Proven / Open; what Keep of this package requires |
 | `protocol-mop228-keep-usb-2026-11-25.md` | Authorized Keep / `device_keep` USB protocol (not AFK Undo) |
 | `usb-hw-mop229-2026-11-25.md` | MOP-229: tip24 PASS; Keep of Micro Timing **Open** (Accept not authorized / No Accept AFK) |
 | `usb-hw-mop230-keep-2026-11-25.md` | MOP-230: authorized Keep Accept **PASS** + reboot persistence **PASS** (tip24 + Micro Timing still in inv); catalog **SHUT** |
-| `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent; retarget mop232) |
-| `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 (host ot_emu; retarget mop232) |
-| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep PASS mop230; measured/qual → mop232 |
+| `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent; retarget mop235) |
+| `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 (**done** mop234) |
+| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep PASS mop230; measured mop234; qual → mop235 |
 | `performance.json` | ColdFire `schema: 1` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234); budget null; catalog **SHUT** |
 | `cycles-static-mop214-2026-11-25.md` | MOP-214 object-dump LEVEL walk + honest ot_emu/cfmeter stall |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
@@ -45,6 +46,7 @@ explains private package rebuild and why there is no `runtime.json`
 [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md)).
 `tests.qualification` still blocks promotion — Keep + measured ≠ qual
 place. Catalog **SHUT**. Never force-list `sdk/catalog.json`. See
+[`qualification-gate-mop235-2026-11-25.md`](qualification-gate-mop235-2026-11-25.md),
 [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md),
 [`measured-qual-publish-gate-mop232-2026-11-25.md`](measured-qual-publish-gate-mop232-2026-11-25.md),
 [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
