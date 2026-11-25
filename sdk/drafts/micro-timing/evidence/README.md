@@ -21,6 +21,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | `protocol-mop217-trig-byte-usb-2026-11-25.md` | Tip sheet that MOP-220 ran |
 | `usb-hw-mop220-2026-11-25.md` | MOP-220: audio stock MICRO TIMING open PASS; MIDI stock / field 0 vs 2 Open |
 | `media/hw-trig-*-mop220.png` | Unit USB/LCD: ON GRID / MIDI +23 / audio MICRO TIMING / MIDI NOTE miss |
+| `protocol-mop221-midi-stock-usb-2026-11-25.md` | Tip sheet for next USB: MIDI stock MICRO TIMING open + field 2 |
 | `media/` | Unit USB/LCD PNGs + capture provenance (not `ot_emu`) |
 
 `../media/` already holds headless emulator frames only. `../BUILDABILITY.md`

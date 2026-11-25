@@ -586,12 +586,12 @@ from private MICRO T card iterations (pass on MICRO T9,
 `be88f199…`). USB Undo of the `sdk/drafts/micro-timing` private package
 `53a3e55d…` (MOP-25) showed mid-trial MICRO T / `MT1:ON GRID` on a twin;
 LEVEL ±offset PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B
-MIDI LEVEL+ PASS (MOP-215); audio/MIDI trig-byte separation still open —
-tip sheet
-[`sdk/drafts/micro-timing/evidence/protocol-mop217-trig-byte-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop217-trig-byte-usb-2026-11-25.md)
-(MOP-217; Undo-only; catalog shut; stock MICRO TIMING needs GRID RECORDING
-+ hold written TRIG + LEFT/RIGHT — bare hold is SRC FLEX / MIDI NOTE;
-LEFT without REC opens ARR).
+MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220);
+MIDI stock / field 0 vs 2 still open — tip sheet
+[`sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)
+(MOP-221; Undo-only; catalog shut; MIDI home must not already be MIDI NOTE;
+GRID RECORDING + hold written TRIG + LEFT=`0x34`/RIGHT=`0x21` — bare hold
+is SRC FLEX / MIDI NOTE; LEFT without REC opens ARR; keep MIDI mode).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
