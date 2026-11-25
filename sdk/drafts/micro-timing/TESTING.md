@@ -1,10 +1,10 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-212)
+## Tip readiness vs mop25 ceiling (MOP-217)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
-**SHUT**; no Accept; no Proven invent. Keep tip24 idle after mop210 Jon
-PC; next USB runs the Shape B sheet (this tip does not twin).
+**SHUT**; no Accept; no Proven invent. Keep tip24 idle after mop215 Jon
+PC; next USB runs the trig-byte sheet (this tip does not twin).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
@@ -12,9 +12,9 @@ PC; next USB runs the Shape B sheet (this tip does not twin).
 | No `sdk/catalog.json` pin | Required | Yes |
 | `runtime.json` | n/a (Detour-only) | **Honestly absent** — see [BUILDABILITY.md](BUILDABILITY.md) |
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI sheets |
-| USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 |
+| USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 / MOP-215 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); MIDI LEVEL− PASS (MOP-210 Shape A); **Shape B MIDI LEVEL+ PASS** (MOP-215); trig-byte still **Open** |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); MIDI LEVEL− PASS (MOP-210 Shape A); Shape B MIDI LEVEL+ PASS (MOP-215); trig-byte still **Open** |
 | Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress still null |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
@@ -26,13 +26,16 @@ MOP-210 USB (mop208 Shape A): MIDI TRIG EDIT LEVEL− from `+23/384` →
 `-23/384`. Evidence
 [`evidence/usb-hw-mop210-2026-11-25.md`](evidence/usb-hw-mop210-2026-11-25.md).
 
-MOP-212 tip: Shape B + trig-byte USB protocol. Sheet
+MOP-212 tip: Shape B + early trig note. Sheet
 [`evidence/protocol-mop212-shape-b-usb-2026-11-25.md`](evidence/protocol-mop212-shape-b-usb-2026-11-25.md).
 
 MOP-215 USB (mop212 Shape B): TRACK/MIDI `MT1:ON GRID` then MIDI LEVEL+
-→ `+23/384`. Trig-byte separation still **Open** (hold+arrows → MIDI NOTE
-/ SRC FLEX). Evidence
+→ `+23/384`. Trig-byte separation still **Open** (REC off / bare hold →
+MIDI NOTE / SRC FLEX / ARR). Evidence
 [`evidence/usb-hw-mop215-2026-11-25.md`](evidence/usb-hw-mop215-2026-11-25.md).
+
+MOP-217 tip: stock MICRO TIMING trig-byte A/B. Sheet
+[`evidence/protocol-mop217-trig-byte-usb-2026-11-25.md`](evidence/protocol-mop217-trig-byte-usb-2026-11-25.md).
 
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
@@ -44,19 +47,19 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B + trig-byte still open (MOP-212 protocol) |
+| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B PASS MOP-215; trig-byte still open (MOP-217 protocol) |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
 
-1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207 / MOP-210) — re-Undo when proving Shape B.
-2. Capture Shape B ON GRID→MIDI LEVEL+ + stock MICRO TIMING audio/MIDI trig A/B into `evidence/media/` per MOP-212 protocol (emu frames stay in `media/`). Do not LEVEL+ at an already-clamped +23 shared byte; do not claim Shape B without a verified ON GRID start.
+1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207 / MOP-210 / MOP-215) — re-Undo when proving trig-byte A/B.
+2. Capture stock MICRO TIMING audio/MIDI field 0 vs 2 into `evidence/media/` per MOP-217 protocol (emu frames stay in `media/`). Require GRID RECORDING + hold written TRIG + LEFT/RIGHT; do not claim from SRC FLEX / MIDI NOTE / ARR.
 3. Finish ColdFire cost in `evidence/performance.json` (static done MOP-214; still need measured / load / stress on a host with OS + ot_emu); fill `tests.qualification` from the example only with real numbers.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210 (see Hardware / evidence). Keep and Shape B / trig-byte separation remain open (MOP-212 protocol tip-ready; no assembler tip this pass).
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215 (see Hardware / evidence). Keep and trig-byte separation remain open (MOP-217 protocol tip-ready; no assembler tip this pass).
 
 ## What was reported
 
@@ -134,10 +137,18 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
 
 ## MOP-212 tip (25 Nov 2026)
 
-- Shape B MIDI LEVEL+ + trig-byte protocol tip sheet under `evidence/`.
+- Shape B MIDI LEVEL+ + early trig-byte note under `evidence/`.
 - Documents mop210 miss: Shape B needs a captured `ON GRID` start (do not
   chain after Shape A without it); bare TRIG hold opens SRC FLEX / MIDI
   NOTE — use stock MICRO TIMING for field 0 vs 2 confirm.
+- Shape B closed by MOP-215; trig-byte still Open → MOP-217 sheet.
+
+## MOP-217 tip (25 Nov 2026)
+
+- Stock MICRO TIMING trig-byte A/B USB protocol tip sheet under `evidence/`.
+- Documents mop210/215 miss: GRID RECORDING (REC lit) required before
+  hold written TRIG + LEFT/RIGHT; bare hold → SRC FLEX / MIDI NOTE;
+  LEFT without REC → ARR.
 - No twin / Accept / catalog pin / assembler change in this pass. Next
-  USB worker runs the MOP-212 protocol after Keep tip24 confirm.
+  USB worker runs the MOP-217 protocol after Keep tip24 confirm.
 
