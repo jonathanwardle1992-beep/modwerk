@@ -14,7 +14,7 @@ Index **39 TEMPO** locked. Pattern: SPOS mop245–248 / MT mop230–240
 | Catalog-gate honesty stamp | **Documented** | mop226 / [#191](https://github.com/jonathanwardle1992-beep/modwerk/pull/191) |
 | Audible WAV A/B Keep-safe Undo | **Proven** | [mop252](usb-audible-mop252-2026-11-25.md) — onset Δ **+764**; Undo `[]` |
 | Keep of Tempo LFO / Accept | **Proven** (inventory) | [mop253](usb-hw-mop253-keep-2026-11-25.md) — self-test PASS + Accept + Tempo present; companions preserved |
-| Reboot persistence after Keep | **Open** | **ASK JON PC** after mop253 Keep |
+| Reboot persistence after Keep | **Proven** | [mop254](usb-hw-mop254-reboot-2026-11-25.md) — Tempo on tip24 after Jon PC |
 | `cycles.measured` / load / stress | **Open** (null) | [plan](cycles-performance-plan-mop213-2026-11-25.md) |
 | `tests.qualification` place + owner review | **Open** (absent) | [recipe](qualification-fill-recipe-mop213-2026-11-25.md) |
 | `sdk/catalog.json` pin | **SHUT** | no force-list |
@@ -42,7 +42,8 @@ Accept auth for TEMPO Keep was given in that session but unused.
 
 ## Next actionable lever
 
-1. **ASK JON PC** — reboot persistence after mop253 Keep (Tempo still present?).
-2. Then measured cycles → qual place → catalog (separate auth).
+1. Measured cycles / load / stress fill (`cycles.measured` still null).
+2. `tests.qualification` place + owner review.
+3. Catalog pin (separate auth) — still **SHUT**.
 
-Stop for Jon on PC / decision. Do not invent catalog.
+Stop for Jon on measured / qual / catalog decision. Do not invent catalog.
