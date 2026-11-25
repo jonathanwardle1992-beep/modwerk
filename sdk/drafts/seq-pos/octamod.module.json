@@ -125,7 +125,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-186: qualification.example cycles filled from mop179/181 (752/4790); tests.qualification still absent pending owner + memory. MOP-184 words-move Proven; MOP-181 stress REACHED; MOP-183 Detours Stalled. MOP-102 remapper; mop157 audibleProven. Catalog SHUT. Drafts-only.",
+    "summary": "MOP-191: owner fill of qualification.example — cycles 752/4790 + QLR-shaped functional hardware from landed digs (mop157/167/172/184/188/189); memory null; tests.qualification still absent. Toast Open/miss (mop175/185). Detours Proven (mop188/189). Catalog SHUT. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [

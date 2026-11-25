@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-191 qualification owner fill (tip — mop176 + mop186 + landed digs)
+
+Jon push: owner-review fields from landed evidence. Upgraded
+`qualification.example.json` — cycles **752**/**4790** kept; hardware →
+QLR-shaped `kind: "functional"` / `status: "reported"` citing mop157/
+167/172/184/188/189; `imageSha256` = mop172 SETUP OS image `34695b60…`;
+memory integers **null**; `tests.qualification` still **absent**. Toast
+**Open/miss** (mop175/185); Detours **Proven** (mop188/189); catalog
+**SHUT**. Evidence:
+[`evidence/qualification-owner-fill-mop191-2026-11-24.md`](evidence/qualification-owner-fill-mop191-2026-11-24.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191).
+**No twin / Accept / force-list**; Keep tip24 free.
+
 ### MOP-190 hub sync after Play Modes tip + USB prove (pointer, tip-only)
 
 After mop188 Play Modes Detours → `runtime.json` tip (#158) + mop189 USB
@@ -8,11 +22,12 @@ remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
 (mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours → runtime
 **Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still Detours /
 `lagsBehind`); toast FUNC+TRACK **Open/miss** (mop175 + mop185);
-qualification **Partial stub** / `tests.qualification` **pending owner**
-(mop186); catalog **SHUT**. Hub:
+qualification then **Partial stub** / pending owner (mop186; later owner
+fill [MOP-191](#mop-191-qualification-owner-fill-tip--mop176--mop186--landed-digs));
+catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190).
-Prior stamp:
-[MOP-187](#mop-187-hub-sync-after-toast-re-probe-miss--qual-stub-pointer-tip-only).
+Current stamp:
+[MOP-191](#mop-191-qualification-owner-fill-tip--mop176--mop186--landed-digs).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -61,9 +76,10 @@ Tip filled `qualification.example.json` ColdFire cycles from
 [`evidence/performance.json`](evidence/performance.json) (worstCase /
 budget **752** / **4790**; mop179 measured; mop181 stress **62 s
 REACHED**). `sourceSha256` computed; memory integers **null**; hardware
-**pending** (no owner sign-off); `tests.qualification` still **absent**.
-Toast USB **miss** (mop185); Detours **Tip landed** (mop188); words-move
-**Proven** (#153). Catalog **SHUT**. Evidence:
+then **pending**; `tests.qualification` still **absent**. Later owner
+fill [MOP-191](#mop-191-qualification-owner-fill-tip--mop176--mop186--landed-digs).
+Toast USB **miss** (mop185); Detours later **Proven** (mop188/189);
+words-move **Proven** (#153). Catalog **SHUT**. Evidence:
 [`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186).
@@ -472,16 +488,19 @@ Digs:
 Record: [`evidence/performance.json`](evidence/performance.json). Emulator
 ≠ chip.
 
-## Qualification stub
+## Qualification owner fill
 
-MOP-186 tip filled [`qualification.example.json`](qualification.example.json)
-with measured ColdFire cycles (**752** / budget **4790**, method
-`emulator`) and computed `sourceSha256`; memory region names stay null;
-hardware stays **pending**. **No** `tests.qualification` in the manifest
-until owner review + measured memory + hardware functional report
-(mop176 §G — incomplete records fail publication). Fill path tip
-MOP-168 / recipe MOP-176; fill sheet
-[`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md).
+MOP-191 (Jon push) owner-fills [`qualification.example.json`](qualification.example.json)
+after mop186 cycles stub: ColdFire cycles (**752** / budget **4790**,
+method `emulator`) kept; hardware → QLR-shaped `kind: "functional"` /
+`status: "reported"` from landed digs (mop157/167/172/184/188/189);
+`imageSha256` = mop172 SETUP OS image; memory region integers stay
+**null**. **No** `tests.qualification` in the manifest until measured
+memory (mop176 §G — incomplete records fail publication). Toast
+**Open/miss**. Fill path tip MOP-168 / recipe MOP-176; stub
+[`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md);
+owner fill
+[`evidence/qualification-owner-fill-mop191-2026-11-24.md`](evidence/qualification-owner-fill-mop191-2026-11-24.md).
 Cite QLR structure only — never copy QLR numbers. See
 [`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
 

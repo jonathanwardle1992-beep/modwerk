@@ -2,14 +2,28 @@
 
 ## Unreleased
 
+- Docs (MOP-191): SPOS qualification **owner fill** after mop186 stub
+  (Jon push) — `qualification.example.json` cycles **752**/**4790** kept;
+  hardware → QLR-shaped functional report from landed digs (mop157/167/
+  172/184/188/189); `imageSha256` = mop172 SETUP OS image; memory **null**;
+  `tests.qualification` still **absent**; Detours **Proven** (mop188/189);
+  toast **Open/miss** (mop175/185); catalog still **SHUT**. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-191 stamp + remaining-gate
+  tables) + HARDWARE_TRAPS + draft seq-pos catalog-gate / README / TESTING /
+  CHANGELOG. Evidence
+  `sdk/drafts/seq-pos/evidence/qualification-owner-fill-mop191-2026-11-24.md`.
+  Tip-docs only; Keep tip24 free; no USB / Accept / force-list; no invented
+  memory or toast pass.
+
 - Docs (MOP-190): hub sync SPOS publishability gates after mop188 Play Modes
   Detours → `runtime.json` tip (#158) + mop189 USB dual-install **Proven**
   (#159) — remapper+words-move **Proven** (mop167/184); stress ≥60 s
   **Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours →
   runtime **Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still
   Detours / `lagsBehind`); toast **Open/miss** (mop175 + mop185);
-  qualification **Partial stub** / `tests.qualification` **pending owner**
-  (mop186); catalog still **SHUT** (never force-list). Hub
+  qualification then **Partial stub** / pending owner (mop186; later
+  [MOP-191](docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191));
+  catalog still **SHUT** (never force-list). Hub
   `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-190
   stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate /
   remaining-gate tables / README / TESTING / CHANGELOG. Tip-docs only; no
