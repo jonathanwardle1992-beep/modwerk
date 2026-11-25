@@ -22,7 +22,7 @@ measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
-`lagsBehind`); jump-colour still **Open** — mop201 `sp_len=0` / C≈D; mop202 tip init landed (USB re-prove pending); mop199 C≈D; mop200 tip dig
+`lagsBehind`); jump-colour still **Open** — mop203 `sp_len=16` + toast bound / C≈D; mop209 SAMPLE/PTCH stronger fixture tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig
 stall);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
@@ -74,7 +74,9 @@ prior [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishabilit
 [MOP-192](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
 [MOP-193](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193);
 [MOP-197](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
-current [MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
+[MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198);
+jump-colour stronger fixture tip
+[MOP-209](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

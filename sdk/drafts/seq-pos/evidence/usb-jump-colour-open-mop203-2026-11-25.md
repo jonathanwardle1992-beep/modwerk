@@ -64,5 +64,6 @@ Undo `[]`. Twin on RAM → **ASK JON power-cycle**. No Accept. Catalog
 - Tip init: [`sp-len-init-tip-mop202-2026-11-25.md`](sp-len-init-tip-mop202-2026-11-25.md)
 - Prior USB Open: [`usb-jump-colour-open-mop201-2026-11-25.md`](usb-jump-colour-open-mop201-2026-11-25.md)
 - Tip stall: [`jump-colour-tip-dig-mop200-2026-11-25.md`](jump-colour-tip-dig-mop200-2026-11-25.md)
+- Next fixture tip: [`jump-colour-fixture-tip-mop209-2026-11-25.md`](jump-colour-fixture-tip-mop209-2026-11-25.md)
 - Hub: [MOP-203](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-reprove-open-mop-203)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
