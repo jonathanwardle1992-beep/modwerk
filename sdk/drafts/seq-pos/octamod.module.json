@@ -82,14 +82,14 @@
     ]
   },
   "resources": {
-    "recorded": "24 November 2026; ColdFire emulator cycles measured (mop179/181); memory still unmeasured",
+    "recorded": "25 November 2026; ColdFire emulator cycles measured (mop179/181); memory measured tip-only (mop192)",
     "storage": {
       "label": "DRAM unit and per-track state",
-      "display": "Unmeasured",
-      "value": null,
+      "display": "372 B shared (336 image + 36 bss)",
+      "value": 372,
       "unit": "bytes",
-      "method": "unmeasured",
-      "conditions": "One ColdFire DRAM unit, 8 halfwords, 8 enable bytes, 8 length bytes and toast buffer. No DSP memory.",
+      "method": "static",
+      "conditions": "MOP-192 tip linked USB remapper package: image 336 B + bss 36 B (sp_pos_w 16 + sink 2 + sp_en 8 + sp_len 8 + ALIGN pad 2). sites 0 (tip remapper). No DSP memory. See evidence/qualification-memory-mop192-2026-11-24.md.",
       "source": "TESTING.md"
     },
     "processing": {
@@ -117,15 +117,15 @@
       },
       "memory": {
         "level": "minimal",
-        "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1+1) bytes of per-track state (authored estimate; bytes unmeasured).",
+        "basis": "measured-comparison",
+        "rationale": "Linked tip USB package: 336 B code/data + 36 B BSS = 372 B shared (mop192). No DSP memory; tip remapper unevents Detour (sites 0).",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-191: owner fill of qualification.example — cycles 752/4790 + QLR-shaped functional hardware from landed digs (mop157/167/172/184/188/189); memory null; tests.qualification still absent. Toast Open/miss (mop175/185). Detours Proven (mop188/189). Catalog SHUT. Drafts-only.",
+    "summary": "MOP-192: measured memory tip-only — image 336 + bss 36 = 372 sharedBytes in qualification.example; cycles 752/4790 + functional hardware kept (mop191); tests.qualification still absent (mop176 §G / toast Open). Toast Open/miss (mop175/185). Detours Proven (mop188/189). Catalog SHUT. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [

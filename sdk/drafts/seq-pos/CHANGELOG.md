@@ -3,12 +3,23 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-192)
+
+- Tip-only measured memory dig (mop176 §D) after mop191 null memory:
+  linked USB tip remapper package image **336** + bss **36** = **372**
+  sharedBytes; `nm` BSS regions filled in `qualification.example.json`;
+  Detours omitted (sites 0); `resources.storage` **372** / static;
+  `tests.qualification` still **absent**; toast **Open/miss**; catalog
+  still **SHUT**. Hub MOP-192; evidence
+  `qualification-memory-mop192-2026-11-24.md`. Keep tip24; no twin /
+  Accept / force-list; no invented integers.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-191)
 
 - Tip-docs qualification **owner fill** after mop186 stub (Jon push):
   `qualification.example.json` cycles **752**/**4790** kept; hardware →
   QLR-shaped functional from landed digs (mop157/167/172/184/188/189);
-  `imageSha256` = mop172 SETUP OS image; memory **null**;
+  `imageSha256` = mop172 SETUP OS image; memory **null** (later mop192);
   `tests.qualification` still **absent**; Detours **Proven** (mop188/189);
   toast **Open/miss** (mop175/185); catalog still **SHUT**. Hub MOP-191;
   evidence `qualification-owner-fill-mop191-2026-11-24.md`. No USB /
