@@ -1,13 +1,14 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-232 measured/qual honesty)
+## Tip readiness vs mop25 ceiling (MOP-232 / MOP-233)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
 **SHUT**; no Accept; no Proven invent. No twin. After mop230 Keep Accept
 + reboot **PASS**, measured / qualification remain the blockers — see
 [measured/qual publish gate](evidence/measured-qual-publish-gate-mop232-2026-11-25.md).
-**No new USB protocol** this tip (existing recipes authorize host ot_emu /
-cfmeter only).
+Cloud tip cannot run plan B–C
+([MOP-233 blocker](evidence/host-measured-blocker-mop233-2026-11-25.md));
+self-hosted DESKTOP holds the real dig. **No new USB protocol**.
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
@@ -19,7 +20,7 @@ cfmeter only).
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
 | LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset **PASS** (MOP-207); MIDI LEVEL− **PASS** (MOP-210 Shape A); Shape B MIDI LEVEL+ **PASS** (MOP-215); audio stock MICRO TIMING open **PASS** (MOP-220); MIDI stock open **PASS** + field 0 vs 2 **PASS** (MOP-222) |
 | Keep of this package | Blocks promotion | **PASS** Accept + reboot ([mop230](evidence/usb-hw-mop230-keep-2026-11-25.md); [mop228](evidence/keep-publish-gate-mop228-2026-11-25.md)) |
-| Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress null ([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md)); `tests.qualification` absent ([recipe](evidence/qualification-fill-recipe-mop228-2026-11-25.md)); honesty [mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) |
+| Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress null ([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md); cloud tip **blocked** [mop233](evidence/host-measured-blocker-mop233-2026-11-25.md)); `tests.qualification` absent ([recipe](evidence/qualification-fill-recipe-mop228-2026-11-25.md)); honesty [mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
 MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
@@ -69,7 +70,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 ### Promotion checklist (after drafts land)
 
 1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo behavioural digs done (MOP-25 / mop207–222); Keep Accept + reboot **PASS** (mop230).
-2. Finish ColdFire cost in `evidence/performance.json` (static done MOP-214; measured / load / stress per [plan mop228](evidence/cycles-performance-plan-mop228-2026-11-25.md) / [mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md)).
+2. Finish ColdFire cost in `evidence/performance.json` (static done MOP-214; measured / load / stress per [plan mop228](evidence/cycles-performance-plan-mop228-2026-11-25.md) / [mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md); cloud tip blocked [mop233](evidence/host-measured-blocker-mop233-2026-11-25.md) — needs self-hosted DESKTOP).
 3. Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review — object absent until honest.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that ([MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) / [MOP-228](evidence/keep-publish-gate-mop228-2026-11-25.md) / [MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
 
@@ -108,7 +109,9 @@ Not tested on a module build. Intended checks once a package or card of this sou
 [`evidence/cycles-static-mop214-2026-11-25.md`](evidence/cycles-static-mop214-2026-11-25.md)
 and [`evidence/performance.json`](evidence/performance.json). **Measured /
 load / stress:** honest stall — plan
-[`evidence/cycles-performance-plan-mop228-2026-11-25.md`](evidence/cycles-performance-plan-mop228-2026-11-25.md).
+[`evidence/cycles-performance-plan-mop228-2026-11-25.md`](evidence/cycles-performance-plan-mop228-2026-11-25.md);
+cloud tip **blocked**
+[`evidence/host-measured-blocker-mop233-2026-11-25.md`](evidence/host-measured-blocker-mop233-2026-11-25.md).
 `npm run perf:audit -- check` still fails until those fill. Promotion
 still needs measured rows and qualification (Keep already **PASS** mop230).
 
@@ -118,7 +121,7 @@ Storage still unmeasured. Processing: static **12720** cycles/event (MOP-214). O
 
 ## Hardware
 
-Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); LEVEL+Shape LCD PASS (MOP-207/210/215); audio stock open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230). Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent measured cycles, qualification readiness, or catalogue pins — [measured/qual gate MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md).
+Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); LEVEL+Shape LCD PASS (MOP-207/210/215); audio stock open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230). Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent measured cycles, qualification readiness, or catalogue pins — [measured/qual gate MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md); [cloud ceiling MOP-233](evidence/host-measured-blocker-mop233-2026-11-25.md).
 
 ## OT UI capture evidence
 

@@ -46,7 +46,8 @@ npm run modules:check -- --base origin/main
 dump (MOP-214); `measured` / load / stress stay null until ot_emu /
 cfmeter on a host with a private package
 ([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md);
-[mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md)).
+[mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md);
+cloud tip **blocked** [mop233](evidence/host-measured-blocker-mop233-2026-11-25.md)).
 Keep of this package is **PASS** (mop230 Accept + reboot). Catalog stays
 **SHUT** (measured / qual Open) — see
 [`evidence/measured-qual-publish-gate-mop232-2026-11-25.md`](evidence/measured-qual-publish-gate-mop232-2026-11-25.md).

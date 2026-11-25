@@ -614,7 +614,9 @@ auth). Catalog stays **SHUT** (measured / `tests.qualification` Open) —
 [`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
 /
 [`catalog-gate-mop225-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md)
-(no force-list; next dig is host ot_emu / cfmeter, not AFK USB).
+(no force-list). Cloud tip cannot run plan B–C
+([`host-measured-blocker-mop233-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/host-measured-blocker-mop233-2026-11-25.md));
+next real dig is self-hosted DESKTOP ot_emu / cfmeter, not AFK USB.
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
