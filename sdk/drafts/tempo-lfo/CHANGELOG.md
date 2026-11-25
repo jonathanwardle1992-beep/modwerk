@@ -40,5 +40,13 @@ listed in `sdk/catalog.json`.
 - Tip-docs restatement: USB smoke PASS (mop205) + static **624** + qual
   hooks (mop213) do **not** open `sdk/catalog.json`. Measured / WAV /
   `tests.qualification` place still open. No Accept. No Proven invent.
-- Current stamp: `evidence/catalog-gate-mop226-2026-11-25.md` + hub
+- Stamp at that pass: `evidence/catalog-gate-mop226-2026-11-25.md` + hub
   MOP-226 (checklist TEMPO row + HARDWARE_TRAPS pointer).
+
+### Docs / evidence note — MOP-250 audible + Keep tip (same version, 25 Nov 2026)
+
+- Tip-docs: Keep-safe Undo audible fixture + Keep Accept USB protocol
+  (Jon auth only; AFK must not `device_keep`) + publishability gates hub.
+- Catalog still **SHUT**. No USB dig claimed. No Accept invent. Index **39**
+  locked. Current stamp: `evidence/catalog-gate-mop250-2026-11-25.md` +
+  hub MOP-250.

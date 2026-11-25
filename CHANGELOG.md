@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Docs (MOP-250): Tempo LFO audible Keep-safe Undo fixture + Keep Accept
+  USB protocol (Jon auth only; AFK must not `device_keep`) + publishability
+  gates hub — cite mop205 smoke / mop213 static **624** / mop226 honesty;
+  audible / Keep / measured / qual / catalog still **Open**/**SHUT**; index
+  **39** locked; tip-only; no Accept invent; no catalog invent. Evidence
+  `sdk/drafts/tempo-lfo/evidence/next-audible-fixture-mop250-2026-11-25.md` +
+  `protocol-mop250-keep-usb-2026-11-25.md` +
+  `publishability-gates-hub-mop250-2026-11-25.md` +
+  `catalog-gate-mop250-2026-11-25.md` + HARDWARE_TRAPS / LFO_PMTR hub.
+
 - Module (MOP-248): Seq Pos first catalog release — Jon-authorized
   `sdk/catalog.json` pin + promote `sdk/drafts/seq-pos/` →
   `sdk/octabam/modules/seq-pos/` at current draft version
