@@ -11,11 +11,12 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | `protocol-mop206-level-offset-usb-2026-11-25.md` | Tip sheet that MOP-207 ran |
 | `usb-hw-mop207-2026-11-25.md` | MOP-207: LEVEL ±offset LCD PASS; MIDI write separation open |
 | `media/hw-level-*-mop207.png` | Unit USB/LCD: ON GRID / +23 / −23 + MIDI TRIG EDIT MICRO T |
+| `protocol-mop208-midi-side-usb-2026-11-25.md` | **Next USB** tip sheet: MIDI-side LEVEL / trig separation (avoid +23 ceiling) |
 | `media/` | Unit USB/LCD PNGs + capture provenance (not `ot_emu`) |
 
 `../media/` already holds headless emulator frames only. `../BUILDABILITY.md`
 explains private package rebuild and why there is no `runtime.json`
-(Detour-only CF_PATCH). Promotion still needs MIDI-side write separation,
-measured performance (`perf:audit -- check`), a filled
+(Detour-only CF_PATCH). Promotion still needs MIDI-side write separation
+(MOP-208 protocol), measured performance (`perf:audit -- check`), a filled
 `tests.qualification`, and owner review before `sdk/octabam/modules/` or a
 catalog pin.
