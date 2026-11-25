@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-232): Micro Timing measured + qualification publish-gate
+  honesty after mop230 Keep Accept + reboot **PASS** — Proven vs Open;
+  cycles plan + qual recipe retargeted; **no new USB protocol** (host
+  ot_emu / cfmeter only). Catalog still **SHUT**; no Accept / twin /
+  force-list / Proven invent. Evidence
+  `sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md`
+  + TESTING / README / BUILDABILITY / octamod / HARDWARE_TRAPS. Tip-docs
+  only.
+
 - Docs (MOP-228): Micro Timing Keep publish-gate honesty after mop222
   MIDI stock / field **PASS** — Proven vs Open; what Keep of this
   package requires (explicit `device_keep`, not Undo / tip24 restore);

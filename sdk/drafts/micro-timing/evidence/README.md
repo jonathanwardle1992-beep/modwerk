@@ -4,13 +4,14 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
+| `measured-qual-publish-gate-mop232-2026-11-25.md` | MOP-232: Proven vs Open after Keep PASS; measured/qual blockers; no new USB |
 | `keep-publish-gate-mop228-2026-11-25.md` | MOP-228: Keep vs Proven / Open; what Keep of this package requires |
 | `protocol-mop228-keep-usb-2026-11-25.md` | Authorized Keep / `device_keep` USB protocol (not AFK Undo) |
 | `usb-hw-mop229-2026-11-25.md` | MOP-229: tip24 PASS; Keep of Micro Timing **Open** (Accept not authorized / No Accept AFK) |
 | `usb-hw-mop230-keep-2026-11-25.md` | MOP-230: authorized Keep Accept **PASS** + reboot persistence **PASS** (tip24 + Micro Timing still in inv); catalog **SHUT** |
-| `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |
-| `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 |
-| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep step → mop228 |
+| `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent; retarget mop232) |
+| `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 (host ot_emu; retarget mop232) |
+| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep PASS mop230; measured/qual → mop232 |
 | `performance.json` | ColdFire `schema: 1` — **static 12720** (MOP-214); measured / load / stress still null |
 | `cycles-static-mop214-2026-11-25.md` | MOP-214 object-dump LEVEL walk + honest ot_emu/cfmeter stall |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
@@ -37,10 +38,11 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 explains private package rebuild and why there is no `runtime.json`
 (Detour-only CF_PATCH). Catalog-gate honesty (MOP-225): LEVEL+Shape LCD
 **PASS**; audio + MIDI stock MICRO TIMING open **PASS**; field 0 vs 2
-**PASS** (mop222); `cycles.static` filled. Keep publish gate (MOP-228): Keep Accept + reboot
-**PASS** (mop230); measured / `tests.qualification` still block
-promotion — Undo digs are **not** Keep. Never force-list
-`sdk/catalog.json`. See
+**PASS** (mop222); `cycles.static` filled. Keep Accept + reboot **PASS**
+(mop230). Measured/qual publish gate (MOP-232): measured / load / stress
++ `tests.qualification` still block promotion — Keep PASS ≠ measured /
+qual place. Never force-list `sdk/catalog.json`. See
+[`measured-qual-publish-gate-mop232-2026-11-25.md`](measured-qual-publish-gate-mop232-2026-11-25.md),
 [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
 and
 [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md).
