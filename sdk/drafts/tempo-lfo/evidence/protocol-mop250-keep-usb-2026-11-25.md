@@ -21,10 +21,10 @@ binds those published rules to Tempo LFO **without inventing that Keep
 already ran** and **without inventing Accept authorization**.
 
 **Accept auth (25 Nov 2026 Europe/London):** Jon authorized Accept /
-`device_keep` for **TEMPO Keep only**. Keep inventory **PASS** after
-audible ([mop253](usb-hw-mop253-keep-2026-11-25.md)); reboot persistence
-still needs Jon PC. Never use `device lifecycle` accident paths. Do **not**
-invent catalog from Keep alone.
+`device_keep` for **TEMPO Keep only**. Keep inventory **PASS**
+([mop253](usb-hw-mop253-keep-2026-11-25.md)); reboot persistence **PASS**
+([mop254](usb-hw-mop254-reboot-2026-11-25.md)). Never use `device lifecycle`
+accident paths. Do **not** invent catalog from Keep alone.
 
 ## Envelope (authorized Keep session only)
 

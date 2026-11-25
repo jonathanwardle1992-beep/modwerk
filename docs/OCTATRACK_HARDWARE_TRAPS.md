@@ -593,10 +593,12 @@ SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS / SPOS Keep-safe Undo
 false** (**not** 9/9); **TEMPO** (index 39, outside the nine) has USB smoke
 PASS + static cycles **624** + qual hooks + audible/Keep protocol tips —
 **audibleProven** on Keep-safe Undo ([mop252](../sdk/drafts/tempo-lfo/evidence/usb-audible-mop252-2026-11-25.md)
-onset Δ +764) and Keep Accept inventory **PASS**
-([mop253](../sdk/drafts/tempo-lfo/evidence/usb-hw-mop253-keep-2026-11-25.md)) —
-reboot persistence still **Open** (ASK JON PC); not catalogued; never use
-`device lifecycle` accident paths;
+onset Δ +764), Keep Accept inventory **PASS**
+([mop253](../sdk/drafts/tempo-lfo/evidence/usb-hw-mop253-keep-2026-11-25.md)),
+and reboot persistence **PASS**
+([mop254](../sdk/drafts/tempo-lfo/evidence/usb-hw-mop254-reboot-2026-11-25.md)) —
+still not catalogued (measured/qual Open); never use `device lifecycle`
+accident paths;
 every TEMPO catalog pin stays **SHUT** — coexist dial-max for dest 31–39,
 Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under empty twin
 inventory all still apply. Do **not** force-list `sdk/catalog.json` for
