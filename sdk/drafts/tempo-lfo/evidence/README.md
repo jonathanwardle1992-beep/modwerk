@@ -10,7 +10,11 @@ measured cycles, audible destination, or SETUP OCR Proven.
 | `cycles-performance-plan-mop213-2026-11-25.md` | Recipe for later ot_emu / cfmeter fill |
 | `qualification-fill-recipe-mop213-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |
 | `catalog-gate-mop213-2026-11-25.md` | Why catalog stays **SHUT** after smoke + static (historical) |
-| `catalog-gate-mop226-2026-11-25.md` | Current catalog-gate honesty stamp (smoke + static + qual hooks) |
+| `catalog-gate-mop226-2026-11-25.md` | Catalog-gate honesty after smoke + static + qual hooks (historical) |
+| `catalog-gate-mop250-2026-11-25.md` | Current catalog-gate honesty stamp (audible + Keep protocols tip-ready; still **SHUT**) |
+| `next-audible-fixture-mop250-2026-11-25.md` | Keep-safe Undo audible WAV protocol (tip-only; not run) |
+| `protocol-mop250-keep-usb-2026-11-25.md` | Keep Accept USB protocol — **Jon auth only**; AFK must not `device_keep` |
+| `publishability-gates-hub-mop250-2026-11-25.md` | Honest Open/Proven inventory + next lever |
 | `usb-smoke-mop205-2026-11-25.md` | Keep-safe SETUP TEMPO + BPM24/words smoke (Undo `[]`) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `media/` | Twin/unit panel PNGs (store `media/mop205-tempo-lfo-usb/`) |
@@ -25,5 +29,8 @@ recipe hooked; measured / WAV / `tests.qualification` place / catalog
 still open. No Accept. No Proven invent.
 
 **MOP-226:** catalog-gate honesty tip — restates smoke + static + qual
-hooks do **not** open the pin; current stamp
-`catalog-gate-mop226-2026-11-25.md`. No Accept. No Proven invent.
+hooks do **not** open the pin. Superseded as current stamp by mop250.
+
+**MOP-250:** audible Undo + Keep-auth protocol tips + gates hub. Catalog
+still **SHUT**. No USB dig claimed this tip. No Accept invent. Index **39**
+locked. Current stamp `catalog-gate-mop250-2026-11-25.md`.

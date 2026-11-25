@@ -48,7 +48,9 @@ Index **39** is the next clear unused slot after the nine parked peers
 
 - Track scale/speed (`tr+0x51`) — owned by **TSPD**
 - `ev_audio_step` / Play Modes / SPOS remapper sites — not claimed
-- Catalog pin / Accept — still **SHUT** (MOP-226); USB smoke PASS (mop205)
+- Catalog pin / Accept — still **SHUT** (MOP-250); USB smoke PASS (mop205);
+  audible Undo + Keep-auth protocols tip-ready (mop250); AFK must not
+  `device_keep` without Jon Accept auth
 
 ## LFO destination (audio)
 

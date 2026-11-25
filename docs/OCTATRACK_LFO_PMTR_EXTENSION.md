@@ -144,8 +144,8 @@ coexistence on a rebuilt flashed base. Source-only; no private package rebuild
 or twin re-trial in this park.
 
 **Tempo LFO (MOP-204 tip scaffold → MOP-205 smoke → MOP-213 publish
-gates → MOP-226 catalog-gate honesty):** parked draft
-`sdk/drafts/tempo-lfo/` claims the next clear unused index **39 TEMPO**
+gates → MOP-226 catalog-gate honesty → MOP-250 audible/Keep tip):** parked
+draft `sdk/drafts/tempo-lfo/` claims the next clear unused index **39 TEMPO**
 (loader room 16). Contribute `tm_lfo_pmtr` (order 100); `after_store` →
 `tm_on_store` publishes stock `PROJECT_BPM24` at `0x8000181c` (30–300 BPM
 × 24). Global/project tempo only — does **not** own track scale (**TSPD**
@@ -153,11 +153,14 @@ gates → MOP-226 catalog-gate honesty):** parked draft
 remapper sites. USB smoke **PASS**
 ([MOP-205](#tempo-lfo-usb-smoke-mop-205)); ColdFire `cycles.static`
 **624** + qualification recipe hooked
-([MOP-213](#tempo-lfo-tip-publish-gates-mop-213)). Measured / WAV /
-`tests.qualification` place / catalog still **SHUT** — current stamp
-[MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226). No Accept /
+([MOP-213](#tempo-lfo-tip-publish-gates-mop-213)). Audible Keep-safe Undo
++ Keep Accept protocols tip-ready
+([MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250)); measured / WAV result
+/ Keep / `tests.qualification` place / catalog still **SHUT** — current
+stamp [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250). No Accept invent /
 force-list. Do not invent Proven. See also
-[MOP-204](#tempo-lfo-tip-scaffold-mop-204).
+[MOP-204](#tempo-lfo-tip-scaffold-mop-204) /
+[MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226).
 
 MOP-65: `swing-lfo` and `track-speed-lfo` store handlers used illegal
 ColdFire `move.b #1,(%a0,%d0.l)` (assembler `operands mismatch`). Both now
@@ -784,7 +787,7 @@ current [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 | 7 | PHAS | **audibleProven** (onset Δ +707; peaks near-null) | **SHUT** ([MOP-83](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md); claim [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) ([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126)); trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132); handoffs [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) / [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) |
 | 8 | SPOS | **audibleProven** (onset Δ −254; peaks near-null; jump-colour gap; Detour-on-twin) | **SHUT** ([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); claim [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); measured/load [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); handoffs [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) / [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
 | 9 | PROB | USB ran — **dead-end honestNull** ([MOP-160](#queue-9-prob-undo-ran-mop-160) dig) | **SHUT** ([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md)) | [mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md) (5 fixtures; peaks never move); lineage [mop87](../sdk/drafts/trig-prob/evidence/usb-audible-mop87-2026-11-24.md) / [mop98](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md) / [#134](https://github.com/jonathanwardle1992-beep/modwerk/pull/134) |
-| — | **TEMPO** (index **39**, outside audible queue #1–#9) | USB smoke **PASS**; `cycles.static` **624**; qual hooks only — **not** audibleProven | **SHUT** ([MOP-226](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop226-2026-11-25.md)) | Smoke [mop205](../sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md) / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175); static + qual [mop213](../sdk/drafts/tempo-lfo/evidence/usb-cycles-static-mop213-2026-11-25.md) / [#183](https://github.com/jonathanwardle1992-beep/modwerk/pull/183); stamp [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226) |
+| — | **TEMPO** (index **39**, outside audible queue #1–#9) | USB smoke **PASS**; `cycles.static` **624**; audible/Keep protocols tip-ready — **not** audibleProven / not Keep | **SHUT** ([MOP-250](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop250-2026-11-25.md)) | Smoke [mop205](../sdk/drafts/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md) / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175); static + qual [mop213](../sdk/drafts/tempo-lfo/evidence/usb-cycles-static-mop213-2026-11-25.md) / [#183](https://github.com/jonathanwardle1992-beep/modwerk/pull/183); prior honesty [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226); current stamp [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250) |
 
 **MOP-226 honesty (tip-docs; TEMPO catalog-gate after mop205/213; no
 USB):** Index **39 TEMPO** is **outside** the nine audible-queue levers.
@@ -792,9 +795,10 @@ USB smoke **PASS** (SETUP TEMPO + words/BPM24) and ColdFire
 `cycles.static` **624** + qualification **recipe** hooks do **not** open
 the catalog — measured / load / stress stay **null**, audible WAV A/B and
 `tests.qualification` place stay **Open**, and `sdk/catalog.json` must
-stay **absent**. Do **not** invent Proven / force-list / Accept. Stamp:
-[MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226);
+stay **absent**. Do **not** invent Proven / force-list / Accept. Historical
+stamp: [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226);
 [`catalog-gate-mop226-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop226-2026-11-25.md).
+Current stamp: [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250).
 
 A catalog pin still needs Keep-safe Undo audible proof **and**
 owner-reviewed `tests.qualification` + migration step 6 below. On this
@@ -802,8 +806,8 @@ MOP-162 checklist, SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS / SPOS
 have the audible half only (**8/9**); #9 PROB USB ran to a **dead-end
 honestNull** ([mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md)
 — five fixtures; peaks never move) — still **not** 9/9. TEMPO (index 39)
-has smoke + static + qual hooks only — pin still **SHUT**
-([MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226)). Do not invent
+has smoke + static + qual hooks + audible/Keep protocol tips — pin still
+**SHUT** ([MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250)). Do not invent
 further audible claims from tip sheets alone, and do **not** force-list
 `sdk/catalog.json`.
 
@@ -3659,9 +3663,31 @@ twin / Accept / lifecycle. Catalog **SHUT**. Do not invent Proven.
 TEMPO sits **outside** audible queue #1–#9. Smoke + static + qual hooks
 never open the pin. Evidence:
 [`catalog-gate-mop226-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop226-2026-11-25.md)
-(supersedes mop213 gate note as the current stamp; mop213 evidence files
-remain). Hub checklist
+(historical after mop213; mop213 evidence files remain). Current stamp:
+[MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250). Hub checklist
 [MOP-113](#catalog-gate-checklist-mop-113).
+
+### Tempo LFO audible and Keep tip (MOP-250)
+
+Tip-docs only after mop205/213/226. No twin / Accept / lifecycle claimed.
+Catalog **SHUT**. Index **39** locked. Do not invent Proven.
+
+| Gate | Status |
+| --- | --- |
+| Contribute / SETUP PMTR=TEMPO (39) | Smoke **PASS** (mop205 coexist) |
+| `tm_on_store` → `PROJECT_BPM24` | Smoke **PASS** (words/BPM move) |
+| ColdFire `cycles.static` | **624** (mop213; measured/load/stress **null**) |
+| Audible WAV A/B Keep-safe Undo | **Open** — protocol tip-ready ([fixture](../sdk/drafts/tempo-lfo/evidence/next-audible-fixture-mop250-2026-11-25.md)); not run |
+| Keep of Tempo LFO / Accept | **Open** — protocol tip-ready under **Jon Accept auth only** ([protocol](../sdk/drafts/tempo-lfo/evidence/protocol-mop250-keep-usb-2026-11-25.md)); AFK must **not** `device_keep` |
+| `tests.qualification` + owner review | **Not started** — recipe hooked; object absent |
+| `sdk/catalog.json` | **Must stay absent** |
+
+Pipeline (SPOS mop245–248 / MT mop230–240): audible Undo → Keep Accept →
+reboot → cycles → qual → catalog. Stop for Jon on Accept / PC / decision.
+Evidence:
+[`publishability-gates-hub-mop250-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/publishability-gates-hub-mop250-2026-11-25.md),
+[`catalog-gate-mop250-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop250-2026-11-25.md)
+(current stamp; supersedes mop226 as the live checklist pointer).
 
 ## Migration path
 

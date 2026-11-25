@@ -72,20 +72,41 @@ Tip-docs only. No USB / Accept. Restates that USB smoke PASS + static
 Evidence:
 [`evidence/catalog-gate-mop226-2026-11-25.md`](evidence/catalog-gate-mop226-2026-11-25.md).
 Hub: [MOP-226](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226).
+Current stamp: [MOP-250](#mop-250-audible--keep-tip-25-nov-2026).
+
+### MOP-250 audible + Keep tip (25 Nov 2026)
+
+Tip-docs only. No USB dig claimed. No Accept. Catalog **SHUT**. Index
+**39** locked. Audible Keep-safe Undo protocol + Keep Accept protocol
+(Jon auth only) tip-ready. Do not invent Proven / WAV / Keep.
+
+| Gate | Result |
+| --- | --- |
+| Audible WAV fixture tip | Ready — [`next-audible-fixture-mop250-2026-11-25.md`](evidence/next-audible-fixture-mop250-2026-11-25.md) |
+| Keep Accept protocol tip | Ready under Jon auth — [`protocol-mop250-keep-usb-2026-11-25.md`](evidence/protocol-mop250-keep-usb-2026-11-25.md); AFK must **not** `device_keep` |
+| USB audible / Keep this tip | **Not run** |
+| Catalog / Proven | **SHUT** / not claimed |
+
+Evidence:
+[`evidence/publishability-gates-hub-mop250-2026-11-25.md`](evidence/publishability-gates-hub-mop250-2026-11-25.md),
+[`evidence/catalog-gate-mop250-2026-11-25.md`](evidence/catalog-gate-mop250-2026-11-25.md).
+Hub: [MOP-250](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-audible-and-keep-tip-mop-250).
 
 ### Still open (not claimed)
 
 1. Alone Undo contribute → dial max 30 (ABI check).
-2. Keep-safe Undo WAV A/B for audible tempo motion.
-3. ot_emu `cycles.measured` / cfmeter load / ≥60 s stress.
-4. Place `tests.qualification` + owner review (recipe only until then).
-5. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
+2. Keep-safe Undo WAV A/B for audible tempo motion (fixture tip-ready).
+3. Keep of Tempo LFO / Accept — needs **Jon Accept auth** (protocol tip-ready).
+4. ot_emu `cycles.measured` / cfmeter load / ≥60 s stress.
+5. Place `tests.qualification` + owner review (recipe only until then).
+6. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
 
 Catalog remains **SHUT**.
 
 ## Not tested
 
 - Audible BPM WAV A/B under LFO
+- Keep Accept / reboot persistence of Tempo LFO
 - ot_emu PC-watch / cfmeter load / stress
 - MIDI LFO / MIDI clock interaction while TEMPO is driven
 - Coexistence with TSPD on the same remix (conflict-listed until base

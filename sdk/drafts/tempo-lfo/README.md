@@ -16,12 +16,14 @@ contribute `after_store` → `tm_on_store` into stock `PROJECT_BPM24`
 `ev_audio_step` remapper sites.
 
 **Catalog SHUT.** No Accept / force-list `sdk/catalog.json`. USB smoke
-PASS (MOP-205); static cycles **624** (MOP-213); measured / WAV /
+PASS (MOP-205); static cycles **624** (MOP-213); audible Undo + Keep-auth
+protocols tip-ready (MOP-250); measured / WAV result / Keep /
 `tests.qualification` place open. Do not invent Proven. Checklist:
 [MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 gates [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213);
-catalog honesty [MOP-226](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226)
-/[`evidence/catalog-gate-mop226-2026-11-25.md`](evidence/catalog-gate-mop226-2026-11-25.md).
+current stamp [MOP-250](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-audible-and-keep-tip-mop-250)
+/[`evidence/catalog-gate-mop250-2026-11-25.md`](evidence/catalog-gate-mop250-2026-11-25.md);
+audible fixture [`evidence/next-audible-fixture-mop250-2026-11-25.md`](evidence/next-audible-fixture-mop250-2026-11-25.md).
 Release notes: [CHANGELOG.md](CHANGELOG.md). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
@@ -108,4 +110,7 @@ stock bytes). No Elektron firmware or extracted tables are included.
 
 SETUP PMTR=TEMPO panel PNG retained from mop205 (store media); not OCR'd
 as Proven. The module makes no sound of its own; it only moves tempo.
-Audible WAV A/B remains open.
+Audible WAV A/B remains open — Keep-safe Undo fixture tip-ready
+([MOP-250](evidence/next-audible-fixture-mop250-2026-11-25.md)). Keep
+Accept needs Jon auth
+([protocol](evidence/protocol-mop250-keep-usb-2026-11-25.md)).
