@@ -527,6 +527,8 @@ jump-colour USB Open
 [MOP-199](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-open-mop-199);
 jump-colour tip dig (fixture stall)
 [MOP-200](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-tip-dig-mop-200);
+jump-colour USB fixture Open (`sp_len=0` → remapper follow)
+[MOP-201](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-fixture-open-mop-201);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

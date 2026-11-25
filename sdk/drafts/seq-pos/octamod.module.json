@@ -127,7 +127,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-200: jump-colour tip dig — remapper path OK (PM40→SPOS50 sp_map); no clear code fix; fixture stall after mop199 C≈D Open. MOP-197: tests.qualification placed after toast Proven + memory tip-wired 908. Cycles 752/4790; SETUP+toast PNGs. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
+    "summary": "MOP-201: jump-colour USB fixture Open — sp_len=0 (init default never on USB BSS) → remapper follow; C≈D envCorr≈1; toast 127 bound/0 partial. MOP-200 tip stall + mop199 C≈D. Catalog SHUT (jump-colour Open; drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [

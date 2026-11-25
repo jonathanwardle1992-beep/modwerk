@@ -3,6 +3,16 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-201)
+
+- Keep-safe USB engineered jump-colour fixture after mop200 tip stall: tip
+  twin tip remapper + tip dual; TRIG1 vs TRIG16 LEVEL/filter locks;
+  toast-bind `T1 SPOS 127` bound / `0` partial; peek `sp_len[0]=0` (USB BSS
+  never got init default 16 → `sp_map` follows stock); WAV C≈D envCorr
+  **0.99977** — jump-colour still **Open**. Undo `[]`; no Accept; catalog
+  **SHUT**. ASK JON PC. Hub MOP-201; evidence
+  `usb-jump-colour-open-mop201-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-200)
 
 - Tip dig after mop199 USB Open (C≈D envCorr ≈1; words moved): remapper path
@@ -12,6 +22,7 @@ added when the module is catalog-listed.
   fixture: engineered distinct steps 0 vs len−1, toast-bind `Tn SPOS 0` /
   `127`, peek `sp_len`. Hub MOP-200; evidence
   `jump-colour-tip-dig-mop200-2026-11-25.md`. No twin / Accept / force-list.
+  Later USB mop201 peeked `sp_len=0`.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-199)
 

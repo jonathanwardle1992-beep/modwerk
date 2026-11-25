@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-201 jump-colour USB fixture dig (Open)
+
+Keep tip24. Tip twin tip remapper + tip dual. Engineered TRIG1 vs TRIG16
+LEVEL/filter locks; toast-bind `T1 SPOS 127` OK / `0` partial; peek
+`sp_len[0]=**0**` (init default 16 never applied on USB BSS) → `sp_map`
+`.follow` stock playhead; WAV C≈D (envCorr **0.99977**). Jump-colour still
+**Open**. Undo `[]`. No Accept. Catalog **SHUT**. ASK JON PC. Evidence:
+[`evidence/usb-jump-colour-open-mop201-2026-11-25.md`](evidence/usb-jump-colour-open-mop201-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-fixture-open-mop-201).
+
 ### MOP-200 jump-colour tip dig (stall + next USB)
 
 Tip-only after mop199 C≈D Open: remapper path Play Modes 40 → SPOS 50
@@ -10,7 +21,8 @@ toast `Tn SPOS 0` / `127`; peek `sp_len`. Evidence:
 [`evidence/jump-colour-tip-dig-mop200-2026-11-25.md`](evidence/jump-colour-tip-dig-mop200-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-tip-dig-mop-200).
-**No twin / Accept / force-list**; no invented Proven.
+**No twin / Accept / force-list**; no invented Proven. Later USB
+[MOP-201](#mop-201-jump-colour-usb-fixture-dig-open) peeked `sp_len=0`.
 
 ### MOP-199 jump-colour USB dig (Open)
 
