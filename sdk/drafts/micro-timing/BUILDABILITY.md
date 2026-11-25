@@ -44,5 +44,7 @@ npm run modules:check -- --base origin/main
 `verify.py` only prints readiness notes; it is not a behavioural pass.
 `evidence/performance.json` has **static** ColdFire cycles from an object
 dump (MOP-214); `measured` / load / stress stay null until ot_emu /
-cfmeter on a host with a private package. Catalog stays **SHUT** —
-see [`evidence/catalog-gate-mop225-2026-11-25.md`](evidence/catalog-gate-mop225-2026-11-25.md).
+cfmeter on a host with a private package
+([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md)).
+Keep of this package stays **Open** (Undo ≠ Keep). Catalog stays **SHUT** —
+see [`evidence/keep-publish-gate-mop228-2026-11-25.md`](evidence/keep-publish-gate-mop228-2026-11-25.md).

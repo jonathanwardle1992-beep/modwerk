@@ -4,7 +4,11 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
-| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT** after LEVEL+Shape PASS / MIDI Open / static |
+| `keep-publish-gate-mop228-2026-11-25.md` | MOP-228: Keep vs Proven / Open; what Keep of this package requires |
+| `protocol-mop228-keep-usb-2026-11-25.md` | Authorized Keep / `device_keep` USB protocol (not AFK Undo) |
+| `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |
+| `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 |
+| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep step → mop228 |
 | `performance.json` | ColdFire `schema: 1` — **static 12720** (MOP-214); measured / load / stress still null |
 | `cycles-static-mop214-2026-11-25.md` | MOP-214 object-dump LEVEL walk + honest ot_emu/cfmeter stall |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
@@ -31,7 +35,10 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 explains private package rebuild and why there is no `runtime.json`
 (Detour-only CF_PATCH). Catalog-gate honesty (MOP-225): LEVEL+Shape LCD
 **PASS**; audio + MIDI stock MICRO TIMING open **PASS**; field 0 vs 2
-**PASS** (mop222); `cycles.static` filled; measured/load/stress / Keep /
-`tests.qualification` still block promotion. Never force-list
+**PASS** (mop222); `cycles.static` filled. Keep publish gate (MOP-228):
+Keep of this package / measured / `tests.qualification` still block
+promotion — Undo digs are **not** Keep. Never force-list
 `sdk/catalog.json`. See
+[`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
+and
 [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md).

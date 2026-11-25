@@ -601,15 +601,17 @@ from private MICRO T card iterations (pass on MICRO T9,
 `53a3e55d…` (MOP-25) showed mid-trial MICRO T / `MT1:ON GRID` on a twin;
 LEVEL ±offset PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B
 MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220);
-`cycles.static` **12720** (MOP-214); MIDI stock / field 0 vs 2 still open —
-tip sheet
-[`sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)
-(MOP-221; Undo-only; MIDI home must not already be MIDI NOTE; GRID
-RECORDING + hold written TRIG + LEFT=`0x34`/RIGHT=`0x21` — bare hold is
-SRC FLEX / MIDI NOTE; LEFT without REC opens ARR; keep MIDI mode). Catalog
-stays **SHUT** —
+`cycles.static` **12720** (MOP-214); MIDI stock open + field 0 vs 2 **PASS**
+(MOP-222; tip
+[`protocol-mop221-midi-stock-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)
+— MIDI home must not already be MIDI NOTE; GRID RECORDING + hold written
+TRIG + LEFT=`0x34`/RIGHT=`0x21`; bare hold is SRC FLEX / MIDI NOTE; LEFT
+without REC opens ARR). Keep of this package still **Open** (Undo ≠ Keep) —
+[`keep-publish-gate-mop228-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md)
+(authorized `device_keep` only; never Accept during Keep-safe Undo AFK).
+Catalog stays **SHUT** —
 [`catalog-gate-mop225-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md)
-(MOP-225; no Accept / force-list).
+(no Accept / force-list).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles
