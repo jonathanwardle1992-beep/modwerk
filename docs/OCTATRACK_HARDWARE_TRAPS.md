@@ -517,6 +517,10 @@ measured memory **372** sharedBytes
 [MOP-192](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
 hub sync after memory measure
 [MOP-193](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193);
+toast USB Proven
+[MOP-196](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196);
+`tests.qualification` place
+[MOP-197](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

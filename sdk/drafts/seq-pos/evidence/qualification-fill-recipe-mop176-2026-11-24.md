@@ -178,7 +178,7 @@ UI contract:
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md) / #153; T1 unique **33**; mop169 stall cited) |
-| `tests.qualification` + owner review | **Owner fill (example)** — [mop191](qualification-owner-fill-mop191-2026-11-24.md) + memory [mop192](qualification-memory-mop192-2026-11-24.md); stub [mop186](qualification-fill-mop186-2026-11-24.md); outline [mop168](qualification-fill-path-mop168-2026-11-24.md); **recipe this sheet**; object **absent** pending toast (§G) |
+| `tests.qualification` + owner review | **Placed** — [mop197](qualification-place-mop197-2026-11-25.md); owner fill [mop191](qualification-owner-fill-mop191-2026-11-24.md) + memory [mop192](qualification-memory-mop192-2026-11-24.md); toast [mop196](usb-toasts-prove-mop196-2026-11-25.md); stub [mop186](qualification-fill-mop186-2026-11-24.md); **recipe this sheet** |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md) / #152); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) |
 | FUNC+TRACK toast pages | **Open/miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md) + [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) (no publication toast PNGs) |

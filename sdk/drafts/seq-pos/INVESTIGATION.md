@@ -117,23 +117,17 @@ That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
-`tests.qualification` in the manifest — mop191 **Owner fill (example)** +
-mop192 memory then mop195 re-count **908** after toast wire
-(`evidence/qualification-owner-fill-mop191-2026-11-24.md` /
-`evidence/qualification-memory-mop192-2026-11-24.md` /
-`evidence/toast-tip-wire-mop195-2026-11-25.md`; cycles + functional +
-memory; object absent pending USB toast re-prove mop176 §G; stub mop186);
-fill path tip MOP-168 / recipe MOP-176. ColdFire cycles **Filled (emulator)**
-(`static`/`measured` **752** mop178/mop179; load 287.8/287.8; stress
-**Proven REACHED** mop181 /#152). Play Modes Detours → `runtime.json`
-**Proven** mop188 tip + mop189 USB
-(`evidence/playmodes-runtime-mop188-2026-11-24.md` /
-`evidence/usb-playmodes-dual-mop189-2026-11-24.md`; Play Modes 0.2.1 +
-owner approval; published 0.1.1 `.mwrm` still Detours / `lagsBehind`;
-recipe mop183). SETUP PMTR=SPOS label **Proven** mop172; toast tip wire
-**Landed** mop195; USB pages **re-prove pending** (mop175 + mop185;
-mop194 stall). See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin
-without Screen Off softs UP+NO until Keep returns (MOP-76).
+`tests.qualification` in the manifest — **Placed** mop197 after toast
+USB **Proven** mop196 + memory tip-wired **908** (mop192 **372** lineage)
+(`evidence/qualification-place-mop197-2026-11-25.md`; recipe mop176 §G).
+ColdFire cycles **Filled (emulator)** (`static`/`measured` **752**
+mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181 /#152).
+Play Modes Detours → `runtime.json` **Proven** mop188 tip + mop189 USB
+(published 0.1.1 `.mwrm` still Detours / `lagsBehind`). SETUP PMTR=SPOS
+label **Proven** mop172; FUNC+TRACK toast USB **Proven** mop196. Catalog
+still **SHUT** (jump-colour gap; drafts-only). See
+`evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
+UP+NO until Keep returns (MOP-76).
 
 ## Play Modes site conflict (MOP-92)
 
@@ -155,13 +149,11 @@ no behaviour change in this tip.
 
 ## Still to measure (**fill**)
 
-- Place `tests.qualification` in the manifest before any catalog pin
-  (mop191/192 owner-filled example — cycles + functional + memory **372**;
-  object absent pending toast mop176 §G; audible half already landed:
-  mop157); fill path tip MOP-168
-  (`evidence/qualification-fill-path-mop168-2026-11-24.md`); recipe MOP-176
-  / stub mop186 / owner fill mop191 / memory mop192; cycles **Filled**
-  (mop178/179/181; recipe mop170); audible protocol tip retained in
+- Catalog pin / jump-colour proof before any `sdk/catalog.json` force-list
+  (`tests.qualification` already **Placed** mop197 — cycles + functional +
+  memory tip-wired **908**; toast Proven mop196; audible half mop157);
+  fill path tip MOP-168 / recipe MOP-176; cycles **Filled**
+  (mop178/179/181); audible protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
   force-list.
 - Keep-safe Undo dual-install **words-move** of Play Modes + SPOS on
@@ -172,12 +164,12 @@ no behaviour change in this tip.
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
   `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-193.
-- FUNC+TRACK toast USB pages (SETUP Proven mop172; tip wire mop195;
-  USB miss mop175/185; mop194 stall) — USB re-prove pending; recipe tip
-  MOP-171 (`evidence/setup-pmtr-provenance-plan-mop171-2026-11-24.md`).
+- ~~FUNC+TRACK toast USB pages~~ — **Proven** mop196 after tip wire mop195
+  (SETUP Proven mop172; prior miss/stall mop175/185/194 cited).
 - Published standalone Play Modes 0.1.1 `.mwrm` still Detours
   (`lagsBehind` 0.2.1) after tip-recipe `runtime.json` land + USB dual
   **Proven** (mop188 / mop189; recipe mop183).
+- Jump-colour under address mode — still **Open** (mop157 peaks near-null).
 
 ## Open questions
 
