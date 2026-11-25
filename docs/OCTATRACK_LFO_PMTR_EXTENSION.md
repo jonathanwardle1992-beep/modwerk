@@ -3677,8 +3677,8 @@ Catalog **SHUT**. Index **39** locked. Do not invent Proven.
 | Contribute / SETUP PMTR=TEMPO (39) | Smoke **PASS** (mop205 coexist) |
 | `tm_on_store` → `PROJECT_BPM24` | Smoke **PASS** (words/BPM move) |
 | ColdFire `cycles.static` | **624** (mop213; measured/load/stress **null**) |
-| Audible WAV A/B Keep-safe Undo | **Open** — fixture tip-ready; USB dig **parked** mid-twin ([mop251](../sdk/drafts/tempo-lfo/evidence/usb-park-mop251-2026-11-25.md)); no WAV claim |
-| Keep of Tempo LFO / Accept | **Open** — Jon Accept auth **recorded** 25 Nov ([protocol](../sdk/drafts/tempo-lfo/evidence/protocol-mop250-keep-usb-2026-11-25.md)); Keep **not** run (parked before audible PASS) |
+| Audible WAV A/B Keep-safe Undo | **Proven** — [mop252](../sdk/drafts/tempo-lfo/evidence/usb-audible-mop252-2026-11-25.md) onset Δ **+764**; Undo `[]` |
+| Keep of Tempo LFO / Accept | **Open** — Accept auth held ([protocol](../sdk/drafts/tempo-lfo/evidence/protocol-mop250-keep-usb-2026-11-25.md)); **ASK JON PC** to tip24 before Accept (twin still on RAM) |
 | `tests.qualification` + owner review | **Not started** — recipe hooked; object absent |
 | `sdk/catalog.json` | **Must stay absent** |
 

@@ -15,6 +15,7 @@ measured cycles, audible destination, or SETUP OCR Proven.
 | `next-audible-fixture-mop250-2026-11-25.md` | Keep-safe Undo audible WAV protocol (tip-only; USB still Open) |
 | `protocol-mop250-keep-usb-2026-11-25.md` | Keep Accept USB protocol — Jon auth recorded 25 Nov; Keep **not** run (parked) |
 | `usb-park-mop251-2026-11-25.md` | MOP-251 USB dig parked mid-twin (base update STOP); no WAV / Keep claim |
+| `usb-audible-mop252-2026-11-25.md` | MOP-252 Keep-safe Undo audibleProven (onset Δ +764); Undo `[]`; Keep pending Jon PC |
 | `publishability-gates-hub-mop250-2026-11-25.md` | Honest Open/Proven inventory + next lever |
 | `usb-smoke-mop205-2026-11-25.md` | Keep-safe SETUP TEMPO + BPM24/words smoke (Undo `[]`) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
@@ -40,3 +41,7 @@ locked. Current stamp `catalog-gate-mop250-2026-11-25.md`.
 updated the Modwerk base. Accept auth for TEMPO Keep was given in-session
 but **not** used. No WAV A/B, no Undo leave claim, no Keep PASS. Catalog
 still **SHUT**. Resume only when Jon says the unit is free.
+
+**MOP-252:** Keep-safe Undo audible **PASS** (onset Δ **+764**; Undo `[]`).
+Keep of Tempo LFO deferred — twin on RAM; **ASK JON PC** to restore tip24
+before Accept. Catalog still **SHUT**.

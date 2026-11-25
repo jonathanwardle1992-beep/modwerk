@@ -12,8 +12,8 @@ Index **39 TEMPO** locked. Pattern: SPOS mop245–248 / MT mop230–240
 | USB smoke SETUP + words/BPM24 | **Proven** (smoke) | mop205 / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175) — not audible |
 | ColdFire `cycles.static` | **Proven** (static) | mop213 — **624**; measured/load/stress **null** |
 | Catalog-gate honesty stamp | **Documented** | mop226 / [#191](https://github.com/jonathanwardle1992-beep/modwerk/pull/191) |
-| Audible WAV A/B Keep-safe Undo | **Open** | fixture [mop250](next-audible-fixture-mop250-2026-11-25.md); USB dig **parked** mid-twin [mop251](usb-park-mop251-2026-11-25.md) — no WAV claim |
-| Keep of Tempo LFO / Accept | **Open** | protocol [mop250](protocol-mop250-keep-usb-2026-11-25.md); Jon Accept auth **recorded** 25 Nov — Keep **not** run (parked before audible PASS) |
+| Audible WAV A/B Keep-safe Undo | **Proven** | [mop252](usb-audible-mop252-2026-11-25.md) — onset Δ **+764**; Undo `[]` |
+| Keep of Tempo LFO / Accept | **Open** | protocol [mop250](protocol-mop250-keep-usb-2026-11-25.md); Accept auth held — **ASK JON PC** first (twin on RAM; Keep on tip24 only) |
 | Reboot persistence after Keep | **Open** | after authorized Keep |
 | `cycles.measured` / load / stress | **Open** (null) | [plan](cycles-performance-plan-mop213-2026-11-25.md) |
 | `tests.qualification` place + owner review | **Open** (absent) | [recipe](qualification-fill-recipe-mop213-2026-11-25.md) |
@@ -42,9 +42,9 @@ Accept auth for TEMPO Keep was given in that session but unused.
 
 ## Next actionable lever
 
-1. **Jon says unit free** → resume Keep-safe Undo audible WAV A/B (fixture).
-2. After audible PASS → Keep per protocol (reconfirm Accept if needed).
-3. **ASK JON PC** after Keep → reboot persistence → measured → qual →
-   catalog (separate auth).
+1. **ASK JON PC** — restore tip24 after mop252 twin Undo (required before Keep).
+2. Keep Tempo LFO on tip24 (Accept auth held; self-test → Accept; add-only).
+3. **ASK JON PC** again → reboot persistence → measured → qual → catalog
+   (separate auth).
 
-Stop for Jon on unit-busy / PC / decision. Do not invent catalog.
+Stop for Jon on PC / decision. Do not invent catalog.
