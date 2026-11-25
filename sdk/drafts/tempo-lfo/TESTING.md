@@ -63,6 +63,16 @@ Evidence:
 [`evidence/catalog-gate-mop213-2026-11-25.md`](evidence/catalog-gate-mop213-2026-11-25.md).
 Hub: [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213).
 
+### MOP-226 catalog-gate honesty (25 Nov 2026)
+
+Tip-docs only. No USB / Accept. Restates that USB smoke PASS + static
+**624** + qual hooks do **not** open the catalog — measured / WAV /
+`tests.qualification` place / pin still **SHUT**. Do not invent Proven.
+
+Evidence:
+[`evidence/catalog-gate-mop226-2026-11-25.md`](evidence/catalog-gate-mop226-2026-11-25.md).
+Hub: [MOP-226](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226).
+
 ### Still open (not claimed)
 
 1. Alone Undo contribute → dial max 30 (ABI check).

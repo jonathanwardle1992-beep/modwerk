@@ -20,7 +20,8 @@ PASS (MOP-205); static cycles **624** (MOP-213); measured / WAV /
 `tests.qualification` place open. Do not invent Proven. Checklist:
 [MOP-113](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 gates [MOP-213](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213);
-catalog note [`evidence/catalog-gate-mop213-2026-11-25.md`](evidence/catalog-gate-mop213-2026-11-25.md).
+catalog honesty [MOP-226](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226)
+/[`evidence/catalog-gate-mop226-2026-11-25.md`](evidence/catalog-gate-mop226-2026-11-25.md).
 Release notes: [CHANGELOG.md](CHANGELOG.md). See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
@@ -87,7 +88,8 @@ by other drafts).
 - Does **not** write track scale (`tr+0x51`); that remains **TSPD**.
 - Does **not** detour `ev_audio_step` / Play Modes / SPOS.
 - USB smoke PASS (MOP-205). Static cycles **624** (MOP-213); measured /
-  audible WAV / qualification place **open**. Catalog pin **SHUT**.
+  audible WAV / qualification place **open**. Catalog pin **SHUT**
+  ([MOP-226](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226)).
 
 ## Tests and measurements
 

@@ -23,6 +23,9 @@ USB smoke is not a catalog pin. Static cycles are not measured Proven.
 Do not force-list. Hub checklist:
 [MOP-113](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 publish gates [MOP-213](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-tip-publish-gates-mop-213).
+Current catalog-gate honesty stamp:
+[MOP-226](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-226)
+/[catalog-gate-mop226-2026-11-25.md](catalog-gate-mop226-2026-11-25.md).
 
 ## Shared session traps (still required)
 
