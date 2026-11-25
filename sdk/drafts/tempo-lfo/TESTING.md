@@ -25,26 +25,40 @@ npm run drafts:park-check
 
 ## Hardware and audio quality
 
-### Untested — MOP-204 tip scaffold (25 Nov 2026)
+### MOP-205 USB smoke — SETUP TEMPO + BPM24/words (25 Nov 2026 Europe/London)
 
-No USB twin, Accept, Keep, or audible WAV in this pass. Planned later
-(not claimed):
+Keep tip24. Twin `775d9322…`. Private tip-matched package
+`643b46c3…` + coexist MWMS (PROB…TEMPO). Undo only. **No Accept.**
 
-1. Alone Undo contribute → dial max 30 (planned dest 39; same alone-dial
-   ABI as peers).
-2. Coexist MWMS so dial can reach **39**; peeks on `tm_bpm_w` +
-   `PROJECT_BPM24`.
-3. Keep-safe Undo WAV A/B for audible tempo motion.
-4. Measured cycles / `tests.qualification` before any catalog pin.
+| Gate | Result |
+| --- | --- |
+| Dial max | **39** |
+| SETUP PMTR → TEMPO | **39** |
+| Dest `wordsPtr` / `afterStore` | live |
+| PLAY `tm_bpm_w` T1 high unique | **16** (`0…63`) |
+| PLAY `PROJECT_BPM24` unique | **25** (`720…3912` ≈ 30…163 BPM) |
+| Undo | **`[]`** |
+| Catalog / Proven / WAV / cycles | **SHUT** / not claimed |
+
+Evidence: [`evidence/usb-smoke-mop205-2026-11-25.md`](evidence/usb-smoke-mop205-2026-11-25.md).
+Fixture note: first PLAY-only pass was flat unique=1; mop184-shaped
+LFO-page max + mid-PLAY wiggle moved words/BPM. `holdTrial` emptied
+inventory mid-dig — leave trial active until Undo leave.
+
+### Still open (not claimed)
+
+1. Alone Undo contribute → dial max 30 (ABI check).
+2. Keep-safe Undo WAV A/B for audible tempo motion.
+3. Measured cycles / `tests.qualification` before any catalog pin.
+4. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
 
 Catalog remains **SHUT**.
 
 ## Not tested
 
-- USB package build / twin Undo / Keep
-- SETUP LCD glyph for TEMPO at index 39
-- Audible BPM motion under LFO
+- Audible BPM WAV A/B under LFO
 - ot_emu / cfmeter cycles
 - MIDI LFO / MIDI clock interaction while TEMPO is driven
 - Coexistence with TSPD on the same remix (conflict-listed until base
   table + `modules:compat`)
+- Catalog pin / Accept / Proven

@@ -16,3 +16,10 @@ listed in `sdk/catalog.json`.
 - Peer LFO drafts list `tempo-lfo` in `compatibility.conflicts`;
   `drafts:park-check` includes the draft; hub
   `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` notes the index.
+
+### Docs / evidence note — MOP-205 USB smoke (same version, 25 Nov 2026)
+
+- Keep-safe Undo twin smoke: tip package `643b46c3…`, coexist dial **39**,
+  SETUP TEMPO, PLAY `tm_bpm_w` / `PROJECT_BPM24` moved; Undo `[]`.
+- Catalog still **SHUT**. Not Proven / WAV / cycles. Evidence
+  `evidence/usb-smoke-mop205-2026-11-25.md`.
