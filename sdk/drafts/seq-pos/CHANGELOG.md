@@ -3,6 +3,18 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-243)
+
+- Tip-docs hub honesty after Jon owner waive of jump-colour publish gate:
+  jump-colour **Unproven/waived** (not Proven; mop219 Open fixture
+  retained; cite mop227/mop242 decision path); remapper+words-move /
+  stress / SETUP / Play Modes / memory **944** / toast / `sp_len` /
+  `tests.qualification` Placed unchanged; remaining Keep / qual / catalog
+  pin path honest; catalog still **SHUT** until Keep/qual/pin authorized
+  separately; tip-only; no new USB fixture; no Accept / Proven invent.
+  Hub MOP-243; evidence
+  `publishability-gates-hub-mop243-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-242)
 
 - Tip-docs hub honesty after MT distraction: restate publishability gates
@@ -16,7 +28,9 @@ added when the module is catalog-listed.
   **no** tip-named next USB lever — tip default **park**; Jon decision for
   waive / authorize distinct sample / authorize new named protocol. No
   twin / Accept / force-list; no invented Proven. Hub MOP-242; evidence
-  `publishability-gates-hub-mop242-2026-11-25.md`.
+  `publishability-gates-hub-mop242-2026-11-25.md`. Historical; current
+  checklist MOP-243.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-241)
 
 - Tip-docs closeout honesty: octamod / qualification.example no longer claim

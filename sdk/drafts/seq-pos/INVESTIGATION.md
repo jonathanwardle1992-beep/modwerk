@@ -113,7 +113,7 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-242). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-243). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
@@ -126,15 +126,15 @@ mop178/mop179; load 287.8/287.8; stress **Proven REACHED** mop181 /#152).
 Play Modes Detours → `runtime.json` **Proven** mop188 tip + mop189 USB
 (published 0.1.1 `.mwrm` still Detours / `lagsBehind`). SETUP PMTR=SPOS
 label **Proven** mop172; FUNC+TRACK toast USB **Proven** mop196; `sp_len`
-default **16** **Proven** mop202/203. Catalog still **SHUT** (jump-colour
-gap; mop219 SLICE/STRT S0≈S15 `slice-strt-mute-isolation` — mop223 protocol
+default **16** **Proven** mop202/203. Catalog still **SHUT** — jump-colour
+**Unproven/waived** (mop243 owner waive; not Proven; mop219 SLICE/STRT
+S0≈S15 `slice-strt-mute-isolation` Open fixture retained — mop223 protocol
 **consumed**; mop211 S0≈S15 abort C/D; mop216 `shared-Flex-attr-lock`
 dead-end; mop203 toast+len OK / C≈D; mop209 SAMPLE/PTCH tip cited; mop209
-remapper-colour **not** reached; hub honesty mop242 after MT distraction —
-same as mop227; tip default **park**; Jon decision for waive / authorize;
-drafts-only). See
-`evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off softs
-UP+NO until Keep returns (MOP-76).
+remapper-colour **not** reached; mop227/mop242 decision path); remaining
+Keep / qual / catalog pin need **separate** Jon authorization; drafts-only.
+See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off
+softs UP+NO until Keep returns (MOP-76).
 
 ## Play Modes site conflict (MOP-92)
 
@@ -156,13 +156,13 @@ no behaviour change in this tip.
 
 ## Still to measure (**fill**)
 
-- Catalog pin / jump-colour proof before any `sdk/catalog.json` force-list
+- Catalog pin / Keep / qual before any `sdk/catalog.json` force-list
   (`tests.qualification` already **Placed** mop197 — cycles + functional +
   memory tip-wired **944** mop202; toast Proven mop196; audible half mop157;
-  mop202 `sp_len` init + mop203 USB re-prove still C≈D; mop211 S0≈S15;
-  mop216 `shared-Flex-attr-lock`; mop223 SLICE/STRT protocol **consumed** by
-  mop219 S0≈S15 — **no** tip-named next USB dig; tip default **park**;
-  Jon decision for waive / authorize — see mop242);
+  jump-colour **Unproven/waived** mop243 — mop219 Open fixture retained;
+  mop216 `shared-Flex-attr-lock`; mop223 protocol **consumed**; **no** tip-
+  named next USB dig; Keep / qual / pin still need separate Jon auth — see
+  mop243);
   fill path tip MOP-168 / recipe MOP-176; cycles **Filled**
   (mop178/179/181); audible protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no
