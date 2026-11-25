@@ -22,7 +22,7 @@ measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
-`lagsBehind`); jump-colour still **Open** — mop203 `sp_len=16` + toast bound / C≈D; mop209 SAMPLE/PTCH stronger fixture tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig
+`lagsBehind`); jump-colour still **Open** — mop211 S0≈S15 abort C/D; mop216 `shared-Flex-attr-lock` dead-end + SLICE/STRT exit; mop203 `sp_len=16` + toast bound / C≈D; mop209 SAMPLE/PTCH tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig
 stall);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
@@ -76,7 +76,11 @@ prior [MOP-182](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishabilit
 [MOP-197](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
 [MOP-198](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198);
 jump-colour stronger fixture tip
-[MOP-209](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209).
+[MOP-209](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-stronger-fixture-tip-mop-209);
+jump-colour PTCH mute-isolation Open
+[MOP-211](evidence/usb-jump-colour-open-mop211-2026-11-25.md);
+jump-colour fixture dead-end tip
+[MOP-216](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

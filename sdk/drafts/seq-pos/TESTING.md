@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-216 jump-colour fixture dead-end tip (Open)
+
+Tip-only after mop211 mute-isolation **S0≈S15** (C/D aborted): declare
+dead-end class **`shared-Flex-attr-lock`** (LEVEL/filter + PTCH on shared
+Flex one-shot exhausted; Flex SAMPLE track-level). mop209 remapper-colour
+dead-end (S0≠S15 then C≈D) **not** reached. One concrete next USB lever:
+**SLICE** first vs last (or STRT min vs max) on a multi-slice / long
+sample. Jump-colour still **Open**; catalog **SHUT**. Evidence:
+[`evidence/jump-colour-deadend-tip-mop216-2026-11-25.md`](evidence/jump-colour-deadend-tip-mop216-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216).
+**No twin / Accept / force-list**; no invented Proven.
+
 ### MOP-211 jump-colour SAMPLE/PTCH USB (Open fixture)
 
 Keep tip24. Tip twin + tip remapper/`97de37e6…`; dial-max **37** (audio
@@ -8,6 +21,7 @@ stock mute-isolation **S0≈S15** (envCorr **0.99999**) → abort before
 SPOS C/D per mop209. Jump-colour still **Open** (fixture); remapper OK.
 Undo `[]`. No Accept. Catalog **SHUT**. ASK JON PC. Evidence:
 [`evidence/usb-jump-colour-open-mop211-2026-11-25.md`](evidence/usb-jump-colour-open-mop211-2026-11-25.md).
+Dead-end tip: [MOP-216](#mop-216-jump-colour-fixture-dead-end-tip-open).
 
 ### MOP-209 jump-colour stronger fixture tip (Open)
 
