@@ -1,4 +1,4 @@
-# USB hardware — MOP-245 Keep of Seq Pos Accept PASS (inventory)
+# USB hardware — MOP-245 Keep of Seq Pos Accept PASS (+ reboot MOP-247)
 
 Europe/London · 25 November 2026. Authorized Keep dig after tip
 [`protocol-mop244-keep-usb-2026-11-25.md`](protocol-mop244-keep-usb-2026-11-25.md)
@@ -35,6 +35,25 @@ Catalog **SHUT**. Jump-colour remains **Unproven/waived** (mop243 / #211).
 | Companions lost | **none** |
 | Mute Modes / Screen Off / Micro Timing | **present** |
 
+## Post-reboot (Jon PC done · MOP-247 · Europe/London ~20:32)
+
+Bridge restarted after PC (I/O err → new bridge on 47811). Re-IDENTIFY +
+inventory (mop244 protocol step 7 / MT mop230-reboot pattern):
+
+| Field | Result |
+| --- | --- |
+| Base | tip24 `eb6679620d0c9ed7…` (**PASS**) |
+| Inventory count | **26** |
+| Seq Pos | **present** (`SEQ POS`; module `f7bb3258`) |
+| Mute Modes / Screen Off / Micro Timing | **present** |
+| Companions lost | **none** |
+| Reboot persistence | **PASS** |
+
+Honest limit: SETUP PMTR / FUNC+TRACK toast reachability not re-checked
+this pass (optional in ask-Jon). Persistence Proven here is **inventory
+survival across physical reboot** on tip24 — package Keep ≠ DRAM Enable /
+SPOS address-mode survival (0.1.0 expected gap).
+
 ## Verdict
 
 | Gate | Result |
@@ -42,27 +61,28 @@ Catalog **SHUT**. Jump-colour remains **Unproven/waived** (mop243 / #211).
 | Tip24 baseline confirm | **PASS** |
 | Self-test before Keep | **PASS** |
 | Keep Accept (inventory + save) | **PASS** |
-| Physical reboot persistence | **PENDING** — ASK JON power-cycle; do **not** invent |
+| Physical reboot persistence | **PASS** (post-PC tip24 + SEQ POS still in inv; mop247) |
 | Catalog pin | **SHUT** (pin-bound qual review still Open) |
+| Jump-colour | **Unproven/waived** (mop243) — not re-opened |
 
-Honest: Keep of Seq Pos is **inventory/card-save Proven** for this
-tip-matched package on tip24. Reboot persistence is a **separate** mop244
-step and remains **unverified** until Jon PC + post-PC inventory.
-DRAM-only Enable/SPOS address-mode state may clear on reboot (0.1.0
-limit) — that is not a substitute for package Keep evidence.
+Honest: Keep of Seq Pos is **inventory/card-save Proven** and
+**reboot-persistence Proven** for this tip-matched package on tip24.
+Qual pin-bound review / catalog pin remain **Open**. Jump-colour stays
+**Unproven/waived**.
 
 ## Leave
 
-Unit left on tip24 with Seq Pos Kept. **ASK JON power-cycle** to
-qualify reboot persistence. Do not invent Proven for reboot / catalog.
+Unit left on tip24 with Seq Pos Kept after Jon PC. Catalog **SHUT**.
 
 ## Artifacts
 
 Private: `modwerk-builds/mop245-spos-keep-accept/publish/`  
-Store: `media/mop245-spos-keep-accept/` (`summary.json`, inventories)
+Store: `media/mop245-spos-keep-accept/` (`summary.json`, inventories,
+`02-reboot-confirm.json`)
 
 ## Cross links
 
 - Protocol: [`protocol-mop244-keep-usb-2026-11-25.md`](protocol-mop244-keep-usb-2026-11-25.md)
 - Keep gate: [`keep-publish-gate-mop244-2026-11-25.md`](keep-publish-gate-mop244-2026-11-25.md)
 - Jump waive: [`publishability-gates-hub-mop243-2026-11-25.md`](publishability-gates-hub-mop243-2026-11-25.md)
+- MT reboot pattern: mop230 post-PC inventory confirm
