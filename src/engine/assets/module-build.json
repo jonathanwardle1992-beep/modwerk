@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "source-packages",
-  "sourceCommit": "692fd164d11123ebb0e3895ddac153ac2e8f25b9",
+  "sourceCommit": "163d67257bd164deedb079533ca66ea054af665e",
   "nativeRevision": "b8deefc88b2c3e5f3c6158e364eb741df1924e1d",
-  "sourceTreeSha256": "d6b93c595b63ecccbdffbd97f7eade14506e4f7bb55b6eb09d1d8645dd8b986e",
-  "compilerSha256": "bcb07ac6f0ceeebc84a187525647748558678250ec16d04d826693f7c825201f",
+  "sourceTreeSha256": "710163c3e9160f15b18df1bf24e7412e78f3e9d9593bffb514488c43e4f02c35",
+  "compilerSha256": "5acd4d7fda9e49da7e2fb0d40143031c34d1a5a76283d9fc13a72bfd36a18569",
   "moduleVersions": {
     "spectrum": "0.1.1-experimental",
     "modulation": "0.1.1-experimental",
@@ -33,52 +33,53 @@
     "poly8": "0.3.0-experimental",
     "output-matrix": "0.1.1-experimental",
     "quantize-live-rec-toggle": "0.1.0-experimental",
-    "apply-scene": "0.1.0-experimental"
+    "apply-scene": "0.1.0-experimental",
+    "micro-timing": "0.1.0-experimental"
   },
   "files": {
     "dsp-packages.json": {
-      "bytes": 84396,
-      "sha256": "70743bc793cc064931e5edd27d5076957de616305b9228818dba8c5d7629963f"
+      "bytes": 84438,
+      "sha256": "7c2e54d6ba95ed990c0e1a5516b682e53d60e1d54df900fa03201010a06c56de"
     },
     "resident-dsp.json": {
-      "bytes": 25095,
-      "sha256": "33e9b9cdee5ceab92b2b1e77d9a4252bbedb721b6c24456422fa19433cb66b04"
+      "bytes": 25137,
+      "sha256": "a6a4ea892b205fd14e35b1ba37c8b60ac3496be122ae0b4c5d22d7f74be9a9ec"
     },
     "coldfire-packages.json": {
-      "bytes": 353330,
-      "sha256": "447d12c637c1f74ba648280408c1cf33f65df3a97ebe8993fd548157c4f927aa"
+      "bytes": 353372,
+      "sha256": "bf71bf8ba3bc507e3a1334002a0c1a9f2dcec42a64143a19df7b206b3f902d46"
     },
     "rom-packages.json": {
-      "bytes": 25481,
-      "sha256": "111cac9186f281b9651c979e48436b036afaa706a967dd49942bbf5d836da30f"
+      "bytes": 25523,
+      "sha256": "166c279158af5aff25105bdd2288fec5add4f704a3111c71e4e0d163ec2f95b1"
     },
     "bootstrap-package.json": {
-      "bytes": 3829,
-      "sha256": "6a55c09f597d4c3c4614810e3cdee82fa383dca0cb9a7c3f26b3a4329dec5c61"
+      "bytes": 3871,
+      "sha256": "c8f9d8db12e1d1a5455574a5d946c3018df5212ae7cf9ec6c426feb4c169d25b"
     },
     "menu-recipes.json": {
-      "bytes": 35996,
-      "sha256": "40bb658a34ba4d2bfa23cb8a54a5616b87693c5d2f6ad29762afa5a3533e49fa"
+      "bytes": 36038,
+      "sha256": "b89de538aacf559efdc553cd77c8027213208e527a198a17a6b08dc9725c9c21"
     },
     "descriptor-recipes.json": {
-      "bytes": 78154,
-      "sha256": "8825051cbfa0ab0bbbe6cc58af24e6482229c931d744203a65dde37af8528f47"
+      "bytes": 78196,
+      "sha256": "89a8d53856ad4b8a43dee2fca15d613da28bab66cbbcd6de4017af20bf913e39"
     },
     "platform-writes.json": {
-      "bytes": 17771,
-      "sha256": "176470eb70b36532aafb66b46a5d69f82217c4a190764f892943e6792aa5b521"
+      "bytes": 17813,
+      "sha256": "af9ded6080a51da6ac610c4209cc5e9803dbc3f63c8d1bfc8cb6fdc278e35fc4"
     },
     "requested-packages.json": {
-      "bytes": 1079079,
-      "sha256": "1935a7834400dfe4c8295d026ef05951fc160c34d2cb9591bbfffa412428187f"
+      "bytes": 1098508,
+      "sha256": "aafe72715e67e8c704ea4f67ae95631c9785ed6051db11a8e44da55c6c4f83c6"
     },
     "utility-packages.json": {
-      "bytes": 12957,
-      "sha256": "b6280fdaf162ef6d968444c4b01105f6c66a0004dc5b4b19d1712e561a7e3df5"
+      "bytes": 12999,
+      "sha256": "46c05bab4daf669509ac776c75d6863d620094f986d6d0729f0b1f14b89fe96e"
     },
     "usb-audio-packages.json": {
-      "bytes": 737599,
-      "sha256": "7905983d6fffb46caa1f5897ab88ef0d26074f2e5962b78b6b40756c6700029c"
+      "bytes": 737641,
+      "sha256": "2a075ebb45f1f669043583990c1ff54017f684cef4a23e6454c1d167d5d30012"
     }
   },
   "approval": null,
