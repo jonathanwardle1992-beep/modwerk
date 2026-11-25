@@ -24,51 +24,59 @@
   "memory": {
     "regions": [
       {
-        "name": "Authored ColdFire unit (code + toast strings, ROM cave)",
-        "space": "cpu-flash",
-        "words": null,
+        "name": "Authored ColdFire unit (code + toast strings, DRAM)",
+        "space": "sdram",
+        "words": 336,
         "wordBits": 8,
-        "bytes": null,
-        "scope": "shared"
-      },
-      {
-        "name": "Detours / pokes over stock (if any in the tested image)",
-        "space": "cpu-flash",
-        "words": null,
-        "wordBits": 8,
-        "bytes": null,
+        "bytes": 336,
         "scope": "shared"
       },
       {
         "name": "Per-track sp_pos_w halfwords (8 tracks)",
-        "space": "cpu-ram",
-        "words": null,
+        "space": "sdram",
+        "words": 8,
         "wordBits": 16,
-        "bytes": null,
+        "bytes": 16,
         "scope": "shared"
       },
       {
         "name": "Per-track sp_en (8)",
-        "space": "cpu-ram",
-        "words": null,
+        "space": "sdram",
+        "words": 8,
         "wordBits": 8,
-        "bytes": null,
+        "bytes": 8,
         "scope": "shared"
       },
       {
         "name": "Per-track length words (8)",
-        "space": "cpu-ram",
-        "words": null,
+        "space": "sdram",
+        "words": 8,
         "wordBits": 8,
-        "bytes": null,
+        "bytes": 8,
+        "scope": "shared"
+      },
+      {
+        "name": "sp_dest_sink halfword (LFO dest sink)",
+        "space": "sdram",
+        "words": 1,
+        "wordBits": 16,
+        "bytes": 2,
+        "scope": "shared"
+      },
+      {
+        "name": "BSS ALIGN(4) pad after sp_len",
+        "space": "sdram",
+        "words": 2,
+        "wordBits": 8,
+        "bytes": 2,
         "scope": "shared"
       }
     ],
-    "perInstanceBytes": null,
-    "sharedBytes": null,
-    "maxInstances": null,
-    "totalBytes": null,
-    "conditions": "Named regions only (mop176 §D). Authored BSS in unit.s: sp_pos_w 16 B + sink 2 B + sp_en 8 B + sp_len 8 B — target narrative, not a filled record. Linked unit / map byte counts unmeasured this tip (MOP-191). Tip packages recorded as 600 B size only — not a region inventory. No DSP memory. Leave null until counted from linked unit/map.",
+    "perInstanceBytes": 0,
+    "sharedBytes": 372,
+    "maxInstances": 1,
+    "totalBytes": 372,
+    "conditions": "MOP-192 tip-only linked measure (mop176 §D). USB tip remapper package ABI 8: image 336 B + bss 36 B (sha256 2c56e500043d3358615cf1455e077051d010d5958960900592cb8879caade8e7; module f7bb3258; sites 0). Spaces are sdram — Linked unit dram=True (not ROM cave). Detours region omitted: tip remapper unevents the 0x400a2d6a Detour into base events (package sites=0); card Detour 6 B is not in this tested USB image. BSS nm: sp_pos_w 16 + sink 2 + sp_en 8 + sp_len 8 + ALIGN(4) pad 2 = 36. No DSP memory. Region sums 336+16+8+8+2+2=372.",
     "report": "TESTING.md"
   },
   "hardware": {
@@ -81,8 +89,8 @@
     "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
     "summary": "Owner-authorized tip fill (MOP-191 / Jon push) of landed Keep-safe Undo USB digs on tip-matched --dev twin lineage (configHash 775d9322…; remapper 4ef940ac7942; OS image 34695b60… from mop172 SETUP capture). Audible address-mode coexist WAV Proven (mop157 / #130 — onset Δ −254; peaks near-null; Detour-on-twin honesty retained). Tip-matched remapper + dual-install inventory Proven (mop167). SETUP PMTR=SPOS monochrome Proven (mop172). Dual-install words-move Proven (mop184 — T1 unique 33). Play Modes 0.2.1 runtime.json dual-install Proven (mop188 tip + mop189 USB — dial/PMTR 37; words unique 25; afterStore 35664; Undo []). Emulator cycles/stress Proven in performance.json (mop179/181 — 752 / 62 s REACHED). All sessions Undo-only; no Accept / lifecycle.",
     "limitations": [
-      "Memory region integers remain null — linked unit/map not counted; BSS sizes in unit.s are narrative targets only (mop176 §D). Incomplete records fail publication; tests.qualification stays absent until memory is measured.",
-      "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60…) on tip twin 775d9322… lineage. Tip subscribe packages were recorded as 600 B size only in dig sheets (mop167/184/189); full private package digests stay local and were not republished here.",
+      "Memory integers filled tip-only (MOP-192): linked image 336 + bss 36 = 372 sharedBytes from USB tip remapper package / nm; Detours omitted (sites 0). tests.qualification still absent pending owner placement (mop176 §G) + toast Open/miss.",
+      "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60…) on tip twin 775d9322… lineage. Tip subscribe package digest 2c56e500… (600 B file; 336+36 payload) measured mop192; full private digests stay local where unpublished.",
       "FUNC+TRACK toast pages remain USB miss (mop175 / mop185 — SRC/LEV / DISARM ALL / AMP SETUP / RELOAD PAGE; no Tn SPOS glyphs; no publication toast PNGs).",
       "Jump-colour / distinct-step colour under address mode was not separately verified (mop157 peaks near-null; timing-lag audible only).",
       "Enable / SPOS are DRAM-only in 0.1.0 — reboot survival is an expected gap until a store is designed.",

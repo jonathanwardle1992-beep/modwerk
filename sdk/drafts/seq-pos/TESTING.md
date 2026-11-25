@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-192 measured memory dig (tip-only — mop176 §D)
+
+Keep tip24 confirmed. Tip-only linked measure (no twin): USB tip remapper
+package image **336** + bss **36** = **372** sharedBytes; `nm` BSS
+`sp_pos_w` 16 + sink 2 + `sp_en` 8 + `sp_len` 8 + ALIGN pad 2; sites **0**
+(Detours region omitted — unevented tip remapper). Filled
+`qualification.example.json` memory integers + `resources.storage` **372**;
+`tests.qualification` still **absent** (mop176 §G / toast Open). Spaces
+`sdram` (dram=True). Evidence:
+[`evidence/qualification-memory-mop192-2026-11-24.md`](evidence/qualification-memory-mop192-2026-11-24.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192).
+**No Accept / force-list**; Undo `[]`; no invented integers.
+
 ### MOP-191 qualification owner fill (tip — mop176 + mop186 + landed digs)
 
 Jon push: owner-review fields from landed evidence. Upgraded
@@ -494,22 +508,23 @@ MOP-191 (Jon push) owner-fills [`qualification.example.json`](qualification.exam
 after mop186 cycles stub: ColdFire cycles (**752** / budget **4790**,
 method `emulator`) kept; hardware → QLR-shaped `kind: "functional"` /
 `status: "reported"` from landed digs (mop157/167/172/184/188/189);
-`imageSha256` = mop172 SETUP OS image; memory region integers stay
-**null**. **No** `tests.qualification` in the manifest until measured
-memory (mop176 §G — incomplete records fail publication). Toast
-**Open/miss**. Fill path tip MOP-168 / recipe MOP-176; stub
+`imageSha256` = mop172 SETUP OS image. MOP-192 fills memory integers
+(**372** sharedBytes). **No** `tests.qualification` in the manifest yet
+(mop176 §G / toast **Open/miss** — incomplete publication). Fill path tip
+MOP-168 / recipe MOP-176; stub
 [`evidence/qualification-fill-mop186-2026-11-24.md`](evidence/qualification-fill-mop186-2026-11-24.md);
 owner fill
-[`evidence/qualification-owner-fill-mop191-2026-11-24.md`](evidence/qualification-owner-fill-mop191-2026-11-24.md).
+[`evidence/qualification-owner-fill-mop191-2026-11-24.md`](evidence/qualification-owner-fill-mop191-2026-11-24.md);
+memory
+[`evidence/qualification-memory-mop192-2026-11-24.md`](evidence/qualification-memory-mop192-2026-11-24.md).
 Cite QLR structure only — never copy QLR numbers. See
 [`docs/MODULE_QUALIFICATION.md`](../../../docs/MODULE_QUALIFICATION.md).
 
 ## Resources
 
 Processing: emulator **752** `cycles/event` worst (mop179; matches static
-mop178). Storage still unmeasured. Authored estimate: one DRAM unit
-(code + 16 halfwords + 8 enable + 8 length + toast), a few stock
-pokes/detours, no DSP memory.
+mop178). Storage **372** B shared (mop192 — image 336 + bss 36; tip
+remapper sites 0). No DSP memory.
 
 ## Hardware
 
