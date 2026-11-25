@@ -47,4 +47,4 @@ npm run modules:check -- --base origin/main
 [otemu-cycles](evidence/otemu-cycles-mop234-2026-11-25.md)). Keep of this
 package is **PASS** (mop230 Accept + reboot). Catalog stays **SHUT**
 (qual Open) — see
-[`evidence/measured-qual-publish-gate-mop232-2026-11-25.md`](evidence/measured-qual-publish-gate-mop232-2026-11-25.md).
+[`evidence/qualification-gate-mop235-2026-11-25.md`](evidence/qualification-gate-mop235-2026-11-25.md).

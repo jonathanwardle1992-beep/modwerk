@@ -21,7 +21,7 @@ field 0 vs 2 **PASS** → mop225 catalog honesty → **this Keep gate**.
 | Trig-byte field 0 vs 2 separation | **Proven** (MOP-222) |
 | ColdFire `cycles.static` | **Filled** **12720** (MOP-214) |
 | `cycles.measured` / load / ≥60 s stress | **Filled** (MOP-234) — measured **12688**; load 287.8/287.8; stress REACHED — [mop234](otemu-cycles-mop234-2026-11-25.md) |
-| `tests.qualification` + owner review | **Open** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); object **absent** |
+| `tests.qualification` + owner review | **Open** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop235](qualification-gate-mop235-2026-11-25.md); object **absent** |
 | **Keep of this package** (`device_keep` / Accept-save) | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md); mop229 Open-abort cited) — catalog still **SHUT** (qual Open; measured filled mop234) |
 | Keep tip24 (Mute Modes + Screen Off, inv **24**) | Session restore gate — **not** Keep of Micro Timing |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |

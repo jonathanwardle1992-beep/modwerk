@@ -57,21 +57,27 @@ Catalog pin / migration to `sdk/octabam/modules/` only after qual lands —
 This tip does **not** invent numbers, place `tests.qualification`, or
 claim `perf:audit` green from static alone.
 
-## Next dig — host measured (not AFK USB)
+## Next dig — qualification fill (not AFK USB; measured done)
 
-Existing recipes authorize a **self-hosted ot_emu / cfmeter** measured dig
-(mop228 plan B–C; cite TEMPO mop213 / PROB mop55 / SPOS mop179 method
-shape only). They do **not** authorize:
+**Measured / load / stress cleared by MOP-234** (cite
+[otemu-cycles-mop234](otemu-cycles-mop234-2026-11-25.md)). Current
+blocker honesty:
+[MOP-235 qualification gate](qualification-gate-mop235-2026-11-25.md).
+
+Next dig is **`tests.qualification` fill / place** per
+[recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) + owner
+review — object stays **absent** until A–G are honest. That dig does
+**not** authorize:
 
 - A new USB Undo twin dig (stock opens + Keep already Proven)
 - AFK Accept / `device_keep` / `device lifecycle` (mop230 Accept was
   one-shot Jon auth; tip-only AFK must not re-Accept)
-- Invented measured = static without PC-watch
-- Catalog force-list
+- Invented measured / memory totals / hardware check pass marks
+- Catalog force-list / placing `tests.qualification` without owner review
 
-**No new USB protocol** from this tip. When a host with OS 1.40C + ot_emu
-runs plan B–C, write measured evidence there; until then leave nulls.
-Cloud tip alone is **blocked** ([mop233](host-measured-blocker-mop233-2026-11-25.md)).
+**No new USB protocol** from this tip. Host measured plan B–C is
+**done** (mop234); cloud tip alone remains historically blocked
+([mop233](host-measured-blocker-mop233-2026-11-25.md)).
 
 ## Shared session traps (still required)
 
@@ -83,10 +89,12 @@ Cloud tip alone is **blocked** ([mop233](host-measured-blocker-mop233-2026-11-25
 
 ## Cross links
 
+- Qual gate (current): [`qualification-gate-mop235-2026-11-25.md`](qualification-gate-mop235-2026-11-25.md)
 - Keep gate: [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
 - Keep evidence: [`usb-hw-mop230-keep-2026-11-25.md`](usb-hw-mop230-keep-2026-11-25.md)
 - Catalog gate: [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md)
 - Cycles plan: [`cycles-performance-plan-mop228-2026-11-25.md`](cycles-performance-plan-mop228-2026-11-25.md)
+- Measured dig: [`otemu-cycles-mop234-2026-11-25.md`](otemu-cycles-mop234-2026-11-25.md)
 - Qual recipe: [`qualification-fill-recipe-mop228-2026-11-25.md`](qualification-fill-recipe-mop228-2026-11-25.md)
 
 ## Docs touched

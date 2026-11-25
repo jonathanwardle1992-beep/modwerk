@@ -25,13 +25,15 @@ stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
 | Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
 | ColdFire `cycles.static` / measured | **Filled** static **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured **12688** + load/stress ([mop234](otemu-cycles-mop234-2026-11-25.md)) |
 | Keep of this package | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) — [Keep gate MOP-228](keep-publish-gate-mop228-2026-11-25.md); catalog still **SHUT** |
-| `tests.qualification` + owner review | **Not started** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); example only |
+| `tests.qualification` + owner review | **Open** / object **absent** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop235](qualification-gate-mop235-2026-11-25.md); example only |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 LEVEL+Shape LCD PASSes, stock MICRO TIMING opens, and Keep Accept/reboot
 are **not** a catalog pin. Static cycles are **not** measured Proven.
-Measured / qualification still **Open**. Do not force-list. Current
-measured/qual stamp:
+Measured / load / stress are **Filled** (mop234). Qualification still
+**Open**. Do not force-list. Current qual stamp:
+[MOP-235](qualification-gate-mop235-2026-11-25.md); measured stamp:
+[MOP-234](otemu-cycles-mop234-2026-11-25.md) /
 [MOP-232](measured-qual-publish-gate-mop232-2026-11-25.md); Keep stamp:
 [MOP-228](keep-publish-gate-mop228-2026-11-25.md) / [mop230](usb-hw-mop230-keep-2026-11-25.md).
 
@@ -59,7 +61,8 @@ measured/qual stamp:
    load 287.8/287.8; stress REACHED).
 4. Fill `tests.qualification` per
    [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
-   owner review — object stays absent until honest.
+   owner review — object stays absent until honest; gate honesty
+   [mop235](qualification-gate-mop235-2026-11-25.md).
 5. Catalog pin / migration to `sdk/octabam/modules/` only after qual —
    **not** this tip. Catalog remains **SHUT**.
 

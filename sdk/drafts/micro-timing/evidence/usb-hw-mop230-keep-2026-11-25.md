@@ -62,7 +62,7 @@ card-save bit read. MICRO T LCD reachability not re-checked this pass.
 | Self-test before Keep | **PASS** |
 | Keep Accept (inventory + save) | **PASS** |
 | Physical reboot persistence | **PASS** (post-PC tip24 + Micro Timing still in inv) |
-| Catalog pin | **SHUT** (measured / qual still Open) |
+| Catalog pin | **SHUT** (qual Open; measured later filled mop234 — see mop235) |
 
 Honest: Keep of Micro Timing is **inventory/card-save Proven** and
 **reboot-persistence Proven** for this tip-matched package on tip24.

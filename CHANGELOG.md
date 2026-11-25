@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-235): Micro Timing qualification publish-gate honesty after
+  mop230 Keep **PASS** + mop234 measured **PASS** — Proven vs Open; only
+  `tests.qualification` remains Open; recipe A–G next steps retargeted;
+  object stays absent; catalog still **SHUT**; no Accept / twin /
+  force-list / Proven invent / place. Evidence
+  `sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md`
+  + recipe retarget + TESTING / README / BUILDABILITY / octamod /
+  HARDWARE_TRAPS. Tip-docs only.
+
 - Docs (MOP-234): Micro Timing DESKTOP ot_emu / cfmeter measured dig —
   `cycles.measured` **12688** (793 authored ×16); load stock/module
   longest **287.8** / **287.8** µs; ≥60 s stress **REACHED** (hangs=0).

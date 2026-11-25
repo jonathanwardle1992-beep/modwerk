@@ -613,6 +613,8 @@ without REC opens ARR). Keep Accept + reboot persistence **PASS** (MOP-230;
 auth). Measured **12688** + load/stress **PASS** (MOP-234;
 [`otemu-cycles-mop234-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md)).
 Catalog stays **SHUT** (`tests.qualification` Open) —
+[`qualification-gate-mop235-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md)
+/
 [`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
 /
 [`catalog-gate-mop225-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md)
