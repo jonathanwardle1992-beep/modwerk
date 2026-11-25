@@ -1,5 +1,23 @@
 # Seq Pos testing
 
+### MOP-198 hub sync after qualification place (pointer, tip-only)
+
+After mop197 `tests.qualification` **Placed** (#167) + mop196 FUNC+TRACK
+toast USB **Proven** (#166): consolidate remaining gates — dual-install
+remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
+(mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours → runtime
+**Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still Detours /
+`lagsBehind`); memory tip-wired **908** (mop192 **372** lineage → mop195);
+FUNC+TRACK toast **Proven** (mop196); `tests.qualification` **Placed**
+(mop197); jump-colour still **Open** (mop157) blocking catalog; catalog
+**SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
+Prior stamp:
+[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-197 place `tests.qualification` (tip — mop176 §G)
 
 Jon push: place complete ColdFire `tests.qualification` into
@@ -111,7 +129,7 @@ fill [MOP-191](#mop-191-qualification-owner-fill-tip--mop176--mop186--landed-dig
 catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -139,7 +157,7 @@ remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
 Prior stamp:
 [MOP-182](#mop-182-hub-sync-after-cycles-measured-pointer-tip-only).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -223,7 +241,7 @@ catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-180](#mop-180-hub-sync-after-cycles-static-pointer-tip-only).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -241,7 +259,7 @@ catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-177](#mop-177-hub-sync-after-toast-miss--qual-recipe-pointer-tip-only).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -258,7 +276,7 @@ started** (recipe tip only); cycles **Unmeasured** at that stamp; catalog
 Prior stamp:
 [MOP-174](#mop-174-hub-sync-after-setup-capture-pointer-tip-only).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -282,7 +300,7 @@ Catalog stays **SHUT**.
 
 ### MOP-176 qualification stub fill recipe (pointer, tip-only)
 
-After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182 / MOP-187 / MOP-190 / MOP-193: QLR-shaped ordered fill recipe for later
+After MOP-168 §1 / MOP-174 / MOP-177 / MOP-180 / MOP-182 / MOP-187 / MOP-190 / MOP-193 / MOP-198: QLR-shaped ordered fill recipe for later
 `tests.qualification` (anti-patterns, identity command, one coldfire
 cycles record → mop170, memory region names, hardware functional shape,
 docs write-back). Leave object absent; no invented numbers; catalog still
@@ -310,7 +328,7 @@ qualification / cycles **paths** only; catalog **SHUT**. Hub:
 Prior stamp:
 [MOP-173](#mop-173-hub-sync-after-tip-fan-out-pointer-tip-only).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
@@ -323,7 +341,7 @@ remapper; qualification / cycles / SETUP **paths** only (historical —
 SETUP label filled by mop172). Catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-tip-fan-out-mop-173).
 Current stamp:
-[MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).
+[MOP-198](#mop-198-hub-sync-after-qualification-place-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.

@@ -191,7 +191,7 @@ On the **module** image under ot_emu:
 - Dual-install words-move, qualification fill, or toast-page captures.
 - Any `sdk/catalog.json` pin / force-list.
 
-Hub sync: [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193)
+Hub sync: [MOP-198](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198)
 (prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182)).
 
 ## Cross links

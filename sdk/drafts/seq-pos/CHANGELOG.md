@@ -3,6 +3,19 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-198)
+
+- Tip-docs hub sync after mop197 `tests.qualification` **Placed** (#167) +
+  mop196 FUNC+TRACK toast USB **Proven** (#166): catalog-gate + remaining-gate
+  tables now show remapper+words-move **Proven** (mop167/184); stress ≥60 s
+  **Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours →
+  runtime **Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still
+  Detours / `lagsBehind`); memory tip-wired **908** (mop192 **372** lineage);
+  toast **Proven** (mop196); `tests.qualification` **Placed** (mop197);
+  jump-colour still **Open** (mop157) blocking catalog; catalog still
+  **SHUT**. Hub MOP-198; evidence `catalog-gate-mop83-2026-11-24.md`
+  (+ cross-links). No USB / Accept / force-list; no invented readiness.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-197)
 
 - Tip place `tests.qualification` (mop176 §G) after toast USB Proven (#166)

@@ -113,7 +113,7 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-193). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-198). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
@@ -163,7 +163,7 @@ no behaviour change in this tip.
 @ `0x4000`). Protocol + USB:
   `evidence/dual-install-keep-proof-mop166-2026-11-24.md`,
   `evidence/usb-dual-install-mop167-2026-11-24.md`,
-  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-193.
+  `evidence/usb-words-dig-mop169-2026-11-24.md`. Hub sync MOP-198.
 - ~~FUNC+TRACK toast USB pages~~ — **Proven** mop196 after tip wire mop195
   (SETUP Proven mop172; prior miss/stall mop175/185/194 cited).
 - Published standalone Play Modes 0.1.1 `.mwrm` still Detours

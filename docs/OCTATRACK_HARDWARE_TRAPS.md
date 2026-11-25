@@ -521,6 +521,8 @@ toast USB Proven
 [MOP-196](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196);
 `tests.qualification` place
 [MOP-197](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tests-qualification-place-mop-197);
+hub sync after qualification place
+[MOP-198](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

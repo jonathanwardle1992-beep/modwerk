@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- Docs (MOP-198): hub sync SPOS publishability gates after mop197
+  `tests.qualification` **Placed** (#167) + mop196 FUNC+TRACK toast USB
+  **Proven** (#166) — remapper+words-move **Proven** (mop167/184); stress
+  ≥60 s **Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes
+  Detours → runtime **Proven** (tip #158 + USB #159; published 0.1.1
+  `.mwrm` still Detours / `lagsBehind`); memory tip-wired **908** (mop192
+  **372** lineage); toast **Proven** (mop196); `tests.qualification`
+  **Placed** (mop197); jump-colour still **Open** (mop157) blocking
+  catalog; catalog still **SHUT** (never force-list). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-198
+  stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate /
+  remaining-gate tables / README / TESTING / CHANGELOG. Tip-docs only; no
+  USB twin / Accept / catalog force-list; no invented readiness.
+
 - Tip (MOP-195): SPOS toast tip wire after mop194 source stall — port
   `sp_level` / `sp_off` / `sp_toast` into linked `unit.s`; add
   `sp_module_key` / `sp_module_enc`; wire `runtime.json` `module_key` +
