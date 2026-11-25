@@ -593,7 +593,11 @@ SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS / SPOS Keep-safe Undo
 false** (**not** 9/9); **TEMPO** (index 39, outside the nine) has USB smoke
 PASS + static cycles **624** + qual hooks + audible/Keep protocol tips —
 still **not** audibleProven / not Keep / not catalogued (**MOP-250**);
-TEMPO Keep Accept needs **explicit Jon auth** (AFK must not `device_keep`);
+TEMPO Keep Accept auth was **recorded** 25 Nov 2026 but Keep was **not**
+run (USB dig parked mid-twin for a base update —
+[mop251](../sdk/drafts/tempo-lfo/evidence/usb-park-mop251-2026-11-25.md));
+do not invent Keep PASS from auth alone; reconfirm Accept if the session
+lapses; never use `device lifecycle` accident paths;
 every TEMPO catalog pin stays **SHUT** — coexist dial-max for dest 31–39,
 Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under empty twin
 inventory all still apply. Do **not** force-list `sdk/catalog.json` for

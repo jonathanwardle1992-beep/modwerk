@@ -12,8 +12,8 @@ Index **39 TEMPO** locked. Pattern: SPOS mop245–248 / MT mop230–240
 | USB smoke SETUP + words/BPM24 | **Proven** (smoke) | mop205 / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175) — not audible |
 | ColdFire `cycles.static` | **Proven** (static) | mop213 — **624**; measured/load/stress **null** |
 | Catalog-gate honesty stamp | **Documented** | mop226 / [#191](https://github.com/jonathanwardle1992-beep/modwerk/pull/191) |
-| Audible WAV A/B Keep-safe Undo | **Open** | fixture tip [mop250](next-audible-fixture-mop250-2026-11-25.md) — not run |
-| Keep of Tempo LFO / Accept | **Open** | protocol tip-ready [mop250](protocol-mop250-keep-usb-2026-11-25.md); **needs Jon Accept auth** — do not `device_keep` |
+| Audible WAV A/B Keep-safe Undo | **Open** | fixture [mop250](next-audible-fixture-mop250-2026-11-25.md); USB dig **parked** mid-twin [mop251](usb-park-mop251-2026-11-25.md) — no WAV claim |
+| Keep of Tempo LFO / Accept | **Open** | protocol [mop250](protocol-mop250-keep-usb-2026-11-25.md); Jon Accept auth **recorded** 25 Nov — Keep **not** run (parked before audible PASS) |
 | Reboot persistence after Keep | **Open** | after authorized Keep |
 | `cycles.measured` / load / stress | **Open** (null) | [plan](cycles-performance-plan-mop213-2026-11-25.md) |
 | `tests.qualification` place + owner review | **Open** (absent) | [recipe](qualification-fill-recipe-mop213-2026-11-25.md) |
@@ -32,19 +32,19 @@ Index **39 TEMPO** locked. Pattern: SPOS mop245–248 / MT mop230–240
 - Measured cycles / placed qualification / catalog pin
 - Reassignment of index 39
 
-## AFK USB note (MOP-250 session)
+## USB note (MOP-250 tip → MOP-251 park)
 
-Bridge TCP `127.0.0.1:47811` was listening with existing node clients; this
-agent has no frontend-MCP `device_*` tools registered. No Jon “unit free”
-signal for a TEMPO audible twin. **No USB dig claimed.** Next USB lever
-when unit free: Keep-safe Undo audible per
-[fixture](next-audible-fixture-mop250-2026-11-25.md) — still **no** Accept
-until Jon authorizes.
+MOP-250 tip claimed **no** USB dig. MOP-251 started Keep-safe Undo on the
+desktop unit (Keep identify → tip twin `775d9322…` → coexist stage) then
+**parked** when Jon updated the Modwerk base
+([park](usb-park-mop251-2026-11-25.md)). No WAV / Undo leave / Keep claim.
+Accept auth for TEMPO Keep was given in that session but unused.
 
 ## Next actionable lever
 
-1. **Jon / unit free** → run Keep-safe Undo audible WAV A/B (fixture).
-2. After audible PASS → **ask Jon Accept auth** before any `device_keep`.
-3. Then reboot → measured cycles → qual place → catalog (separate auth).
+1. **Jon says unit free** → resume Keep-safe Undo audible WAV A/B (fixture).
+2. After audible PASS → Keep per protocol (reconfirm Accept if needed).
+3. **ASK JON PC** after Keep → reboot persistence → measured → qual →
+   catalog (separate auth).
 
-Stop for Jon on Accept / PC / decision. Do not invent catalog.
+Stop for Jon on unit-busy / PC / decision. Do not invent catalog.

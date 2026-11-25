@@ -12,8 +12,9 @@ measured cycles, audible destination, or SETUP OCR Proven.
 | `catalog-gate-mop213-2026-11-25.md` | Why catalog stays **SHUT** after smoke + static (historical) |
 | `catalog-gate-mop226-2026-11-25.md` | Catalog-gate honesty after smoke + static + qual hooks (historical) |
 | `catalog-gate-mop250-2026-11-25.md` | Current catalog-gate honesty stamp (audible + Keep protocols tip-ready; still **SHUT**) |
-| `next-audible-fixture-mop250-2026-11-25.md` | Keep-safe Undo audible WAV protocol (tip-only; not run) |
-| `protocol-mop250-keep-usb-2026-11-25.md` | Keep Accept USB protocol — **Jon auth only**; AFK must not `device_keep` |
+| `next-audible-fixture-mop250-2026-11-25.md` | Keep-safe Undo audible WAV protocol (tip-only; USB still Open) |
+| `protocol-mop250-keep-usb-2026-11-25.md` | Keep Accept USB protocol — Jon auth recorded 25 Nov; Keep **not** run (parked) |
+| `usb-park-mop251-2026-11-25.md` | MOP-251 USB dig parked mid-twin (base update STOP); no WAV / Keep claim |
 | `publishability-gates-hub-mop250-2026-11-25.md` | Honest Open/Proven inventory + next lever |
 | `usb-smoke-mop205-2026-11-25.md` | Keep-safe SETUP TEMPO + BPM24/words smoke (Undo `[]`) |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
@@ -34,3 +35,8 @@ hooks do **not** open the pin. Superseded as current stamp by mop250.
 **MOP-250:** audible Undo + Keep-auth protocol tips + gates hub. Catalog
 still **SHUT**. No USB dig claimed this tip. No Accept invent. Index **39**
 locked. Current stamp `catalog-gate-mop250-2026-11-25.md`.
+
+**MOP-251:** USB Keep-safe Undo audible **parked** mid-twin when Jon
+updated the Modwerk base. Accept auth for TEMPO Keep was given in-session
+but **not** used. No WAV A/B, no Undo leave claim, no Keep PASS. Catalog
+still **SHUT**. Resume only when Jon says the unit is free.

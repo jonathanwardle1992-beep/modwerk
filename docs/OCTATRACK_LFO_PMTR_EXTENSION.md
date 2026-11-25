@@ -3677,17 +3677,18 @@ Catalog **SHUT**. Index **39** locked. Do not invent Proven.
 | Contribute / SETUP PMTR=TEMPO (39) | Smoke **PASS** (mop205 coexist) |
 | `tm_on_store` → `PROJECT_BPM24` | Smoke **PASS** (words/BPM move) |
 | ColdFire `cycles.static` | **624** (mop213; measured/load/stress **null**) |
-| Audible WAV A/B Keep-safe Undo | **Open** — protocol tip-ready ([fixture](../sdk/drafts/tempo-lfo/evidence/next-audible-fixture-mop250-2026-11-25.md)); not run |
-| Keep of Tempo LFO / Accept | **Open** — protocol tip-ready under **Jon Accept auth only** ([protocol](../sdk/drafts/tempo-lfo/evidence/protocol-mop250-keep-usb-2026-11-25.md)); AFK must **not** `device_keep` |
+| Audible WAV A/B Keep-safe Undo | **Open** — fixture tip-ready; USB dig **parked** mid-twin ([mop251](../sdk/drafts/tempo-lfo/evidence/usb-park-mop251-2026-11-25.md)); no WAV claim |
+| Keep of Tempo LFO / Accept | **Open** — Jon Accept auth **recorded** 25 Nov ([protocol](../sdk/drafts/tempo-lfo/evidence/protocol-mop250-keep-usb-2026-11-25.md)); Keep **not** run (parked before audible PASS) |
 | `tests.qualification` + owner review | **Not started** — recipe hooked; object absent |
 | `sdk/catalog.json` | **Must stay absent** |
 
 Pipeline (SPOS mop245–248 / MT mop230–240): audible Undo → Keep Accept →
-reboot → cycles → qual → catalog. Stop for Jon on Accept / PC / decision.
-Evidence:
+reboot → cycles → qual → catalog. Stop for Jon on unit-busy / PC /
+decision. Evidence:
 [`publishability-gates-hub-mop250-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/publishability-gates-hub-mop250-2026-11-25.md),
 [`catalog-gate-mop250-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop250-2026-11-25.md)
-(current stamp; supersedes mop226 as the live checklist pointer).
+(current stamp; supersedes mop226 as the live checklist pointer),
+[`usb-park-mop251-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/usb-park-mop251-2026-11-25.md).
 
 ## Migration path
 

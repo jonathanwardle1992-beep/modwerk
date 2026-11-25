@@ -20,8 +20,12 @@ abort without auth → PASS only after Jon Accept → reboot). This sheet
 binds those published rules to Tempo LFO **without inventing that Keep
 already ran** and **without inventing Accept authorization**.
 
-**Jon has not authorized TEMPO Accept.** AFK must **not** call
-`device_keep`.
+**Accept auth (25 Nov 2026 Europe/London):** Jon authorized Accept /
+`device_keep` for **TEMPO Keep only**. That session's USB dig was
+**parked** before audible PASS ([mop251 park](usb-park-mop251-2026-11-25.md)),
+so Keep was **not** executed. Do **not** invent Keep PASS from the auth
+alone. Reconfirm Accept if resuming in a later session without that
+authorization in scope. Never use `device lifecycle` accident paths.
 
 ## Envelope (authorized Keep session only)
 
