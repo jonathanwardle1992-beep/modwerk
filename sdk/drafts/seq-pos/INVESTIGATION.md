@@ -113,7 +113,7 @@ Undo coexist WAV is **audibleProven** (mop157 / #130 — onset Δ −254; peaks
 near-null). Honest (MOP-166): mop157 remapper showed package Detour bytes —
 tip-matched base remapper **not** proven; jump-colour **not** verified.
 That still does **not** open `sdk/catalog.json` — pin stays **SHUT**
-(MOP-162 / MOP-113 / MOP-243). Base `ev_audio_step` landed (MOP-102); Play
+(MOP-162 / MOP-113 / MOP-244). Base `ev_audio_step` landed (MOP-102); Play
 Modes dual-install inventory+remapper **Proven** mop167; words-move
 **Proven** tip remapper mop184 (mop169 stall @ `0x4000` cited —
 `evidence/usb-words-move-mop184-2026-11-24.md`). Also open:
@@ -131,9 +131,12 @@ default **16** **Proven** mop202/203. Catalog still **SHUT** — jump-colour
 S0≈S15 `slice-strt-mute-isolation` Open fixture retained — mop223 protocol
 **consumed**; mop211 S0≈S15 abort C/D; mop216 `shared-Flex-attr-lock`
 dead-end; mop203 toast+len OK / C≈D; mop209 SAMPLE/PTCH tip cited; mop209
-remapper-colour **not** reached; mop227/mop242 decision path); remaining
-Keep / qual / catalog pin need **separate** Jon authorization; drafts-only.
-See `evidence/catalog-gate-mop83-2026-11-24.md`. Twin without Screen Off
+remapper-colour **not** reached; mop227/mop242 decision path); Keep of
+Seq Pos still **Open** (mop244 — needs Jon Accept / `device_keep` auth
+before USB; tip must not Accept); remaining qual / catalog pin need
+**separate** Jon authorization; drafts-only. See
+`evidence/catalog-gate-mop83-2026-11-24.md` and
+`evidence/keep-publish-gate-mop244-2026-11-25.md`. Twin without Screen Off
 softs UP+NO until Keep returns (MOP-76).
 
 ## Play Modes site conflict (MOP-92)
@@ -160,9 +163,10 @@ no behaviour change in this tip.
   (`tests.qualification` already **Placed** mop197 — cycles + functional +
   memory tip-wired **944** mop202; toast Proven mop196; audible half mop157;
   jump-colour **Unproven/waived** mop243 — mop219 Open fixture retained;
-  mop216 `shared-Flex-attr-lock`; mop223 protocol **consumed**; **no** tip-
-  named next USB dig; Keep / qual / pin still need separate Jon auth — see
-  mop243);
+  mop216 `shared-Flex-attr-lock`; mop223 protocol **consumed**; Keep of
+  Seq Pos **Open** mop244 — protocol tip-ready under Jon Accept /
+  `device_keep` auth only; qual / pin still need separate Jon auth — see
+  mop244);
   fill path tip MOP-168 / recipe MOP-176; cycles **Filled**
   (mop178/179/181); audible protocol tip retained in
   `evidence/next-audible-fixture-mop110-2026-11-24.md` (MOP-110) — no

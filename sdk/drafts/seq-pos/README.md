@@ -27,11 +27,12 @@ Proven; mop219 SLICE/STRT S0≈S15 `slice-strt-mute-isolation` Open fixture
 retained; mop223 protocol **consumed**; mop216 `shared-Flex-attr-lock`;
 mop211 S0≈S15 abort C/D; mop203 `sp_len=16` + toast bound / C≈D; mop209
 SAMPLE/PTCH tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig stall;
-mop227/mop242 decision path cited); remaining Keep / qual / catalog pin
-still need separate auth; catalog still **SHUT**);
+mop227/mop242 decision path cited); Keep of Seq Pos still **Open**
+(mop244 — needs Jon Accept / `device_keep` auth before USB); remaining
+qual / catalog pin still need separate auth; catalog still **SHUT**);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-243](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -99,7 +100,9 @@ hub honesty after SLICE/STRT consumed (no next USB lever)
 hub honesty after MT resume (park vs Jon decision)
 [MOP-242](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mt-resume-mop-242);
 hub honesty after jump-colour owner waive (Unproven/waived; Keep/qual/pin SHUT)
-[MOP-243](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-243](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243);
+Keep of Seq Pos publish tip (Open; needs Accept/`device_keep` auth)
+[MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-keep-publish-tip-mop-244).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)

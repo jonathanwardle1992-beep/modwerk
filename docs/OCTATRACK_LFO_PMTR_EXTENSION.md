@@ -573,7 +573,7 @@ catalog; **no** tip-named next USB lever — tip default **park** (catalog
 **SHUT**); any other path needs Jon waive / authorize distinct sample /
 authorize new named protocol; `sdk/catalog.json` absent. Historical stamp;
 current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-241 honesty (tip closeout after Micro Timing #207/#208; no USB):**
 Fix leftover SPOS limitation that still said mop209 SAMPLE/PTCH
@@ -601,7 +601,7 @@ Play Modes Detours → runtime (mop188/189; 0.1.1 `.mwrm` still Detours /
 `shared-Flex-attr-lock`; mop209 remapper-colour **not** reached) blocking
 catalog; **no** tip-named next USB lever (owner decision unblock only);
 `sdk/catalog.json` absent. Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 Closeout honesty: [MOP-241](#spos-tip-closeout-honesty-mop-241).
 
 **MOP-224 honesty (tip-docs hub sync after mop216 dead-end + mop223 SLICE/STRT protocol; no USB):**
@@ -614,14 +614,14 @@ FUNC+TRACK toast **Proven** (mop196), `sp_len` default **16** **Proven**
 jump-colour still **Open** ([MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216)
 `shared-Flex-attr-lock`; [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223) SLICE/STRT protocol) blocking catalog; `sdk/catalog.json`
 absent. Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 **MOP-223 honesty (tip protocol after mop216 dead-end; Keep tip24; no twin /
 Accept):** Land Keep-safe USB recipe for **SLICE** first vs last (STRT
 PLAYBACK p-lock on multi-slice Flex/Static) or **STRT** min vs max (long
 sample) + mute-isolation S0/S15 before toast C/D. Not SLIC / slice-num.
 Refuse LEVEL/filter / PTCH re-runs. Jump-colour still **Open**. Catalog
 **SHUT**. Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-216 honesty (tip dig after mop211 S0≈S15; Keep tip24; no twin /
 Accept):** Declare fixture dead-end class **`shared-Flex-attr-lock`**
@@ -631,33 +631,33 @@ reached. One concrete next USB lever: **SLICE** first vs last (or STRT min
 vs max) on a multi-slice / long sample. Jump-colour still **Open**. Catalog
 **SHUT**. Historical stamp; protocol tip
 [MOP-223](#spos-jump-colour-slice-fixture-tip-mop-223); current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-211 honesty (Keep-safe USB SAMPLE/PTCH dig after mop209; Keep tip24;
 Undo `[]`; no Accept):** Tip remapper + dial-max **37**; extreme PTCH
 TRIG1/− vs TRIG16/+; mute-isolation **S0≈S15** (envCorr ≈1) → abort SPOS
 C/D; jump-colour still **Open** (fixture; remapper OK). Catalog **SHUT**.
 ASK JON PC. Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-209 honesty (tip dig after mop203 C≈D; Keep tip24; no twin / Accept):**
 LEVEL/filter fixture **exhausted**; stronger next USB = SAMPLE/PTCH bodies
 + mute-isolation S0/S15 preflight; dead-end class if S0≠S15 but C≈D.
 Jump-colour still **Open**. Catalog **SHUT**. Historical stamp; current
-checklist: [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+checklist: [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-203 honesty (Keep-safe USB jump-colour re-prove after mop202; Keep tip24;
 Undo `[]`; no Accept):** Tip twin + mop202 package; toast-bind 0/127 both
 bound; peek `sp_len[0]=16`; WAV C≈D (envCorr ≈1) → jump-colour still
 **Open** (fixture/sample stall; remapper OK). Catalog **SHUT**. ASK JON PC.
 Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-202 honesty (tip wire after mop201 `sp_len=0`; Keep tip24; no twin /
 Accept):** `sp_len` `.data` default 16 + arm-path ensure; package **944**.
 Jump-colour still **Open** (USB re-prove mop203). Catalog **SHUT**.
 Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-201 honesty (Keep-safe USB engineered jump-colour fixture; Keep tip24;
 Undo `[]`; no Accept):** Tip twin tip remapper + tip dual; TRIG locks;
@@ -672,13 +672,13 @@ ASK JON PC. Historical stamp; tip fix
 Remapper path found (Play Modes 40 → SPOS 50 → `sp_map`); **no** clear code
 fix — fixture/project stall + next USB. Jump-colour still **Open**. Catalog
 **SHUT**. Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-199 honesty (Keep-safe USB jump-colour dig; Keep tip24; Undo `[]`; no
 Accept):** Tip twin tip remapper + tip dual; WAV C (SPOS low) ≈ D (SPOS high)
 (envCorr ≈1; peakΔ≈0) while words move → jump-colour still **Open**. Catalog
 **SHUT**. ASK JON PC. Historical stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 **MOP-197 honesty (tip-docs place `tests.qualification` after mop196 toast
 Proven + memory tip-wired 908; Keep tip24 free; no Accept):** Complete
@@ -1957,7 +1957,7 @@ remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102
 hub [MOP-161](#ordered-remaining-audible-levers) /
 [MOP-162](#catalog-gate-checklist-mop-113);
 current remaining-gate stamp
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 Eligibility fill path after this tip:
 [MOP-168](#spos-qualification-stub-fill-path-mop-168).
 SETUP provenance recipe:
@@ -2218,7 +2218,7 @@ inventory **`[]`**. No Accept / lifecycle / catalog force-list. ASK JON
 power-cycle before next twin / Keep soft (MOP-76). Evidence:
 [`usb-toasts-prove-mop196-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-prove-mop196-2026-11-25.md).
 Historical toast-prove stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 | Gate | Status after mop196 |
 | --- | --- |
@@ -2226,7 +2226,7 @@ Historical toast-prove stamp; current checklist:
 | Tip toast builders + `module_key` / `module_enc` | **Landed** [MOP-195](#spos-toast-tip-wire-mop-195) |
 | Tip-matched remapper + words-move / cycles / SETUP / Play Modes | Unchanged **Proven** (mop167/184/181/172/188/189) |
 | Memory integers | Tip-wired **908** (mop195; mop192 was **372**) |
-| `tests.qualification` in manifest | Historical: **Absent**; current [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243) (**Placed** mop197) |
+| `tests.qualification` in manifest | Historical: **Absent**; current [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244) (**Placed** mop197) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** tip wire [MOP-195](#spos-toast-tip-wire-mop-195);
@@ -2509,7 +2509,7 @@ gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
 hub remaining-gate table above.
 USB consumer: [MOP-219](#spos-jump-colour-slice-mute-isolation-open-mop-219).
 Historical dead-end tip; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 ### SPOS jump-colour SLICE/STRT mute-isolation Open (MOP-219)
 
@@ -2534,6 +2534,52 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS publishability gates after Keep publish tip (MOP-244)
+
+Tip-docs only. Advance **Keep of Seq Pos** publish-gate honesty +
+authorized Keep USB protocol (pattern: Micro Timing mop228). Cite Proven
+gates from [MOP-242](#spos-publishability-gates-after-mt-resume-mop-242);
+jump-colour **Unproven/waived** from
+[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243) /
+[#211](https://github.com/jonathanwardle1992-beep/modwerk/pull/211). Keep
+of Seq Pos still **Open** — needs Jon Accept / `device_keep` authorization
+before any Keep USB; tip-only AFK must **not** Accept. Do **not** invent
+Keep PASS, jump-colour Proven, Accept, lifecycle, or a catalog pin.
+Catalog stays **SHUT**. Leave PROB / sibling drafts alone. No USB this
+pass. Evidence:
+[`keep-publish-gate-mop244-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md),
+[`protocol-mop244-keep-usb-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md),
+[`publishability-gates-hub-mop244-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop244-2026-11-25.md).
+
+| Gate | Status after mop244 |
+| --- | --- |
+| Tip-matched base remapper + dual-install inventory | **Proven** (mop167 — `4ef940ac7942`) |
+| Dual-install words-move peek | **Proven** [MOP-184](#spos-dual-install-words-move-mop-184) ([#153](https://github.com/jonathanwardle1992-beep/modwerk/pull/153); mop169 stall cited) |
+| Measured cycles / stress ≥60 s (`performance.json`) | **Filled (emulator)**; stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); measured/load [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179) |
+| SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
+| Play Modes Detours → `runtime.json` | **Proven** — tip [MOP-188](#spos-play-modes-detours-runtime-mop-188) (#158) + USB Undo dual-install [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) (#159); published 0.1.1 `.mwrm` still Detours (`lagsBehind`) |
+| Memory integers | Tip-wired **944** [MOP-202](#spos-sp-len-usb-init-tip-mop-202) (mop195 **908** / mop192 **372** lineage) |
+| FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall mop175/185/194) |
+| `sp_len` `.data` default 16 | USB **Proven** [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) peek `sp_len[0]=16` after tip [MOP-202](#spos-sp-len-usb-init-tip-mop-202) |
+| `tests.qualification` structure | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197) — pin-bound owner review still separate |
+| Jump-colour under address mode | **Unproven/waived** — [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243); mop219 Open fixture retained; **not** Proven |
+| Keep of Seq Pos (Accept / `device_keep`) | Still **Open** — protocol tip-ready; **needs Jon Accept auth before USB**; Undo dual-install ≠ Keep |
+| Qualification pin-bound owner review | Still needs **separate** auth (structure Placed mop197) |
+| Next tip-named Keep-safe USB dig | **None** — Keep USB only under Accept auth; no Undo dig invented |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** until Keep / qual / pin authorized separately |
+
+**Sources:** Keep gate
+[mop244](../sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md);
+protocol
+[mop244](../sdk/drafts/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md);
+prior hub
+[mop243](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md);
+Proven cite
+[mop242](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md);
+MT pattern
+[mop228](../sdk/octabam/modules/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
+
 ### SPOS publishability gates after jump-colour owner waive (MOP-243)
 
 Tip-docs only. Jon **AUTHORIZES** owner waive of the SPOS jump-colour
@@ -2549,6 +2595,8 @@ qual / pin authorized **separately**. No Accept invent. Do **not** boot
 twin, Accept, lifecycle, force-list `sdk/catalog.json`, or invent a dig.
 Leave PROB / sibling drafts alone. No USB this pass. Evidence:
 [`publishability-gates-hub-mop243-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop243-2026-11-25.md).
+Historical hub stamp; current checklist:
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 | Gate | Status after mop243 |
 | --- | --- |
@@ -2562,7 +2610,7 @@ Leave PROB / sibling drafts alone. No USB this pass. Evidence:
 | `sp_len` `.data` default 16 | USB **Proven** [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) peek `sp_len[0]=16` after tip [MOP-202](#spos-sp-len-usb-init-tip-mop-202) |
 | `tests.qualification` structure | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197) — pin-bound owner review still separate |
 | Jump-colour under address mode | **Unproven/waived** — owner waive for publish gate; [MOP-219](#spos-jump-colour-slice-mute-isolation-open-mop-219) Open fixture retained; **not** Proven |
-| Keep of Seq Pos (Accept/Keep) | Still needs **separate** Jon Accept authorization — **not** invented this tip |
+| Keep of Seq Pos (Accept/Keep) | Historical at mop243: still needs separate Jon Accept auth — superseded by [MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244) Keep gate + protocol (still **Open**) |
 | Qualification pin-bound owner review | Still needs **separate** auth (structure Placed mop197) |
 | Next tip-named Keep-safe USB dig | **None** — waive tip-only; no new fixture |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** until Keep / qual / pin authorized separately |
@@ -2593,7 +2641,7 @@ Do **not** boot twin, Accept, lifecycle, or force-list `sdk/catalog.json`.
 Leave PROB / sibling drafts alone. No USB this pass. Evidence:
 [`publishability-gates-hub-mop242-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop242-2026-11-25.md).
 Historical hub stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 | Gate | Status after MT resume |
 | --- | --- |
@@ -2646,7 +2694,7 @@ force-list `sdk/catalog.json`. Leave PROB / sibling drafts alone. No USB
 this pass. Evidence:
 [`publishability-gates-hub-mop227-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop227-2026-11-25.md).
 Historical hub stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 | Gate | Status after mop219 |
 | --- | --- |
@@ -2684,7 +2732,7 @@ catalog pin. Do **not** boot twin, Accept, lifecycle, or force-list
 (Jon further without unit). Evidence:
 [`publishability-gates-hub-mop224-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop224-2026-11-25.md).
 Historical hub stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 | Gate | Status after mop216 |
 | --- | --- |
@@ -2709,7 +2757,7 @@ toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 prior hub [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical hub stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 ### SPOS publishability gates after qualification place (MOP-198)
 
@@ -2741,7 +2789,7 @@ toast [MOP-196](#spos-functrack-toast-usb-prove-mop-196);
 prior memory hub [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 Historical hub stamp; current checklist:
-[MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+[MOP-244](#spos-publishability-gates-after-keep-publish-tip-mop-244).
 
 ### SPOS ColdFire cycles USB dig (MOP-178)
 
