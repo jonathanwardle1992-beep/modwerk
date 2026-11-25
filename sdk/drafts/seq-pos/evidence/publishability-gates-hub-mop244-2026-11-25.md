@@ -18,7 +18,7 @@ runs only after Jon Accept / `device_keep` authorization.
 | Catalog force-list? | **No** (`sdk/catalog.json` untouched; seq-pos absent) |
 | Invented Keep / Proven / catalog pin / Accept? | **No** |
 | Jump-colour | **Unproven/waived** (mop243) — not Proven |
-| Keep of Seq Pos | Still **Open** — needs Jon Accept / `device_keep` auth before USB |
+| Keep of Seq Pos | Accept inventory **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md)); reboot **PENDING** |
 | Catalog | Still **SHUT** |
 | Remaining after Keep | Qual pin-bound owner review · `sdk/catalog.json` pin — each separate auth |
 
@@ -48,7 +48,7 @@ runs only after Jon Accept / `device_keep` authorization.
 
 | Gate | Status |
 | --- | --- |
-| Keep of Seq Pos (Accept / `device_keep`) | **Open** — [keep-publish-gate](keep-publish-gate-mop244-2026-11-25.md) + [protocol](protocol-mop244-keep-usb-2026-11-25.md); **needs Jon Accept auth before USB** |
+| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md)); reboot persistence **PENDING** Jon PC |
 | Qualification pin-bound owner review | Structure **Placed** mop197; review / publish still needs **separate** auth |
 | `sdk/catalog.json` pin | **Must stay absent** / **SHUT** until Keep / qual / pin authorized separately |
 
@@ -62,11 +62,10 @@ runs only after Jon Accept / `device_keep` authorization.
 
 ## What this tip does **not** claim
 
-- Keep of Seq Pos **PASS** (protocol only; not run).
-- That tip-only AFK may Accept / `device_keep`.
+- Reboot persistence **PASS** (still PENDING Jon PC after mop245 Accept).
 - Jump-colour **Proven** (waive ≠ pass).
 - Catalog pin / lifecycle.
-- A firmware behaviour change (no `unit.s` edit).
+- A firmware behaviour change from the tip alone (Accept dig is mop245).
 - That Undo dual-install / tip24 restore equals Keep.
 
 ## Cross links

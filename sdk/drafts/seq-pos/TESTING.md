@@ -1,17 +1,27 @@
 # Seq Pos testing
 
+### MOP-245 Keep Accept USB (pointer)
+
+Jon-authorized Keep of Seq Pos Accept **PASS** (inventory/card-save) on
+tip24 — tip package `97de37e698ac88a7…` / 1224 B; self-test PASS;
+inventory 25→26 with `SEQ POS`; companions preserved; reboot persistence
+**PENDING** Jon PC. Catalog still **SHUT**. Jump-colour
+**Unproven/waived** (mop243). Evidence:
+[`evidence/usb-hw-mop245-keep-2026-11-25.md`](evidence/usb-hw-mop245-keep-2026-11-25.md)
+(mop244 protocol). Prior tip:
+[MOP-244](#mop-244-keep-publish-tip-pointer-tip-only).
+
 ### MOP-244 Keep publish tip (pointer, tip-only)
 
 Advance Keep of Seq Pos publish-gate honesty + authorized Keep USB
 protocol (pattern: Micro Timing mop228). Cite Proven gates from mop242;
-jump-colour **Unproven/waived** (mop243 / #211). Keep of Seq Pos still
-**Open** — needs Jon Accept / `device_keep` auth before any Keep USB; tip
-must **not** Accept. Remapper+words-move **Proven** (mop167/184); stress
-≥60 s **Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes
-Detours → runtime **Proven**; memory tip-wired **944** (mop202);
-FUNC+TRACK toast **Proven** (mop196); `sp_len` default **16** **Proven**
-(mop202/203); `tests.qualification` **Placed** (mop197). Catalog still
-**SHUT**. Hub:
+jump-colour **Unproven/waived** (mop243 / #211). Keep of Seq Pos was
+**Open** at tip time — USB Accept is mop245. Remapper+words-move
+**Proven** (mop167/184); stress ≥60 s **Proven** (mop181); SETUP PMTR
+**Proven** (mop172); Play Modes Detours → runtime **Proven**; memory
+tip-wired **944** (mop202); FUNC+TRACK toast **Proven** (mop196);
+`sp_len` default **16** **Proven** (mop202/203); `tests.qualification`
+**Placed** (mop197). Catalog still **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-keep-publish-tip-mop-244).
 Evidence:
 [`evidence/keep-publish-gate-mop244-2026-11-25.md`](evidence/keep-publish-gate-mop244-2026-11-25.md),
@@ -21,7 +31,7 @@ Prior stamp:
 [MOP-243](#mop-243-hub-sync-after-jump-colour-owner-waive-pointer-tip-only).
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
-**No twin / Accept / force-list**; no invented Keep / Proven.
+**No twin / force-list**; no invented reboot Proven.
 
 ### MOP-243 hub sync after jump-colour owner waive (pointer, tip-only)
 

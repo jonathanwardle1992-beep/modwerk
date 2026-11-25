@@ -27,9 +27,10 @@ Proven; mop219 SLICE/STRT S0≈S15 `slice-strt-mute-isolation` Open fixture
 retained; mop223 protocol **consumed**; mop216 `shared-Flex-attr-lock`;
 mop211 S0≈S15 abort C/D; mop203 `sp_len=16` + toast bound / C≈D; mop209
 SAMPLE/PTCH tip; mop201 `sp_len=0`; mop199 C≈D; mop200 tip dig stall;
-mop227/mop242 decision path cited); Keep of Seq Pos still **Open**
-(mop244 — needs Jon Accept / `device_keep` auth before USB); remaining
-qual / catalog pin still need separate auth; catalog still **SHUT**);
+mop227/mop242 decision path cited); Keep Accept inventory/card-save
+**PASS** (mop245 / mop244 protocol; reboot persistence **PENDING**);
+remaining qual / catalog pin still need separate auth; catalog still
+**SHUT**);
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
