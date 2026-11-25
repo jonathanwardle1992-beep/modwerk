@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.1.0-experimental",
+    "date": "2026-11-25",
+    "changes": [
+      "First Modwerk catalog release: TRACK TRIG EDIT gains MICRO T under TRIGS. LEVEL rewrites every step on the selected audio or MIDI track through the stock micro-timing writer; MIDI button selects the side. The four-row window keeps REC.TRG scrolling in below SWING.",
+      "Publication cites Keep Accept + reboot persistence on tip package 53a3e55d… (MOP-230), ot_emu measured 12688 cycles/event with matched load/stress (MOP-234), and owner-reviewed tests.qualification place with budget 47900 and battery table 2052 bytes (MOP-237). Catalog pin authorized separately (MOP-238).",
+      "Limitations remain honest: battery table clears on power-off; flash/code size unmeasured on tip; emulator instruction counts are not chip wall-clock; LEVEL rewrite covers all 64 steps including empty ones."
+    ]
+  }
+]

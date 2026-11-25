@@ -597,30 +597,31 @@ both counts at five left REC.TRG outside it on early private cards. LEVEL
 must write only the side the MIDI button selects (audio or MIDI), and the
 lane cursor must sit on the centre mark when the value is on grid. Reported
 from private MICRO T card iterations (pass on MICRO T9,
-`be88f199…`). USB Undo of the `sdk/drafts/micro-timing` private package
+`be88f199…`). USB Undo of the `sdk/octabam/modules/micro-timing` private package
 `53a3e55d…` (MOP-25) showed mid-trial MICRO T / `MT1:ON GRID` on a twin;
 LEVEL ±offset PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B
 MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220);
 `cycles.static` **12720** (MOP-214); MIDI stock open + field 0 vs 2 **PASS**
 (MOP-222; tip
-[`protocol-mop221-midi-stock-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)
+[`protocol-mop221-midi-stock-usb-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)
 — MIDI home must not already be MIDI NOTE; GRID RECORDING + hold written
 TRIG + LEFT=`0x34`/RIGHT=`0x21`; bare hold is SRC FLEX / MIDI NOTE; LEFT
 without REC opens ARR). Keep Accept + reboot persistence **PASS** (MOP-230;
-[`usb-hw-mop230-keep-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/usb-hw-mop230-keep-2026-11-25.md);
-[`keep-publish-gate-mop228-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md)
+[`usb-hw-mop230-keep-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/usb-hw-mop230-keep-2026-11-25.md);
+[`keep-publish-gate-mop228-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md)
 — never Accept during Keep-safe Undo AFK; mop230 Accept was one-shot Jon
 auth). Measured **12688** + load/stress **PASS** (MOP-234;
-[`otemu-cycles-mop234-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md)).
+[`otemu-cycles-mop234-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md)).
 `tests.qualification` **placed** (MOP-237 Jon owner-review G;
-[`qualification-place-mop237-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/qualification-place-mop237-2026-11-25.md)).
-Catalog stays **SHUT** (place ≠ force-list) —
-[`qualification-gate-mop235-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md)
+[`qualification-place-mop237-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/qualification-place-mop237-2026-11-25.md)).
+Catalog **PINNED** (MOP-238 Jon auth; cite Keep mop230 + measured mop234 + qual place mop237) —
+[`catalog-pin-mop238-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/catalog-pin-mop238-2026-11-25.md);
+prior shut stamps
+[`qualification-gate-mop235-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md)
 /
-[`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
+[`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
 /
-[`catalog-gate-mop225-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md)
-(no force-list).
+[`catalog-gate-mop225-2026-11-25.md`](../sdk/octabam/modules/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles

@@ -1,4 +1,4 @@
-# Micro Timing — buildability (draft)
+# Micro Timing — buildability
 
 Cloud / tip agents cannot materialize a private `.mwrm` here (no firmware,
 no `m68k-elf` OS extract in CI). Self-hosted USB workers can.
@@ -19,8 +19,8 @@ PMTR drafts carry `runtime.json` because they contribute to
 
 MOP-25 built package `53a3e55d…` (2978 B, module id `36200ffc`) by:
 
-1. Staging this draft folder to a temporary `sdk/octabam/modules/micro-timing/`
-   (build path only; do not leave it promoted in git).
+1. Building from `sdk/octabam/modules/micro-timing/` (catalog-pinned MOP-238;
+   earlier USB digs staged a temporary promote before pin).
 2. Running the local Elekloader / ColdFire module builder against original
    OS 1.40C (`section_3_MAIN_OS.bin` SHA-256
    `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) so
@@ -37,7 +37,6 @@ source may reuse `53a3e55d…`.
 
 ```sh
 npm run drafts:park-check
-# drafts folder is skipped by modules:check publication gates
 npm run modules:check -- --base origin/main
 ```
 
@@ -47,5 +46,6 @@ npm run modules:check -- --base origin/main
 [otemu-cycles](evidence/otemu-cycles-mop234-2026-11-25.md)), and budget
 **47900** (MOP-237 owner review). Keep of this package is **PASS**
 (mop230 Accept + reboot). `tests.qualification` is **placed** (MOP-237).
-Catalog stays **SHUT** (place ≠ force-list) — see
-[`evidence/qualification-place-mop237-2026-11-25.md`](evidence/qualification-place-mop237-2026-11-25.md).
+Catalog **PINNED** (MOP-238) — see
+[`evidence/catalog-pin-mop238-2026-11-25.md`](evidence/catalog-pin-mop238-2026-11-25.md)
+(after [`qualification-place-mop237`](evidence/qualification-place-mop237-2026-11-25.md)).

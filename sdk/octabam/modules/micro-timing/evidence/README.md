@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
+| `catalog-pin-mop238-2026-11-25.md` | MOP-238: Jon-authorized `sdk/catalog.json` pin + promote (cite mop230 / mop234 / mop237) |
 | `qualification-place-mop237-2026-11-25.md` | MOP-237: Jon owner-review (G) **places** `tests.qualification` (12688/47900; battery 2052; Keep package image) |
 | `qualification-gate-mop235-2026-11-25.md` | MOP-235/236: Proven vs Open; A–G fill attempt — place then blocked; superseded by mop237 place |
 | `otemu-cycles-mop234-2026-11-25.md` | MOP-234: DESKTOP ot_emu PC-watch measured **12688** + cfmeter load/stress |
@@ -12,11 +13,11 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | `keep-publish-gate-mop228-2026-11-25.md` | MOP-228: Keep vs Proven / Open; what Keep of this package requires |
 | `protocol-mop228-keep-usb-2026-11-25.md` | Authorized Keep / `device_keep` USB protocol (not AFK Undo) |
 | `usb-hw-mop229-2026-11-25.md` | MOP-229: tip24 PASS; Keep of Micro Timing **Open** (Accept not authorized / No Accept AFK) |
-| `usb-hw-mop230-keep-2026-11-25.md` | MOP-230: authorized Keep Accept **PASS** + reboot persistence **PASS** (tip24 + Micro Timing still in inv); catalog **SHUT** |
+| `usb-hw-mop230-keep-2026-11-25.md` | MOP-230: authorized Keep Accept **PASS** + reboot persistence **PASS** (tip24 + Micro Timing still in inv); catalog later **PINNED** mop238 |
 | `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (placed mop237) |
 | `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 (**done** mop234) |
 | `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep PASS mop230; measured mop234; qual → mop235 |
-| `performance.json` | ColdFire `schema: 1` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234); budget **47900** (MOP-237); catalog **SHUT** |
+| `performance.json` | ColdFire `schema: 1` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234); budget **47900** (MOP-237); catalog **PINNED** (MOP-238) |
 | `cycles-static-mop214-2026-11-25.md` | MOP-214 object-dump LEVEL walk + honest ot_emu/cfmeter stall |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
 | `usb-hw-mop25-2026-11-23.md` | MOP-25: private `53a3e55d…` Undo + mid-trial MICRO T on grid |

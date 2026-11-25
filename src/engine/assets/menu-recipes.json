@@ -1357,7 +1357,7 @@
       "caveLimit": 1074625596
     }
   ],
-  "sourceCommit": "692fd164d11123ebb0e3895ddac153ac2e8f25b9",
+  "sourceCommit": "163d67257bd164deedb079533ca66ea054af665e",
   "moduleVersions": {
     "spectrum": "0.1.1-experimental",
     "modulation": "0.1.1-experimental",
@@ -1386,6 +1386,7 @@
     "poly8": "0.3.0-experimental",
     "output-matrix": "0.1.1-experimental",
     "quantize-live-rec-toggle": "0.1.0-experimental",
-    "apply-scene": "0.1.0-experimental"
+    "apply-scene": "0.1.0-experimental",
+    "micro-timing": "0.1.0-experimental"
   }
 }

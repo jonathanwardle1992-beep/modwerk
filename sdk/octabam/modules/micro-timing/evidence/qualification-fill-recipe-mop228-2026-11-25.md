@@ -63,7 +63,7 @@ import { readFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { parseModuleDocument } from './src/catalog/module-contract.ts'
 import { moduleNativeSourceSha256 } from './scripts/module-qualification.mjs'
-const folder = resolve('sdk/drafts/micro-timing')
+const folder = resolve('sdk/octabam/modules/micro-timing')
 const document = parseModuleDocument(JSON.parse(await readFile(resolve(folder, 'octamod.module.json'), 'utf8')))
 console.log(await moduleNativeSourceSha256(folder, document))
 JS
