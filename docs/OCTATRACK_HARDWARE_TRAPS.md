@@ -545,6 +545,10 @@ jump-colour SLICE/STRT fixture tip (Open)
 [MOP-223](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223);
 hub honesty after jump dead-end (toast/`sp_len` Proven; jump-colour Open)
 [MOP-224](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224);
+jump-colour SLICE/STRT mute-isolation Open (S0≈S15; protocol consumed)
+[MOP-219](../sdk/drafts/seq-pos/evidence/usb-jump-colour-open-mop219-2026-11-25.md);
+hub honesty after SLICE/STRT consumed (no next USB lever; decision unblock)
+[MOP-227](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227);
 catalog still **SHUT**).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers

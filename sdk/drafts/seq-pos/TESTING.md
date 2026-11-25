@@ -1,5 +1,26 @@
 # Seq Pos testing
 
+### MOP-227 hub sync after SLICE/STRT consumed (pointer, tip-only)
+
+After mop219 SLICE/STRT USB Open (`slice-strt-mute-isolation`; mop223
+protocol **consumed**) left jump-colour **Open**: consolidate remaining
+gates — remapper+words-move **Proven** (mop167/184); stress ≥60 s
+**Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes Detours →
+runtime **Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still
+Detours / `lagsBehind`); memory tip-wired **944** (mop202); FUNC+TRACK
+toast **Proven** (mop196); `sp_len` default **16** **Proven** (mop202/203);
+`tests.qualification` **Placed** (mop197); jump-colour still **Open**
+blocking catalog; **no** tip-named next USB lever (owner decision unblock
+only); catalog **SHUT**. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227).
+Evidence:
+[`evidence/publishability-gates-hub-mop227-2026-11-25.md`](evidence/publishability-gates-hub-mop227-2026-11-25.md).
+Prior stamp:
+[MOP-224](#mop-224-hub-sync-after-jump-colour-dead-end-pointer-tip-only).
+Gate sheet:
+[`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
+**No twin / Accept / force-list**; no invented readiness.
+
 ### MOP-224 hub sync after jump-colour dead-end (pointer, tip-only)
 
 After mop216 `shared-Flex-attr-lock` + mop223 SLICE/STRT protocol left jump-colour **Open**: consolidate remaining gates — remapper+words-move **Proven**
@@ -8,7 +29,10 @@ After mop216 `shared-Flex-attr-lock` + mop223 SLICE/STRT protocol left jump-colo
 published 0.1.1 `.mwrm` still Detours / `lagsBehind`); memory tip-wired
 **944** (mop202); FUNC+TRACK toast **Proven** (mop196); `sp_len` default
 **16** **Proven** (mop202/203); `tests.qualification` **Placed** (mop197);
-jump-colour still **Open** blocking catalog; catalog **SHUT**. Hub:
+jump-colour still **Open** blocking catalog; catalog **SHUT**. Historical
+stamp; current checklist:
+[MOP-227](#mop-227-hub-sync-after-slicestrt-consumed-pointer-tip-only).
+Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-deadend-mop-224).
 Evidence:
 [`evidence/publishability-gates-hub-mop224-2026-11-25.md`](evidence/publishability-gates-hub-mop224-2026-11-25.md).
@@ -17,6 +41,19 @@ Prior stamp:
 Gate sheet:
 [`evidence/catalog-gate-mop83-2026-11-24.md`](evidence/catalog-gate-mop83-2026-11-24.md).
 **No twin / Accept / force-list**; no invented readiness.
+
+### MOP-219 jump-colour SLICE/STRT USB (Open fixture)
+
+Keep tip24. Tip twin + tip remapper/`97de37e6…`; dial-max **37**;
+`sp_len=16`. STRT≈min TRIG1 / STRT≈max TRIG16 + LEVEL↓ middles on
+Jon-confirmed T1 multi-slice/long (`LxnnGin 32` Flex). Mute-isolation
+**S0≈S15** (envCorr **0.970**) → abort before SPOS C/D per mop223.
+Jump-colour still **Open** (fixture; class `slice-strt-mute-isolation`);
+remapper OK. Undo `[]`. No Accept. Catalog **SHUT**. ASK JON PC. Evidence:
+[`evidence/usb-jump-colour-open-mop219-2026-11-25.md`](evidence/usb-jump-colour-open-mop219-2026-11-25.md).
+Current hub honesty:
+[MOP-227](#mop-227-hub-sync-after-slicestrt-consumed-pointer-tip-only).
+
 ### MOP-223 jump-colour SLICE/STRT fixture tip (Open)
 
 Tip-only after mop216 `shared-Flex-attr-lock` dead-end: land Keep-safe USB
@@ -27,6 +64,9 @@ Jump-colour still **Open**; catalog **SHUT**. Evidence:
 [`evidence/jump-colour-slice-fixture-tip-mop223-2026-11-25.md`](evidence/jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223).
+USB consumer: [MOP-219](#mop-219-jump-colour-slicestrt-usb-open-fixture)
+(**consumed**). Current hub honesty:
+[MOP-227](#mop-227-hub-sync-after-slicestrt-consumed-pointer-tip-only).
 **No twin / Accept / force-list**; no invented Proven.
 
 ### MOP-216 jump-colour fixture dead-end tip (Open)
@@ -40,9 +80,9 @@ sample. Jump-colour still **Open**; catalog **SHUT**. Evidence:
 [`evidence/jump-colour-deadend-tip-mop216-2026-11-25.md`](evidence/jump-colour-deadend-tip-mop216-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216).
-Protocol tip: [MOP-223](#mop-223-jump-colour-slicestrt-fixture-tip-open).
-Current hub honesty:
-[MOP-224](#mop-224-hub-sync-after-jump-colour-dead-end-pointer-tip-only).
+Protocol tip: [MOP-223](#mop-223-jump-colour-slicestrt-fixture-tip-open)
+(**consumed** by mop219). Current hub honesty:
+[MOP-227](#mop-227-hub-sync-after-slicestrt-consumed-pointer-tip-only).
 **No twin / Accept / force-list**; no invented Proven.
 
 ### MOP-211 jump-colour SAMPLE/PTCH USB (Open fixture)

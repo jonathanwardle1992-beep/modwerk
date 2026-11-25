@@ -128,7 +128,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-224: hub honesty after mop216/mop223 \u2014 toast/sp_len Proven; jump-colour still Open (shared-Flex-attr-lock; SLICE/STRT protocol); catalog SHUT (drafts-only). No Accept.",
+    "summary": "MOP-227: hub honesty after mop219 SLICE/STRT USB Open \u2014 toast/sp_len Proven; jump-colour still Open (slice-strt-mute-isolation consumed; shared-Flex-attr-lock); no tip-named next USB lever; catalog SHUT (drafts-only). No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "8816abca1ad4a42a47d8036a66a09885f51c9048",
     "gates": [
