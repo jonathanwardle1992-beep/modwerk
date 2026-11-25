@@ -5,9 +5,10 @@ measured cycles, audible destination, or SETUP OCR Proven.
 
 | Path | Purpose |
 | --- | --- |
-| `performance.json` | ColdFire `schema: 1` — static **624** (MOP-213); measured/load/stress null |
+| `performance.json` | ColdFire `schema: 1` — static/measured **624**, budget **4790**, load + stress filled (MOP-255) |
+| `otemu-cycles-mop255-2026-11-25.md` | MOP-255 ot_emu PC-watch + cfmeter load + ≥60 s stress |
 | `usb-cycles-static-mop213-2026-11-25.md` | Objdump static authored dig (39 → 624) |
-| `cycles-performance-plan-mop213-2026-11-25.md` | Recipe for later ot_emu / cfmeter fill |
+| `cycles-performance-plan-mop213-2026-11-25.md` | Recipe for ot_emu / cfmeter fill (B/C done in MOP-255) |
 | `qualification-fill-recipe-mop213-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |
 | `catalog-gate-mop213-2026-11-25.md` | Why catalog stays **SHUT** after smoke + static (historical) |
 | `catalog-gate-mop226-2026-11-25.md` | Catalog-gate honesty after smoke + static + qual hooks (historical) |
@@ -54,3 +55,7 @@ Catalog still **SHUT**.
 
 **MOP-254:** Reboot persistence **PASS** — Tempo LFO present on tip24 after
 Jon PC. Catalog still **SHUT** (measured / qual Open).
+
+**MOP-255:** Measured cycles **624** (matches static); cfmeter load stock/
+module longest ISR **287.8** µs; ≥60 s stress REACHED (hangs 0, dropped 0).
+Catalog still **SHUT** (qual / Proven / Accept Open). No Accept invent.
