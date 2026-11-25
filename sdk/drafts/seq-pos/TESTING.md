@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-199 jump-colour USB dig (Open)
+
+Keep tip24. Tip twin `775d9322…` tip remapper `4ef940ac7942` + tip dual.
+WAV A stock vs C SPOS-low vs D SPOS-high (FUNC+track-pad LEVEL extremes).
+Words uniqueT1 moved (11 / 16); C≈D colour (envCorr **0.99986**, peakΔ≈0)
+→ jump-colour still **Open**. Undo `[]`. No Accept. Catalog **SHUT**. ASK
+JON PC. Evidence:
+[`evidence/usb-jump-colour-open-mop199-2026-11-25.md`](evidence/usb-jump-colour-open-mop199-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-usb-open-mop-199).
+
 ### MOP-198 hub sync after qualification place (pointer, tip-only)
 
 After mop197 `tests.qualification` **Placed** (#167) + mop196 FUNC+TRACK
@@ -9,8 +20,8 @@ remapper + words-move **Proven** (mop167/184); stress ≥60 s **Proven**
 **Proven** (tip #158 + USB #159; published 0.1.1 `.mwrm` still Detours /
 `lagsBehind`); memory tip-wired **908** (mop192 **372** lineage → mop195);
 FUNC+TRACK toast **Proven** (mop196); `tests.qualification` **Placed**
-(mop197); jump-colour still **Open** (mop157) blocking catalog; catalog
-**SHUT**. Hub:
+(mop197); jump-colour still **Open** (mop157; later mop199 dig Open)
+blocking catalog; catalog **SHUT**. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-qualification-place-mop-198).
 Prior stamp:
 [MOP-193](#mop-193-hub-sync-after-memory-measure-pointer-tip-only).

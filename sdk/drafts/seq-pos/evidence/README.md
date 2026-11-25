@@ -15,6 +15,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `qualification-memory-mop192-2026-11-24.md` | MOP-192: tip-only linked measure — image **336** + bss **36** = **372**; Detours omitted (sites 0); filled example memory; object still absent; Keep tip24; no Accept |
 | `toast-tip-wire-mop195-2026-11-25.md` | MOP-195: tip toast wire — `sp_level`/`sp_off` + `module_key`/`module_enc`; nm shows symbols; package **848**/**60** = **908**; USB re-proved mop196; no Accept |
 | `usb-toasts-prove-mop196-2026-11-25.md` | MOP-196: FUNC+TRACK toast USB **Proven** after tip wire — `T1 SPOS 127` / `T1 SPOS OFF`; publication PNGs; Undo `[]`; ASK JON PC; no Accept |
+| `qualification-place-mop197-2026-11-25.md` | MOP-197: place `tests.qualification` after toast Proven; object in manifest; jump-colour still Open |
+| `usb-jump-colour-open-mop199-2026-11-25.md` | MOP-199: jump-colour USB dig — C≈D (envCorr ≈1); still **Open**; Undo `[]`; ASK JON PC; no Accept |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
