@@ -17,17 +17,17 @@ Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
 (owner fill of `qualification.example.json` — mop191 cycles + functional
 hardware + mop192 memory then mop195 re-count **908** after toast wire;
-`tests.qualification` still **absent** pending USB toast re-prove mop176 §G;
+`tests.qualification` still **absent** pending mop176 §G placement;
 dual-install **words-move Proven** mop184;
 measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
-toast tip wire **Landed** mop195; USB pages **re-prove pending** (mop175 +
-mop185 miss; mop194 stall); Play Modes Detours → runtime
+toast tip wire **Landed** mop195; FUNC+TRACK toast USB **Proven** mop196;
+Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
 `lagsBehind`));
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-195](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-196](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -44,6 +44,8 @@ hub sync after memory
 [MOP-193](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193);
 toast tip wire
 [MOP-195](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195);
+toast USB Proven
+[MOP-196](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196);
 words dig (tip remapper afterStore live / words frozen `0x4000`)
 [MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md);
 cycles recipe
@@ -185,15 +187,10 @@ bytes). No Elektron firmware or extracted tables are included.
 
 LFO SETUP with PMTR=SPOS is captured on hardware
 ([`media/ot-setup-pmtr-spos.png`](media/ot-setup-pmtr-spos.png) /
-[`media/capture.json`](media/capture.json); MOP-172). FUNC+TRACK+LEVEL /
-FUNC+TRACK+NO toast pages remain open — USB attempts **missed** and tip
-source stall (MOP-175:
-SRC/LEV / stock DISARM ALL; MOP-185 TRACK-held re-probe: AMP SETUP /
-RELOAD PAGE; no `Tn SPOS` glyphs —
-[`evidence/usb-toasts-miss-mop175-2026-11-24.md`](evidence/usb-toasts-miss-mop175-2026-11-24.md)
-/
-[`evidence/usb-toasts-reprobe-mop185-2026-11-24.md`](evidence/usb-toasts-reprobe-mop185-2026-11-24.md);
-source stall
-[`evidence/usb-toasts-alt-stall-mop194-2026-11-24.md`](evidence/usb-toasts-alt-stall-mop194-2026-11-24.md)
-— built `unit.s` lacks toast handlers). Captures must be real
-black-and-white LCD pixels. The module makes no sound of its own.
+[`media/capture.json`](media/capture.json); MOP-172). FUNC+TRACK toast
+pages are **Proven** after tip wire
+([`media/ot-toast-spos-nn.png`](media/ot-toast-spos-nn.png) /
+[`media/ot-toast-spos-off.png`](media/ot-toast-spos-off.png); MOP-196 —
+FUNC+track-pad, not TRACK page key; tip wire MOP-195; prior miss/stall
+mop175/185/194 cited). Captures are real black-and-white LCD pixels. The
+module makes no sound of its own.

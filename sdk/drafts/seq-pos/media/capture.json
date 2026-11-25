@@ -76,12 +76,23 @@
       "page": "LFO SETUP",
       "shows": "controls",
       "note": "PMTR = SPOS (index 37); dial-max 37; tip remapper 4ef940ac7942"
+    },
+    "ot-toast-spos-nn.png": {
+      "sha256": "1c8e20513ffbc25ab776aded6af5344fa17e47c96b30eaabc1d0000163a9c93c",
+      "page": "SRC+FLEX (toast overlay)",
+      "shows": "toast",
+      "note": "MOP-196: T1+FUNC+LEVEL → toast T1 SPOS 127; tip wire 8816abca1"
+    },
+    "ot-toast-spos-off.png": {
+      "sha256": "fd2aa1c953ec9bcc8a7306ca81b13259f4b6541daf1f855c1e01bc8e8147f7fe",
+      "page": "SRC+FLEX (toast overlay)",
+      "shows": "toast",
+      "note": "MOP-196: T1+FUNC+NO → toast T1 SPOS OFF; tip wire 8816abca1"
     }
   },
   "limits": [
-    "FUNC+TRACK+LEVEL / FUNC+TRACK+NO toast pages not captured this pass (panel toast path unproven under USB keys; same honesty as PROB mop49).",
-    "No ot_emu framebuffer session this pass — hardware USB LCD only.",
-    "Words-move under tip remapper still open (mop169); this capture is SETUP label provenance only.",
-    "Not a catalogue force-list; draft evidence only."
+    "FUNC+TRACK toast pages Proven mop196 (FUNC+track-pad; not TRACK page key).",
+    "No ot_emu framebuffer session — hardware USB LCD only.",
+    "Not a catalogue force-list; draft evidence only. No Accept."
   ]
 }

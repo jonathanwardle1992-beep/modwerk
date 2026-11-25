@@ -10,9 +10,10 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
 | `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-195**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop195 toast tip wire Landed (USB re-prove pending; mop175/185/194 cited); mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; mop191/192/195 qual+memory example; mop193/195 hub; object still absent; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-196**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop196 FUNC+TRACK toast USB **Proven** (mop195 tip wire; mop175/185/194 cited); mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; mop191/192/195 qual+memory example; mop193/196 hub; object still absent; pin still **SHUT** |
 | `qualification-memory-mop192-2026-11-24.md` | MOP-192: tip-only linked measure — image **336** + bss **36** = **372**; Detours omitted (sites 0); filled example memory; object still absent; Keep tip24; no Accept |
-| `toast-tip-wire-mop195-2026-11-25.md` | MOP-195: tip toast wire — `sp_level`/`sp_off` + `module_key`/`module_enc`; nm shows symbols; package **848**/**60** = **908**; USB re-prove pending; no Accept |
+| `toast-tip-wire-mop195-2026-11-25.md` | MOP-195: tip toast wire — `sp_level`/`sp_off` + `module_key`/`module_enc`; nm shows symbols; package **848**/**60** = **908**; USB re-proved mop196; no Accept |
+| `usb-toasts-prove-mop196-2026-11-25.md` | MOP-196: FUNC+TRACK toast USB **Proven** after tip wire — `T1 SPOS 127` / `T1 SPOS OFF`; publication PNGs; Undo `[]`; ASK JON PC; no Accept |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
 | `base-ev-audio-step-impl-mop102-2026-11-24.md` | MOP-102: tip implementation of that remapper (assemble only; no twin) |
@@ -34,7 +35,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-toasts-reprobe-mop185-2026-11-24.md` | MOP-185: TRACK-held re-probe miss — AMP SETUP / RELOAD PAGE; mop175-shaped compare still SRC/LEV / DISARM ALL; Undo `[]`; no Accept |
 | `usb-toasts-alt-stall-mop194-2026-11-24.md` | MOP-194: tip-only source-structure stall — built `unit.s` lacked toast handlers; archive `unit.full.s` not linked; closed by mop195 tip wire; no twin / Accept |
 | `usb-playmodes-dual-mop189-2026-11-24.md` | MOP-189: Play Modes 0.2.1 runtime + SEQ POS dual-install USB **Proven** — remapper match; PMTR **37**; words unique **25**; Undo `[]`; no Accept |
-| `media/` | Twin/unit panel PNGs; publication SETUP PMTR=SPOS under `../media/` (mop172); toast pages USB miss (mop175/mop185) — still open |
+| `media/` | Twin/unit panel PNGs; publication SETUP PMTR=SPOS under `../media/` (mop172); toast pages **Proven** under `../media/` (mop196) |
 
 Post-PHAS handoff (tip-only): after PHAS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #8 SPOS —
@@ -77,20 +78,23 @@ prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishabi
 [MOP-191](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191);
 [MOP-192](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
 [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193);
-current [MOP-194](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-alt-stall-mop-194).
+[MOP-194](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-alt-stall-mop-194);
+[MOP-195](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195);
+current [MOP-196](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)
 → [MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
 (**MOP-143**).
 
-Catalogue still needs `tests.qualification` in the manifest (mop191/192
-example fill — cycles + functional hardware + memory **372**; object
-absent pending mop176 §G / toast) and FUNC+TRACK toast pages (USB miss
-mop175/mop185 — still **Open/miss** for publication) before pin. Play
-Modes Detours → runtime **Proven** (mop188 tip #158 + mop189 USB #159);
-published 0.1.1 `.mwrm` still Detours (`lagsBehind`). Words-move
+Catalogue still needs `tests.qualification` in the manifest (mop191/192/195
+example fill — cycles + functional hardware + memory tip-wired **908**;
+object absent pending mop176 §G placement) before pin. FUNC+TRACK toast
+pages **Proven** (mop196 after tip wire mop195; mop175/185/194 cited).
+Play Modes Detours → runtime **Proven** (mop188 tip #158 + mop189 USB
+#159); published 0.1.1 `.mwrm` still Detours (`lagsBehind`). Words-move
 **Proven** (mop184 / #153); stress **Proven REACHED** (mop181 / #152);
-SETUP label Proven (mop172); memory **Measured** (mop192). Alone dial-max
-blocks dest **37** until coexist — MOP-68 / MOP-122 ABI. Base event
-landed (MOP-102). Audible half landed (mop157). No catalog force-list.
+SETUP label Proven (mop172); memory **Measured** (mop192/195). Alone
+dial-max blocks dest **37** until coexist — MOP-68 / MOP-122 ABI. Base
+event landed (MOP-102). Audible half landed (mop157). No catalog
+force-list.

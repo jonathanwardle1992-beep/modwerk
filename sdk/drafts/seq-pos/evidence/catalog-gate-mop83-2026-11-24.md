@@ -22,11 +22,12 @@ functional hardware in example; memory null then) + **MOP-192** measured
 memory tip-only (image **336** + bss **36** = **372**; object still
 absent) + **MOP-193** hub sync after mop191 owner fill + mop192 memory
 measure + **MOP-194** toast alt source stall + **MOP-195** toast tip wire
-(builders + `module_key`/`module_enc`; package **848**/**60** = **908**;
-USB re-prove pending). Docs refresh after #130 / #131 / #133 / #136 / #137 /
-#138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 /
-#149 / #150 / #151 / #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 /
-#160 / #161 / #162 / #163 / #164;
+(builders + `module_key`/`module_enc`; package **848**/**60** = **908**) +
+**MOP-196** FUNC+TRACK toast USB **Proven** (publication PNGs; Undo `[]`).
+Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
+#141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
+#152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
+#163 / #164 / #165;
 **no** Accept / lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
@@ -41,17 +42,17 @@ USB re-prove pending). Docs refresh after #130 / #131 / #133 / #136 / #137 /
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152) / [mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
-| FUNC+TRACK toast pages | Tip wire **Landed** ([mop195](toast-tip-wire-mop195-2026-11-25.md) — `sp_level`/`sp_off` + `module_key`/`module_enc`); USB pages / publication PNGs **re-prove pending** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK re-probe [mop185](usb-toasts-reprobe-mop185-2026-11-24.md); source stall [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
+| FUNC+TRACK toast pages | USB **Proven** ([mop196](usb-toasts-prove-mop196-2026-11-25.md) — `T1 SPOS 127` / `T1 SPOS OFF`; tip wire [mop195](toast-tip-wire-mop195-2026-11-25.md); prior miss/stall [mop175](usb-toasts-miss-mop175-2026-11-24.md) / [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) / [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | **Proven** ([mop188](playmodes-runtime-mop188-2026-11-24.md) tip + [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB — inventory dual; remapper match; PMTR **37**; words unique **25**); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); recipe [mop183](playmodes-runtime-mop183-2026-11-24.md) |
-| `tests.qualification` filled + owner review | **Owner fill (example)** ([mop191](qualification-owner-fill-mop191-2026-11-24.md) + [mop192](qualification-memory-mop192-2026-11-24.md) + mop195 re-count **908**) — cycles + functional + memory; object still **absent** (mop176 §G / USB toast pending); stub [mop186](qualification-fill-mop186-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
+| `tests.qualification` filled + owner review | **Owner fill (example)** ([mop191](qualification-owner-fill-mop191-2026-11-24.md) + [mop192](qualification-memory-mop192-2026-11-24.md) + mop195 re-count **908**) — cycles + functional + memory; object still **absent** (mop176 §G placement); stub [mop186](qualification-fill-mop186-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
 bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
-**Proven** (mop184). Memory **Measured** (mop192). SETUP label Proven ≠
-toast USB miss ≠ filled example ≠ filled `tests.qualification` in the
+**Proven** (mop184). Memory **Measured** (mop192/195). SETUP label Proven
+≠ toast USB Proven ≠ filled example ≠ filled `tests.qualification` in the
 manifest ≠ catalog pin. Do not force-list. Hub checklist:
-[MOP-113 / MOP-162 / MOP-194](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
+[MOP-113 / MOP-162 / MOP-196](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
 MOP-166 tip strengthen:
 [hub](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166).
 Hub sync after tip fan-out:
@@ -83,6 +84,10 @@ Hub sync after memory measure:
 [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193).
 Toast alt stall:
 [MOP-194](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-alt-stall-mop-194).
+Toast tip wire:
+[MOP-195](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195).
+Toast USB Proven:
+[MOP-196](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196).
 
 ## Shared session traps (still required)
 
@@ -109,13 +114,12 @@ Toast alt stall:
    Measured ColdFire cycles — **Filled (emulator)** static/measured
    **752**; load filled; stress **REACHED** ([mop181](usb-stress-mop181-2026-11-24.md);
    mop179 Part path ILLEGAL; static dig [mop178](usb-cycles-mop178-2026-11-24.md)).
-3. FUNC+TRACK toast pages (optional elevation past SETUP-label-only) —
-   USB **miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK
-   re-probe **miss** [mop185](usb-toasts-reprobe-mop185-2026-11-24.md)
-   (AMP SETUP / RELOAD PAGE); recipe
-   [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP label
-   already [mop172](usb-setup-pmtr-mop172-2026-11-24.md). Do not publish
-   miss frames as toast evidence.
+3. ~~FUNC+TRACK toast pages~~ — USB **Proven**
+   [mop196](usb-toasts-prove-mop196-2026-11-25.md) after tip wire
+   [mop195](toast-tip-wire-mop195-2026-11-25.md) (prior miss/stall
+   mop175/185/194 cited; recipe
+   [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md); SETUP
+   [mop172](usb-setup-pmtr-mop172-2026-11-24.md)).
 4. Play Modes Detours → `runtime.json` — **Proven**
    [mop188](playmodes-runtime-mop188-2026-11-24.md) tip +
    [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB; published

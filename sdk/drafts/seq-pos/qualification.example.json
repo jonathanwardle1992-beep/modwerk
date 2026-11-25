@@ -127,7 +127,9 @@
       ]
     },
     "screenshots": [
-      "media/ot-setup-pmtr-spos.png"
+      "media/ot-setup-pmtr-spos.png",
+      "media/ot-toast-spos-nn.png",
+      "media/ot-toast-spos-off.png"
     ],
     "screenshotStyle": "black-and-white"
   }

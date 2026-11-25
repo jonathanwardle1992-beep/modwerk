@@ -3,16 +3,24 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-196)
+
+- Keep-safe USB re-prove after tip wire (#165 / `8816abca1`): FUNC+track-pad
+  (T1)+LEVEL → toast **`T1 SPOS 127`**; T1+FUNC+NO → **`T1 SPOS OFF`**.
+  Publication PNGs `ot-toast-spos-nn.png` / `ot-toast-spos-off.png` +
+  `capture.json` / `octamod.module.json` media provenance. TRACK page
+  compare stays AMP SETUP (mop185). Undo `[]`; no Accept; catalog **SHUT**.
+  ASK JON PC. Hub MOP-196; evidence `usb-toasts-prove-mop196-2026-11-25.md`.
+
 ## 0.1.0-experimental — tip wire 2026-11-25 (MOP-195)
 
 - Tip toast wire after mop194 source stall: port `sp_level` / `sp_off` /
   `sp_toast` from archive `unit.full.s` into linked `unit.s`; add
   `sp_module_key` / `sp_module_enc` (trig-prob TRACK+LEVEL pattern); wire
   `runtime.json` `module_key` + `module_enc`. Tip nm shows toast symbols;
-  package image **848** + bss **60** = **908**. Toast USB pages still
-  **re-prove pending** (no invented pass). Catalog still **SHUT**. Hub
-  MOP-195; evidence `toast-tip-wire-mop195-2026-11-25.md`. No twin /
-  Accept / force-list.
+  package image **848** + bss **60** = **908**. USB toast pages re-proved
+  by MOP-196. Catalog still **SHUT**. Hub MOP-195; evidence
+  `toast-tip-wire-mop195-2026-11-25.md`. No Accept / force-list.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-194)
 

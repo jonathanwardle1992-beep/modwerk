@@ -1,17 +1,30 @@
 # Seq Pos testing
 
+### MOP-196 FUNC+TRACK toast USB Proven (after tip wire)
+
+Keep tip24. Tip twin `775d9322…` tip dual after [#165](https://github.com/jonathanwardle1992-beep/modwerk/pull/165)
+/`8816abca1` tip wire. Gesture = **FUNC + track pad** (T1) + LEVEL/NO —
+not TRACK page key (`0x23`, mop185 AMP SETUP). LCD toast **`T1 SPOS 127`**
+and **`T1 SPOS OFF`** Proven. Publication PNGs
+`media/ot-toast-spos-nn.png` / `media/ot-toast-spos-off.png` + capture
+provenance. Undo inventory **`[]`**. No Accept. Catalog **SHUT**. ASK JON
+PC. Evidence:
+[`evidence/usb-toasts-prove-mop196-2026-11-25.md`](evidence/usb-toasts-prove-mop196-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-prove-mop-196).
+
 ### MOP-195 toast tip wire (builders + module_key/enc)
 
 After mop194 source stall: port `sp_level` / `sp_off` / `sp_toast` from
 archive `unit.full.s` into linked tip `unit.s`; add `sp_module_key` /
 `sp_module_enc`; wire `runtime.json` `module_key` + `module_enc`. Tip nm
-shows toast symbols; package **848**/**60** = **908**. FUNC+TRACK toast
-USB pages / publication PNGs still **re-prove pending** — do **not** invent
-a USB pass. Catalog **SHUT**. Evidence:
+shows toast symbols; package **848**/**60** = **908**. USB toast pages
+re-proved by [MOP-196](#mop-196-functrack-toast-usb-proven-after-tip-wire).
+Catalog **SHUT**. Evidence:
 [`evidence/toast-tip-wire-mop195-2026-11-25.md`](evidence/toast-tip-wire-mop195-2026-11-25.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195).
-**No twin / Accept / force-list**.
+**No Accept / force-list**.
 
 ### MOP-194 FUNC+TRACK toast alt stall (tip-only)
 

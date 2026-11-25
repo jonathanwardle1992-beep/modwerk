@@ -510,12 +510,19 @@ SETUP PMTR **Proven** (mop172), Detours → `runtime.json` **Stalled**
 stamp; current checklist after mop191 owner fill + mop192 memory measure:
 [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193).
 
+**MOP-196 honesty (Keep-safe USB toast re-prove after tip wire #165 /
+`8816abca1`; Keep tip24; Undo `[]`; no Accept):** FUNC+track-pad (T1)+LEVEL
+→ toast **`T1 SPOS 127`**; T1+FUNC+NO → **`T1 SPOS OFF`**. Publication PNGs
++ capture provenance. TRACK page compare stays AMP SETUP (mop185). Catalog
+**SHUT**. ASK JON PC. Current checklist:
+[MOP-196](#spos-functrack-toast-usb-prove-mop-196).
+
 **MOP-195 honesty (tip toast wire after mop194; Keep tip24; no twin):** port
 `sp_level` / `sp_off` / `sp_toast` into linked `unit.s`; wire `runtime.json`
 `module_key` + `module_enc`. Tip nm shows toast symbols; package **908**
-sharedBytes. USB toast pages **re-prove pending** — do **not** invent a USB
-pass. Catalog **SHUT**. Current checklist:
-[MOP-195](#spos-toast-tip-wire-mop-195).
+sharedBytes. USB toast pages re-proved by
+[MOP-196](#spos-functrack-toast-usb-prove-mop-196). Catalog **SHUT**.
+Historical: [MOP-195](#spos-toast-tip-wire-mop-195).
 
 **MOP-194 honesty (tip-only toast alt stall after mop175/185; Keep tip24;
 no twin):** built `unit.s` lacked `sp_level` / `sp_off` / `sp_toast`; archive
@@ -1746,7 +1753,7 @@ Evidence:
 | `tests.qualification` + owner review | **Owner fill (example)** [MOP-191](#spos-qualification-owner-fill-mop-191) + memory [MOP-192](#spos-qualification-memory-mop-192) — cycles + functional + memory **372**; object **absent**; stub [MOP-186](#spos-qualification-stub-fill-mop-186); recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **62 s Proven REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181) ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152)); recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [MOP-172](#spos-setup-pmtr-hardware-capture-mop-172) |
-| FUNC+TRACK toast pages | Tip wire **Landed** [MOP-195](#spos-toast-tip-wire-mop-195); USB re-prove **pending** [MOP-175](#spos-functrack-toast-usb-miss-mop-175) / [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) / [MOP-194](#spos-functrack-toast-alt-stall-mop-194) (no publication toast PNGs yet) |
+| FUNC+TRACK toast pages | USB **Proven** [MOP-196](#spos-functrack-toast-usb-prove-mop-196) (tip wire [MOP-195](#spos-toast-tip-wire-mop-195); prior miss/stall [MOP-175](#spos-functrack-toast-usb-miss-mop-175) / [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) / [MOP-194](#spos-functrack-toast-alt-stall-mop-194)) |
 | Standalone Play Modes Detours → `runtime.json` | **Proven** [MOP-188](#spos-play-modes-detours-runtime-mop-188) tip + [MOP-189](#spos-play-modes-021-dual-install-usb-mop-189) USB (0.1.1 `.mwrm` still Detours / `lagsBehind`) |
 | `sdk/catalog.json` | **Must stay absent** |
 
@@ -1757,7 +1764,7 @@ remapper [MOP-102](../sdk/drafts/seq-pos/evidence/base-ev-audio-step-impl-mop102
 hub [MOP-161](#ordered-remaining-audible-levers) /
 [MOP-162](#catalog-gate-checklist-mop-113);
 current remaining-gate stamp
-[MOP-195](#spos-toast-tip-wire-mop-195).
+[MOP-196](#spos-functrack-toast-usb-prove-mop-196).
 Eligibility fill path after this tip:
 [MOP-168](#spos-qualification-stub-fill-path-mop-168).
 SETUP provenance recipe:
@@ -1982,18 +1989,18 @@ stall. Port `sp_level` / `sp_off` / `sp_toast` from archive `unit.full.s`
 into linked tip `unit.s`; add `sp_module_key` / `sp_module_enc` (trig-prob
 TRACK+LEVEL pattern); wire `runtime.json` `module_key` + `module_enc`.
 Tip nm shows toast symbols; package image **848** + bss **60** = **908**.
-**USB FUNC+TRACK toast pages / publication PNGs remain re-prove pending** —
-do **not** invent a USB pass from this tip. Catalog **SHUT**. No twin /
+USB FUNC+TRACK toast pages re-proved by
+[MOP-196](#spos-functrack-toast-usb-prove-mop-196). Catalog **SHUT**. No
 Accept / lifecycle / force-list. Evidence:
 [`toast-tip-wire-mop195-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/toast-tip-wire-mop195-2026-11-25.md).
 
 | Gate | Status after mop195 |
 | --- | --- |
 | Tip toast builders + `module_key` / `module_enc` | **Landed** (this tip) |
-| FUNC+TRACK toast USB pages / publication PNGs | **USB re-prove pending** (mop175 + mop185; mop194 stall cited) |
+| FUNC+TRACK toast USB pages / publication PNGs | Re-proved [MOP-196](#spos-functrack-toast-usb-prove-mop-196) |
 | Memory integers | **Re-counted tip-only** — **908** (mop192 was **372** pre-wire) |
 | Tip-matched remapper + words-move / cycles / SETUP / Play Modes | Unchanged **Proven** (mop167/184/181/172/188/189) |
-| `tests.qualification` in manifest | **Absent** (mop176 §G / USB toast pending) |
+| `tests.qualification` in manifest | **Absent** (mop176 §G placement) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 **Sources:** stall [MOP-194](#spos-functrack-toast-alt-stall-mop-194);
@@ -2001,7 +2008,39 @@ prior [MOP-175](#spos-functrack-toast-usb-miss-mop-175) /
 [MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185);
 recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
 gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
-hub [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193).
+hub [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193);
+USB prove [MOP-196](#spos-functrack-toast-usb-prove-mop-196).
+
+### SPOS FUNC+TRACK toast USB prove (MOP-196)
+
+Keep-safe USB re-prove after tip wire
+[#165](https://github.com/jonathanwardle1992-beep/modwerk/pull/165) /
+`8816abca1` ([MOP-195](#spos-toast-tip-wire-mop-195)). Tip twin
+`775d9322…` tip dual; remapper tip-matched. Gesture = **FUNC + track pad**
+(T1…T8), not TRACK page key (`0x23` — mop185 AMP SETUP). Observed LCD
+toasts **`T1 SPOS 127`** (T1+FUNC+LEVEL) and **`T1 SPOS OFF`**
+(T1+FUNC+NO). Publication PNGs `media/ot-toast-spos-nn.png` /
+`media/ot-toast-spos-off.png` + `capture.json` / media provenance. Undo
+inventory **`[]`**. No Accept / lifecycle / catalog force-list. ASK JON
+power-cycle before next twin / Keep soft (MOP-76). Evidence:
+[`usb-toasts-prove-mop196-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-toasts-prove-mop196-2026-11-25.md).
+
+| Gate | Status after mop196 |
+| --- | --- |
+| FUNC+TRACK toast USB pages / publication PNGs | **Proven** (this dig) |
+| Tip toast builders + `module_key` / `module_enc` | **Landed** [MOP-195](#spos-toast-tip-wire-mop-195) |
+| Tip-matched remapper + words-move / cycles / SETUP / Play Modes | Unchanged **Proven** (mop167/184/181/172/188/189) |
+| Memory integers | Tip-wired **908** (mop195; mop192 was **372**) |
+| `tests.qualification` in manifest | **Absent** (mop176 §G placement) |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+
+**Sources:** tip wire [MOP-195](#spos-toast-tip-wire-mop-195);
+prior miss/stall [MOP-175](#spos-functrack-toast-usb-miss-mop-175) /
+[MOP-185](#spos-functrack-toast-usb-reprobe-miss-mop-185) /
+[MOP-194](#spos-functrack-toast-alt-stall-mop-194);
+recipe [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171);
+gate [MOP-83](../sdk/drafts/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md);
+remaining-gate table above.
 
 ### SPOS ColdFire cycles USB dig (MOP-178)
 
