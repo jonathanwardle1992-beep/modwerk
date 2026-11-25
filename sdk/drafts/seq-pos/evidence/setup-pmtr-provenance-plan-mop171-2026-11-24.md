@@ -173,7 +173,7 @@ honest until the session exists.
 - Dual-install Keep proof, tip-matched words-move, cycles measured/load/stress, or qualification.
 - Any `sdk/catalog.json` pin / force-list.
 
-Hub sync: [MOP-190](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190)
+Hub sync: [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193)
 (prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182)).
 
 ## Cross links

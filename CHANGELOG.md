@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+- Docs (MOP-193): hub sync SPOS publishability gates after mop191
+  qualification owner fill (#161) + mop192 measured memory **372**
+  sharedBytes (#162) — remapper+words-move **Proven** (mop167/184); stress
+  ≥60 s **Proven** (mop181); SETUP PMTR **Proven** (mop172); Play Modes
+  Detours → runtime **Proven** (tip #158 + USB #159; published 0.1.1
+  `.mwrm` still Detours / `lagsBehind`); memory **372** **Proven**
+  (mop192); qualification **Owner fill** + memory filled in example
+  (mop191 + mop192); `tests.qualification` **absent** pending toast
+  (mop176 §G); toast **Open/miss** (mop175 + mop185); catalog still
+  **SHUT** (never force-list). Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (catalog-gate checklist + MOP-193
+  stamp) + HARDWARE_TRAPS pointer + draft seq-pos catalog-gate /
+  remaining-gate tables / README / TESTING / CHANGELOG. Tip-docs only; no
+  USB twin / Accept / catalog force-list; no invented readiness.
+
 - Docs (MOP-191): SPOS qualification **owner fill** after mop186 stub
   (Jon push) — `qualification.example.json` cycles **752**/**4790** kept;
   hardware → QLR-shaped functional report from landed digs (mop157/167/

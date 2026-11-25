@@ -10,7 +10,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-cycles-mop179-2026-11-24.md` | MOP-179: measured **752**; page-2 load 287.8/287.8; stress ILLEGAL ~30.8 s (Part); Undo `[]`; no Accept |
 | `usb-stress-mop181-2026-11-24.md` | MOP-181: ≥60 s stress **REACHED** without Part; hangs 0; dropped 0; Keep tip24; no Accept |
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
-| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-192**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop175/185 toast miss; mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; mop191 owner fill example; **mop192 memory measured 372**; object still absent; pin still **SHUT** |
+| `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-193**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop175/185 toast miss; mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; mop191 owner fill example; **mop192 memory measured 372**; mop193 hub sync; object still absent; pin still **SHUT** |
 | `qualification-memory-mop192-2026-11-24.md` | MOP-192: tip-only linked measure — image **336** + bss **36** = **372**; Detours omitted (sites 0); filled example memory; object still absent; Keep tip24; no Accept |
 | `playmodes-audio-step-conflict-mop92-2026-11-24.md` | MOP-92: exact `0x400a2d6a` stock_guard clash with Keep Play Modes; base `ev_audio_step` coexistence design (no audible claim) |
 | `base-ev-audio-step-remapper-mop101-2026-11-24.md` | MOP-101: smallest base remapper design (SPOS + Play Modes; PHAS off) |
@@ -73,7 +73,8 @@ prior [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishabi
 [MOP-189](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-play-modes-021-dual-install-usb-mop-189);
 [MOP-190](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190);
 [MOP-191](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191);
-current [MOP-192](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192).
+[MOP-192](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
+current [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193).
 Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
 next USB is #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151)

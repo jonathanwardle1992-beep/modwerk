@@ -1,7 +1,7 @@
 # Qualification stub fill recipe (MOP-176, tip-only strengthen of mop168 §1)
 
 Host tip after [#144](https://github.com/jonathanwardle1992-beep/modwerk/pull/144)
-/ [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174) / [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177) / [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180) / [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182) / [MOP-187](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187) / [MOP-190](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190)
+/ [MOP-174](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-setup-capture-mop-174) / [MOP-177](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177) / [MOP-180](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-static-mop-180) / [MOP-182](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-cycles-measured-mop-182) / [MOP-187](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187) / [MOP-190](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-playmodes-prove-mop-190) / [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193)
 and parent outline
 [MOP-168](qualification-fill-path-mop168-2026-11-24.md). Hub already lists
 #8 SPOS as **audibleProven**
@@ -167,18 +167,18 @@ UI contract:
 | Keep-safe Undo coexist audible (onset Δ −254) | Jump colour |
 | Tip-matched remapper + dual inventory (mop167); words-move **Proven** (mop184) | — |
 | SETUP PMTR=SPOS monochrome + `capture.json` (mop172) | FUNC+TRACK toast pages (**Open/miss** — mop175/185) |
-| Measured `performance.json` (mop178/179/181); mop186 cycles stub; mop191 owner functional fill in example | Memory integers; `tests.qualification` in manifest |
+| Measured `performance.json` (mop178/179/181); mop186 cycles stub; mop191 owner functional fill; mop192 memory **372** in example | `tests.qualification` in manifest (pending toast mop176 §G) |
 | Play Modes Detours → `runtime.json` **Proven** (mop188/189) | Published 0.1.1 `.mwrm` still Detours |
 
 ## Remaining gates vs Keep catalog SHUT (cite only)
 
-| Gate | Status (current after mop191) |
+| Gate | Status (current after mop193) |
 | --- | --- |
 | Audible address-mode (coexist Undo) | **audibleProven** (mop157); jump-colour gap |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942`) |
 | Dual-install inventory (PM + SPOS) | **Proven** (mop167) |
 | Dual-install words-move peek | **Proven** ([mop184](usb-words-move-mop184-2026-11-24.md) / #153; T1 unique **33**; mop169 stall cited) |
-| `tests.qualification` + owner review | **Owner fill (example)** — [mop191](qualification-owner-fill-mop191-2026-11-24.md); stub [mop186](qualification-fill-mop186-2026-11-24.md); outline [mop168](qualification-fill-path-mop168-2026-11-24.md); **recipe this sheet**; object **absent** (memory null) |
+| `tests.qualification` + owner review | **Owner fill (example)** — [mop191](qualification-owner-fill-mop191-2026-11-24.md) + memory [mop192](qualification-memory-mop192-2026-11-24.md); stub [mop186](qualification-fill-mop186-2026-11-24.md); outline [mop168](qualification-fill-path-mop168-2026-11-24.md); **recipe this sheet**; object **absent** pending toast (§G) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([mop181](usb-stress-mop181-2026-11-24.md) / #152); static dig [mop178](usb-cycles-mop178-2026-11-24.md); recipe [mop170](cycles-performance-plan-mop170-2026-11-24.md) |
 | SETUP PMTR=SPOS monochrome `media/` + provenance | **Proven** hardware SETUP label [mop172](usb-setup-pmtr-mop172-2026-11-24.md) |
 | FUNC+TRACK toast pages | **Open/miss** [mop175](usb-toasts-miss-mop175-2026-11-24.md) + [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) (no publication toast PNGs) |
@@ -187,9 +187,8 @@ UI contract:
 
 ## What this tip does **not** claim
 
-- That `tests.qualification` is in the manifest (mop191 owner-fills the
-  example; object stays absent while memory is null).
-- That memory integers exist.
+- That `tests.qualification` is in the manifest (mop191/192 fill the
+  example; object stays absent pending toast §G).
 - That FUNC+TRACK toast pages are captured (USB miss mop175/185 — still open).
 - Jump colour or a catalog pin.
 - Any `sdk/catalog.json` force-list.
@@ -198,7 +197,9 @@ UI contract:
 Hub: [MOP-176](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-recipe-mop-176)
 (parent [MOP-168](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-path-mop-168);
 stub [MOP-186](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-stub-fill-mop-186);
-owner fill [MOP-191](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191)).
+owner fill [MOP-191](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-owner-fill-mop-191);
+memory [MOP-192](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
+current [MOP-193](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193)).
 
 ## Cross links
 
