@@ -78,10 +78,15 @@ Outcome classes (unchanged honesty):
 - That the mop209 remapper-colour dead-end (S0≠S15 → C≈D) already happened.
 - That a multi-slice sample is already on the unit (Jon AFK; tip only).
 
+USB protocol tip for this exit lever:
+[mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md).
+
 ## Cross links
 
+- USB protocol tip (SLICE/STRT): [`jump-colour-slice-fixture-tip-mop223-2026-11-25.md`](jump-colour-slice-fixture-tip-mop223-2026-11-25.md)
 - USB Open (PTCH mute-isolation fail): [`usb-jump-colour-open-mop211-2026-11-25.md`](usb-jump-colour-open-mop211-2026-11-25.md)
 - Prior stronger fixture tip: [`jump-colour-fixture-tip-mop209-2026-11-25.md`](jump-colour-fixture-tip-mop209-2026-11-25.md)
 - Toast+len OK / C≈D: [`usb-jump-colour-open-mop203-2026-11-25.md`](usb-jump-colour-open-mop203-2026-11-25.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-216](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-fixture-deadend-tip-mop-216)
+- Current: [MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223)
