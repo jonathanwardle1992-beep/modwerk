@@ -12,7 +12,7 @@ stall. **Tip wire only** — no twin boot, no Accept, no lifecycle, no
 | `sp_toast` BSS in tip unit? | **Yes** |
 | USB `module_key` / `module_enc`? | **Yes** — `sp_module_key` / `sp_module_enc` in `runtime.json` (trig-prob TRACK+LEVEL pattern; no private Detour) |
 | Tip-built nm shows toast symbols? | **Yes** |
-| USB FUNC+TRACK toast pages Proven? | **No** — re-prove **pending** (parent local worker after tip merges) |
+| USB FUNC+TRACK toast pages Proven? | Re-proved [mop196](usb-toasts-prove-mop196-2026-11-25.md) |
 | Catalog / Accept | **SHUT** / **none** |
 
 ## What landed
@@ -42,16 +42,14 @@ stall. **Tip wire only** — no twin boot, no Accept, no lifecycle, no
 | Gate | Status |
 | --- | --- |
 | Tip toast builders + `module_key`/`module_enc` | **Landed** (this tip) |
-| FUNC+TRACK toast USB pages / publication PNGs | **USB re-prove pending** (mop175/185 miss; mop194 stall cited) |
+| FUNC+TRACK toast USB pages / publication PNGs | Re-proved [mop196](usb-toasts-prove-mop196-2026-11-25.md) |
 | Memory integers | **Re-counted tip-only** — **908** after toast wire (was mop192 **372**) |
-| `tests.qualification` in manifest | **Absent** (mop176 §G; toast USB still pending) |
+| `tests.qualification` in manifest | **Absent** (mop176 §G placement) |
 | `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 ## What this tip does **not** claim
 
-- That FUNC+TRACK toast glyphs appeared on hardware.
-- That publication toast PNGs exist.
-- Any Accept / lifecycle / catalog pin.
+- Any Accept / lifecycle / catalog pin (USB prove is mop196, not this tip).
 - That mop175/185 miss frames are toast evidence.
 
 ## Artifacts

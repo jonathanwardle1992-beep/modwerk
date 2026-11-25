@@ -38,7 +38,9 @@
       "Hold FUNC + TRACK and press NO to return that track to the stock playhead."
     ],
     "screenshots": [
-      "media/ot-setup-pmtr-spos.png"
+      "media/ot-setup-pmtr-spos.png",
+      "media/ot-toast-spos-nn.png",
+      "media/ot-toast-spos-off.png"
     ]
   },
   "controls": [
@@ -125,7 +127,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-195: toast tip wire — sp_level/sp_off + module_key/module_enc in unit.s/runtime.json; nm shows symbols; package 848+60=908; USB toast re-prove pending (mop175/185/194). Memory re-counted in qualification.example. tests.qualification still absent (mop176 §G). Detours Proven (mop188/189). Catalog SHUT. Drafts-only.",
+    "summary": "MOP-196: FUNC+TRACK toast USB Proven after tip wire (#165 / 8816abca1) — T1 SPOS 127 / T1 SPOS OFF on tip twin; publication PNGs + capture provenance. Memory tip-wired 848+60=908 (mop192/195). tests.qualification still absent (mop176 §G). Detours Proven (mop188/189). Catalog SHUT. Drafts-only. No Accept.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [
@@ -152,7 +154,41 @@
         "firmware": "1.40C",
         "moduleVersion": "0.1.0-experimental",
         "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
-        "setup": "Hardware USB --dev twin (configHash 775d9322…) tip-matched ev_audio_step; tip dual coexist MWMS under Undo; transport stopped; 128×64 LCD over development screen request, scale 2, monochrome. FUNC+TRACK toast pages not captured (key path unproven)."
+        "setup": "Hardware USB --dev twin (configHash 775d9322…) tip-matched ev_audio_step; tip dual coexist MWMS under Undo; transport stopped; 128×64 LCD over development screen request, scale 2, monochrome. FUNC+TRACK toast pages Proven mop196."
+      }
+    },
+    {
+      "path": "media/ot-toast-spos-nn.png",
+      "captureType": "hardware",
+      "caption": "FUNC+track-pad+LEVEL toast T1 SPOS 127 on tip twin mid-trial (Undo-only) after mop195 tip wire.",
+      "alt": "Octatrack LCD toast reading T1 SPOS 127 over SRC+FLEX.",
+      "credit": "Modwerk contributors; Elektron Octatrack UI",
+      "license": "LicenseRef-OT-UI-Documentation",
+      "source": "original",
+      "otUi": {
+        "page": "SRC+FLEX",
+        "shows": "toast",
+        "firmware": "1.40C",
+        "moduleVersion": "0.1.0-experimental",
+        "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
+        "setup": "Hardware USB tip twin 775d9322… tip dual; T1+FUNC+LEVEL; wired seq-pos 8816abca1; Undo []."
+      }
+    },
+    {
+      "path": "media/ot-toast-spos-off.png",
+      "captureType": "hardware",
+      "caption": "FUNC+track-pad+NO toast T1 SPOS OFF on tip twin mid-trial (Undo-only) after mop195 tip wire.",
+      "alt": "Octatrack LCD toast reading T1 SPOS OFF over SRC+FLEX.",
+      "credit": "Modwerk contributors; Elektron Octatrack UI",
+      "license": "LicenseRef-OT-UI-Documentation",
+      "source": "original",
+      "otUi": {
+        "page": "SRC+FLEX",
+        "shows": "toast",
+        "firmware": "1.40C",
+        "moduleVersion": "0.1.0-experimental",
+        "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
+        "setup": "Hardware USB tip twin 775d9322… tip dual; T1+FUNC+NO; wired seq-pos 8816abca1; Undo []."
       }
     }
   ]
