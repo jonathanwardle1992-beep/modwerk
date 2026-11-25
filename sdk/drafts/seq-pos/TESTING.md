@@ -1,11 +1,23 @@
 # Seq Pos testing
 
+### MOP-247 Keep reboot persistence USB (pointer)
+
+Post-PC reboot persistence **PASS** after mop245 Keep Accept (mop244
+protocol step 7 / MT mop230-reboot pattern). tip24 `eb667962…`; inventory
+**26** with `SEQ POS` (`f7bb3258`); companions preserved (Mute Modes +
+Screen Off + Micro Timing + tip24 set). Catalog still **SHUT**.
+Jump-colour **Unproven/waived** (mop243) — not re-opened. SETUP PMTR /
+toast not re-checked this pass. Evidence:
+[`evidence/usb-hw-mop245-keep-2026-11-25.md`](evidence/usb-hw-mop245-keep-2026-11-25.md).
+Prior Accept:
+[MOP-245](#mop-245-keep-accept-usb-pointer).
+
 ### MOP-245 Keep Accept USB (pointer)
 
 Jon-authorized Keep of Seq Pos Accept **PASS** (inventory/card-save) on
 tip24 — tip package `97de37e698ac88a7…` / 1224 B; self-test PASS;
 inventory 25→26 with `SEQ POS`; companions preserved; reboot persistence
-**PENDING** Jon PC. Catalog still **SHUT**. Jump-colour
+**PASS** mop247. Catalog still **SHUT**. Jump-colour
 **Unproven/waived** (mop243). Evidence:
 [`evidence/usb-hw-mop245-keep-2026-11-25.md`](evidence/usb-hw-mop245-keep-2026-11-25.md)
 (mop244 protocol). Prior tip:

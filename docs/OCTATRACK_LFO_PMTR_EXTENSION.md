@@ -2542,11 +2542,13 @@ gates from [MOP-242](#spos-publishability-gates-after-mt-resume-mop-242);
 jump-colour **Unproven/waived** from
 [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243) /
 [#211](https://github.com/jonathanwardle1992-beep/modwerk/pull/211). Keep
-of Seq Pos still **Open** — needs Jon Accept / `device_keep` authorization
-before any Keep USB; tip-only AFK must **not** Accept. Do **not** invent
-Keep PASS, jump-colour Proven, Accept, lifecycle, or a catalog pin.
-Catalog stays **SHUT**. Leave PROB / sibling drafts alone. No USB this
-pass. Evidence:
+of Seq Pos Accept inventory **PASS** mop245 + reboot persistence **PASS**
+mop247 (mop244 protocol); tip-only AFK must **not** re-Accept without new
+auth. Do **not** invent jump-colour Proven, lifecycle, or a catalog pin.
+Catalog stays **SHUT** (qual pin still Open). Leave PROB / sibling drafts
+alone. Historical tip stamp; USB Accept/reboot evidence:
+[`usb-hw-mop245-keep-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md).
+Also:
 [`keep-publish-gate-mop244-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md),
 [`protocol-mop244-keep-usb-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/protocol-mop244-keep-usb-2026-11-25.md),
 [`publishability-gates-hub-mop244-2026-11-25.md`](../sdk/drafts/seq-pos/evidence/publishability-gates-hub-mop244-2026-11-25.md).
@@ -2563,10 +2565,10 @@ pass. Evidence:
 | `sp_len` `.data` default 16 | USB **Proven** [MOP-203](#spos-jump-colour-usb-reprove-open-mop-203) peek `sp_len[0]=16` after tip [MOP-202](#spos-sp-len-usb-init-tip-mop-202) |
 | `tests.qualification` structure | **Placed** [MOP-197](#spos-tests-qualification-place-mop-197) — pin-bound owner review still separate |
 | Jump-colour under address mode | **Unproven/waived** — [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243); mop219 Open fixture retained; **not** Proven |
-| Keep of Seq Pos (Accept / `device_keep`) | Still **Open** — protocol tip-ready; **needs Jon Accept auth before USB**; Undo dual-install ≠ Keep |
+| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](../sdk/drafts/seq-pos/evidence/usb-hw-mop245-keep-2026-11-25.md)) + reboot persistence **PASS** (mop247); Undo dual-install ≠ Keep |
 | Qualification pin-bound owner review | Still needs **separate** auth (structure Placed mop197) |
-| Next tip-named Keep-safe USB dig | **None** — Keep USB only under Accept auth; no Undo dig invented |
-| `sdk/catalog.json` | **Must stay absent** / **SHUT** until Keep / qual / pin authorized separately |
+| Next tip-named Keep-safe USB dig | **None** — Keep Accept+reboot done; no Undo dig invented |
+| `sdk/catalog.json` | **Must stay absent** / **SHUT** until qual / pin authorized separately |
 
 **Sources:** Keep gate
 [mop244](../sdk/drafts/seq-pos/evidence/keep-publish-gate-mop244-2026-11-25.md);

@@ -25,7 +25,7 @@ gate** (pattern: Micro Timing [mop228](../../../octabam/modules/micro-timing/evi
 | `sp_len` `.data` default 16 | USB **Proven** ([mop203](usb-jump-colour-open-mop203-2026-11-25.md) peek after [mop202](sp-len-init-tip-mop202-2026-11-25.md)) |
 | `tests.qualification` structure | **Placed** ([mop197](qualification-place-mop197-2026-11-25.md)) — pin-bound owner review still separate |
 | Jump-colour under address mode | **Unproven/waived** ([mop243](publishability-gates-hub-mop243-2026-11-25.md); mop219 Open fixture retained; **not** Proven) |
-| **Keep of Seq Pos** (`device_keep` / Accept-save) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md); mop244 protocol); reboot persistence **PENDING** — catalog still **SHUT** |
+| **Keep of Seq Pos** (`device_keep` / Accept-save) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md); mop244 protocol) + reboot persistence **PASS** (mop247 post-PC) — catalog still **SHUT** (qual pin Open) |
 | Keep tip24 (Mute Modes + Screen Off) | Session restore gate — **not** Keep of Seq Pos |
 | Dual-install Undo inventory / remapper (mop167/184/189) | Mid-trial Undo proof — **not** Keep of Seq Pos |
 | Qualification pin-bound owner review | Structure Placed; publish still needs **separate** auth |
@@ -76,8 +76,8 @@ HARDWARE_TRAPS — cite only):
    Keep dumps or firmware.
 
 Keep Accept (inventory/card-save) is **PASS** mop245. Reboot persistence
-still **PENDING** Jon PC. Catalog stays **SHUT** until reboot + pin-bound
-qual review + pin clear — do not force-list.
+is **PASS** mop247 (tip24 + SEQ POS still in inv after Jon PC). Catalog
+stays **SHUT** until pin-bound qual review + pin clear — do not force-list.
 
 ## Shared session traps (still required)
 
@@ -92,13 +92,13 @@ qual review + pin clear — do not force-list.
 ## Honest next publication steps
 
 1. ~~**Authorized** Keep of the tip-matched package~~ — Accept inventory
-   **PASS** [mop245](usb-hw-mop245-keep-2026-11-25.md) (mop244 protocol).
-   Reboot persistence still **PENDING** Jon PC. Tip-only AFK must **not**
+   **PASS** [mop245](usb-hw-mop245-keep-2026-11-25.md) (mop244 protocol) +
+   reboot persistence **PASS** mop247. Tip-only AFK must **not**
    re-Accept without new auth.
 2. Pin-bound owner review of placed `tests.qualification` (mop197) —
    separate auth; object already **Placed**, review still open.
-3. Catalog pin / migration out of `sdk/drafts/` only after reboot Keep +
-   qual — **not** this tip.
+3. Catalog pin / migration out of `sdk/drafts/` only after qual —
+   **not** this tip. Catalog remains **SHUT**.
 
 Prior hubs:
 [`publishability-gates-hub-mop243-2026-11-25.md`](publishability-gates-hub-mop243-2026-11-25.md)

@@ -3,12 +3,21 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs / evidence note 2026-11-25 (MOP-247)
+
+- Documentation / evidence only: post-PC reboot persistence **PASS** after
+  mop245 Keep Accept — tip24 `eb667962…`; inventory **26** with `SEQ POS`
+  (`f7bb3258`); companions preserved (Mute Modes + Screen Off + Micro
+  Timing + tip24 set); catalog still **SHUT**; qual pin / jump-colour
+  invent none. Evidence `usb-hw-mop245-keep-2026-11-25.md` (mop244 step 7 /
+  mop230-reboot pattern).
+
 ## 0.1.0-experimental — docs / evidence note 2026-11-25 (MOP-245)
 
 - Documentation / evidence only: Jon-authorized Keep Accept **PASS** on
   tip24 — tip package `97de37e698ac88a7…` / 1224 B; self-test PASS;
   inventory 25→26 with `SEQ POS`; companions preserved (incl. Micro
-  Timing); card save true; reboot persistence **PENDING** Jon PC;
+  Timing); card save true; reboot persistence completed **PASS** mop247;
   catalog still **SHUT**; no Proven invent beyond observed. Evidence
   `usb-hw-mop245-keep-2026-11-25.md` (mop244 protocol).
 

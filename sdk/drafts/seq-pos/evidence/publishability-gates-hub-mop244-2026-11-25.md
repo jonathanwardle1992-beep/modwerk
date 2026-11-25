@@ -18,7 +18,7 @@ runs only after Jon Accept / `device_keep` authorization.
 | Catalog force-list? | **No** (`sdk/catalog.json` untouched; seq-pos absent) |
 | Invented Keep / Proven / catalog pin / Accept? | **No** |
 | Jump-colour | **Unproven/waived** (mop243) — not Proven |
-| Keep of Seq Pos | Accept inventory **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md)); reboot **PENDING** |
+| Keep of Seq Pos | Accept inventory **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md)) + reboot **PASS** (mop247) |
 | Catalog | Still **SHUT** |
 | Remaining after Keep | Qual pin-bound owner review · `sdk/catalog.json` pin — each separate auth |
 
@@ -48,9 +48,9 @@ runs only after Jon Accept / `device_keep` authorization.
 
 | Gate | Status |
 | --- | --- |
-| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md)); reboot persistence **PENDING** Jon PC |
+| Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md)) + reboot persistence **PASS** (mop247) |
 | Qualification pin-bound owner review | Structure **Placed** mop197; review / publish still needs **separate** auth |
-| `sdk/catalog.json` pin | **Must stay absent** / **SHUT** until Keep / qual / pin authorized separately |
+| `sdk/catalog.json` pin | **Must stay absent** / **SHUT** until qual / pin authorized separately |
 
 ## Dead-end / consumed classes (unchanged — do not re-dig)
 
@@ -62,11 +62,12 @@ runs only after Jon Accept / `device_keep` authorization.
 
 ## What this tip does **not** claim
 
-- Reboot persistence **PASS** (still PENDING Jon PC after mop245 Accept).
 - Jump-colour **Proven** (waive ≠ pass).
 - Catalog pin / lifecycle.
-- A firmware behaviour change from the tip alone (Accept dig is mop245).
+- A firmware behaviour change from the tip alone (Accept dig mop245;
+  reboot dig mop247).
 - That Undo dual-install / tip24 restore equals Keep.
+- That DRAM Enable / SPOS address-mode state survives reboot (0.1.0 gap).
 
 ## Cross links
 
