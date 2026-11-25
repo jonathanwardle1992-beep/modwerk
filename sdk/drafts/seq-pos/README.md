@@ -182,11 +182,14 @@ bytes). No Elektron firmware or extracted tables are included.
 LFO SETUP with PMTR=SPOS is captured on hardware
 ([`media/ot-setup-pmtr-spos.png`](media/ot-setup-pmtr-spos.png) /
 [`media/capture.json`](media/capture.json); MOP-172). FUNC+TRACK+LEVEL /
-FUNC+TRACK+NO toast pages remain open — USB attempts **missed** (MOP-175:
+FUNC+TRACK+NO toast pages remain open — USB attempts **missed** and tip
+source stall (MOP-175:
 SRC/LEV / stock DISARM ALL; MOP-185 TRACK-held re-probe: AMP SETUP /
 RELOAD PAGE; no `Tn SPOS` glyphs —
 [`evidence/usb-toasts-miss-mop175-2026-11-24.md`](evidence/usb-toasts-miss-mop175-2026-11-24.md)
 /
-[`evidence/usb-toasts-reprobe-mop185-2026-11-24.md`](evidence/usb-toasts-reprobe-mop185-2026-11-24.md)).
-Captures must be real black-and-white LCD pixels. The module makes no
-sound of its own.
+[`evidence/usb-toasts-reprobe-mop185-2026-11-24.md`](evidence/usb-toasts-reprobe-mop185-2026-11-24.md);
+source stall
+[`evidence/usb-toasts-alt-stall-mop194-2026-11-24.md`](evidence/usb-toasts-alt-stall-mop194-2026-11-24.md)
+— built `unit.s` lacks toast handlers). Captures must be real
+black-and-white LCD pixels. The module makes no sound of its own.
