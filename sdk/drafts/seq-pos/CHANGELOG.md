@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-194)
+
+- Tip-only toast **alt stall** after mop175/185 key-order USB misses: built
+  `unit.s` nm lacks `sp_level` / `sp_off` / `sp_toast`; archive
+  `unit.full.s` has toast builders but is not linked; `runtime.json` has no
+  module_key. Toast remains **Open/miss** / stalled at source; catalog
+  still **SHUT**. Keep tip24; no twin / Accept. Hub MOP-194; evidence
+  `usb-toasts-alt-stall-mop194-2026-11-24.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-193)
 
 - Tip-docs hub sync after mop191 qualification owner fill (#161) + mop192
@@ -13,9 +22,9 @@ added when the module is catalog-listed.
   Detours / `lagsBehind`); memory **372** **Proven** (mop192); qualification
   **Owner fill** + memory filled in example (mop191 + mop192);
   `tests.qualification` **absent** pending toast (mop176 §G); toast
-  **Open/miss** (mop175 + mop185); catalog still **SHUT**. Hub MOP-193;
-  evidence `catalog-gate-mop83-2026-11-24.md` (+ cross-links). No USB /
-  Accept / force-list; no invented readiness.
+  **Open/miss** (mop175 + mop185; later mop194 source stall); catalog still
+  **SHUT**. Hub MOP-193; evidence `catalog-gate-mop83-2026-11-24.md`
+  (+ cross-links). No USB / Accept / force-list; no invented readiness.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-192)
 

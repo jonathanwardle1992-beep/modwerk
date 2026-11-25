@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-194 FUNC+TRACK toast alt stall (tip-only)
+
+Keep tip24. Fresh angle after mop175/185 USB key misses: tip-built `unit.s`
+nm has **no** `sp_level` / `sp_off` / `sp_toast`; `runtime.json` has no
+module_key; archive `unit.full.s` still has toast builders but is not
+linked. Toast **Open/miss** / **stalled at source**. No twin / Accept.
+Evidence:
+[`evidence/usb-toasts-alt-stall-mop194-2026-11-24.md`](evidence/usb-toasts-alt-stall-mop194-2026-11-24.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-alt-stall-mop-194).
+
 ### MOP-193 hub sync after memory measure (pointer, tip-only)
 
 After mop191 qualification owner fill (#161) + mop192 measured memory
