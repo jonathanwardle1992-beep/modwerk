@@ -1,10 +1,11 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-217)
+## Tip readiness vs mop25 ceiling (MOP-221)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
-**SHUT**; no Accept; no Proven invent. Keep tip24 idle after mop215 Jon
-PC; next USB runs the trig-byte sheet (this tip does not twin).
+**SHUT**; no Accept; no Proven invent. Keep tip24 idle after mop220 Jon
+PC (twin left on RAM); next USB runs the MIDI-stock sheet (this tip does
+not twin).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
@@ -42,6 +43,9 @@ MOP-220 USB (mop217 trig-byte): audio stock **MICRO TIMING** open **PASS**
 **MIDI NOTE**; field 0 vs 2 separation **Open**. Evidence
 [`evidence/usb-hw-mop220-2026-11-25.md`](evidence/usb-hw-mop220-2026-11-25.md).
 
+MOP-221 tip: MIDI stock MICRO TIMING open. Sheet
+[`evidence/protocol-mop221-midi-stock-usb-2026-11-25.md`](evidence/protocol-mop221-midi-stock-usb-2026-11-25.md).
+
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
 Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.com/jonathanwardle1992-beep/modwerk/pull/12) / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into `sdk/catalog.json`, move into `sdk/octabam/modules/`, build public packages, or forge Keep / qualification / cycle records.
@@ -58,13 +62,13 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 ### Promotion checklist (after drafts land)
 
 1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207 / MOP-210 / MOP-215) — re-Undo when proving trig-byte A/B.
-2. Capture stock MICRO TIMING audio/MIDI field 0 vs 2 into `evidence/media/` per MOP-217 protocol (emu frames stay in `media/`). Require GRID RECORDING + hold written TRIG + LEFT/RIGHT; do not claim from SRC FLEX / MIDI NOTE / ARR.
+2. Capture stock MICRO TIMING audio/MIDI field 0 vs 2 into `evidence/media/` per MOP-221 protocol (emu frames stay in `media/`). Audio open already PASS (MOP-220); require MIDI home not already MIDI NOTE, then GRID RECORDING + hold written TRIG + LEFT/RIGHT; do not claim from SRC FLEX / MIDI NOTE / ARR.
 3. Finish ColdFire cost in `evidence/performance.json` (static done MOP-214; still need measured / load / stress on a host with OS + ot_emu); fill `tests.qualification` from the example only with real numbers.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215 (see Hardware / evidence). Keep and trig-byte separation remain open (MOP-217 protocol tip-ready; no assembler tip this pass).
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207; MIDI Shape A LEVEL− PASS in MOP-210; Shape B MIDI LEVEL+ PASS in MOP-215; audio stock MICRO TIMING open PASS in MOP-220 (see Hardware / evidence). Keep and MIDI stock / field 0 vs 2 remain open (MOP-221 protocol tip-ready; no assembler tip this pass).
 
 ## What was reported
 
@@ -156,4 +160,15 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
   LEFT without REC → ARR.
 - No twin / Accept / catalog pin / assembler change in this pass. Next
   USB worker runs the MOP-217 protocol after Keep tip24 confirm.
+
+## MOP-221 tip (25 Nov 2026)
+
+- MIDI stock MICRO TIMING open USB protocol tip sheet under `evidence/`.
+- Documents mop220 miss: identical `m-rec1` / `m-hold-left` MIDI NOTE
+  (hold never left that page); MIDI retry lost MIDI mode (SRC FLEX);
+  require MIDI on + home not MIDI NOTE + written trig LED + hold then
+  LEFT=`0x34` / RIGHT=`0x21` for field `2` confirm. Audio open already
+  PASS (MOP-220) — do not re-claim.
+- No twin / Accept / catalog pin / assembler change in this pass. Next
+  USB worker runs the MOP-221 protocol after Keep tip24 confirm.
 
