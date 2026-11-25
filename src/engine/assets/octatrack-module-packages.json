@@ -813,6 +813,22 @@
       "module": "008010d8",
       "bytes": 7894,
       "sha256": "84a8ba8ac39f74aaa8cd842f3179a1f8b0d38a24ffb32b56765daeb417c4ac47"
+    },
+    {
+      "id": "micro-timing",
+      "octabam": true,
+      "usbOnly": true,
+      "version": "0.1.1-experimental",
+      "path": "octatrack-modules/micro-timing/0.1.1-experimental.mwrm",
+      "abi": 7,
+      "features": 1,
+      "sites": 39,
+      "copies": 0,
+      "fills": 0,
+      "name": "Micro Timing",
+      "module": "36200ffc",
+      "bytes": 2926,
+      "sha256": "8958a66f2942e4e0c5692c0cf075bab3c07e4f3347d716ac57405b1792cb6c47"
     }
   ],
   "usbAudio": {
