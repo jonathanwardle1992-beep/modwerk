@@ -1,6 +1,6 @@
 {
   "moduleVersion": "0.1.0-experimental",
-  "sourceSha256": "ed5e6457e9f4369e488fc2e0b37a1dd9ff8d8a01308443c2c91cb5ff066e23ed",
+  "sourceSha256": "427287b15a4c5a9efab370d5fceaf7e6d4759d4702269f3993b7dc719830b8f7",
   "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
   "cycles": [
     {
@@ -12,11 +12,11 @@
       "unit": "cycles/event",
       "method": "emulator",
       "conditions": {
-        "parameterExtremes": "SPOS 0/127 and mid (64); address mode on/off. mop179 ot_emu PC-watch: follow(en=0) 20→320; on_mid 33→528; on_0/on_127 47→752. mop178 static address-on sp_map 39 + sp_ev_audio_step 8 = 47×16 = 752.",
-        "parameterModulation": "LFO→SPOS + DEP extremes cited in recipe; simultaneous multi-LFO / scene / CC matrix not re-measured this tip — cite mop179 worst event only.",
+        "parameterExtremes": "SPOS 0/127 and mid (64); address mode on/off. mop179 ot_emu PC-watch: follow(en=0) 20\u2192320; on_mid 33\u2192528; on_0/on_127 47\u2192752. mop178 static address-on sp_map 39 + sp_ev_audio_step 8 = 47\u00d716 = 752.",
+        "parameterModulation": "LFO\u2192SPOS + DEP extremes cited in recipe; simultaneous multi-LFO / scene / CC matrix not re-measured this tip \u2014 cite mop179 worst event only.",
         "modeSwitching": "Address on/off paths covered in PC-watch cases; FUNC+TRACK+NO / Part / Undo not claimed as qualification stress.",
-        "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop181 stress 62.0 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). mop179 Part path ILLEGAL — omitted.",
-        "inputConditions": "ot_emu card-backed project; address-on worst at SPOS 0/127. Emulator instruction counts ≠ chip wall-clock."
+        "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop181 stress 62.0 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). mop179 Part path ILLEGAL \u2014 omitted.",
+        "inputConditions": "ot_emu card-backed project; address-on worst at SPOS 0/127. Emulator instruction counts \u2260 chip wall-clock."
       },
       "report": "TESTING.md"
     }
@@ -24,11 +24,11 @@
   "memory": {
     "regions": [
       {
-        "name": "Authored ColdFire unit (code + toast strings, DRAM)",
+        "name": "Authored ColdFire unit (code + data, DRAM)",
         "space": "sdram",
-        "words": 336,
+        "words": 848,
         "wordBits": 8,
-        "bytes": 336,
+        "bytes": 848,
         "scope": "shared"
       },
       {
@@ -64,7 +64,23 @@
         "scope": "shared"
       },
       {
-        "name": "BSS ALIGN(4) pad after sp_len",
+        "name": "sp_toast buffer (16)",
+        "space": "sdram",
+        "words": 16,
+        "wordBits": 8,
+        "bytes": 16,
+        "scope": "shared"
+      },
+      {
+        "name": "sp_held_track + sp_func_held",
+        "space": "sdram",
+        "words": 2,
+        "wordBits": 32,
+        "bytes": 8,
+        "scope": "shared"
+      },
+      {
+        "name": "BSS ALIGN(4) pad",
         "space": "sdram",
         "words": 2,
         "wordBits": 8,
@@ -73,10 +89,10 @@
       }
     ],
     "perInstanceBytes": 0,
-    "sharedBytes": 372,
+    "sharedBytes": 908,
     "maxInstances": 1,
-    "totalBytes": 372,
-    "conditions": "MOP-192 tip-only linked measure (mop176 §D). USB tip remapper package ABI 8: image 336 B + bss 36 B (sha256 2c56e500043d3358615cf1455e077051d010d5958960900592cb8879caade8e7; module f7bb3258; sites 0). Spaces are sdram — Linked unit dram=True (not ROM cave). Detours region omitted: tip remapper unevents the 0x400a2d6a Detour into base events (package sites=0); card Detour 6 B is not in this tested USB image. BSS nm: sp_pos_w 16 + sink 2 + sp_en 8 + sp_len 8 + ALIGN(4) pad 2 = 36. No DSP memory. Region sums 336+16+8+8+2+2=372.",
+    "totalBytes": 908,
+    "conditions": "MOP-195 tip toast wire re-count after mop192. USB tip remapper package ABI 8: image 848 B + bss 60 B (sha256 5c1b28d9c38f78e54aade10a8b217d38432807257769e11bdccf1cba9181d1c8; sites 0). Spaces are sdram \u2014 Linked unit dram=True. Detours omitted (unevented). BSS: pos_w 16 + sink 2 + en 8 + len 8 + toast 16 + held 4 + func 4 + ALIGN pad 2 = 60. No DSP. Region sums 848+16+8+8+2+16+8+2=908. mop192 was 336+36=372 pre-toast-wire.",
     "report": "TESTING.md"
   },
   "hardware": {
@@ -87,13 +103,13 @@
     "tester": "jonathanwardle1992-beep",
     "sourceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
-    "summary": "Owner-authorized tip fill (MOP-191 / Jon push) of landed Keep-safe Undo USB digs on tip-matched --dev twin lineage (configHash 775d9322…; remapper 4ef940ac7942; OS image 34695b60… from mop172 SETUP capture). Audible address-mode coexist WAV Proven (mop157 / #130 — onset Δ −254; peaks near-null; Detour-on-twin honesty retained). Tip-matched remapper + dual-install inventory Proven (mop167). SETUP PMTR=SPOS monochrome Proven (mop172). Dual-install words-move Proven (mop184 — T1 unique 33). Play Modes 0.2.1 runtime.json dual-install Proven (mop188 tip + mop189 USB — dial/PMTR 37; words unique 25; afterStore 35664; Undo []). Emulator cycles/stress Proven in performance.json (mop179/181 — 752 / 62 s REACHED). All sessions Undo-only; no Accept / lifecycle.",
+    "summary": "Owner-authorized tip fill (MOP-191 / Jon push) of landed Keep-safe Undo USB digs on tip-matched --dev twin lineage (configHash 775d9322\u2026; remapper 4ef940ac7942; OS image 34695b60\u2026 from mop172 SETUP capture). Audible address-mode coexist WAV Proven (mop157 / #130 \u2014 onset \u0394 \u2212254; peaks near-null; Detour-on-twin honesty retained). Tip-matched remapper + dual-install inventory Proven (mop167). SETUP PMTR=SPOS monochrome Proven (mop172). Dual-install words-move Proven (mop184 \u2014 T1 unique 33). Play Modes 0.2.1 runtime.json dual-install Proven (mop188 tip + mop189 USB \u2014 dial/PMTR 37; words unique 25; afterStore 35664; Undo []). Emulator cycles/stress Proven in performance.json (mop179/181 \u2014 752 / 62 s REACHED). All sessions Undo-only; no Accept / lifecycle.",
     "limitations": [
-      "Memory integers filled tip-only (MOP-192): linked image 336 + bss 36 = 372 sharedBytes from USB tip remapper package / nm; Detours omitted (sites 0). tests.qualification still absent pending owner placement (mop176 §G) + toast Open/miss.",
-      "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60…) on tip twin 775d9322… lineage. Tip subscribe package digest 2c56e500… (600 B file; 336+36 payload) measured mop192; full private digests stay local where unpublished.",
-      "FUNC+TRACK toast pages remain USB miss (mop175 / mop185 — SRC/LEV / DISARM ALL / AMP SETUP / RELOAD PAGE; no Tn SPOS glyphs; no publication toast PNGs).",
+      "Memory integers re-counted tip-only after MOP-195 toast wire: linked image 848 + bss 60 = 908 sharedBytes; mop192 was 372 pre-wire. tests.qualification still absent pending owner placement (mop176 \u00a7G) + USB toast re-prove.",
+      "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60\u2026) on tip twin 775d9322\u2026 lineage. Tip subscribe package digest 5c1b28d9\u2026 (1172 B file; 848+60 payload) measured mop195; mop192 digest 2c56e500\u2026 was pre-toast-wire.",
+      "FUNC+TRACK toast tip wire landed (MOP-195: sp_level/sp_off + module_key/module_enc). USB pages / publication PNGs still pending re-prove (mop175/185 miss; mop194 source stall cited). Do not invent a USB pass.",
       "Jump-colour / distinct-step colour under address mode was not separately verified (mop157 peaks near-null; timing-lag audible only).",
-      "Enable / SPOS are DRAM-only in 0.1.0 — reboot survival is an expected gap until a store is designed.",
+      "Enable / SPOS are DRAM-only in 0.1.0 \u2014 reboot survival is an expected gap until a store is designed.",
       "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
       "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189, not that twin.",
       "Published Play Modes 0.1.1 .mwrm still Detours (lagsBehind 0.2.1); mop189 used the source-built 0.2.1 runtime package.",
@@ -106,7 +122,7 @@
       "title": "Quick tutorial",
       "steps": [
         "Include Seq Pos in a private/native build once guards are filled (not yet offered in the public configurator). Put a pattern with distinct steps on an audio track (different locks or samples per step help).",
-        "Hold FUNC and the track’s TRACK key, turn LEVEL. The toast reads `Tn SPOS nn` and address mode turns on; you should hear the addressed step instead of the marching playhead.",
+        "Hold FUNC and the track\u2019s TRACK key, turn LEVEL. The toast reads `Tn SPOS nn` and address mode turns on; you should hear the addressed step instead of the marching playhead.",
         "Hold FUNC and press LFO. Set PMTR to SPOS, raise DEP, pick a WAVE. The LFO now sweeps which step plays. Hold FUNC + TRACK and press NO (`Tn SPOS OFF`) to follow the stock playhead again."
       ]
     },

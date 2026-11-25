@@ -5,7 +5,8 @@ USB (MOP-48 / MOP-61): runtime.json contributes sp_lfo_pmtr to ot_lfo_pmtr_dest
 
 MOP-73: after_store arms address mode; Detour sp_audio_step at 0x400a2d6a
 (playmodes class) remaps the tick audio step. Conflicts with playmodes.
-Parked under sdk/drafts/; not catalog-listed (no force-list).
+MOP-195: toast builders + module_key/module_enc in runtime.json (USB tip;
+no private Detour). Parked under sdk/drafts/; not catalog-listed (no force-list).
 """
 
 import os

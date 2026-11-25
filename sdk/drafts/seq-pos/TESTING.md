@@ -1,12 +1,26 @@
 # Seq Pos testing
 
+### MOP-195 toast tip wire (builders + module_key/enc)
+
+After mop194 source stall: port `sp_level` / `sp_off` / `sp_toast` from
+archive `unit.full.s` into linked tip `unit.s`; add `sp_module_key` /
+`sp_module_enc`; wire `runtime.json` `module_key` + `module_enc`. Tip nm
+shows toast symbols; package **848**/**60** = **908**. FUNC+TRACK toast
+USB pages / publication PNGs still **re-prove pending** — do **not** invent
+a USB pass. Catalog **SHUT**. Evidence:
+[`evidence/toast-tip-wire-mop195-2026-11-25.md`](evidence/toast-tip-wire-mop195-2026-11-25.md).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195).
+**No twin / Accept / force-list**.
+
 ### MOP-194 FUNC+TRACK toast alt stall (tip-only)
 
 Keep tip24. Fresh angle after mop175/185 USB key misses: tip-built `unit.s`
-nm has **no** `sp_level` / `sp_off` / `sp_toast`; `runtime.json` has no
-module_key; archive `unit.full.s` still has toast builders but is not
-linked. Toast **Open/miss** / **stalled at source**. No twin / Accept.
-Evidence:
+nm had **no** `sp_level` / `sp_off` / `sp_toast`; `runtime.json` had no
+module_key; archive `unit.full.s` still had toast builders but was not
+linked. Toast **Open/miss** / **stalled at source**. Closed by
+[MOP-195](#mop-195-toast-tip-wire-builders--module_keyenc). No twin /
+Accept. Evidence:
 [`evidence/usb-toasts-alt-stall-mop194-2026-11-24.md`](evidence/usb-toasts-alt-stall-mop194-2026-11-24.md).
 Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-alt-stall-mop-194).

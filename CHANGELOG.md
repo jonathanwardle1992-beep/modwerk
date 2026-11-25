@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Tip (MOP-195): SPOS toast tip wire after mop194 source stall — port
+  `sp_level` / `sp_off` / `sp_toast` into linked `unit.s`; add
+  `sp_module_key` / `sp_module_enc`; wire `runtime.json` `module_key` +
+  `module_enc`. Tip nm shows toast symbols; package **848**/**60** =
+  **908**. Hub remaining-gate: toast tip wire **Landed**; USB re-prove
+  **pending** (no invented USB pass). Catalog still **SHUT**. Evidence
+  `sdk/drafts/seq-pos/evidence/toast-tip-wire-mop195-2026-11-25.md`. No
+  twin / Accept / force-list.
+
 - Docs (MOP-193): hub sync SPOS publishability gates after mop191
   qualification owner fill (#161) + mop192 measured memory **372**
   sharedBytes (#162) — remapper+words-move **Proven** (mop167/184); stress

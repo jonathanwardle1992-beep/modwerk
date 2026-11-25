@@ -6,6 +6,14 @@
       "fn": "sp_ev_audio_step",
       "order": 50,
       "replaces": "sp_audio_step"
+    },
+    {
+      "event": "module_key",
+      "fn": "sp_module_key"
+    },
+    {
+      "event": "module_enc",
+      "fn": "sp_module_enc"
     }
   ],
   "contribute": [

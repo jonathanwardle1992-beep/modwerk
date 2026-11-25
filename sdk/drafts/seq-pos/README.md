@@ -16,16 +16,18 @@ mop157 — onset Δ −254; peaks near-null; jump-colour unverified; remapper
 Detour-on-twin ≠ tip-matched base remapper). Catalog listing stays
 **SHUT** until publishability criteria elsewhere are met
 (owner fill of `qualification.example.json` — mop191 cycles + functional
-hardware + mop192 memory **372**; `tests.qualification` still **absent**
-pending toast mop176 §G; dual-install **words-move Proven** mop184;
+hardware + mop192 memory then mop195 re-count **908** after toast wire;
+`tests.qualification` still **absent** pending USB toast re-prove mop176 §G;
+dual-install **words-move Proven** mop184;
 measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
-toast **Open/miss** mop175 + mop185; Play Modes Detours → runtime
+toast tip wire **Landed** mop195; USB pages **re-prove pending** (mop175 +
+mop185 miss; mop194 stall); Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
 `lagsBehind`));
 do **not** force-list `sdk/catalog.json` and do **not** invent readiness.
 Checklist:
-[MOP-113 / MOP-162 / MOP-193](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
+[MOP-113 / MOP-162 / MOP-195](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
 [MOP-166](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166);
 qualification fill path
@@ -40,6 +42,8 @@ measured memory
 [MOP-192](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-qualification-memory-mop-192);
 hub sync after memory
 [MOP-193](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-memory-measure-mop-193);
+toast tip wire
+[MOP-195](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195);
 words dig (tip remapper afterStore live / words frozen `0x4000`)
 [MOP-169](evidence/usb-words-dig-mop169-2026-11-24.md);
 cycles recipe
