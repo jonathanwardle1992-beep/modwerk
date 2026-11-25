@@ -1,27 +1,28 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-206)
+## Tip readiness vs mop25 ceiling (MOP-208)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
-**SHUT**; no Accept; no Proven invent. Jon PC done; USB worker proves
-LEVEL after Keep tip24 confirm (separate assign).
+**SHUT**; no Accept; no Proven invent. Keep tip24 idle after mop207 Jon
+PC; next USB runs the MIDI-side sheet (this tip does not twin).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
 | Parked in `sdk/drafts/` only | Required | Yes |
 | No `sdk/catalog.json` pin | Required | Yes |
 | `runtime.json` | n/a (Detour-only) | **Honestly absent** — see [BUILDABILITY.md](BUILDABILITY.md) |
-| Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched rebuild for LEVEL sheet |
-| USB Undo of this package | Soft | **Done** MOP-25 |
+| Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI sheets |
+| USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | **LEVEL ±offset PASS** (MOP-207); MIDI write separation still **Open** |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | **LEVEL ±offset PASS** (MOP-207); MIDI write separation **Open** — protocol tip-ready |
 | Measured cycles / qualification | Blocks promotion | Unmeasured stub only |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
-MOP-207 USB (after tip24): Keep-safe Undo LEVEL footers
-`MT1:ON GRID` → `+23/384` → `-23/384`. MIDI TRIG EDIT shows MICRO T;
-distinct MIDI LEVEL / trig-byte separation still open. Evidence
+MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
+`-23/384`. MIDI TRIG EDIT shows MICRO T; further MIDI LEVEL+ at +23 was a
+no-op (shared byte + clamp) — not a MIDI-path fail. Evidence
 [`evidence/usb-hw-mop207-2026-11-25.md`](evidence/usb-hw-mop207-2026-11-25.md).
+Next USB: [`evidence/protocol-mop208-midi-side-usb-2026-11-25.md`](evidence/protocol-mop208-midi-side-usb-2026-11-25.md).
 
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
@@ -33,19 +34,19 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; **LEVEL ±offset PASS** MOP-207 (`MT1:ON GRID` / `+23/384` / `-23/384`); MIDI-side write separation still open |
+| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; **LEVEL ±offset PASS** MOP-207 (`MT1:ON GRID` / `+23/384` / `-23/384`); MIDI-side write separation still open (MOP-208 protocol) |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
 
-1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done once (MOP-25) — re-Undo when proving LEVEL.
-2. Capture TRACK TRIG EDIT LEVEL offset + MIDI side into `evidence/media/` per MOP-206 protocol (emu frames stay in `media/`).
+1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207) — re-Undo when proving MIDI side.
+2. Capture MIDI-side LEVEL motion + audio/MIDI trig separation into `evidence/media/` per MOP-208 protocol (emu frames stay in `media/`). Do not LEVEL+ at an already-clamped +23 shared byte.
 3. Measure ColdFire cost into `evidence/performance.json`; fill `tests.qualification` from the example only with real numbers.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207 (see Hardware / evidence). Keep and MIDI-side write separation remain open.
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207 (see Hardware / evidence). Keep and MIDI-side write separation remain open (MOP-208 protocol tip-ready; no assembler tip this pass).
 
 ## What was reported
 
@@ -106,4 +107,12 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
   offset Undo protocol tip-sheet under `evidence/`.
 - No twin / Accept / catalog pin in this pass. Next USB worker runs the
   MOP-206 protocol after Keep tip24 confirm (Jon PC done).
+
+## MOP-208 tip (25 Nov 2026)
+
+- MIDI-side LEVEL / trig separation protocol tip sheet under `evidence/`.
+- Documents mop207 MIDI LEVEL+ miss as shared-byte ±23 clamp (fixture),
+  not a dead MIDI path; shapes A/B require headroom + trig-page A/B.
+- No twin / Accept / catalog pin / assembler change in this pass. Next
+  USB worker runs the MOP-208 protocol after Keep tip24 confirm.
 
