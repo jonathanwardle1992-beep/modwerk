@@ -14,15 +14,19 @@ PC; next USB runs the MIDI-side sheet (this tip does not twin).
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI sheets |
 | USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | **LEVEL ±offset PASS** (MOP-207); MIDI write separation **Open** — protocol tip-ready |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); **MIDI LEVEL− PASS** (MOP-210 Shape A); trig-byte separation still **Open** |
 | Measured cycles / qualification | Blocks promotion | Unmeasured stub only |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
 MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
-`-23/384`. MIDI TRIG EDIT shows MICRO T; further MIDI LEVEL+ at +23 was a
-no-op (shared byte + clamp) — not a MIDI-path fail. Evidence
+`-23/384`. Evidence
 [`evidence/usb-hw-mop207-2026-11-25.md`](evidence/usb-hw-mop207-2026-11-25.md).
-Next USB: [`evidence/protocol-mop208-midi-side-usb-2026-11-25.md`](evidence/protocol-mop208-midi-side-usb-2026-11-25.md).
+
+MOP-210 USB (mop208 Shape A): MIDI TRIG EDIT LEVEL− from `+23/384` →
+`-23/384` (MIDI LEVEL path live when off the +23 ceiling). Shared-byte
+TRACK footer follows. Shape B / audio–MIDI trig-byte separation still
+**Open** (TRIG hold did not open MICRO TIMING step page). Evidence
+[`evidence/usb-hw-mop210-2026-11-25.md`](evidence/usb-hw-mop210-2026-11-25.md).
 
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
@@ -34,7 +38,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; **LEVEL ±offset PASS** MOP-207 (`MT1:ON GRID` / `+23/384` / `-23/384`); MIDI-side write separation still open (MOP-208 protocol) |
+| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; trig-byte audio/MIDI separation still open |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
