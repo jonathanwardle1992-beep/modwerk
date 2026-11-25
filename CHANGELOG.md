@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Tip (MOP-206): Micro Timing tip readiness vs mop25 ceiling — honesty
+  sync after MOP-25 USB Undo (README / manifest / octamod limitations),
+  `BUILDABILITY.md` (Detour-only CF_PATCH → no forged `runtime.json`),
+  LEVEL ±offset + MIDI-side Keep-safe Undo protocol tip sheet under
+  `sdk/drafts/micro-timing/evidence/`, HARDWARE_TRAPS pointer. Catalog
+  still **SHUT**; no Accept / twin / Proven invent this pass; next USB
+  after Keep tip24 confirm (Jon PC done).
+
 - Tip (MOP-204): new parked draft `sdk/drafts/tempo-lfo/` — LFO PMTR
   **TEMPO** index **39**, contribute `tm_lfo_pmtr` (order 100),
   `after_store` → `tm_on_store` publishes stock `PROJECT_BPM24`

@@ -1,6 +1,27 @@
 ﻿# Micro Timing per track testing
 
-## Publish ceiling (2026-11-23)
+## Tip readiness vs mop25 ceiling (MOP-206)
+
+Assessed against mop25 publication ceiling. Tip-only this pass; catalog
+**SHUT**; no Accept; no Proven invent. Jon PC done; USB worker proves
+LEVEL after Keep tip24 confirm (separate assign).
+
+| Gate | mop25 ceiling | Tip now |
+| --- | --- | --- |
+| Parked in `sdk/drafts/` only | Required | Yes |
+| No `sdk/catalog.json` pin | Required | Yes |
+| `runtime.json` | n/a (Detour-only) | **Honestly absent** — see [BUILDABILITY.md](BUILDABILITY.md) |
+| Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched rebuild for LEVEL sheet |
+| USB Undo of this package | Soft | **Done** MOP-25 |
+| Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | **Open** — protocol tip-ready |
+| Measured cycles / qualification | Blocks promotion | Unmeasured stub only |
+| Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
+
+Next USB (after tip24 idle): Keep-safe Undo sheet
+[`evidence/protocol-mop206-level-offset-usb-2026-11-25.md`](evidence/protocol-mop206-level-offset-usb-2026-11-25.md).
+
+## Publish ceiling (2026-11-23, updated 2026-11-25)
 
 Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.com/jonathanwardle1992-beep/modwerk/pull/12) / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into `sdk/catalog.json`, move into `sdk/octabam/modules/`, build public packages, or forge Keep / qualification / cycle records.
 
@@ -10,13 +31,13 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | **Done** mid-trial twin (MOP-25) — `evidence/media/hw-trig-edit*.png`; emu frames remain in `media/` |
+| Hardware LCD (USB screenshot bridge) of this tip | **On-grid MICRO T done** mid-trial twin (MOP-25) — `evidence/media/hw-trig-edit*.png`; **LEVEL offset / MIDI side open** (MOP-206 protocol) |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
 
-1. Self-hosted: fill guards if needed, build private ABI package from this tip; USB Undo trial (no Keep forge).
-2. Capture TRACK TRIG EDIT on the unit (MICRO T + scrolled REC.TRG; LEVEL offset; MIDI side) into `evidence/media/` or refresh `media/` with unit provenance.
+1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done once (MOP-25) — re-Undo when proving LEVEL.
+2. Capture TRACK TRIG EDIT LEVEL offset + MIDI side into `evidence/media/` per MOP-206 protocol (emu frames stay in `media/`).
 3. Measure ColdFire cost into `evidence/performance.json`; fill `tests.qualification` from the example only with real numbers.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
 
@@ -75,4 +96,12 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
 - Private package `53a3e55d…` (2978 B) built and USB Undo'd on production `6d23e888…` (Keep Mute Modes + Screen Off left intact).
 - Twin mid-trial LCD: TRACK TRIG EDIT shows **MICRO T** / `MT1:ON GRID` — see `evidence/usb-hw-mop25-2026-11-23.md` and `evidence/media/hw-trig-edit*.png`.
 - LEVEL audio/MIDI behaviour and Keep still open. No catalogue force-list.
+
+## MOP-206 tip (25 Nov 2026)
+
+- Tip readiness: honesty sync (README / manifest / octamod limitations),
+  [BUILDABILITY.md](BUILDABILITY.md) (no forged `runtime.json`), LEVEL
+  offset Undo protocol tip-sheet under `evidence/`.
+- No twin / Accept / catalog pin in this pass. Next USB worker runs the
+  MOP-206 protocol after Keep tip24 confirm (Jon PC done).
 

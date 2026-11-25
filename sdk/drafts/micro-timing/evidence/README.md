@@ -6,6 +6,14 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | --- | --- |
 | `performance.json` | ColdFire `schema: 1` stub (unmeasured until cfmeter / ot_emu) |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
+| `usb-hw-mop25-2026-11-23.md` | MOP-25: private `53a3e55d…` Undo + mid-trial MICRO T on grid |
+| `usb-undo-production-mop25.txt` | Production Undo log (Keep Mute Modes + Screen Off intact) |
+| `protocol-mop206-level-offset-usb-2026-11-25.md` | **Next USB** tip sheet: LEVEL ±offset LCD + MIDI-side Undo-only twin (after tip24 idle; Jon PC done; no Accept) |
 | `media/` | Unit USB/LCD PNGs + capture provenance (not `ot_emu`) |
 
-`../media/` already holds headless emulator frames only. Promotion still needs tip-matched USB Keep/Undo where missing, measured performance (`perf:audit -- check`), a filled `tests.qualification`, and owner review before `sdk/octabam/modules/` or a catalog pin.
+`../media/` already holds headless emulator frames only. `../BUILDABILITY.md`
+explains private package rebuild and why there is no `runtime.json`
+(Detour-only CF_PATCH). Promotion still needs tip-matched LEVEL offset /
+MIDI-side LCD, measured performance (`perf:audit -- check`), a filled
+`tests.qualification`, and owner review before `sdk/octabam/modules/` or a
+catalog pin.
