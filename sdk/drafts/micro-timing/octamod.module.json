@@ -58,20 +58,20 @@
       "screen:TRACK TRIG EDIT"
     ],
     "limitations": [
-      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot persistence PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234). Catalog SHUT (qual place blocked mop236; stop for Jon). Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
+      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234); tests.qualification placed MOP-237 (owner review G). Catalog SHUT. Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
       "One byte is kept per bank, the pattern on the screen, and track. Audio and MIDI share it. It is battery RAM, so power-off clears it. It is not stored in the project. Rewritten trigs stay in the pattern.",
       "The next LEVEL turn sets all 64 steps, including empty ones. An individual trig edit does not move the row."
     ]
   },
   "resources": {
-    "recorded": "25 November 2026; static 12720 MOP-214; measured 12688 + load/stress MOP-234; Keep PASS MOP-230; qual place blocked MOP-236",
+    "recorded": "25 Nov 2026; static 12720; measured 12688; Keep PASS; qual placed MOP-237",
     "storage": {
       "label": "ROM unit, menu detours and row-index pokes",
-      "display": "Unmeasured",
-      "value": null,
+      "display": "2052 bytes battery (named)",
+      "value": 2052,
       "unit": "bytes",
-      "method": "unmeasured",
-      "conditions": "One ColdFire unit, thirteen detours, one LEVEL pointer and the TRACK TRIG EDIT index pokes. No DSP memory.",
+      "method": "static",
+      "conditions": "Battery table 2048 + magic 4 named; package file 2978 B Keep identity only; flash/code unmeasured.",
       "source": "TESTING.md"
     },
     "processing": {
@@ -79,8 +79,8 @@
       "display": "12688 cycles/event (measured)",
       "value": 12688,
       "unit": "cycles/event",
-      "method": "ot_emu-pcwatch-x16",
-      "conditions": "MOP-234 ot_emu PC-watch: worst warm LEVEL rewrite 793 authored ×16 = 12688 (static 12720 / 795). Load stock/module 287.8 µs; ≥60 s stress REACHED. Nothing per sample.",
+      "method": "emulator",
+      "conditions": "MOP-234 ot_emu PC-watch worst warm LEVEL 793×16=12688; budget 47900 full-frame owner review MOP-237; load 287.8/287.8; stress REACHED.",
       "source": "evidence/performance.json"
     },
     "impact": {
@@ -88,7 +88,7 @@
       "cpu": {
         "level": "low",
         "basis": "measured-comparison",
-        "rationale": "Measured 12688 cycles/event (793 authored ×16, MOP-234 ot_emu PC-watch) for one LEVEL 64-step walk; static 12720. Not a per-audio-frame cost. Load Δ ISR 0 under matched flood.",
+        "rationale": "Measured 12688 cycles/event (793 authored ×16, MOP-234); budget 47900 full-frame LEVEL-event (MOP-237 owner review). Load Δ ISR 0 under matched flood.",
         "source": "evidence/performance.json"
       },
       "dsp": {
@@ -100,19 +100,105 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "One ColdFire unit plus the module's battery table. mt_ensure clears 0x200 longs, which is 2048 bytes at 0x100f9000 through 0x100f97ff, plus the 4-byte magic at 0x100f8ffc. Power-off drops them. There is no declaration slot for a draft's battery words, so the addresses are named in the source and in this rationale.",
+        "rationale": "Tip-wired battery 2048+4=2052 (MOP-237). Package 2978 B is Keep digest size, not linked flash. Power-off drops battery.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip's private package was USB Undo'd (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot persistence PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234). Catalog SHUT (qual place blocked mop236; stop for Jon).",
+    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip: USB Undo (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234); tests.qualification placed (MOP-237 owner review G). Catalog SHUT.",
     "hardwareStatus": "reported",
-    "evidenceRevision": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
+    "evidenceRevision": "cf95c22cd5f5c76292b92d1d3bbb28f79bfdac9e",
     "gates": [
       "modules/micro-timing/verify.py"
-    ]
+    ],
+    "qualification": {
+      "moduleVersion": "0.1.0-experimental",
+      "sourceSha256": "acc0632a070bb6561da98e8c609a84bd33d5b9a0f81f233482795004fecdead2",
+      "imageSha256": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
+      "cycles": [
+        {
+          "processor": "coldfire",
+          "worstCase": 12688,
+          "maxConfiguration": 12688,
+          "maxInstances": 1,
+          "budget": 47900,
+          "unit": "cycles/event",
+          "method": "emulator",
+          "conditions": {
+            "parameterExtremes": "One LEVEL rewrite on MICRO T (64-step walk); MIDI/audio side; clamp endpoints ±40 and ±23; on-grid d2=0. MOP-234 ot_emu PC-watch: rewrite_alt23 782; rewrite_reset23 782; clamp_pm40 782–783; ongrid 7; cold_then_warm 2322/41 (init, not LEVEL bound). Worst warm LEVEL = 793 authored ×16 = 12688. Static MOP-214 = 795 ×16 = 12720.",
+            "parameterModulation": "LEVEL is the only MICRO T control path. No LFO / p-lock / scene / CC matrix on this row — cite LEVEL extremes only (mop234).",
+            "modeSwitching": "MIDI button selects audio vs MIDI track side; other TRACK TRIG EDIT rows jump back to stock. FUNC+BANK open/close and Part / Undo not claimed as qualification stress this place.",
+            "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop234 stress 62 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). cfmeter load stock/module longest 287.8/287.8 µs under matched flood (LEVEL not swept).",
+            "inputConditions": "ot_emu card-backed project; warm magic at 0x100f8ffc; DRAM trampoline into mt_apply. Emulator instruction counts ≠ chip wall-clock. Budget 47900 = full 362.8 µs frame @ 132 MHz (owner peer review MOP-237); LEVEL-event, not per-audio-frame."
+          },
+          "report": "TESTING.md"
+        }
+      ],
+      "memory": {
+        "regions": [
+          {
+            "name": "mt_ensure battery table (0x100f9000–0x100f97ff; 0x200 longs)",
+            "space": "cpu-ram",
+            "words": 2048,
+            "wordBits": 8,
+            "bytes": 2048,
+            "scope": "shared"
+          },
+          {
+            "name": "mt magic word (0x100f8ffc)",
+            "space": "cpu-ram",
+            "words": 4,
+            "wordBits": 8,
+            "bytes": 4,
+            "scope": "shared"
+          }
+        ],
+        "perInstanceBytes": 0,
+        "sharedBytes": 2052,
+        "maxInstances": 1,
+        "totalBytes": 2052,
+        "conditions": "Source-visible battery only (MOP-237 owner place): mt_ensure clears 0x200 longs = 2048 bytes at 0x100f9000–0x100f97ff plus 4-byte magic at 0x100f8ffc (named in octamod / TESTING). Keep USB package file 2978 B (mop25/230 digest 53a3e55d…) cited as package identity, not tip-wired as a linked-image flash/code region — flash/code size remains unmeasured on tip. No DSP. Region sums 2048+4=2052.",
+        "report": "TESTING.md"
+      },
+      "hardware": {
+        "kind": "functional",
+        "status": "reported",
+        "model": "MKII",
+        "testedOn": "2026-11-25",
+        "tester": "jonathanwardle1992-beep",
+        "sourceRevision": "cf95c22cd5f5c76292b92d1d3bbb28f79bfdac9e",
+        "imageSha256": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
+        "summary": "Owner-authorized tip placement (MOP-237 / Jon owner-review G) of landed Keep-safe Undo USB digs and Keep Accept on tip-matched package 53a3e55d… (2978 B; mop25 lineage; mop230 Keep). TRACK TRIG EDIT MICRO T on grid mid-trial Proven (mop25). LEVEL ±offset LCD Proven (mop207). MIDI Shape A LEVEL− / Shape B LEVEL+ Proven (mop210 / mop215). Audio stock MICRO TIMING open Proven (mop220). MIDI stock open + field 0 vs 2 Proven (mop222). Keep Accept inventory/card-save + physical reboot persistence Proven (mop230 on tip24 eb667962…). Emulator cycles/stress Proven in performance.json (mop234 — measured 12688; load 287.8/287.8; stress 62 s REACHED). Memory tip-wired battery 2048+4=2052 (named source; flash unmeasured). Catalog SHUT.",
+        "limitations": [
+          "imageSha256 binds the Keep USB tip package digest 53a3e55d… (mop25/230), not a separate mop234 private remix MAIN OS image (private; not in-repo).",
+          "Memory tip-wires source-visible battery 2048+4 only; linked-image flash/code byte map was not measured on tip — package file 2978 B is identity, not a region account.",
+          "Budget 47900 is owner-reviewed full-frame LEVEL-event envelope (362.8 µs @ 132 MHz); measured 12688 exceeds the 10% peer envelope 4790 by design (not per-audio-frame).",
+          "Emulator instruction counts and mop234 stress are not chip wall-clock timing; cfmeter load Δ ISR 0 with LEVEL not swept.",
+          "Post-reboot mop230 inventory survival is Proven; savedOnCard bits read false after PC — not a second card-save claim.",
+          "MKI FUNCTION path untested on this package.",
+          "Duration / eight-track hardware stress were not recorded as a separate qualification stress pass; mop234 is emulator-only.",
+          "Catalog pin / sdk/octabam/modules/ migrate remain SHUT — place ≠ force-list."
+        ],
+        "report": "TESTING.md"
+      },
+      "documentation": {
+        "tutorial": {
+          "title": "Quick tutorial",
+          "steps": [
+            "Grid record, then FUNC+BANK (FUNCTION on MKI). Highlight MICRO T, under TRIGS.",
+            "Turn LEVEL. The footer fraction moves, and every step on this track takes that micro timing.",
+            "Press the MIDI button and turn LEVEL again to set the MIDI track. The audio track keeps the value it already had."
+          ]
+        },
+        "screenshots": [
+          "media/ot-micro-t.png",
+          "media/ot-rec-trg.png"
+        ],
+        "screenshotStyle": "black-and-white"
+      }
+    }
   },
   "license": {
     "spdx": "MIT",

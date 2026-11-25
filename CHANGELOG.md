@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-237): Micro Timing Jon-authorized owner-review (G) places
+  `tests.qualification` — cycles **12688** / budget **47900**; memory
+  battery **2048+4=2052**; hardware functional (Keep mop230 + measured
+  mop234); `imageSha256` Keep package `53a3e55d…`; catalog still
+  **SHUT**; no Accept / twin / force-list / Proven invent. Evidence
+  `sdk/drafts/micro-timing/evidence/qualification-place-mop237-2026-11-25.md`
+  + example / octamod / recipe / TESTING / README / BUILDABILITY /
+  HARDWARE_TRAPS. Tip-docs only.
+
 - Docs (MOP-236): Micro Timing `tests.qualification` fill/place attempt
   after mop235 honesty — recipe A–G audited; cycles stub in
   `qualification.example.json` (worstCase **12688**; budget **null**);

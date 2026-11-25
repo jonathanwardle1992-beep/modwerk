@@ -42,9 +42,10 @@ npm run modules:check -- --base origin/main
 ```
 
 `verify.py` only prints readiness notes; it is not a behavioural pass.
-`evidence/performance.json` has **static** **12720** (MOP-214) and
+`evidence/performance.json` has **static** **12720** (MOP-214),
 **measured** **12688** + load/stress (MOP-234 —
-[otemu-cycles](evidence/otemu-cycles-mop234-2026-11-25.md)). Keep of this
-package is **PASS** (mop230 Accept + reboot). Catalog stays **SHUT**
-(qual place blocked mop236; stop for Jon) — see
-[`evidence/qualification-gate-mop235-2026-11-25.md`](evidence/qualification-gate-mop235-2026-11-25.md).
+[otemu-cycles](evidence/otemu-cycles-mop234-2026-11-25.md)), and budget
+**47900** (MOP-237 owner review). Keep of this package is **PASS**
+(mop230 Accept + reboot). `tests.qualification` is **placed** (MOP-237).
+Catalog stays **SHUT** (place ≠ force-list) — see
+[`evidence/qualification-place-mop237-2026-11-25.md`](evidence/qualification-place-mop237-2026-11-25.md).

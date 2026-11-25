@@ -612,8 +612,9 @@ without REC opens ARR). Keep Accept + reboot persistence **PASS** (MOP-230;
 — never Accept during Keep-safe Undo AFK; mop230 Accept was one-shot Jon
 auth). Measured **12688** + load/stress **PASS** (MOP-234;
 [`otemu-cycles-mop234-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md)).
-Catalog stays **SHUT** (`tests.qualification` place blocked mop236 —
-owner review + Open identity/memory/hardware; stop for Jon) —
+`tests.qualification` **placed** (MOP-237 Jon owner-review G;
+[`qualification-place-mop237-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/qualification-place-mop237-2026-11-25.md)).
+Catalog stays **SHUT** (place ≠ force-list) —
 [`qualification-gate-mop235-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md)
 /
 [`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
