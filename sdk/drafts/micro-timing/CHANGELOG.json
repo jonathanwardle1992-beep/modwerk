@@ -21,7 +21,8 @@
       "Documentation only (2026-11-25, MOP-221): MIDI stock MICRO TIMING open USB protocol — mop220 miss: pre-existing MIDI NOTE (identical m-rec1 / m-hold-left) and MIDI-mode loss (SRC FLEX retry); require MIDI on + home not MIDI NOTE + written trig LED + hold then LEFT=0x34/RIGHT=0x21 for field 2 confirm; no assembler tip; catalog shut; no Accept / Proven invent.",
       "Documentation only (2026-11-25, MOP-225): catalog-gate honesty after LEVEL+Shape PASS (MOP-207/210/215), audio stock MICRO TIMING open PASS (MOP-220), MIDI stock/trig Open parts (MOP-221 tip), and cycles.static 12720 (MOP-214); catalog still shut; no Accept / twin / Proven invent / force-list.",
       "Documentation / evidence only (2026-11-25, MOP-222): Keep-safe Undo MIDI stock MICRO TIMING open PASS (+23/384 matching MIDI LEVEL footer); field 0 vs 2 PASS (audio ON GRID); catalog shut; no Accept / Proven invent.",
-      "Documentation only (2026-11-25, MOP-228): Keep publish-gate honesty after mop222 stock opens PASS — Proven vs Open; what Keep of this package requires (explicit device_keep, not Undo / tip24 restore); qualification fill recipe + cycles measured plan hooked; authorized Keep USB protocol tip-ready (AFK must not Accept); catalog still shut; no Proven invent / force-list."
+      "Documentation only (2026-11-25, MOP-228): Keep publish-gate honesty after mop222 stock opens PASS — Proven vs Open; what Keep of this package requires (explicit device_keep, not Undo / tip24 restore); qualification fill recipe + cycles measured plan hooked; authorized Keep USB protocol tip-ready (AFK must not Accept); catalog still shut; no Proven invent / force-list.",
+      "Documentation / evidence only (2026-11-25, MOP-229): tip24 Keep confirm PASS; Keep of Micro Timing still Open — mop228 abort (AFK No Accept / no device_keep); catalog shut; no Accept / Proven invent."
     ]
   }
 ]

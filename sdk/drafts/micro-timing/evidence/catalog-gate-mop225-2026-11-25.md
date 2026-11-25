@@ -58,7 +58,8 @@ qualification still Open. Do not force-list. Current Keep stamp:
 4. **Authorized** Keep of the tip-matched package —
    [protocol mop228](protocol-mop228-keep-usb-2026-11-25.md) /
    [Keep gate](keep-publish-gate-mop228-2026-11-25.md). Tip-only AFK
-   must not Accept.
+   must not Accept. USB [mop229](usb-hw-mop229-2026-11-25.md): tip24
+   PASS; Keep still **Open** (Accept not authorized).
 5. Catalog pin / migration to `sdk/octabam/modules/` only after the
    above — **not** this tip.
 

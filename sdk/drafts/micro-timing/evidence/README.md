@@ -6,6 +6,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | --- | --- |
 | `keep-publish-gate-mop228-2026-11-25.md` | MOP-228: Keep vs Proven / Open; what Keep of this package requires |
 | `protocol-mop228-keep-usb-2026-11-25.md` | Authorized Keep / `device_keep` USB protocol (not AFK Undo) |
+| `usb-hw-mop229-2026-11-25.md` | MOP-229: tip24 PASS; Keep of Micro Timing **Open** (Accept not authorized / No Accept AFK) |
 | `qualification-fill-recipe-mop228-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |
 | `cycles-performance-plan-mop228-2026-11-25.md` | Measured / load / stress plan after static 12720 |
 | `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT**; Keep step → mop228 |
