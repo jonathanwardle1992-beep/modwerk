@@ -14,12 +14,14 @@ LEVEL after Keep tip24 confirm (separate assign).
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched rebuild for LEVEL sheet |
 | USB Undo of this package | Soft | **Done** MOP-25 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | **Open** — protocol tip-ready |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | **LEVEL ±offset PASS** (MOP-207); MIDI write separation still **Open** |
 | Measured cycles / qualification | Blocks promotion | Unmeasured stub only |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
-Next USB (after tip24 idle): Keep-safe Undo sheet
-[`evidence/protocol-mop206-level-offset-usb-2026-11-25.md`](evidence/protocol-mop206-level-offset-usb-2026-11-25.md).
+MOP-207 USB (after tip24): Keep-safe Undo LEVEL footers
+`MT1:ON GRID` → `+23/384` → `-23/384`. MIDI TRIG EDIT shows MICRO T;
+distinct MIDI LEVEL / trig-byte separation still open. Evidence
+[`evidence/usb-hw-mop207-2026-11-25.md`](evidence/usb-hw-mop207-2026-11-25.md).
 
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
@@ -31,7 +33,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Stock guards in `manifest.py` vs original 1.40C | Recorded hashes; fill/verify on a machine with the extract |
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
-| Hardware LCD (USB screenshot bridge) of this tip | **On-grid MICRO T done** mid-trial twin (MOP-25) — `evidence/media/hw-trig-edit*.png`; **LEVEL offset / MIDI side open** (MOP-206 protocol) |
+| Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; **LEVEL ±offset PASS** MOP-207 (`MT1:ON GRID` / `+23/384` / `-23/384`); MIDI-side write separation still open |
 | Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
 
 ### Promotion checklist (after drafts land)
@@ -43,7 +45,7 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 
 ## Commands and exact revision
 
-Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25 (see Hardware / evidence); Keep and LEVEL audio/MIDI separation on that package remain open.
+Stock guards for the TRACK TRIG EDIT sites in `manifest.py` match original OS 1.40C (`section_3_MAIN_OS.bin` SHA-256 `164f31224bf61181e3f50e7dec40df9afcae5b16dbf6e4c0d0cc5e986af0a84e`) as hashed locally from the developer's own extract. Those bytes are not in this folder. `npm run module:verify` has not been run. A private USB package of this tip was built and Undo'd in MOP-25; tip-matched rebuild + LEVEL ±offset LCD Undo'd in MOP-207 (see Hardware / evidence). Keep and MIDI-side write separation remain open.
 
 ## What was reported
 
