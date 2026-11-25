@@ -16,21 +16,21 @@
     "label": "TRACK LEN",
     "family": "Sequencer",
     "summary": "Exposes track (or pattern) length as an LFO PMTR destination (TLEN, index 35) so LFOs can address length.",
-    "overview": "Track Len adds a per-audio-track length word that stock LFOs can write through PMTR = TLEN. When apply is on, the live value maps to 1–64 steps and is written into the playing pattern (PER TRACK: that track’s length; NORMAL: the shared pattern length). Default off leaves stock lengths unchanged until you edit TLEN or point an LFO at it. Index 35 follows the draft-family map 30 PROB / 31 RST / 32 SLIC / 33 SWING / 34 TSPD.",
+    "overview": "Track Len adds a per-audio-track length word that stock LFOs can write through PMTR = TLEN. When apply is on, the live value maps to 1\u201364 steps and is written into the playing pattern (PER TRACK: that track\u2019s length; NORMAL: the shared pattern length). Default off leaves stock lengths unchanged until you edit TLEN or point an LFO at it. Index 35 follows the draft-family map 30 PROB / 31 RST / 32 SLIC / 33 SWING / 34 TSPD.",
     "highlights": [
       "LFO SETUP: PMTR = TLEN (index 35) addresses track/pattern length",
-      "Maps LFO high byte 0–127 → length 1–64 steps",
+      "Maps LFO high byte 0\u2013127 \u2192 length 1\u201364 steps",
       "FUNC + TRACK + LEVEL sets length and enables; FUNC + TRACK + NO restores saved length",
       "ColdFire only: no DSP, no effect slot; not catalog-listed until evidence"
     ],
     "usage": [
-      "Hold FUNC + TRACK n and turn LEVEL to set that track’s length (toast Tn TLEN nn).",
+      "Hold FUNC + TRACK n and turn LEVEL to set that track\u2019s length (toast Tn TLEN nn).",
       "In LFO SETUP set PMTR to TLEN and raise DEP so the LFO sweeps length.",
       "Hold FUNC + TRACK n and press NO to restore the saved length and disable apply."
     ]
   },
   "access": {
-    "location": "FUNC + TRACK + LEVEL for TLEN; LFO SETUP → PMTR = TLEN for modulation",
+    "location": "FUNC + TRACK + LEVEL for TLEN; LFO SETUP \u2192 PMTR = TLEN for modulation",
     "steps": [
       "Select an audio track. Prefer SCALE MODE = PER TRACK for per-track lengths.",
       "Hold FUNC and the TRACK key, turn LEVEL to set TLEN and enable apply.",
@@ -44,7 +44,7 @@
       "name": "TLEN",
       "default": 0,
       "count": 128,
-      "doc": "Per-track length address 0–127, mapped to 1–64 steps when apply is on. Edited with FUNC+TRACK+LEVEL; LFO PMTR TLEN writes the live word.",
+      "doc": "Per-track length address 0\u2013127, mapped to 1\u201364 steps when apply is on. Edited with FUNC+TRACK+LEVEL; LFO PMTR TLEN writes the live word.",
       "labels": null
     }
   ],
@@ -57,6 +57,7 @@
       "seq-reset",
       "slice-num",
       "swing-lfo",
+      "tempo-lfo",
       "time-stretch",
       "track-phase-offset",
       "track-speed-lfo",
@@ -73,7 +74,7 @@
       "Audio tracks only; MIDI lengths / MIDI LFOs unwired in 0.1.0.",
       "In NORMAL scale mode, TLEN writes the shared pattern length (+0x8e53), so every track shares that write.",
       "Enable / length words are DRAM-only in this draft and do not survive reboot.",
-      "Private USB Undo of production-index package 0b625b535ec50884… observed on --dev twin a7227df2… (MOP-16/18/22). Audible TLEN, panel toasts, Keep and ot_emu are not observed / not forged."
+      "Private USB Undo of production-index package 0b625b535ec50884\u2026 observed on --dev twin a7227df2\u2026 (MOP-16/18/22). Audible TLEN, panel toasts, Keep and ot_emu are not observed / not forged."
     ]
   },
   "resources": {
@@ -113,14 +114,14 @@
       "memory": {
         "level": "minimal",
         "basis": "source-estimate",
-        "rationale": "Small DRAM unit and 8×(2+1+1) bytes of per-track state.",
+        "rationale": "Small DRAM unit and 8\u00d7(2+1+1) bytes of per-track state.",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-72: after_store tl_on_store → tr+0x50 (base owns store). MOP-106 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TLEN 35. Audible / Keep / catalog open. Drafts-only.",
+    "summary": "MOP-72: after_store tl_on_store \u2192 tr+0x50 (base owns store). MOP-106 tip: next-audible Keep-safe protocol (peeks + WAV plan; links MOP-100/MOP-84). MOP-61 lea-free; MOP-48 TLEN 35. Audible / Keep / catalog open. Drafts-only.",
     "hardwareStatus": "untested",
     "evidenceRevision": "4b78d8cc0c993fb8611b82d7f7da24c5c7c111a9",
     "gates": [

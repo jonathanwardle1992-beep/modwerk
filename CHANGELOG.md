@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Tip (MOP-204): new parked draft `sdk/drafts/tempo-lfo/` — LFO PMTR
+  **TEMPO** index **39**, contribute `tm_lfo_pmtr` (order 100),
+  `after_store` → `tm_on_store` publishes stock `PROJECT_BPM24`
+  (`0x8000181c`). Does not own TSPD / SPOS / Play Modes remappers.
+  Catalog **SHUT**. No Accept / force-list / USB this tip. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` + peer conflict lists +
+  `drafts:park-check`. Do not invent Proven.
+
 - Docs (MOP-200): SPOS jump-colour tip dig after mop199 USB Open (C≈D
   envCorr ≈1; words moved) — remapper path found (Play Modes 40 → SPOS 50
   `sp_ev_audio_step` → `sp_map`); **no** clear code fix; stall =

@@ -59,6 +59,7 @@
       "seq-reset",
       "slice-num",
       "swing-lfo",
+      "tempo-lfo",
       "time-stretch",
       "track-len",
       "track-phase-offset",
@@ -76,8 +77,7 @@
       "Conflicts with Mute Modes on the new-trig voice starter until a shared trig-gate event exists.",
       "FM Synth po_lfo3b sits at 0x4000d03a pad 8; base owns dest lea 0x4000d042 (mw_lfo_pmtr_dest).",
       "Panel bases are DRAM-only in this draft and do not survive reboot.",
-      "MOP-58 wires FUNC+TRACK+LEVEL. Toast proven. FLEX tp_drops 00%/100% gate proven (MOP-74/75/78/80/87); STATIC mop85 drops stayed 0 (MOP-88: T1 never at tp_trig). MOP-87 drop-preflight passed then WAV peaks identical on FLEX/RECORDING1 — audible not proven. MOP-111 tip: next-audible Keep-safe protocol consolidating histogram + stuck-sample + drop-preflight (evidence/next-audible-fixture-mop111-2026-11-24.md; links MOP-100/MOP-81/86/90). No sdk/catalog.json pin."
-
+      "MOP-58 wires FUNC+TRACK+LEVEL. Toast proven. FLEX tp_drops 00%/100% gate proven (MOP-74/75/78/80/87); STATIC mop85 drops stayed 0 (MOP-88: T1 never at tp_trig). MOP-87 drop-preflight passed then WAV peaks identical on FLEX/RECORDING1 \u2014 audible not proven. MOP-111 tip: next-audible Keep-safe protocol consolidating histogram + stuck-sample + drop-preflight (evidence/next-audible-fixture-mop111-2026-11-24.md; links MOP-100/MOP-81/86/90). No sdk/catalog.json pin."
     ]
   },
   "resources": {
