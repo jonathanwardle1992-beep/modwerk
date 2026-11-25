@@ -14,11 +14,12 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 | `protocol-mop208-midi-side-usb-2026-11-25.md` | Tip sheet that MOP-210 ran |
 | `usb-hw-mop210-2026-11-25.md` | MOP-210: Shape A MIDI LEVEL− PASS; Shape B / trig separation Open |
 | `media/hw-midi-shapeA-*-mop210.png` | Unit USB/LCD: TRACK +23 / MIDI +23 / MIDI −23 / TRACK after |
+| `protocol-mop212-shape-b-usb-2026-11-25.md` | Tip sheet for Shape B ON GRID→MIDI LEVEL+ + stock MICRO TIMING trig A/B |
 | `media/` | Unit USB/LCD PNGs + capture provenance (not `ot_emu`) |
 
 `../media/` already holds headless emulator frames only. `../BUILDABILITY.md`
 explains private package rebuild and why there is no `runtime.json`
-(Detour-only CF_PATCH). Promotion still needs audio/MIDI trig-byte
-separation, measured performance (`perf:audit -- check`), a filled
-`tests.qualification`, and owner review before `sdk/octabam/modules/` or a
-catalog pin.
+(Detour-only CF_PATCH). Promotion still needs Shape B + audio/MIDI trig-byte
+separation (MOP-212 protocol), measured performance (`perf:audit -- check`),
+a filled `tests.qualification`, and owner review before
+`sdk/octabam/modules/` or a catalog pin.

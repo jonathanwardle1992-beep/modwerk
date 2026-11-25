@@ -89,6 +89,10 @@ start shapes below — both avoid the +23 ceiling trap.
 | MIDI trig confirm | MIDI MICRO TIMING / step matches that fraction |
 | Audio still on grid | MIDI off; audio MICRO TIMING / step still ON GRID / prior audio value |
 
+MOP-210 left Shape B Open (no verified ON GRID start after Shape A; bare
+TRIG hold ≠ MICRO TIMING). Next USB: follow the dedicated Shape B tip sheet
+[`protocol-mop212-shape-b-usb-2026-11-25.md`](protocol-mop212-shape-b-usb-2026-11-25.md).
+
 ### Abort / honest miss
 
 - MIDI LEVEL dead (footer stays put while pot moves **and** the shared byte

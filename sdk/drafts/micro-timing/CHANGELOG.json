@@ -12,7 +12,8 @@
       "Documentation only (2026-11-25, MOP-206): tip readiness vs mop25 ceiling — sync README/manifest/octamod honesty after MOP-25 USB Undo; BUILDABILITY.md (no forged runtime.json for Detour-only CF_PATCH); LEVEL offset + MIDI-side Undo-only USB protocol tip sheet; catalog still shut; no Accept / Proven invent.",
       "Documentation / evidence only (2026-11-25, MOP-207): Keep-safe Undo twin LEVEL ±offset LCD PASS — footers MT1:ON GRID → +23/384 → −23/384; MIDI TRIG EDIT shows MICRO T; MIDI-side LEVEL/trig separation still open; catalog shut; no Accept / Proven invent.",
       "Documentation only (2026-11-25, MOP-208): MIDI-side LEVEL / trig separation USB protocol — mop207 MIDI LEVEL+ miss explained as shared remembered byte already at +23 (mt_apply clamp / no-op), not a dead MIDI path; shapes A/B require headroom + audio/MIDI trig-page A/B; no assembler tip; catalog shut; no Accept / Proven invent.",
-      "Documentation / evidence only (2026-11-25, MOP-210): Keep-safe Undo MIDI Shape A PASS — MIDI TRIG EDIT LEVEL− MT1:+23/384 → −23/384; Shape B and audio/MIDI trig-byte separation still open; catalog shut; no Accept / Proven invent."
+      "Documentation / evidence only (2026-11-25, MOP-210): Keep-safe Undo MIDI Shape A PASS — MIDI TRIG EDIT LEVEL− MT1:+23/384 → −23/384; Shape B and audio/MIDI trig-byte separation still open; catalog shut; no Accept / Proven invent.",
+      "Documentation only (2026-11-25, MOP-212): Shape B MIDI LEVEL+ + trig-byte USB protocol — mop210 miss: no verified ON GRID start after Shape A; bare TRIG hold opens SRC FLEX / MIDI NOTE (not MICRO TIMING); require ON GRID capture then MIDI LEVEL+ and stock MICRO TIMING page A/B; no assembler tip; catalog shut; no Accept / Proven invent."
     ]
   }
 ]
