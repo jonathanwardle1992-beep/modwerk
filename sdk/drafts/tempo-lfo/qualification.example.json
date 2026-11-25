@@ -1,22 +1,22 @@
 {
   "moduleVersion": "0.1.0-experimental",
-  "sourceSha256": "REPLACE_WITH_NATIVE_SOURCE_SHA256",
-  "imageSha256": "REPLACE_WITH_LOCAL_TESTED_IMAGE_SHA256",
+  "sourceSha256": "a7b2f5899785bfce716415cf7284fc032745519fd99d6c298854dca86716ad8f",
+  "imageSha256": "158c4d65030e45c677cf335ec5009e124317aefdb8989b243d3143f03b5791a0",
   "cycles": [
     {
       "processor": "coldfire",
-      "worstCase": null,
-      "maxConfiguration": null,
-      "maxInstances": null,
-      "budget": null,
+      "worstCase": 624,
+      "maxConfiguration": 624,
+      "maxInstances": 1,
+      "budget": 4790,
       "unit": "cycles/event",
       "method": "emulator",
       "conditions": {
-        "parameterExtremes": "High byte 0 / mid / 127 on tm_bpm_w; out-of-range after_store pointer early exit; PROJECT_BPM24 clamps cited from map only.",
-        "parameterModulation": "LFO DEP / WAVE / MULT / TRIG into TEMPO; p-locks and scenes that move DEP; justify MIDI CC if unused.",
-        "modeSwitching": "Part change / PMTR away from TEMPO / DEP=0; interrupted PLAY.",
-        "maxLoad": "Eight audio tracks; up to three LFOs per track on TEMPO (global last-writer); USB/MIDI load as tested.",
-        "inputConditions": "Clear rhythm project so BPM motion is audible when WAV A/B is run; silence-only is insufficient for audible gate."
+        "parameterExtremes": "High byte 0 / 64 / 127 on tm_bpm_w[0]; out-of-range after_store pointer (tm_bpm_w-2) early exit. MOP-255 ot_emu PC-watch: high0/64/127 authored 39 → 624 cycles (matches static); OOR authored 9 → 144. PROJECT_BPM24 clamps cited from map only.",
+        "parameterModulation": "LFO DEP / WAVE / MULT / TRIG into TEMPO; p-locks and scenes that move DEP; MIDI CC unused this fill — justify if still unused at place.",
+        "modeSwitching": "Part change / PMTR away from TEMPO / DEP=0; interrupted PLAY. Not claimed as qualification stress this tip.",
+        "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop255 stress 62 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). cfmeter load stock/module longest 287.8/287.8 µs under matched flood (TEMPO store-driven; no measurable frame-ISR delta).",
+        "inputConditions": "ot_emu card-backed project; DRAM trampoline into tm_on_store. Emulator instruction counts ≠ chip wall-clock. Budget 4790 = 10% of 362.8 µs frame @ 132 MHz (peer cite envelope)."
       },
       "report": "TESTING.md"
     }
@@ -24,7 +24,7 @@
   "memory": {
     "regions": [
       {
-        "name": "cpu-flash unit text+data (tm_on_store / map / contribute record / TEMPO label)",
+        "name": "cpu-flash unit text+data (tm_on_store / map / contribute record / TEMPO label) — private mop255 compose logged 474 B; not tip-wired as publication total",
         "space": "flash",
         "words": null,
         "wordBits": 16,
@@ -32,40 +32,40 @@
         "scope": "shared"
       },
       {
-        "name": "cpu-ram tm_bpm_w[8] + tm_dirty[8] (.bss authored 24 B; package total null until linked)",
+        "name": "cpu-ram tm_bpm_w[8] + tm_dirty[8] (.bss authored 24 B)",
         "space": "dram",
-        "words": null,
+        "words": 12,
         "wordBits": 16,
-        "bytes": null,
+        "bytes": 24,
         "scope": "shared"
       }
     ],
-    "perInstanceBytes": null,
-    "sharedBytes": null,
-    "maxInstances": null,
-    "totalBytes": null,
-    "conditions": "Authored .bss 16+8=24 bytes from unit.s — source-visible only. Fill package/flash totals from a linked tip-matched image; no DSP regions.",
+    "perInstanceBytes": 0,
+    "sharedBytes": 24,
+    "maxInstances": 1,
+    "totalBytes": 24,
+    "conditions": "Authored .bss 16+8=24 bytes from unit.s — source-visible (MOP-256 tip). Private mop255 compose logged 474 B TEMPO code+data — cited in gate note only; flash/package publication totals stay null until owner place wires a linked-image region. No DSP.",
     "report": "TESTING.md"
   },
   "hardware": {
     "status": "pending",
     "model": "MKII",
-    "testedOn": "YYYY-MM-DD",
-    "tester": "Your credited tester handle; no email",
+    "testedOn": "2026-11-25",
+    "tester": "jonathanwardle1992-beep",
     "project": {
-      "name": "Your local stress project",
-      "sha256": "REPLACE_WITH_PROJECT_FINGERPRINT",
-      "recipe": "Record generator/tool revision and command, local source template fingerprint, sample recipe, all settings and modifications needed to reproduce this stress project. Keep the project/card/firmware local. mop205 smoke is prior SETUP+words evidence only — not this stress image."
+      "name": "Private mop255 ot_emu / CFMLOAD flood (not a shipping project)",
+      "sha256": "REPLACE_AT_OWNER_PLACE",
+      "recipe": "Cite mop205 smoke, mop252 audible Undo, mop253 Keep + mop254 reboot, mop255 ot_emu measured/load/stress as prior evidence only. Functional checks stay pending until owner place. Keep tip24 package and private bus images local."
     },
     "durationMinutes": null,
     "audioTracks": 8,
     "midiTracks": null,
     "conditions": {
-      "parameterExtremes": "Describe every minimum, maximum and branch boundary tested.",
-      "parameterModulation": "Describe simultaneous LFOs, p-locks, MIDI CC and scene sweeps; justify each inapplicable mechanism.",
-      "modeSwitching": "Describe repeated/interrupted mode, bypass and Part changes.",
-      "maxLoad": "Describe maximum voices/instances, streaming and USB/MIDI load.",
-      "inputConditions": "Describe silence, impulses, full-scale inputs and other worst-case signal conditions."
+      "parameterExtremes": "Cite mop255 high-byte 0/64/127 + OOR; mop205 words/BPM24 move; mop252 WAV onset.",
+      "parameterModulation": "Cite LFO DEP/WAVE into TEMPO where tested; unused mechanisms justified at place.",
+      "modeSwitching": "Cite Undo leave [] (mop252); Keep Accept + reboot (mop253/254).",
+      "maxLoad": "Cite mop255 stress ~3000 msg/s 62 s REACHED; eight tracks / three LFOs on TEMPO still Open as hardware stress.",
+      "inputConditions": "Cite mop252 audible A/B; silence-only insufficient for audible gate."
     },
     "checks": {
       "audioContinuity": "failed",

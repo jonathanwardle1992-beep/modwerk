@@ -52,8 +52,8 @@ No USB / Accept. Catalog **SHUT**.
 | Gate | Result |
 | --- | --- |
 | `cycles.static` | **624** (39 authored ×16; `tm_on_store` 25 + `tm_map_bpm24` 14) |
-| `cycles.measured` / load / stress | **null** (ot_emu / cfmeter not on this tip host) |
-| `tests.qualification` | **Absent** — recipe hooked |
+| `cycles.measured` / load / stress | **Filled later** — see [MOP-255](#mop-255-measured-cycles--load--stress-25-nov-2026) |
+| `tests.qualification` | **Absent** — recipe hooked; place still Open |
 | Proven / WAV / catalog | not claimed / **SHUT** |
 
 Evidence:
@@ -92,23 +92,50 @@ Evidence:
 [`evidence/catalog-gate-mop250-2026-11-25.md`](evidence/catalog-gate-mop250-2026-11-25.md).
 Hub: [MOP-250](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-audible-and-keep-tip-mop-250).
 
+### MOP-255 measured cycles / load / stress (25 Nov 2026)
+
+Private ot_emu dig after mop254. Catalog **SHUT**. No Accept.
+
+| Gate | Result |
+| --- | --- |
+| `cycles.measured` | **624** (matches static; high 0/64/127) |
+| OOR early exit | authored **9** → **144** |
+| cfmeter load stock/module | longest ISR **287.8 / 287.8** µs |
+| ≥60 s stress | REACHED; hangs **0**; dropped **0** |
+| Budget | **4790** (peer 10% frame cite) |
+
+Evidence:
+[`evidence/otemu-cycles-mop255-2026-11-25.md`](evidence/otemu-cycles-mop255-2026-11-25.md),
+[`evidence/performance.json`](evidence/performance.json).
+
+### MOP-256 qualification tip honesty (25 Nov 2026)
+
+Tip-docs only. No place of `tests.qualification`. No catalog pin.
+A–G audited; place **blocked** on owner review (G). **Ask Jon** before
+any `sdk/catalog.json` pin.
+
+| Gate | Result |
+| --- | --- |
+| Example cycles stub | Filled — worstCase **624**; budget **4790** |
+| `tests.qualification` in manifest | **Absent** |
+| Catalog / pin | **SHUT** |
+
+Evidence:
+[`evidence/qualification-gate-mop256-2026-11-25.md`](evidence/qualification-gate-mop256-2026-11-25.md),
+[`evidence/catalog-gate-mop256-2026-11-25.md`](evidence/catalog-gate-mop256-2026-11-25.md).
+
 ### Still open (not claimed)
 
-1. Alone Undo contribute → dial max 30 (ABI check).
-2. Keep-safe Undo WAV A/B for audible tempo motion (fixture tip-ready).
-3. Keep of Tempo LFO / Accept — needs **Jon Accept auth** (protocol tip-ready).
-4. ot_emu `cycles.measured` / cfmeter load / ≥60 s stress.
-5. Place `tests.qualification` + owner review (recipe only until then).
-6. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
+1. Place `tests.qualification` + **Jon owner review (G)**.
+2. Catalog pin — **ask Jon**; never AFK force-list.
+3. SETUP LCD glyph OCR for the TEMPO label (panel PNG retained; not OCR'd).
+4. Hardware functional checks as qualification report (cite prior only until place).
 
 Catalog remains **SHUT**.
 
 ## Not tested
 
-- Audible BPM WAV A/B under LFO
-- Keep Accept / reboot persistence of Tempo LFO
-- ot_emu PC-watch / cfmeter load / stress
 - MIDI LFO / MIDI clock interaction while TEMPO is driven
 - Coexistence with TSPD on the same remix (conflict-listed until base
   table + `modules:compat`)
-- Catalog pin / Accept / Proven / `tests.qualification` place
+- Catalog pin / `tests.qualification` place / OCR Proven
