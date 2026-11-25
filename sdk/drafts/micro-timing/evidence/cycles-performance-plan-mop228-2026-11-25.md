@@ -1,9 +1,13 @@
 # Micro Timing cycles / performance plan (MOP-228, tip-only)
 
-After mop214 static fill and mop222 stock opens. **Docs only** — no twin,
-no Accept, no invented measured / load / stress. Cite TEMPO mop213 /
-PROB mop55 / SPOS mop179 **method shape** only; never copy their
-integers into Micro Timing.
+After mop214 static fill, mop222 stock opens, and mop230 Keep Accept +
+reboot **PASS**. **Docs only** — no twin, no Accept, no invented measured
+/ load / stress. Cite TEMPO mop213 / PROB mop55 / SPOS mop179 **method
+shape** only; never copy their integers into Micro Timing.
+
+Retargeted by [MOP-232 measured/qual gate](measured-qual-publish-gate-mop232-2026-11-25.md):
+Keep is **Proven**; measured / load / stress remain the host dig that
+blocks catalog. **No USB protocol** from this plan — ot_emu / cfmeter only.
 
 ## Goal
 
@@ -62,5 +66,7 @@ LEVEL-event cost, not per-audio-frame — state that in method prose.
 
 - Static dig: [`cycles-static-mop214-2026-11-25.md`](cycles-static-mop214-2026-11-25.md)
 - Qual recipe: [`qualification-fill-recipe-mop228-2026-11-25.md`](qualification-fill-recipe-mop228-2026-11-25.md)
+- Measured/qual gate: [`measured-qual-publish-gate-mop232-2026-11-25.md`](measured-qual-publish-gate-mop232-2026-11-25.md)
 - Keep gate: [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
+- Keep evidence: [`usb-hw-mop230-keep-2026-11-25.md`](usb-hw-mop230-keep-2026-11-25.md)
 - Catalog gate: [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md)

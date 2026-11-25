@@ -1,20 +1,25 @@
 # Qualification stub fill recipe (MOP-228, tip-only)
 
-After mop222 MIDI stock / field **PASS**, mop214 `cycles.static`, and
-mop228 Keep publish-gate honesty. **Docs only** — no USB twin, no Accept,
-no lifecycle, no `sdk/catalog.json` force-list. Do **not** invent cycle
-measured, memory package totals, hardware Keep, or readiness. Leave
-`tests.qualification` **absent** from the manifest until A–G are honest.
+After mop222 MIDI stock / field **PASS**, mop214 `cycles.static`, mop228
+Keep publish-gate honesty, and mop230 Keep Accept + reboot **PASS**.
+**Docs only** — no USB twin, no Accept, no lifecycle, no
+`sdk/catalog.json` force-list. Do **not** invent cycle measured, memory
+package totals, or readiness. Leave `tests.qualification` **absent** from
+the manifest until A–G are honest.
 
 Cite TEMPO mop213 / SPOS mop176 **structure** only — never copy their
 numbers.
 
+Retargeted by [MOP-232 measured/qual gate](measured-qual-publish-gate-mop232-2026-11-25.md):
+Keep inventory/card-save + reboot persistence are **Proven** (mop230);
+measured + placed qualification remain **Open**.
+
 ## Why this note
 
-Publishability after stock opens needs a ColdFire-shaped fill path for
-later owner review. Undo dig ≠ Keep ≠ qualification ≠ catalog pin.
-Static cycles ≠ measured. This sheet is the hook; filling it later is a
-separate dig.
+Publishability after stock opens + Keep needs a ColdFire-shaped fill path
+for later owner review. Undo dig ≠ Keep ≠ qualification ≠ catalog pin.
+Static cycles ≠ measured. Keep PASS ≠ qualification place. This sheet is
+the hook; filling it later is a separate dig.
 
 ## Anti-patterns (never)
 
@@ -23,7 +28,8 @@ separate dig.
 | Copy [`../qualification.example.json`](../qualification.example.json) DSP fields into the manifest | Example stays a scaffold; Micro Timing is ColdFire-only |
 | Fill nulls with zeros / peer integers | Invented measurements |
 | Place `tests.qualification` before reports exist | Incomplete records fail publication |
-| Treat mop25–222 Undo digs as Keep / reboot persistence | Undo ≠ Keep |
+| Treat mop25–222 Undo digs as Keep / reboot persistence | Undo ≠ Keep (Keep is mop230 PASS — cite that sheet) |
+| Treat mop230 Keep PASS as placed `tests.qualification` | Keep ≠ qualification object |
 | Use twin digest alone as `imageSha256` | Qualification image is the local stress/functional image |
 | Force-list `sdk/catalog.json` | Pin stays **SHUT** |
 
@@ -79,13 +85,14 @@ at `0x100f9000`–`0x100f97ff` plus 4-byte magic at `0x100f8ffc` (named in
 octamod / TESTING). Package / flash / shared totals stay **null** until a
 linked image accounts them. No DSP.
 
-### E. Hardware functional (QLR shape; Undo digs ≠ Keep)
+### E. Hardware functional (QLR shape; Undo digs ≠ Keep ≠ qual)
 
 Functional prose may **cite** mop25–222 Undo digs (MICRO T LCD, LEVEL
-shapes, stock MICRO TIMING opens, field 0 vs 2) as prior evidence only.
-Keep / reboot persistence / stress remain **Open** until
-[Keep protocol](protocol-mop228-keep-usb-2026-11-25.md) runs under
-authorization. Checks stay failed / pending until a real report.
+shapes, stock MICRO TIMING opens, field 0 vs 2) and mop230 Keep Accept +
+reboot persistence as prior evidence only. Stress / measured cycles remain
+**Open** until [cycles plan](cycles-performance-plan-mop228-2026-11-25.md)
+runs on a host. Checks stay failed / pending until a real qualification
+report — mop230 Keep PASS does **not** place `tests.qualification`.
 
 ### F. Documentation / screenshots
 
@@ -97,11 +104,14 @@ in-repo or declared; do not invent OCR Proven beyond recorded sheets.
 
 Only after A–F are honest and an owner (or scoped author) reviews.
 Until then the object stays **absent**. Catalog pin remains **SHUT**
-even after place — Keep + measured + migration remain separate.
+even after place — measured + migration remain separate (Keep already
+**PASS** mop230).
 
 ## Cross links
 
+- Measured/qual gate: [`measured-qual-publish-gate-mop232-2026-11-25.md`](measured-qual-publish-gate-mop232-2026-11-25.md)
 - Keep gate: [`keep-publish-gate-mop228-2026-11-25.md`](keep-publish-gate-mop228-2026-11-25.md)
+- Keep evidence: [`usb-hw-mop230-keep-2026-11-25.md`](usb-hw-mop230-keep-2026-11-25.md)
 - Cycles plan: [`cycles-performance-plan-mop228-2026-11-25.md`](cycles-performance-plan-mop228-2026-11-25.md)
 - Static: [`cycles-static-mop214-2026-11-25.md`](cycles-static-mop214-2026-11-25.md)
 - Catalog gate: [`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md)

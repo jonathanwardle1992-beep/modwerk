@@ -606,12 +606,15 @@ MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220);
 [`protocol-mop221-midi-stock-usb-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)
 — MIDI home must not already be MIDI NOTE; GRID RECORDING + hold written
 TRIG + LEFT=`0x34`/RIGHT=`0x21`; bare hold is SRC FLEX / MIDI NOTE; LEFT
-without REC opens ARR). Keep of this package still **Open** (Undo ≠ Keep) —
+without REC opens ARR). Keep Accept + reboot persistence **PASS** (MOP-230;
+[`usb-hw-mop230-keep-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/usb-hw-mop230-keep-2026-11-25.md);
 [`keep-publish-gate-mop228-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md)
-(authorized `device_keep` only; never Accept during Keep-safe Undo AFK).
-Catalog stays **SHUT** —
+— never Accept during Keep-safe Undo AFK; mop230 Accept was one-shot Jon
+auth). Catalog stays **SHUT** (measured / `tests.qualification` Open) —
+[`measured-qual-publish-gate-mop232-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md)
+/
 [`catalog-gate-mop225-2026-11-25.md`](../sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md)
-(no Accept / force-list).
+(no force-list; next dig is host ot_emu / cfmeter, not AFK USB).
 
 **`--accept` on an empty `--dev` twin can rewrite the card module set.**
 Observed 23 November 2026 (MOP-20): after twin Accept / Accept-remove cycles

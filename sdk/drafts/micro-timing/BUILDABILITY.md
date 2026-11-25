@@ -45,6 +45,8 @@ npm run modules:check -- --base origin/main
 `evidence/performance.json` has **static** ColdFire cycles from an object
 dump (MOP-214); `measured` / load / stress stay null until ot_emu /
 cfmeter on a host with a private package
-([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md)).
-Keep of this package stays **Open** (Undo ≠ Keep). Catalog stays **SHUT** —
-see [`evidence/keep-publish-gate-mop228-2026-11-25.md`](evidence/keep-publish-gate-mop228-2026-11-25.md).
+([plan](evidence/cycles-performance-plan-mop228-2026-11-25.md);
+[mop232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md)).
+Keep of this package is **PASS** (mop230 Accept + reboot). Catalog stays
+**SHUT** (measured / qual Open) — see
+[`evidence/measured-qual-publish-gate-mop232-2026-11-25.md`](evidence/measured-qual-publish-gate-mop232-2026-11-25.md).

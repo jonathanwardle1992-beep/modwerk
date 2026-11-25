@@ -25,13 +25,15 @@ stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
 | Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
 | ColdFire `cycles.static` | **Filled** **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured / load / stress **null** |
 | Keep of this package | Inventory/card-save **PASS** + reboot persistence **PASS** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) — [Keep gate MOP-228](keep-publish-gate-mop228-2026-11-25.md); catalog still **SHUT** |
-| `tests.qualification` + owner review | **Not started** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); example only |
+| `tests.qualification` + owner review | **Not started** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); honesty [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); example only |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
-LEVEL+Shape LCD PASSes and stock MICRO TIMING opens are **not** a catalog
-pin. Static cycles are **not** measured Proven. Keep / measured /
-qualification still Open. Do not force-list. Current Keep stamp:
-[MOP-228](keep-publish-gate-mop228-2026-11-25.md).
+LEVEL+Shape LCD PASSes, stock MICRO TIMING opens, and Keep Accept/reboot
+are **not** a catalog pin. Static cycles are **not** measured Proven.
+Measured / qualification still **Open**. Do not force-list. Current
+measured/qual stamp:
+[MOP-232](measured-qual-publish-gate-mop232-2026-11-25.md); Keep stamp:
+[MOP-228](keep-publish-gate-mop228-2026-11-25.md) / [mop230](usb-hw-mop230-keep-2026-11-25.md).
 
 ## Shared session traps (still required)
 
@@ -49,15 +51,16 @@ qualification still Open. Do not force-list. Current Keep stamp:
 
 1. ~~MIDI stock MICRO TIMING open + field 2~~ — **PASS**
    [mop222](usb-hw-mop222-2026-11-25.md).
-2. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
-   ([plan mop228](cycles-performance-plan-mop228-2026-11-25.md); static
-   alone is MOP-214).
-3. Fill `tests.qualification` per
-   [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
-   owner review — object stays absent until honest.
-4. Keep inventory/card-save + reboot persistence — **PASS**
+2. ~~Keep inventory/card-save + reboot persistence~~ — **PASS**
    [mop230](usb-hw-mop230-keep-2026-11-25.md) (authorized Accept; mop229
    Open-abort cited; Jon PC post-reboot tip24 + Micro Timing still in inv).
+3. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
+   ([plan mop228](cycles-performance-plan-mop228-2026-11-25.md); honesty
+   [mop232](measured-qual-publish-gate-mop232-2026-11-25.md); static alone
+   is MOP-214). **No AFK USB** for this dig.
+4. Fill `tests.qualification` per
+   [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
+   owner review — object stays absent until honest.
 5. Catalog pin / migration to `sdk/octabam/modules/` only after
    measured / qual — **not** this tip. Catalog remains **SHUT**.
 
