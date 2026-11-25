@@ -3,6 +3,17 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — tip wire 2026-11-25 (MOP-195)
+
+- Tip toast wire after mop194 source stall: port `sp_level` / `sp_off` /
+  `sp_toast` from archive `unit.full.s` into linked `unit.s`; add
+  `sp_module_key` / `sp_module_enc` (trig-prob TRACK+LEVEL pattern); wire
+  `runtime.json` `module_key` + `module_enc`. Tip nm shows toast symbols;
+  package image **848** + bss **60** = **908**. Toast USB pages still
+  **re-prove pending** (no invented pass). Catalog still **SHUT**. Hub
+  MOP-195; evidence `toast-tip-wire-mop195-2026-11-25.md`. No twin /
+  Accept / force-list.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-194)
 
 - Tip-only toast **alt stall** after mop175/185 key-order USB misses: built
@@ -10,7 +21,7 @@ added when the module is catalog-listed.
   `unit.full.s` has toast builders but is not linked; `runtime.json` has no
   module_key. Toast remains **Open/miss** / stalled at source; catalog
   still **SHUT**. Keep tip24; no twin / Accept. Hub MOP-194; evidence
-  `usb-toasts-alt-stall-mop194-2026-11-24.md`.
+  `usb-toasts-alt-stall-mop194-2026-11-24.md`. Closed by MOP-195 tip wire.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-193)
 

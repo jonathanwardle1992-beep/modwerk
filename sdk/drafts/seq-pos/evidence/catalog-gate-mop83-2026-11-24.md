@@ -21,10 +21,12 @@ Play Modes tip + USB prove + **MOP-191** qualification owner fill (cycles +
 functional hardware in example; memory null then) + **MOP-192** measured
 memory tip-only (image **336** + bss **36** = **372**; object still
 absent) + **MOP-193** hub sync after mop191 owner fill + mop192 memory
-measure. Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 /
-#140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 /
-#151 / #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 /
-#162;
+measure + **MOP-194** toast alt source stall + **MOP-195** toast tip wire
+(builders + `module_key`/`module_enc`; package **848**/**60** = **908**;
+USB re-prove pending). Docs refresh after #130 / #131 / #133 / #136 / #137 /
+#138 / #139 / #140 / #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 /
+#149 / #150 / #151 / #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 /
+#160 / #161 / #162 / #163 / #164;
 **no** Accept / lifecycle / `sdk/catalog.json` force-list from this note.
 
 ## Why catalog stays closed
@@ -39,9 +41,9 @@ measure. Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 /
 | Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152) / [mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
-| FUNC+TRACK toast pages | **USB miss** / still **Open** / **source stall** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK re-probe [mop185](usb-toasts-reprobe-mop185-2026-11-24.md); alt stall [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md) — built unit lacks toast handlers; no publication toast PNGs) |
+| FUNC+TRACK toast pages | Tip wire **Landed** ([mop195](toast-tip-wire-mop195-2026-11-25.md) — `sp_level`/`sp_off` + `module_key`/`module_enc`); USB pages / publication PNGs **re-prove pending** ([mop175](usb-toasts-miss-mop175-2026-11-24.md); TRACK re-probe [mop185](usb-toasts-reprobe-mop185-2026-11-24.md); source stall [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
 | Standalone Play Modes `.mwrm` → `runtime.json` | **Proven** ([mop188](playmodes-runtime-mop188-2026-11-24.md) tip + [mop189](usb-playmodes-dual-mop189-2026-11-24.md) USB — inventory dual; remapper match; PMTR **37**; words unique **25**); published 0.1.1 `.mwrm` still Detours (`lagsBehind`); recipe [mop183](playmodes-runtime-mop183-2026-11-24.md) |
-| `tests.qualification` filled + owner review | **Owner fill (example)** ([mop191](qualification-owner-fill-mop191-2026-11-24.md) + [mop192](qualification-memory-mop192-2026-11-24.md)) — cycles + functional hardware + memory **372**; object still **absent** (mop176 §G / toast Open); stub [mop186](qualification-fill-mop186-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
+| `tests.qualification` filled + owner review | **Owner fill (example)** ([mop191](qualification-owner-fill-mop191-2026-11-24.md) + [mop192](qualification-memory-mop192-2026-11-24.md) + mop195 re-count **908**) — cycles + functional + memory; object still **absent** (mop176 §G / USB toast pending); stub [mop186](qualification-fill-mop186-2026-11-24.md); recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour

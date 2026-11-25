@@ -480,6 +480,10 @@ FUNC+TRACK toast USB miss
 [MOP-175](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-miss-mop-175);
 TRACK-held toast re-probe miss
 [MOP-185](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-usb-reprobe-miss-mop-185);
+toast alt source stall
+[MOP-194](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-functrack-toast-alt-stall-mop-194);
+toast tip wire (USB re-prove pending)
+[MOP-195](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-toast-tip-wire-mop-195);
 hub sync after toast miss + qual recipe
 [MOP-177](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177);
 ColdFire cycles USB dig (static **752**)

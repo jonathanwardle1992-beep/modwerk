@@ -82,14 +82,14 @@
     ]
   },
   "resources": {
-    "recorded": "25 November 2026; ColdFire emulator cycles measured (mop179/181); memory measured tip-only (mop192)",
+    "recorded": "25 November 2026; cycles mop179/181; memory mop195 toast wire",
     "storage": {
       "label": "DRAM unit and per-track state",
-      "display": "372 B shared (336 image + 36 bss)",
-      "value": 372,
+      "display": "908 B shared (848 image + 60 bss)",
+      "value": 908,
       "unit": "bytes",
       "method": "static",
-      "conditions": "MOP-192 tip linked USB remapper package: image 336 B + bss 36 B (sp_pos_w 16 + sink 2 + sp_en 8 + sp_len 8 + ALIGN pad 2). sites 0 (tip remapper). No DSP memory. See evidence/qualification-memory-mop192-2026-11-24.md.",
+      "conditions": "MOP-195 tip linked USB remapper package after toast wire: image 848 B + bss 60 B (pos_w 16 + sink 2 + en 8 + len 8 + toast 16 + held 4 + func 4 + ALIGN pad 2). sites 0 (tip remapper). mop192 was 336+36=372 pre-wire. No DSP memory. See evidence/toast-tip-wire-mop195-2026-11-25.md.",
       "source": "TESTING.md"
     },
     "processing": {
@@ -118,14 +118,14 @@
       "memory": {
         "level": "minimal",
         "basis": "measured-comparison",
-        "rationale": "Linked tip USB package: 336 B code/data + 36 B BSS = 372 B shared (mop192). No DSP memory; tip remapper unevents Detour (sites 0).",
+        "rationale": "Linked tip USB package after MOP-195 toast wire: 848 B code/data + 60 B BSS = 908 B shared (mop192 was 372 pre-wire). No DSP memory; tip remapper unevents Detour (sites 0).",
         "source": "TESTING.md"
       }
     }
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "MOP-192: measured memory tip-only — image 336 + bss 36 = 372 sharedBytes in qualification.example; cycles 752/4790 + functional hardware kept (mop191); tests.qualification still absent (mop176 §G / toast Open). Toast Open/miss (mop175/185). Detours Proven (mop188/189). Catalog SHUT. Drafts-only.",
+    "summary": "MOP-195: toast tip wire — sp_level/sp_off + module_key/module_enc in unit.s/runtime.json; nm shows symbols; package 848+60=908; USB toast re-prove pending (mop175/185/194). Memory re-counted in qualification.example. tests.qualification still absent (mop176 §G). Detours Proven (mop188/189). Catalog SHUT. Drafts-only.",
     "hardwareStatus": "reported",
     "evidenceRevision": "c7134d15a4fe9c55b1160bddd3d9c6df8305f447",
     "gates": [

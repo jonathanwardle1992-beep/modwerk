@@ -8,8 +8,10 @@
 |   sp_en[8]     address-mode enable (0 = follow stock playhead)
 |   sp_len[8]    last known pattern length per track (1..64; default 16)
 |
-| Symbols for later stock_guard wiring (production unit.s currently wires
-| only the pad_to=8 dest lea at SPOS=37):
+| Archive reference for the old lea-dest path. Tip production unit.s
+| (MOP-195) owns sp_level / sp_off toast builders and USB module_key /
+| module_enc hooks; keep this file for the historical sp_dest_audio lea
+| shape only:
 |   sp_dest_audio  PMTR==37 -> a1 = &sp_pos_w[track]; 30..36 sink; else stock
 |   sp_audio_step  tick audio pass: when enabled, replace raw step with
 |                  addressed step from SPOS scaled across sp_len[track]

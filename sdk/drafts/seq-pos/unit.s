@@ -3,22 +3,33 @@
 |
 | SEQ POS -- production LFO PMTR destination SPOS (index 37).
 |
-| USB runtime.json contributes sp_lfo_pmtr to ot_lfo_pmtr_dest.
+| USB runtime.json contributes sp_lfo_pmtr to ot_lfo_pmtr_dest and
+| hooks module_key / module_enc for FUNC+TRACK panel toasts (MOP-195).
 | Count / formatter / SETUP beq / dest lea are base-owned after
 | #21/#23/#25 — do not poke them. Base mw_lfo_pmtr_dest resolves
 | contributed words.
 |
 | MOP-73: after_store arms address mode; Detour sp_audio_step at
 | 0x400a2d6a remaps the tick's step (conflicts with playmodes).
+| MOP-195: sp_level / sp_off toast builders (from archive unit.full.s)
+| plus sp_module_key / sp_module_enc (trig-prob track+LEVEL pattern,
+| USB core hooks — no private Detour).
 | Assembled -mcpu=54455 (ColdFire): no dbra, no movem predec, lsr.l not lsr.w.
 
         .text
         .global sp_dest_audio_init, sp_audio_step, sp_on_store, sp_map
+        .global sp_level, sp_off, sp_module_key, sp_module_enc
         .global sp_pos_w, sp_dest_sink, sp_en, sp_len, sp_lfo_pmtr
+        .global sp_toast, sp_held_track, sp_func_held
 
         .equ    PLAYHEAD,    0x800064d0
         .equ    SPOS_PMTR,   37
         .equ    MAX_LEN,     64
+        .equ    NOTIFY,      0x4005a2b8
+        .equ    KEY_FUNC,    0x2d
+        .equ    KEY_NO,      0x32
+        .equ    KEY_T1,      0x10
+        .equ    ENC_LEVEL,   6
 
 sp_dest_audio_init:
         lea     sp_pos_w,%a0
@@ -131,6 +142,173 @@ sp_on_store:
         lea     16(%sp),%sp
         rts
 
+| ---- FUNC+TRACK+LEVEL: set SPOS and enable (toast Tn SPOS nn) ----------
+| d0 = track 0..7, d1 = signed encoder delta. Ported from unit.full.s.
+sp_level:
+        lea     -20(%sp),%sp
+        movem.l %d2-%d4/%a0-%a1,(%sp)
+        andi.l  #7,%d0
+        move.l  %d0,%d4
+        lea     sp_en,%a0
+        moveq   #1,%d3
+        move.b  %d3,(%a0,%d0.l)
+        lea     sp_pos_w,%a1
+        move.w  (%a1,%d0.l*2),%d2
+        lsr.l   #8,%d2
+        andi.l  #0x7f,%d2
+        add.l   %d1,%d2
+        bpl.s   1f
+        moveq   #0,%d2
+1:      cmpi.l  #127,%d2
+        bls.s   2f
+        moveq   #127,%d2
+2:      move.l  %d2,%d3
+        lsl.l   #8,%d3
+        move.w  %d3,(%a1,%d0.l*2)
+        lea     sp_toast,%a0
+        move.b  #'T',(%a0)+
+        move.b  %d4,%d1
+        addi.l  #'1',%d1
+        move.b  %d1,(%a0)+
+        move.b  #' ',(%a0)+
+        move.b  #'S',(%a0)+
+        move.b  #'P',(%a0)+
+        move.b  #'O',(%a0)+
+        move.b  #'S',(%a0)+
+        move.b  #' ',(%a0)+
+        move.l  %d2,%d3
+        cmpi.l  #100,%d3
+        blo.s   .tens
+        move.b  #'1',(%a0)+
+        subi.l  #100,%d3
+.tens:  moveq   #0,%d2
+        move.w  %d3,%d2
+        divu.w  #10,%d2
+        move.w  %d2,%d1
+        addi.l  #'0',%d1
+        move.b  %d1,(%a0)+
+        clr.w   %d2
+        swap    %d2
+        move.w  %d2,%d1
+        addi.l  #'0',%d1
+        move.b  %d1,(%a0)+
+        clr.b   (%a0)
+        pea     40
+        pea     sp_toast
+        jsr     (NOTIFY).l
+        addq.l  #8,%sp
+        movem.l (%sp),%d2-%d4/%a0-%a1
+        lea     20(%sp),%sp
+        rts
+
+| ---- FUNC+TRACK+NO: disable address mode (toast Tn SPOS OFF) ----------
+| d0 = track 0..7. Ported from unit.full.s.
+sp_off:
+        lea     -8(%sp),%sp
+        movem.l %d1/%a0,(%sp)
+        andi.l  #7,%d0
+        lea     sp_en,%a0
+        clr.b   (%a0,%d0.l)
+        lea     sp_toast,%a0
+        move.b  #'T',(%a0)+
+        move.b  %d0,%d1
+        addi.l  #'1',%d1
+        move.b  %d1,(%a0)+
+        move.b  #' ',(%a0)+
+        move.b  #'S',(%a0)+
+        move.b  #'P',(%a0)+
+        move.b  #'O',(%a0)+
+        move.b  #'S',(%a0)+
+        move.b  #' ',(%a0)+
+        move.b  #'O',(%a0)+
+        move.b  #'F',(%a0)+
+        move.b  #'F',(%a0)+
+        clr.b   (%a0)
+        pea     40
+        pea     sp_toast
+        jsr     (NOTIFY).l
+        addq.l  #8,%sp
+        movem.l (%sp),%d1/%a0
+        lea     8(%sp),%sp
+        rts
+
+| ---- USB module_key: track FUNC + TRACK hold; take FUNC+TRACK+NO ------
+| C ABI: int sp_module_key(int code, int pressed); nonzero takes the key.
+| Sibling pattern: trig-prob tp_track_key + panel NO (no private Detour).
+sp_module_key:
+        lea     -16(%sp),%sp
+        movem.l %d1-%d2/%a0,(%sp)
+        move.l  20(%sp),%d1             | code
+        move.l  24(%sp),%d2             | pressed
+        moveq   #0,%d0                  | default: do not take
+        cmpi.l  #KEY_FUNC,%d1
+        bne.s   .mk_trk
+        move.l  %d2,sp_func_held
+        bra.s   .mk_done
+.mk_trk: move.l  %d1,%d0
+        subi.l  #KEY_T1,%d0             | 0..7 for T1..T8
+        bmi.s   .mk_no
+        cmpi.l  #7,%d0
+        bhi.s   .mk_no
+        addq.l  #1,%d0                  | hold as track+1
+        tst.l   %d2
+        beq.s   .mk_rel
+        move.l  %d0,sp_held_track
+        moveq   #0,%d0
+        bra.s   .mk_done
+.mk_rel: cmp.l   sp_held_track,%d0
+        bne.s   .mk_rel0
+        clr.l   sp_held_track
+.mk_rel0:
+        moveq   #0,%d0
+        bra.s   .mk_done
+.mk_no:  cmpi.l  #KEY_NO,%d1
+        bne.s   .mk_pass
+        tst.l   %d2
+        beq.s   .mk_pass
+        tst.l   sp_func_held
+        beq.s   .mk_pass
+        move.l  sp_held_track,%d0
+        beq.s   .mk_pass
+        subq.l  #1,%d0                  | track 0..7
+        bsr.w   sp_off
+        moveq   #1,%d0                  | take NO
+        bra.s   .mk_done
+.mk_pass:
+        moveq   #0,%d0
+.mk_done:
+        movem.l (%sp),%d1-%d2/%a0
+        lea     16(%sp),%sp
+        rts
+
+| ---- USB module_enc: take LEVEL while FUNC+TRACK held -----------------
+| C ABI: int sp_module_enc(int encoder, int delta); nonzero takes the turn.
+sp_module_enc:
+        lea     -16(%sp),%sp
+        movem.l %d1-%d2/%a0,(%sp)
+        move.l  20(%sp),%d1             | encoder
+        move.l  24(%sp),%d2             | delta
+        moveq   #0,%d0
+        cmpi.l  #ENC_LEVEL,%d1
+        bne.s   .me_done
+        tst.l   sp_func_held
+        beq.s   .me_done
+        move.l  sp_held_track,%d0
+        beq.s   .me_done0
+        tst.l   %d2
+        beq.s   .me_done0
+        subq.l  #1,%d0                  | track 0..7
+        move.l  %d2,%d1                 | delta
+        bsr.w   sp_level
+        moveq   #1,%d0                  | take LEVEL
+        bra.s   .me_done
+.me_done0:
+        moveq   #0,%d0
+.me_done:
+        movem.l (%sp),%d1-%d2/%a0
+        lea     16(%sp),%sp
+        rts
+
         .data
         .align 2
 sp_lbl_spos:
@@ -153,3 +331,10 @@ sp_en:
         .space  8
 sp_len:
         .space  8
+        .align 2
+sp_toast:
+        .space  16
+sp_held_track:
+        .space  4
+sp_func_held:
+        .space  4
