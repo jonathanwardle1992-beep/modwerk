@@ -12,6 +12,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-*-*.md` | Private package digest, base SHA, Undo/Keep outcome |
 | `catalog-gate-mop83-2026-11-24.md` | MOP-83 … **MOP-209**: honest catalog furtherance — SPOS structural + mop157 audibleProven; mop167/184 remapper+words-move Proven; mop172 SETUP Proven; mop196 FUNC+TRACK toast USB **Proven**; mop197 `tests.qualification` **Placed**; mop178/179/181 cycles/stress Proven; mop188/189 Play Modes runtime Proven; memory tip-wired **944** (mop202); mop199/201/203 jump-colour USB Open (`sp_len=16` + toast bound on mop203; C≈D); mop209 SAMPLE/PTCH stronger fixture tip; mop202 `sp_len` `.data` init tip; mop200 tip dig; pin still **SHUT** |
 | `jump-colour-fixture-tip-mop209-2026-11-25.md` | MOP-209: tip — LEVEL/filter exhausted after mop203; SAMPLE/PTCH + mute-isolation S0/S15 next USB; jump-colour still **Open**; catalog **SHUT**; no Accept |
+| `usb-jump-colour-open-mop211-2026-11-25.md` | MOP-211: PTCH + mute-isolation USB — S0≈S15; abort C/D; still **Open** (fixture); Undo `[]`; ASK JON PC; no Accept |
+| `media/hw-*-mop211.*` | Unit USB/LCD dial-37 + mute S0/S15 frames/WAV |
 | `sp-len-init-tip-mop202-2026-11-25.md` | MOP-202: tip wire — `sp_len` `.data` default 16 + arm-path ensure; package **892**/**52** = **944**; jump-colour still **Open** (USB mop203); no Accept |
 | `usb-jump-colour-open-mop203-2026-11-25.md` | MOP-203: USB re-prove after mop202 — `sp_len=16` + toast 0/127 bound; C≈D; still **Open**; Undo `[]`; ASK JON PC; no Accept |
 | `jump-colour-tip-dig-mop200-2026-11-25.md` | MOP-200: tip dig after mop199 C≈D — remapper path found; no clear code fix; next USB fixture; catalog **SHUT** |

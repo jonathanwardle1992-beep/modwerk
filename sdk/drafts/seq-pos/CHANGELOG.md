@@ -3,6 +3,15 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-25 (MOP-211)
+
+- Keep-safe USB SAMPLE/PTCH dig after mop209 tip: tip remapper + dial-max
+  **37**; extreme PTCH TRIG1/− vs TRIG16/+; mute-isolation **S0≈S15**
+  (envCorr **0.99999**) → abort before SPOS C/D; jump-colour still
+  **Open** (fixture); remapper OK. Undo `[]`; no Accept; catalog
+  **SHUT**. ASK JON PC. Evidence
+  `usb-jump-colour-open-mop211-2026-11-25.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-209)
 
 - Tip dig after mop203 USB Open (`sp_len=16` + toast 0/127 bound; C≈D
@@ -12,7 +21,7 @@ added when the module is catalog-listed.
   class if S0≠S15 but C≈D. Jump-colour still **Open**; catalog **SHUT**.
   Hub MOP-209; evidence
   `jump-colour-fixture-tip-mop209-2026-11-25.md`. No twin / Accept /
-  force-list; no invented Proven.
+  force-list; no invented Proven. USB consumer: MOP-211.
 
 ## 0.1.0-experimental — docs note 2026-11-25 (MOP-203)
 
