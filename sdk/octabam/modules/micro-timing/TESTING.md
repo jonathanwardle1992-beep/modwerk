@@ -1,23 +1,20 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-237)
+## Tip readiness vs mop25 ceiling (MOP-238)
 
-Assessed against mop25 publication ceiling. Tip-only this pass; catalog
-**SHUT**; no Accept; no Proven invent. No twin. After mop230 Keep Accept
-+ reboot **PASS**, mop234 measured / load / stress **PASS**, and mop236
-A–G stop for Jon, **MOP-237** Jon-authorized owner-review (G) **places**
-`tests.qualification` — cycles **12688** / budget **47900**; memory
-battery **2048+4=2052**; hardware functional; `imageSha256` Keep package
-`53a3e55d…` — see
-[qualification place](evidence/qualification-place-mop237-2026-11-25.md)
-/ [gate](evidence/qualification-gate-mop235-2026-11-25.md). Measured dig
-on DESKTOP ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)).
-**No new USB protocol**. Catalog still **SHUT** (place ≠ force-list).
+Assessed against mop25 publication ceiling. After mop230 Keep Accept
++ reboot **PASS**, mop234 measured / load / stress **PASS**, mop237
+`tests.qualification` place (owner-review G), **MOP-238** Jon AUTHORIZES
+catalog pin — promote to `sdk/octabam/modules/micro-timing/` +
+`sdk/catalog.json` entry. Cite Keep mop230 + measured mop234 + qual place
+mop237. No Accept invent; no Proven invent. See
+[catalog pin](evidence/catalog-pin-mop238-2026-11-25.md) /
+[qualification place](evidence/qualification-place-mop237-2026-11-25.md).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
-| Parked in `sdk/drafts/` only | Required | Yes |
-| No `sdk/catalog.json` pin | Required | Yes — [catalog-gate](evidence/catalog-gate-mop225-2026-11-25.md) / [mop235](evidence/qualification-gate-mop235-2026-11-25.md) |
+| Parked in `sdk/drafts/` only | Was required | **Promoted** MOP-238 → `sdk/octabam/modules/` |
+| No `sdk/catalog.json` pin | Was required | **PINNED** MOP-238 — [catalog-pin](evidence/catalog-pin-mop238-2026-11-25.md) |
 | `runtime.json` | n/a (Detour-only) | **Honestly absent** — see [BUILDABILITY.md](BUILDABILITY.md) |
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI / Keep sheets |
 | USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 / MOP-215 / MOP-220 / MOP-222 |
@@ -25,7 +22,7 @@ on DESKTOP ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)).
 | LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset **PASS** (MOP-207); MIDI LEVEL− **PASS** (MOP-210 Shape A); Shape B MIDI LEVEL+ **PASS** (MOP-215); audio stock MICRO TIMING open **PASS** (MOP-220); MIDI stock open **PASS** + field 0 vs 2 **PASS** (MOP-222) |
 | Keep of this package | Blocks promotion | **PASS** Accept + reboot ([mop230](evidence/usb-hw-mop230-keep-2026-11-25.md); [mop228](evidence/keep-publish-gate-mop228-2026-11-25.md)) |
 | Measured cycles / qualification | Soft after place | **Static 12720** (MOP-214); **measured 12688** + load/stress **PASS** ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)); `tests.qualification` **placed** ([mop237](evidence/qualification-place-mop237-2026-11-25.md); recipe [mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md)) |
-| Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden (place ≠ pin) |
+| Catalog / `sdk/octabam/modules/` | Was forbidden | **PINNED** + promoted (MOP-238) |
 
 MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
 `-23/384`. Evidence
@@ -60,7 +57,10 @@ evidence
 
 ## Publish ceiling (2026-11-23, updated 2026-11-25)
 
-Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.com/jonathanwardle1992-beep/modwerk/pull/12) / Play Start) so `modules:check` skips publication evidence for this folder. Honest stop line for this draft. **Do not** force-list into `sdk/catalog.json`, move into `sdk/octabam/modules/`, build public packages, or forge Keep / qualification / cycle records.
+**Promoted** under `sdk/octabam/modules/micro-timing/` and pinned in
+`sdk/catalog.json` (MOP-238). Publication gates now apply. Cite Keep
+mop230 + measured mop234 + qual place mop237. Do **not** invent Accept /
+Proven.
 
 | Gate | Status |
 | --- | --- |
@@ -69,14 +69,14 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25 / mop207–222); Keep Accept + reboot **PASS** (mop230) — [Keep gate](evidence/keep-publish-gate-mop228-2026-11-25.md) |
 | Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B PASS MOP-215; audio stock MICRO TIMING open PASS MOP-220; MIDI stock open + field 0 vs 2 PASS MOP-222 |
-| Catalog list / public packages / forge approvals | **Forbidden** until separate catalog auth — qual placed mop237; pin still **SHUT** — [mop235](evidence/qualification-gate-mop235-2026-11-25.md) / [mop237](evidence/qualification-place-mop237-2026-11-25.md) |
+| Catalog list / public packages / forge approvals | **PINNED** MOP-238 after mop237 place — [catalog-pin](evidence/catalog-pin-mop238-2026-11-25.md) / [mop237](evidence/qualification-place-mop237-2026-11-25.md) |
 
 ### Promotion checklist (after drafts land)
 
 1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo behavioural digs done (MOP-25 / mop207–222); Keep Accept + reboot **PASS** (mop230).
 2. ColdFire cost in `evidence/performance.json` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234). Budget null (LEVEL-event).
-3. ~~Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review~~ — **placed** MOP-237 ([place sheet](evidence/qualification-place-mop237-2026-11-25.md)); catalog still **SHUT**.
-4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that ([MOP-235/236](evidence/qualification-gate-mop235-2026-11-25.md) / [MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) / [MOP-228](evidence/keep-publish-gate-mop228-2026-11-25.md) / [MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
+3. ~~Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review~~ — **placed** MOP-237 ([place sheet](evidence/qualification-place-mop237-2026-11-25.md)).
+4. ~~Move to `sdk/octabam/modules/`, catalog pin, community changelog~~ — **done** MOP-238 ([catalog-pin](evidence/catalog-pin-mop238-2026-11-25.md)); cite mop230 / mop234 / mop237.
 
 ## Commands and exact revision
 

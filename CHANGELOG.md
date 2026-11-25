@@ -2,12 +2,21 @@
 
 ## Unreleased
 
+- Module (MOP-238): Micro Timing first catalog release — Jon-authorized
+  `sdk/catalog.json` pin + promote `sdk/octabam/modules/micro-timing/` →
+  `sdk/octabam/modules/micro-timing/` after mop237 `tests.qualification`
+  place (#206). Cite Keep mop230 (package `53a3e55d…`) + measured **12688**
+  mop234 + qual place mop237 (budget **47900**; battery **2052**). No
+  Accept invent; no Proven invent. Evidence
+  `sdk/octabam/modules/micro-timing/evidence/catalog-pin-mop238-2026-11-25.md`
+  + HARDWARE_TRAPS / TESTING / README / BUILDABILITY / park-check unpark.
+
 - Docs (MOP-237): Micro Timing Jon-authorized owner-review (G) places
   `tests.qualification` — cycles **12688** / budget **47900**; memory
   battery **2048+4=2052**; hardware functional (Keep mop230 + measured
   mop234); `imageSha256` Keep package `53a3e55d…`; catalog still
   **SHUT**; no Accept / twin / force-list / Proven invent. Evidence
-  `sdk/drafts/micro-timing/evidence/qualification-place-mop237-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/qualification-place-mop237-2026-11-25.md`
   + example / octamod / recipe / TESTING / README / BUILDABILITY /
   HARDWARE_TRAPS. Tip-docs only.
 
@@ -18,7 +27,7 @@
   totals / hardware checks); object stays absent; catalog still
   **SHUT**; stop for Jon; no Accept / twin / force-list / Proven invent.
   Also fix `resources.impact.cpu.basis` → `measured-comparison`. Evidence
-  `sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md`
   + recipe / TESTING / README / BUILDABILITY / octamod / HARDWARE_TRAPS.
   Tip-docs only.
 
@@ -27,7 +36,7 @@
   `tests.qualification` remains Open; recipe A–G next steps retargeted;
   object stays absent; catalog still **SHUT**; no Accept / twin /
   force-list / Proven invent / place. Evidence
-  `sdk/drafts/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/qualification-gate-mop235-2026-11-25.md`
   + recipe retarget + TESTING / README / BUILDABILITY / octamod /
   HARDWARE_TRAPS. Tip-docs only.
 
@@ -36,7 +45,7 @@
   longest **287.8** / **287.8** µs; ≥60 s stress **REACHED** (hangs=0).
   Catalog still **SHUT** (qual Open); no Accept / twin / force-list /
   Proven invent. Evidence
-  `sdk/drafts/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/otemu-cycles-mop234-2026-11-25.md`
   + `performance.json` + TESTING / README / BUILDABILITY / octamod /
   gates. Tip-docs only.
 
@@ -45,7 +54,7 @@
   `cycles.measured` / load / stress stay **null**; plan B–C remains
   self-hosted DESKTOP. Catalog still **SHUT**; no Accept / twin /
   force-list / Proven invent. Evidence
-  `sdk/drafts/micro-timing/evidence/host-measured-blocker-mop233-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/host-measured-blocker-mop233-2026-11-25.md`
   + performance.json method / cycles plan / mop232 gate / TESTING /
   README / BUILDABILITY / octamod / HARDWARE_TRAPS. Tip-docs only.
 
@@ -54,7 +63,7 @@
   cycles plan + qual recipe retargeted; **no new USB protocol** (host
   ot_emu / cfmeter only). Catalog still **SHUT**; no Accept / twin /
   force-list / Proven invent. Evidence
-  `sdk/drafts/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/measured-qual-publish-gate-mop232-2026-11-25.md`
   + TESTING / README / BUILDABILITY / octamod / HARDWARE_TRAPS. Tip-docs
   only.
 
@@ -64,7 +73,7 @@
   qualification fill recipe + cycles measured plan hooked; authorized
   Keep USB protocol tip-ready (AFK must not Accept). Catalog still
   **SHUT**; no twin / force-list / Proven invent. Evidence
-  `sdk/drafts/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/keep-publish-gate-mop228-2026-11-25.md`
   + protocol / recipe / plan + TESTING / README / octamod /
   HARDWARE_TRAPS. Tip-docs only.
 
@@ -92,7 +101,7 @@
   LCD **PASS** (MOP-207/210/215), audio stock MICRO TIMING open **PASS**
   (MOP-220), MIDI stock/trig **Open** parts (MOP-221 tip), and
   `cycles.static` **12720** (MOP-214). Evidence
-  `sdk/drafts/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md`
+  `sdk/octabam/modules/micro-timing/evidence/catalog-gate-mop225-2026-11-25.md`
   + TESTING / README / octamod / HARDWARE_TRAPS. Catalog still **SHUT**;
   no Accept / twin / force-list / Proven invent. Next USB still MOP-221
   MIDI stock after Keep tip24 confirm.
@@ -110,7 +119,7 @@
   sync after MOP-25 USB Undo (README / manifest / octamod limitations),
   `BUILDABILITY.md` (Detour-only CF_PATCH → no forged `runtime.json`),
   LEVEL ±offset + MIDI-side Keep-safe Undo protocol tip sheet under
-  `sdk/drafts/micro-timing/evidence/`, HARDWARE_TRAPS pointer. Catalog
+  `sdk/octabam/modules/micro-timing/evidence/`, HARDWARE_TRAPS pointer. Catalog
   still **SHUT**; no Accept / twin / Proven invent this pass; next USB
   after Keep tip24 confirm (Jon PC done).
 

@@ -58,13 +58,13 @@
       "screen:TRACK TRIG EDIT"
     ],
     "limitations": [
-      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234); tests.qualification placed MOP-237 (owner review G). Catalog SHUT. Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
+      "OS 1.40C. Behaviour pass reported on private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234); tests.qualification placed MOP-237 (owner review G). Catalog PINNED (MOP-238; cite Keep mop230 + measured mop234 + qual place mop237). Headless ot_emu frames from a private image before commit 13d33940. No runtime.json (Detour-only CF_PATCH).",
       "One byte is kept per bank, the pattern on the screen, and track. Audio and MIDI share it. It is battery RAM, so power-off clears it. It is not stored in the project. Rewritten trigs stay in the pattern.",
       "The next LEVEL turn sets all 64 steps, including empty ones. An individual trig edit does not move the row."
     ]
   },
   "resources": {
-    "recorded": "25 Nov 2026; static 12720; measured 12688; Keep PASS; qual placed MOP-237",
+    "recorded": "25 Nov 2026; static 12720; measured 12688; Keep mop230; qual mop237; pin mop238",
     "storage": {
       "label": "ROM unit, menu detours and row-index pokes",
       "display": "2052 bytes battery (named)",
@@ -107,7 +107,7 @@
   },
   "tests": {
     "report": "TESTING.md",
-    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip: USB Undo (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234); tests.qualification placed (MOP-237 owner review G). Catalog SHUT.",
+    "summary": "Author reported the private MICRO T9 card working for audio and MIDI separately. Headless ot_emu captured TRACK TRIG EDIT: MICRO T on grid, and REC.TRG scrolled into the four-row window. This tip: USB Undo (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock open + field 0 vs 2 PASS (MOP-222); Keep Accept + reboot PASS (MOP-230); measured 12688 + load/stress PASS (MOP-234); tests.qualification placed (MOP-237 owner review G). Catalog PINNED (MOP-238; Keep mop230 + measured mop234 + qual place mop237).",
     "hardwareStatus": "reported",
     "evidenceRevision": "cf95c22cd5f5c76292b92d1d3bbb28f79bfdac9e",
     "gates": [
@@ -115,7 +115,7 @@
     ],
     "qualification": {
       "moduleVersion": "0.1.0-experimental",
-      "sourceSha256": "acc0632a070bb6561da98e8c609a84bd33d5b9a0f81f233482795004fecdead2",
+      "sourceSha256": "933f38c3ae7eaae433f80d7631752761082a73c5e8e03f22d554b06ae4b9a4e8",
       "imageSha256": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
       "cycles": [
         {
@@ -170,7 +170,7 @@
         "tester": "jonathanwardle1992-beep",
         "sourceRevision": "cf95c22cd5f5c76292b92d1d3bbb28f79bfdac9e",
         "imageSha256": "53a3e55d2e0b1e8f1193fd7f4b5e1f79373ea5b3a4077c344fcdb85907b78d38",
-        "summary": "Owner-authorized tip placement (MOP-237 / Jon owner-review G) of landed Keep-safe Undo USB digs and Keep Accept on tip-matched package 53a3e55d… (2978 B; mop25 lineage; mop230 Keep). TRACK TRIG EDIT MICRO T on grid mid-trial Proven (mop25). LEVEL ±offset LCD Proven (mop207). MIDI Shape A LEVEL− / Shape B LEVEL+ Proven (mop210 / mop215). Audio stock MICRO TIMING open Proven (mop220). MIDI stock open + field 0 vs 2 Proven (mop222). Keep Accept inventory/card-save + physical reboot persistence Proven (mop230 on tip24 eb667962…). Emulator cycles/stress Proven in performance.json (mop234 — measured 12688; load 287.8/287.8; stress 62 s REACHED). Memory tip-wired battery 2048+4=2052 (named source; flash unmeasured). Catalog SHUT.",
+        "summary": "Owner-authorized tip placement (MOP-237 / Jon owner-review G) of landed Keep-safe Undo USB digs and Keep Accept on tip-matched package 53a3e55d… (2978 B; mop25 lineage; mop230 Keep). TRACK TRIG EDIT MICRO T on grid mid-trial Proven (mop25). LEVEL ±offset LCD Proven (mop207). MIDI Shape A LEVEL− / Shape B LEVEL+ Proven (mop210 / mop215). Audio stock MICRO TIMING open Proven (mop220). MIDI stock open + field 0 vs 2 Proven (mop222). Keep Accept inventory/card-save + physical reboot persistence Proven (mop230 on tip24 eb667962…). Emulator cycles/stress Proven in performance.json (mop234 — measured 12688; load 287.8/287.8; stress 62 s REACHED). Memory tip-wired battery 2048+4=2052 (named source; flash unmeasured). Catalog PINNED (MOP-238; authorized after Keep mop230 + measured mop234 + qual place mop237).",
         "limitations": [
           "imageSha256 binds the Keep USB tip package digest 53a3e55d… (mop25/230), not a separate mop234 private remix MAIN OS image (private; not in-repo).",
           "Memory tip-wires source-visible battery 2048+4 only; linked-image flash/code byte map was not measured on tip — package file 2978 B is identity, not a region account.",
@@ -179,7 +179,7 @@
           "Post-reboot mop230 inventory survival is Proven; savedOnCard bits read false after PC — not a second card-save claim.",
           "MKI FUNCTION path untested on this package.",
           "Duration / eight-track hardware stress were not recorded as a separate qualification stress pass; mop234 is emulator-only.",
-          "Catalog pin / sdk/octabam/modules/ migrate remain SHUT — place ≠ force-list."
+          "First catalog release (MOP-238) after mop237 place; cite Keep mop230 + measured mop234; no Accept invent; flash/code memory still unmeasured."
         ],
         "report": "TESTING.md"
       },

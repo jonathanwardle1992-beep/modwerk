@@ -17,7 +17,7 @@ const LFO_DRAFTS = [
   'track-phase-offset', 'track-speed-lfo', 'track-len', 'time-stretch',
   'tempo-lfo',
 ]
-const PARKED = [...LFO_DRAFTS, 'micro-timing', 'play-start']
+const PARKED = [...LFO_DRAFTS, 'play-start']
 
 function loadJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'))
