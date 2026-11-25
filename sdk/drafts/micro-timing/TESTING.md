@@ -1,18 +1,18 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-236)
+## Tip readiness vs mop25 ceiling (MOP-237)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
 **SHUT**; no Accept; no Proven invent. No twin. After mop230 Keep Accept
-+ reboot **PASS** and mop234 measured / load / stress **PASS**,
-MOP-236 audited recipe A–G: cycles stub in `qualification.example.json`
-(worstCase **12688**; budget **null**); place **blocked** (owner review
-+ Open `imageSha256` / memory package totals / hardware checks) — see
-[qualification publish gate](evidence/qualification-gate-mop235-2026-11-25.md).
-Measured dig done on DESKTOP ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md);
-cloud tip historically blocked
-[MOP-233](evidence/host-measured-blocker-mop233-2026-11-25.md)). **No new
-USB protocol**. **Stop for Jon** (owner review before place).
++ reboot **PASS**, mop234 measured / load / stress **PASS**, and mop236
+A–G stop for Jon, **MOP-237** Jon-authorized owner-review (G) **places**
+`tests.qualification` — cycles **12688** / budget **47900**; memory
+battery **2048+4=2052**; hardware functional; `imageSha256` Keep package
+`53a3e55d…` — see
+[qualification place](evidence/qualification-place-mop237-2026-11-25.md)
+/ [gate](evidence/qualification-gate-mop235-2026-11-25.md). Measured dig
+on DESKTOP ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)).
+**No new USB protocol**. Catalog still **SHUT** (place ≠ force-list).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
@@ -24,8 +24,8 @@ USB protocol**. **Stop for Jon** (owner review before place).
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
 | LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset **PASS** (MOP-207); MIDI LEVEL− **PASS** (MOP-210 Shape A); Shape B MIDI LEVEL+ **PASS** (MOP-215); audio stock MICRO TIMING open **PASS** (MOP-220); MIDI stock open **PASS** + field 0 vs 2 **PASS** (MOP-222) |
 | Keep of this package | Blocks promotion | **PASS** Accept + reboot ([mop230](evidence/usb-hw-mop230-keep-2026-11-25.md); [mop228](evidence/keep-publish-gate-mop228-2026-11-25.md)) |
-| Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); **measured 12688** + load/stress **PASS** ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)); example cycles stub; `tests.qualification` absent / place blocked ([recipe](evidence/qualification-fill-recipe-mop228-2026-11-25.md); [mop235/236](evidence/qualification-gate-mop235-2026-11-25.md)) |
-| Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
+| Measured cycles / qualification | Soft after place | **Static 12720** (MOP-214); **measured 12688** + load/stress **PASS** ([mop234](evidence/otemu-cycles-mop234-2026-11-25.md)); `tests.qualification` **placed** ([mop237](evidence/qualification-place-mop237-2026-11-25.md); recipe [mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md)) |
+| Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden (place ≠ pin) |
 
 MOP-207 USB: Keep-safe Undo LEVEL footers `MT1:ON GRID` → `+23/384` →
 `-23/384`. Evidence
@@ -69,13 +69,13 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25 / mop207–222); Keep Accept + reboot **PASS** (mop230) — [Keep gate](evidence/keep-publish-gate-mop228-2026-11-25.md) |
 | Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B PASS MOP-215; audio stock MICRO TIMING open PASS MOP-220; MIDI stock open + field 0 vs 2 PASS MOP-222 |
-| Catalog list / public packages / forge approvals | **Forbidden** until qualification — [mop235](evidence/qualification-gate-mop235-2026-11-25.md) |
+| Catalog list / public packages / forge approvals | **Forbidden** until separate catalog auth — qual placed mop237; pin still **SHUT** — [mop235](evidence/qualification-gate-mop235-2026-11-25.md) / [mop237](evidence/qualification-place-mop237-2026-11-25.md) |
 
 ### Promotion checklist (after drafts land)
 
 1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo behavioural digs done (MOP-25 / mop207–222); Keep Accept + reboot **PASS** (mop230).
 2. ColdFire cost in `evidence/performance.json` — static **12720** (MOP-214); measured **12688** + load/stress (MOP-234). Budget null (LEVEL-event).
-3. Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review — mop236 stubbed cycles in example; place **blocked** / object absent until B/D/E/budget + owner review ([MOP-235/236](evidence/qualification-gate-mop235-2026-11-25.md)).
+3. ~~Fill `tests.qualification` per [recipe mop228](evidence/qualification-fill-recipe-mop228-2026-11-25.md) + owner review~~ — **placed** MOP-237 ([place sheet](evidence/qualification-place-mop237-2026-11-25.md)); catalog still **SHUT**.
 4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that ([MOP-235/236](evidence/qualification-gate-mop235-2026-11-25.md) / [MOP-232](evidence/measured-qual-publish-gate-mop232-2026-11-25.md) / [MOP-228](evidence/keep-publish-gate-mop228-2026-11-25.md) / [MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
 
 ## Commands and exact revision
@@ -250,4 +250,12 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
   totals / hardware checks); object **absent**; catalog **SHUT**;
   **stop for Jon**. No Accept / Proven invent / force-list.
 - See [`evidence/qualification-gate-mop235-2026-11-25.md`](evidence/qualification-gate-mop235-2026-11-25.md).
+
+## MOP-237 tip (25 Nov 2026)
+
+- Jon-authorized owner-review (G) **places** `tests.qualification`:
+  cycles **12688** / budget **47900**; memory battery **2048+4=2052**;
+  hardware functional citing mop230 Keep + mop234 measured/load/stress;
+  `imageSha256` Keep package `53a3e55d…`. Catalog still **SHUT**.
+- See [`evidence/qualification-place-mop237-2026-11-25.md`](evidence/qualification-place-mop237-2026-11-25.md).
 

@@ -5,17 +5,19 @@ Keep publish-gate honesty, mop230 Keep Accept + reboot **PASS**, and
 mop234 measured **12688** + load/stress **PASS**. **Docs only** — no USB
 twin, no Accept, no lifecycle, no `sdk/catalog.json` force-list. Do **not**
 invent memory package totals, hardware check pass marks, or readiness.
-Leave `tests.qualification` **absent** from the manifest until A–G are
-honest.
+`tests.qualification` was **placed** under Jon owner-review (G) in
+[MOP-237](qualification-place-mop237-2026-11-25.md). Catalog pin remains
+**SHUT**.
 
 Cite TEMPO mop213 / SPOS mop176 **structure** only — never copy their
 numbers.
 
 Retargeted by [MOP-232 measured/qual gate](measured-qual-publish-gate-mop232-2026-11-25.md)
-and [MOP-235 qualification gate](qualification-gate-mop235-2026-11-25.md):
+[MOP-235 qualification gate](qualification-gate-mop235-2026-11-25.md),
+and [MOP-237 place](qualification-place-mop237-2026-11-25.md):
 Keep inventory/card-save + reboot persistence are **Proven** (mop230);
-measured + load/stress are **Filled** (mop234); placed qualification
-remains **Open**.
+measured + load/stress are **Filled** (mop234); `tests.qualification` is
+**Placed** (mop237 owner review G). Catalog remains **SHUT**.
 
 ## Why this note
 
@@ -38,7 +40,7 @@ filling / placing later is a separate dig.
 | Use twin digest alone as `imageSha256` | Qualification image is the local stress/functional image |
 | Force-list `sdk/catalog.json` | Pin stays **SHUT** |
 
-## Ordered recipe (leave object absent until A–G are honest)
+## Ordered recipe (object **placed** mop237; catalog still SHUT)
 
 ### A. Preconditions — **ready to cite**
 
@@ -53,7 +55,7 @@ filling / placing later is a separate dig.
    listing when promoting.
 5. No twin / Accept / lifecycle from this tip.
 
-### B. Identity (cite; fill only when known) — **Open**
+### B. Identity (cite; fill only when known) — **Filled (mop237)**
 
 ```sh
 node --input-type=module - <<'JS'
@@ -83,14 +85,14 @@ JS
 | Method | Point at [`performance.json`](performance.json); static **12720** (MOP-214); measured **12688** (MOP-234) |
 | Conditions | One LEVEL rewrite on MICRO T (64-step walk); MIDI/audio side; clamp endpoints |
 | Report | `TESTING.md` |
-| Budget | Stay **null** until owner peer review (LEVEL-event, not per-frame) |
+| Budget | **47900** owner-reviewed (mop237) — full 362.8 µs frame @ 132 MHz; LEVEL-event |
 
-### D. Memory regions (named; totals when measured) — **named / totals Open**
+### D. Memory regions (named; totals when measured) — **Filled battery (mop237)**
 
 Source-visible battery table: `mt_ensure` clears 0x200 longs (2048 bytes)
-at `0x100f9000`–`0x100f97ff` plus 4-byte magic at `0x100f8ffc` (named in
-octamod / TESTING). Package / flash / shared totals stay **null** until a
-linked image accounts them. No DSP.
+at `0x100f9000`–`0x100f97ff` plus 4-byte magic at `0x100f8ffc` → tip-wired
+**2052** sharedBytes (mop237). Package file **2978** B remains Keep
+identity only — linked flash/code unmeasured (limitation). No DSP.
 
 ### E. Hardware functional (QLR shape; Undo digs ≠ Keep ≠ measured ≠ qual)
 
@@ -107,16 +109,12 @@ Tutorial steps already in presentation. Unit frames under
 `evidence/media/`; emu frames under `../media/`. List only when paths are
 in-repo or declared; do not invent OCR Proven beyond recorded sheets.
 
-### G. Place `tests.qualification` + owner review — **Blocked (MOP-236)**
+### G. Place `tests.qualification` + owner review — **Placed (MOP-237)**
 
-Only after A–F are honest and an owner (or scoped author) reviews.
-MOP-236 fill attempt: A ready; C cycles stubbed in
-`qualification.example.json` (worstCase **12688**; budget **null**);
-B `imageSha256` / D memory package totals / E hardware checks /
-budget / owner review still **Open** → place **blocked**; object stays
-**absent**; **stop for Jon**. Catalog pin remains **SHUT** even after
-place — migration remains separate (Keep already **PASS** mop230;
-measured already **Filled** mop234).
+Jon AUTHORIZES owner-review (G). MOP-237 places the object from Proven
+only — see
+[`qualification-place-mop237-2026-11-25.md`](qualification-place-mop237-2026-11-25.md).
+Catalog pin remains **SHUT** (place ≠ force-list; migration separate).
 
 ## Cross links
 

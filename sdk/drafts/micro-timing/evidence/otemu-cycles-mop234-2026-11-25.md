@@ -9,7 +9,7 @@ No Accept. No Proven invent. Qual still Open.
 | Keep tip24 / Accept | unchanged — mop230 Keep **PASS** cited only |
 | `cycles.static` | **12720** (795 ×16, MOP-214) |
 | `cycles.measured` | **12688** (793 authored ×16; warm LEVEL rewrite) |
-| `cycles.budget` | **null** — LEVEL-event cost, not per-audio-frame; leave until owner peer review |
+| `cycles.budget` | Later **47900** (MOP-237 owner review) — was null here; LEVEL-event full-frame |
 | cfmeter load | stock longest **287.8** µs / module **287.8** µs; idle **0.0** / **0.0** |
 | ≥60 s stress | **REACHED** 170,887 frames; hangs=0; watch-pc 191,960 |
 | Catalog | **SHUT** |

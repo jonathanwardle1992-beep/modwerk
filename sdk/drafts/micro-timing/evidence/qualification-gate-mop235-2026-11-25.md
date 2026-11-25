@@ -26,7 +26,7 @@ fill attempt (MOP-236)**.
 | Keep Accept (inventory + card save) | **Proven** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) |
 | Keep reboot persistence (physical PC) | **Proven** ([mop230](usb-hw-mop230-keep-2026-11-25.md)) |
 | `cycles.measured` / load / ≥60 s stress | **Filled** (MOP-234) — measured **12688**; load 287.8/287.8; stress REACHED — [otemu-cycles-mop234](otemu-cycles-mop234-2026-11-25.md) / [`performance.json`](performance.json) |
-| `tests.qualification` + owner review | **Open** — object **absent**; fill attempt **blocked** (below) |
+| `tests.qualification` + owner review | **Placed** after this stop — [MOP-237](qualification-place-mop237-2026-11-25.md) (Jon owner-review G) |
 | Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
 
 Keep PASS ≠ qualification place. Measured fill ≠ qualification place.

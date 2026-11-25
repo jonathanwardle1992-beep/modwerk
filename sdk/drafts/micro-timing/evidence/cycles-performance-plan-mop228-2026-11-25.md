@@ -38,10 +38,11 @@ ot_emu PC-watch (d2 trampoline; table reset for clamp cases).
 cfmeter stock-vs-module under matched flood: longest **287.8** / **287.8**
 µs; idle 0/0. ≥60 s stress **REACHED** (hangs=0; no Part call).
 
-### D. Budget
+### D. Budget (**done — MOP-237 owner review**)
 
-Optional peer envelope `4790` ≈ 10% of 362.8 µs frame at 132 MHz.
-Leave **null** — Micro Timing is LEVEL-event cost, not per-audio-frame.
+Optional peer envelope `4790` ≈ 10% of 362.8 µs frame at 132 MHz does
+**not** apply (LEVEL-event; measured **12688** exceeds it). Owner peer
+review sets **47900** = full frame @ 132 MHz (10× the cited envelope).
 
 ## Anti-patterns
 
