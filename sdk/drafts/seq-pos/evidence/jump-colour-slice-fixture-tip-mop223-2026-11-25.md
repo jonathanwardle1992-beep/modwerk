@@ -136,15 +136,19 @@ waive the colour gate or park the draft; this tip does not waive.
 - That the mute-isolation gate already passed.
 - Any SLIC / `slice-num` LFO claim.
 
-USB consumer: later Keep-safe Undo dig against this protocol (queue named
-mop219 in idle notes; run only with unit + tip24 + multi-region sample).
+USB consumer: [mop219](usb-jump-colour-open-mop219-2026-11-25.md) ran this
+protocol → S0≈S15 Open (fixture); class `slice-strt-mute-isolation` —
+**consumed**. Do **not** re-queue the same STRT recipe as a new dig without
+an owner-authorized distinct sample / new named protocol (see mop227).
 
 ## Cross links
 
 - Dead-end tip: [`jump-colour-deadend-tip-mop216-2026-11-25.md`](jump-colour-deadend-tip-mop216-2026-11-25.md)
 - Prior SAMPLE/PTCH tip: [`jump-colour-fixture-tip-mop209-2026-11-25.md`](jump-colour-fixture-tip-mop209-2026-11-25.md)
 - PTCH mute-isolation fail: [`usb-jump-colour-open-mop211-2026-11-25.md`](usb-jump-colour-open-mop211-2026-11-25.md)
+- USB consumer Open: [`usb-jump-colour-open-mop219-2026-11-25.md`](usb-jump-colour-open-mop219-2026-11-25.md)
 - Toast+len OK / C≈D: [`usb-jump-colour-open-mop203-2026-11-25.md`](usb-jump-colour-open-mop203-2026-11-25.md)
 - Audible fixture base: [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md)
 - Gate: [`catalog-gate-mop83-2026-11-24.md`](catalog-gate-mop83-2026-11-24.md)
 - Hub: [MOP-223](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-jump-colour-slice-fixture-tip-mop-223)
+- Current hub honesty: [MOP-227](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-slice-consumed-mop-227)

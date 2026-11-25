@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Docs (MOP-227): hub honesty SPOS publishability gates after mop219
+  SLICE/STRT USB Open — toast **Proven** (mop196); `sp_len` **16**
+  **Proven** (mop202/203); jump-colour still **Open**
+  (`slice-strt-mute-isolation` / mop223 protocol **consumed**;
+  `shared-Flex-attr-lock`); **no** tip-named next USB lever (owner
+  decision unblock only); catalog still **SHUT** (never force-list).
+  Hub `docs/OCTATRACK_LFO_PMTR_EXTENSION.md` (MOP-227 stamp) +
+  HARDWARE_TRAPS pointer + draft seq-pos catalog-gate / evidence /
+  TESTING / CHANGELOG. Tip-docs only; no USB twin / Accept; no
+  invented Proven.
+
 - Docs (MOP-226): Tempo LFO catalog-gate honesty after mop205 USB smoke
   PASS + mop213 static cycles **624** / qual hooks — TEMPO index **39**
   stays **SHUT** (outside audible queue #1–#9); measured / WAV /
