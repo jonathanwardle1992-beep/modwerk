@@ -1,21 +1,22 @@
 ﻿# Micro Timing per track testing
 
-## Tip readiness vs mop25 ceiling (MOP-221)
+## Tip readiness vs mop25 ceiling (MOP-225 catalog honesty)
 
 Assessed against mop25 publication ceiling. Tip-only this pass; catalog
-**SHUT**; no Accept; no Proven invent. Keep tip24 idle after mop220 Jon
-PC (twin left on RAM); next USB runs the MIDI-stock sheet (this tip does
-not twin).
+**SHUT**; no Accept; no Proven invent. No twin. Consolidates LEVEL+Shape
+**PASS**, MIDI stock/trig **Open** parts, and `cycles.static` into one
+catalog-gate sheet. Keep tip24 idle; next USB runs the MIDI-stock sheet
+([mop221](evidence/protocol-mop221-midi-stock-usb-2026-11-25.md)).
 
 | Gate | mop25 ceiling | Tip now |
 | --- | --- | --- |
 | Parked in `sdk/drafts/` only | Required | Yes |
-| No `sdk/catalog.json` pin | Required | Yes |
+| No `sdk/catalog.json` pin | Required | Yes — see [catalog-gate](evidence/catalog-gate-mop225-2026-11-25.md) |
 | `runtime.json` | n/a (Detour-only) | **Honestly absent** — see [BUILDABILITY.md](BUILDABILITY.md) |
 | Private `.mwrm` of tip | Soft / self-hosted | Done MOP-25 (`53a3e55d…`); tip-matched for LEVEL / MIDI sheets |
-| USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 / MOP-215 |
+| USB Undo of this package | Soft | **Done** MOP-25 / MOP-207 / MOP-210 / MOP-215 / MOP-220 |
 | Hardware LCD MICRO T on grid | Soft | **Done** mid-trial twin MOP-25 |
-| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset PASS (MOP-207); MIDI LEVEL− PASS (MOP-210 Shape A); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock / field 0 vs 2 still **Open** |
+| LEVEL offset + MIDI-side LCD | Blocks promotion | LEVEL ±offset **PASS** (MOP-207); MIDI LEVEL− **PASS** (MOP-210 Shape A); Shape B MIDI LEVEL+ **PASS** (MOP-215); audio stock MICRO TIMING open **PASS** (MOP-220); MIDI stock / field 0 vs 2 still **Open** |
 | Measured cycles / qualification | Blocks promotion | **Static 12720** (MOP-214); measured/load/stress still null |
 | Catalog / `sdk/octabam/modules/` | Forbidden | Still forbidden |
 
@@ -57,14 +58,14 @@ Parked under `sdk/drafts/micro-timing/` (same pattern as [#12](https://github.co
 | Private USB / card package of **this** tip | **Done** (MOP-25) — private ``53a3e55d…``; MICRO T9 remains a different card |
 | USB RAM trial + Undo / Keep of this package | **Undo done** (MOP-25); Keep still open — see `evidence/` |
 | Hardware LCD (USB screenshot bridge) of this tip | On-grid MOP-25; LEVEL ±offset PASS MOP-207; MIDI LEVEL− PASS MOP-210 Shape A; Shape B PASS MOP-215; audio stock MICRO TIMING open PASS MOP-220; MIDI stock / field 0 vs 2 still open |
-| Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification |
+| Catalog list / public packages / forge approvals | **Forbidden** until hardware qualification — [catalog-gate MOP-225](evidence/catalog-gate-mop225-2026-11-25.md) |
 
 ### Promotion checklist (after drafts land)
 
-1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207 / MOP-210 / MOP-215) — re-Undo when proving trig-byte A/B.
-2. Capture stock MICRO TIMING audio/MIDI field 0 vs 2 into `evidence/media/` per MOP-221 protocol (emu frames stay in `media/`). Audio open already PASS (MOP-220); require MIDI home not already MIDI NOTE, then GRID RECORDING + hold written TRIG + LEFT/RIGHT; do not claim from SRC FLEX / MIDI NOTE / ARR.
+1. Self-hosted: tip-matched private ABI rebuild if source moved; USB Undo already done (MOP-25 / MOP-207 / MOP-210 / MOP-215 / MOP-220) — re-Undo when proving MIDI stock / trig-byte A/B.
+2. Capture stock MICRO TIMING MIDI field 2 + audio/MIDI separation into `evidence/media/` per MOP-221 protocol (emu frames stay in `media/`). Audio open already PASS (MOP-220); require MIDI home not already MIDI NOTE, then GRID RECORDING + hold written TRIG + LEFT/RIGHT; do not claim from SRC FLEX / MIDI NOTE / ARR.
 3. Finish ColdFire cost in `evidence/performance.json` (static done MOP-214; still need measured / load / stress on a host with OS + ot_emu); fill `tests.qualification` from the example only with real numbers.
-4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that.
+4. Only then: move to `sdk/octabam/modules/`, catalog pin, community changelog, owner review — never force-list ahead of that ([MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
 
 ## Commands and exact revision
 
@@ -110,7 +111,7 @@ Storage still unmeasured. Processing: static **12720** cycles/event (MOP-214). O
 
 ## Hardware
 
-Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); Keep still open. Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent Keep, LEVEL-offset proof, or catalogue pins.
+Reported behaviour on the private MICRO T9 card, as above. This tip: USB Undo done (MOP-25); LEVEL+Shape LCD PASS (MOP-207/210/215); audio stock open PASS (MOP-220); Keep and MIDI stock / field 0 vs 2 still open. Emulator LCD frames remain under `media/`; unit mid-trial frames under `evidence/media/`. Do not invent Keep, measured cycles, or catalogue pins — [catalog-gate MOP-225](evidence/catalog-gate-mop225-2026-11-25.md).
 
 ## OT UI capture evidence
 
@@ -171,4 +172,15 @@ Not captured: a LEVEL turn (offset fraction), the MIDI button, audio and MIDI tr
   PASS (MOP-220) — do not re-claim.
 - No twin / Accept / catalog pin / assembler change in this pass. Next
   USB worker runs the MOP-221 protocol after Keep tip24 confirm.
+
+## MOP-225 tip (25 Nov 2026)
+
+- Catalog-gate honesty sheet under `evidence/` after LEVEL+Shape PASS,
+  MIDI stock/trig Open parts, and `cycles.static` (MOP-214).
+- Restates why catalog stays **SHUT**: MIDI stock / field 0 vs 2 /
+  Keep / measured cycles / `tests.qualification` still open; no
+  force-list.
+- No twin / Accept / catalog pin / assembler change in this pass. Next
+  USB worker still runs the MOP-221 protocol after Keep tip24 confirm.
+  See [`evidence/catalog-gate-mop225-2026-11-25.md`](evidence/catalog-gate-mop225-2026-11-25.md).
 

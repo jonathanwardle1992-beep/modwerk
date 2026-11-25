@@ -18,7 +18,8 @@
       "Documentation / evidence only (2026-11-25, MOP-215): Keep-safe Undo Shape B PASS — TRACK/MIDI MT1:ON GRID then MIDI LEVEL+ to +23/384; trig-byte audio/MIDI separation still open (MIDI NOTE / SRC FLEX); catalog shut; no Accept / Proven invent.",
       "Documentation only (2026-11-25, MOP-217): stock MICRO TIMING trig-byte A/B USB protocol — mop210/215 miss: bare TRIG hold is SRC FLEX / MIDI NOTE; LEFT without GRID RECORDING opens ARR; require REC lit + hold written TRIG + LEFT/RIGHT for field 0 vs 2 confirm; no assembler tip; catalog shut; no Accept / Proven invent.",
       "Documentation / evidence only (2026-11-25, MOP-220): Keep-safe Undo trig-byte dig — audio stock MICRO TIMING open PASS (ON GRID / +1/384); MIDI stock still MIDI NOTE; field 0 vs 2 separation Open; LEFT=0x34 fix vs mop215 ARR miss; catalog shut; no Accept / Proven invent.",
-      "Documentation only (2026-11-25, MOP-221): MIDI stock MICRO TIMING open USB protocol — mop220 miss: pre-existing MIDI NOTE (identical m-rec1 / m-hold-left) and MIDI-mode loss (SRC FLEX retry); require MIDI on + home not MIDI NOTE + written trig LED + hold then LEFT=0x34/RIGHT=0x21 for field 2 confirm; no assembler tip; catalog shut; no Accept / Proven invent."
+      "Documentation only (2026-11-25, MOP-221): MIDI stock MICRO TIMING open USB protocol — mop220 miss: pre-existing MIDI NOTE (identical m-rec1 / m-hold-left) and MIDI-mode loss (SRC FLEX retry); require MIDI on + home not MIDI NOTE + written trig LED + hold then LEFT=0x34/RIGHT=0x21 for field 2 confirm; no assembler tip; catalog shut; no Accept / Proven invent.",
+      "Documentation only (2026-11-25, MOP-225): catalog-gate honesty after LEVEL+Shape PASS (MOP-207/210/215), audio stock MICRO TIMING open PASS (MOP-220), MIDI stock/trig Open parts (MOP-221 tip), and cycles.static 12720 (MOP-214); catalog still shut; no Accept / twin / Proven invent / force-list."
     ]
   }
 ]

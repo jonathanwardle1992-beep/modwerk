@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 | Path | Purpose |
 | --- | --- |
+| `catalog-gate-mop225-2026-11-25.md` | MOP-225: why catalog stays **SHUT** after LEVEL+Shape PASS / MIDI Open / static |
 | `performance.json` | ColdFire `schema: 1` — **static 12720** (MOP-214); measured / load / stress still null |
 | `cycles-static-mop214-2026-11-25.md` | MOP-214 object-dump LEVEL walk + honest ot_emu/cfmeter stall |
 | `usb-ram-trial-*.md` / `usb-hw-*.md` | Private `.mwrm` digest, base SHA, Undo/Keep outcome |
@@ -26,8 +27,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, or
 
 `../media/` already holds headless emulator frames only. `../BUILDABILITY.md`
 explains private package rebuild and why there is no `runtime.json`
-(Detour-only CF_PATCH). Promotion still needs audio/MIDI trig-byte
-separation, measured/load/stress performance (`perf:audit -- check` still
-fails until those fill; static alone is MOP-214), a filled
-`tests.qualification`, and owner review before `sdk/octabam/modules/` or a
-catalog pin.
+(Detour-only CF_PATCH). Catalog-gate honesty (MOP-225): LEVEL+Shape LCD
+**PASS**; audio stock MICRO TIMING open **PASS**; MIDI stock / field 0 vs 2
+still **Open**; `cycles.static` filled; measured/load/stress / Keep /
+`tests.qualification` still block promotion. Never force-list
+`sdk/catalog.json`. See
+[`catalog-gate-mop225-2026-11-25.md`](catalog-gate-mop225-2026-11-25.md).

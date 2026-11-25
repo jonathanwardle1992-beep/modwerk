@@ -4,7 +4,7 @@ Version: `0.1.0-experimental` · author: [@jonathanwardle1992-beep](https://gith
 
 **TRACK TRIG EDIT gains a MICRO T row.** LEVEL sets the micro timing of every step on the selected track, in the stock fraction, as the pot turns.
 
-**Experimental.** Draft under `sdk/drafts/` (not catalog-listed). The author reported this behaviour on a private MICRO T9 card. A private package of this tip was USB Undo'd (MOP-25) with mid-trial TRACK TRIG EDIT showing MICRO T on grid; LEVEL ±offset LCD PASS on USB (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); trig-byte separation and Keep remain open. Catalog pin stays shut. See [BUILDABILITY.md](BUILDABILITY.md) and the [MOP-217 trig-byte protocol](evidence/protocol-mop217-trig-byte-usb-2026-11-25.md).
+**Experimental.** Draft under `sdk/drafts/` (not catalog-listed). The author reported this behaviour on a private MICRO T9 card. A private package of this tip was USB Undo'd (MOP-25) with mid-trial TRACK TRIG EDIT showing MICRO T on grid; LEVEL ±offset LCD PASS on USB (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); MIDI stock / trig-byte field 0 vs 2 and Keep remain open; ColdFire `cycles.static` filled (MOP-214). Catalog pin stays **SHUT** — [catalog-gate honesty (MOP-225)](evidence/catalog-gate-mop225-2026-11-25.md). See [BUILDABILITY.md](BUILDABILITY.md) and the [MOP-221 MIDI stock protocol](evidence/protocol-mop221-midi-stock-usb-2026-11-25.md).
 
 ## Overview
 
@@ -46,7 +46,7 @@ To stop using it, leave the module out of the build. There is no separate off sw
 
 ## Compatibility and limitations
 
-- OS 1.40C. The reported behaviour pass is a private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); Keep and trig-byte separation still open (MOP-217 protocol). Headless `ot_emu` frames in `media/` are from a private image built before commit `13d33940`.
+- OS 1.40C. The reported behaviour pass is a private MICRO T9 card (different image). This tip: USB Undo done (MOP-25); LEVEL ±offset LCD PASS (MOP-207); MIDI Shape A LEVEL− PASS (MOP-210); Shape B MIDI LEVEL+ PASS (MOP-215); audio stock MICRO TIMING open PASS (MOP-220); Keep and MIDI stock / field 0 vs 2 still open (MOP-221 protocol). Catalog **SHUT** ([MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)). Headless `ot_emu` frames in `media/` are from a private image built before commit `13d33940`.
 - One byte is kept per bank, the pattern on the screen, and track. Audio and MIDI share it. Power-off clears it, and it is not in the project file.
 - The battery table is named in the source. There is no declaration slot for a draft's battery words, so the memory rationale records the addresses and the 2048-byte clear.
 - An individual trig edit does not update the row. The next LEVEL turn overwrites all 64 steps, including empty ones.
@@ -54,7 +54,7 @@ To stop using it, leave the module out of the build. There is no separate off sw
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). The reported behaviour pass is the private MICRO T9 card. This tip has USB Undo + on-grid MICRO T LCD (MOP-25), LEVEL ±offset LCD PASS (MOP-207), MIDI Shape A LEVEL− PASS (MOP-210), and Shape B MIDI LEVEL+ PASS (MOP-215); trig-byte A/B protocol is tip-ready for the next USB worker (MOP-217).
+See [TESTING.md](TESTING.md). The reported behaviour pass is the private MICRO T9 card. This tip has USB Undo + on-grid MICRO T LCD (MOP-25), LEVEL ±offset LCD PASS (MOP-207), MIDI Shape A LEVEL− PASS (MOP-210), Shape B MIDI LEVEL+ PASS (MOP-215), and audio stock MICRO TIMING open PASS (MOP-220); MIDI stock protocol is tip-ready for the next USB worker (MOP-221). Catalog stays shut ([MOP-225](evidence/catalog-gate-mop225-2026-11-25.md)).
 
 ## Authorship and licences
 
