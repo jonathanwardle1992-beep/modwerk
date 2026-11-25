@@ -24,13 +24,14 @@ stock open **PASS** → mop221 MIDI stock tip → mop222 MIDI stock open
 | MIDI stock MICRO TIMING open | **PASS** `+23/384` ([mop222](usb-hw-mop222-2026-11-25.md); tip [mop221](protocol-mop221-midi-stock-usb-2026-11-25.md)) |
 | Trig-byte field 0 vs 2 separation | **PASS** audio ON GRID vs MIDI +23 ([mop222](usb-hw-mop222-2026-11-25.md)) |
 | ColdFire `cycles.static` | **Filled** **12720** ([mop214](cycles-static-mop214-2026-11-25.md)); measured / load / stress **null** |
-| Keep of this package | **Open** |
-| `tests.qualification` + owner review | **Not started** (example only) |
+| Keep of this package | **Open** — [Keep publish gate MOP-228](keep-publish-gate-mop228-2026-11-25.md) |
+| `tests.qualification` + owner review | **Not started** — recipe [mop228](qualification-fill-recipe-mop228-2026-11-25.md); example only |
 | Configurator / `sdk/catalog.json` | **Must stay absent** |
 
 LEVEL+Shape LCD PASSes and stock MICRO TIMING opens are **not** a catalog
 pin. Static cycles are **not** measured Proven. Keep / measured /
-qualification still Open. Do not force-list.
+qualification still Open. Do not force-list. Current Keep stamp:
+[MOP-228](keep-publish-gate-mop228-2026-11-25.md).
 
 ## Shared session traps (still required)
 
@@ -49,10 +50,15 @@ qualification still Open. Do not force-list.
 1. ~~MIDI stock MICRO TIMING open + field 2~~ — **PASS**
    [mop222](usb-hw-mop222-2026-11-25.md).
 2. Host ot_emu / cfmeter → `cycles.measured` + load / ≥60 s stress
-   (static alone is MOP-214).
-3. Fill `tests.qualification` from the example with real numbers +
-   owner review.
-4. Keep of the tip-matched package under empty twin leave.
+   ([plan mop228](cycles-performance-plan-mop228-2026-11-25.md); static
+   alone is MOP-214).
+3. Fill `tests.qualification` per
+   [recipe mop228](qualification-fill-recipe-mop228-2026-11-25.md) +
+   owner review — object stays absent until honest.
+4. **Authorized** Keep of the tip-matched package —
+   [protocol mop228](protocol-mop228-keep-usb-2026-11-25.md) /
+   [Keep gate](keep-publish-gate-mop228-2026-11-25.md). Tip-only AFK
+   must not Accept.
 5. Catalog pin / migration to `sdk/octabam/modules/` only after the
    above — **not** this tip.
 
