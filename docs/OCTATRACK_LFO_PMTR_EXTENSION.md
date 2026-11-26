@@ -2940,6 +2940,31 @@ No USB/Accept this tip. Evidence:
 | Latch-only / dial-39 | **stands** (independent of dens) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+USB dens of that tip (without Jon sample yet):
+[MOP-304](#spos-dens-loud-proof-usb-open-mop-304).
+
+### SPOS dens loud-proof USB Open (MOP-304)
+
+Keep-safe Undo dens loud-proof after dens park (mop282/294 FAIL) and
+[MOP-303](#spos-dens-sample-mixer-recipe-tip-mop-303) tip (#270). Twin
+`cdfb0c2755afedfd…`. mop285 Flex+AMP+TRIG1+TRIG16 live peak **before**
+sparsify — **without** Jon sample on card. Capture **not** dead
+([mop269](../sdk/octabam/modules/seq-pos/evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md)
+peaks prove path). **No Accept. No dens PASS invent.**
+
+| Gate | Result |
+| --- | --- |
+| Loud-proof peak (pre-sparsify) | **FAIL** — densS0=**0**; peakS0 ≈ **8.3e-7** |
+| densA / densB / densC | **null / null / null** (skipped) |
+| `sp_ui_shown` stick | **PASS** (0 then 15 @ len=16) |
+| dens Proven / Accept | **No** / **none** |
+| Latch-only | **Stands** |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**; peak fail → **ASK JON
+sample/mixer** (Flex + known-audible non-RECORDING1 + AMP/mute/DIR +
+mixer so peak ≥ ~0.01). Evidence:
+[`usb-dens-loud-proof-open-mop304-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-loud-proof-open-mop304-2026-11-26.md).
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
