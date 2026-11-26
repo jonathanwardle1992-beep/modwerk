@@ -1,5 +1,17 @@
 # FM Synth 0.1.2 regression testing
 
+### MOP-279 `po_lfo3b` lea-migrate tip (pointer)
+
+Tip-docs only (26 November 2026). Live published **0.1.5-experimental**
+still plants `po_lfo3b` at `0x4000d03e` (overlaps Base dest lea
+`0x4000d042`). Fork tip MOP-39 source already at `0x4000d03a`; owner-approved
+migrate onto the live lineage is still open before Base
+[#2261](https://github.com/repeat98/modwerk/pull/2261) claims the lea.
+**No USB. No Accept. No upstream merge from this tip.** Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#fm-synth-polfo3b-lea-migrate-plan-mop-279).
+Evidence:
+[`evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md`](evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md).
+
 This is the experimental 0.1.2 update for [#264](https://github.com/repeat98/modwerk/issues/264) and [#273](https://github.com/repeat98/modwerk/issues/273), tested on 8 October 2026. It is included in the catalog. Current hardware, chip worst-case timing and complete stack/memory bounds remain unknown. The owner explicitly authorized this new release and issue closure without current hardware validation: “please release them and close. I green light no hardware validation for now”. This is a new exact-source update approval; the 0.1.1 approval is historical.
 
 ## Changes and reproduced failure

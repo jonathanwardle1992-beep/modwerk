@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-279): FM Synth `po_lfo3b` lea-migrate tip / plan so Base
+  [#2261](https://github.com/repeat98/modwerk/pull/2261) can later claim
+  dest lea `0x4000d042`. Live published 0.1.5 still at `0x4000d03e`;
+  fork tip MOP-39 already at `0x4000d03a` (does not supersede live).
+  Owner-approved migrate + lea claim still open. No USB/Accept/upstream
+  merge. Evidence
+  `sdk/octabam/modules/synth/evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md`.
+
 - Docs (MOP-278): Seq Pos peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
   under mop271 **latch-only** (dens Open/null 0/0/0 — dens playhead not
   Proven). Ownership: TEMPO = BPM; TSPD = track scale; SPOS = step
