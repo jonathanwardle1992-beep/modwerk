@@ -2892,6 +2892,29 @@ Evidence:
 | Tip-named next USB | Same-set dial-39 closeout (stage + ratchet + isolation) |
 | Accept | **none** |
 
+USB closeout of that tip-named lever:
+[MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302).
+
+### SPOS dial-39 same-set closeout USB Open (MOP-302)
+
+Keep-safe Undo after [MOP-301](#spos-publishability-gates-after-ratchet-closeout-mop-301)
+on mop296-B dial-39 inventory (SPOS + Tempo + Trig Prob; **no** Play
+Modes). dens **parked**. Optional reverse A only. Twin
+`cdfb0c2755afedfd…`. **No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max / TEMPO reach | **39** / **39** |
+| Stage stick | **PASS** |
+| Rising ratchet | **PASS** (highUnique **20**; forwardish) |
+| Reverse A (optional) | **Open** (forwardish this dig; prior A PASS not reinvented) |
+| Isolation TEMPO + TSPD | **PASS** / **PASS** (same dig) |
+| Overall / Proven | **Open** / **No** |
+| dens / Accept | **parked** / **none** |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-dial39-closeout-open-mop302-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dial39-closeout-open-mop302-2026-11-26.md).
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
