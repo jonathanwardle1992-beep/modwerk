@@ -2992,6 +2992,35 @@ Proven invent.** Evidence:
 | Tip-named next dens USB | mop285 only after ASK JON sample |
 | Accept | **none** |
 
+USB dens of that tip after Jon unit+samples ready:
+[MOP-306](#spos-dens-loud-proof-usb-open-mop-306).
+
+### SPOS dens loud-proof USB Open with Jon sample (MOP-306)
+
+Keep-safe Undo dens loud-proof after Jon confirmed unit + samples ready
+([MOP-303](#spos-dens-sample-mixer-recipe-tip-mop-303) /
+[MOP-304](#spos-dens-loud-proof-usb-open-mop-304) /
+[MOP-305](#spos-publishability-gates-after-mop304-dens-fail-mop-305)).
+Twin `cdfb0c2755afedfd…` RAM-booted from tip24 Keep. mop285 Flex + AMP +
+RATE + TRIG1+TRIG16 live peak **before** sparsify — sample candidate
+walk (4). Capture **not** dead
+([mop269](../sdk/octabam/modules/seq-pos/evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md)
+peaks prove path). **No Accept. No dens PASS invent.**
+
+| Gate | Result |
+| --- | --- |
+| Loud-proof peak (pre-sparsify) | **FAIL** — densS0=**0**; peakS0 ≈ **8.3e-7** (all candidates) |
+| densA / densB / densC | **null / null / null** (skipped) |
+| `sp_ui_shown` stick | **PASS** (0 then 15 @ len=16) |
+| dens Proven / Accept | **No** / **none** |
+| Latch-only | **Stands** |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**; peak still fail →
+**ASK JON sample/mixer** (body still silent on USB capture despite Flex
+`~Sub Src C2` + AMP VOL +63 + RATE +63 — mixer/MAIN/card body must clear
+peak ≥ ~0.01). Evidence:
+[`usb-dens-loud-proof-open-mop306-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-loud-proof-open-mop306-2026-11-26.md).
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh

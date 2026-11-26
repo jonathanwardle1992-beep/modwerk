@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-306)
+
+- Docs/evidence note: Keep-safe Undo dens loud-proof after Jon
+  unit+samples ready (mop303/304/305) — Flex+AMP+RATE+TRIG1+TRIG16 live
+  peak **before** sparsify **FAIL** (densS0=0; peakS0 ≈ 8.3e-7 noise on
+  4 Flex candidates; RATE centered +63); densA/B/C **null/null/null**
+  (skipped); STOPPED `sp_ui_shown` stick **PASS**; capture **not** dead
+  (mop269 peaks prove path); dens **not** Proven; latch-only stands.
+  Undo `[]`; **ASK JON sample/mixer** + PC; no Accept / dens PASS invent.
+  Evidence `usb-dens-loud-proof-open-mop306-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-305)
 
 - Docs/evidence tip: publishability hub refresh after mop304 dens

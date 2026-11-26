@@ -98,9 +98,14 @@ latch PASS; capture not dead (mop269); **ASK JON sample**; no dens PASS
 invent;
 [mop305](evidence/publishability-gates-hub-mop305-2026-11-26.md) hub tip
 — dens **parked** until Jon sample; dial-39 stage/ratchet/isolation
-PASS; reverse A Open; overall Open (not Proven). Stock PLAYHEAD marches
-by design; judge remapped UI via `sp_ui_shown` / toast. Peer TEMPO/TSPD
-→ SPOS ratchet/reverse tip dig **landed** under latch-only
+PASS; reverse A Open; overall Open (not Proven);
+[mop306](evidence/usb-dens-loud-proof-open-mop306-2026-11-26.md) dens
+loud-proof USB after Jon unit+samples ready — Flex peak **FAIL** (noise
+on 4 candidates; RATE +63); dens **null**; latch PASS; capture not dead
+(mop269); **ASK JON sample/mixer** still; no dens PASS invent. Stock
+PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` / toast.
+Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under
+latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
 gate matrix
 [mop275](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md)) —
