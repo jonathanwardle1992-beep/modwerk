@@ -115,6 +115,12 @@ empty-end preflight **ok**; STOPPED `sp_ui_shown` stick 0 then 15
 **latch-only** ratchet fallback **stamped**. Peer LFO tip dig unblocked
 via latch-only — dens playhead motion still **not** Proven.
 
+Honesty follow-up
+[`dens-refixture-tip-mop281-2026-11-26.md`](dens-refixture-tip-mop281-2026-11-26.md):
+mop271 empty-end was **false** (densS0=0; total silence class B). Next
+dens reopen needs audible-body hard gate; latch-only **stands**; do
+**not** invent dens PASS.
+
 ### Outcome classes
 
 | Result | Write as | Next |

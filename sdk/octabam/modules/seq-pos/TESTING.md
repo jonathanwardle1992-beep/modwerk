@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-281 dens re-fixture tip (pointer)
+
+Tip-docs after mop271 dens Open/null (0/0/0) + latch-only. mop271 =
+dens-null **class B** (total silence / false empty-end: densS0=0 too;
+WAVs peak ≈ noise) — not mop258/269 loud-floor class A; not a remapper
+miss. Latch-only **stands**. dens playhead **not** Proven — do **not**
+invent dens PASS. Next: audible-body asymmetric (hard-gate densS0/peakS0
+before empty-end; pin `sp_len=16`). No USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-refixture-tip-mop-281).
+Evidence:
+[`evidence/dens-refixture-tip-mop281-2026-11-26.md`](evidence/dens-refixture-tip-mop281-2026-11-26.md).
+
 ### MOP-278 peer TEMPO/TSPD → SPOS ratchet tip dig (pointer)
 
 Tip-docs under mop271 **latch-only** (dens Open/null 0/0/0 — dens
