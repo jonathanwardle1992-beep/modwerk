@@ -576,7 +576,10 @@ mode; catalog already PINNED — honesty only). Call-site dig
 pins UI/LED hook `0x4009b2b0` (Play Modes `pm_step_getter`);
 [MOP-262](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-ev-ui-step-impl-mop-262)
 lands base `ev_ui_step` (PM 40 → SPOS 50 via `sp_map`; reject PLAYHEAD
-write-back; tip assemble only — LED USB peeks deferred; dens parked).
+write-back); [MOP-265](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-led-stick-tip-dig-mop-265)
+remaps master `-1` via `CUR_TRACK`; [MOP-266](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led--getter-peeks-mop-266)
+Keep-safe Undo — toast PASS, panel/getter stick **Open** (`0x800065b5`
+not a stick metric); dens parked.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

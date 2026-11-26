@@ -2539,6 +2539,27 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS panel LED / getter peeks (MOP-266)
+
+Keep-safe Undo after [#232](https://github.com/jonathanwardle1992-beep/modwerk/pull/232) /
+[MOP-265](#spos-led-stick-tip-dig-mop-265). Tip twin `cdfb0c27…`; tip
+wire `0x4009b2b0` loaded; mop265 seq-pos package `2d5d2a6a…` (1288 B,
+contains `CUR_TRACK`); toast/step-map 0→step0 / 127→step15 **PASS**.
+Judged **panel / getter** candidates only — `0x800065b5` still marches
+(unique≈14–15) and is **not** a PASS metric. No confirmed SRAM stick to
+remapped 0 vs 15 → **Open** for panel/getter stick. Dens stay parked.
+Undo `[]`. **ASK JON power-cycle.** No Accept. Catalog already
+**PINNED**. Evidence:
+[`usb-panel-led-peeks-open-mop266-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-panel-led-peeks-open-mop266-2026-11-26.md).
+
+| Gate | Status after mop266 |
+| --- | --- |
+| Tip UI wire + mop265 package | **Yes** |
+| Toast / step-map 0 vs 127 | **PASS** |
+| Panel / getter stick | **Open** |
+| `0x800065b5` as metric | **Rejected** (still marches) |
+| Dens / Accept | **Parked** / none |
+
 ### SPOS LED stick tip dig (MOP-265)
 
 Tip dig after mop263/264 Open. **Root cause:** `0x800065b5` is the stock
@@ -2549,8 +2570,8 @@ return. MOP-262 glue left unsigned track `> 7`, so master caller `-1`
 never hit `sp_map`. **Tip fix landed:** `step_ptr_track_reg_map` remaps
 master `-1` via `CUR_TRACK` `0x100b14cc` when audio `0..7`, then
 `sp_map`; MIDI leave; never write `PLAYHEAD` / `0x800065b5`. Native unit
-unchanged. **No USB/Accept** this pass; dens parked. Next Undo judges
-panel LEDs / getter return, not `0x800065b5` unique. Evidence:
+unchanged. USB peeks → [MOP-266](#spos-panel-led--getter-peeks-mop-266)
+**Open**. Dens parked. Evidence:
 [`led-stick-tip-dig-mop265-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/led-stick-tip-dig-mop265-2026-11-26.md).
 
 | Gate | Status after mop265 |
@@ -2558,7 +2579,7 @@ panel LEDs / getter return, not `0x800065b5` unique. Evidence:
 | Why `0x800065b5` marches | Stock master-step byte — wrong stick metric |
 | Master `-1` → `sp_map` | **Landed** (via `CUR_TRACK`) |
 | PLAYHEAD / `0x800065b5` write | **Rejected** |
-| USB LED stick / dens / Accept | Deferred / parked / none |
+| USB LED stick / dens / Accept | → mop266 Open / parked / none |
 
 ### SPOS Keep-restore LED re-peek (MOP-264)
 

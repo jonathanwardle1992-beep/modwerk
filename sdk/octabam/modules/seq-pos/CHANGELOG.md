@@ -1,5 +1,13 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-266)
+
+- Docs/evidence: Keep-safe Undo panel LED / `ev_ui_step` getter peeks after
+  #232 / mop265 tip — tip wire + mop265 `CUR_TRACK` package + toast/step-map
+  0 vs 127 **PASS**; panel/getter stick still **Open** (correct metrics;
+  `0x800065b5` ignored); dens parked; no Accept. Evidence
+  `usb-panel-led-peeks-open-mop266-2026-11-26.md`.
+
 ## 0.1.0-experimental — tip dig + master LED glue 2026-11-26 (MOP-265)
 
 - Tip dig: `0x800065b5` is the stock master-step word (`0x800065b4`) low
