@@ -55,7 +55,8 @@ dens playhead A/B **Open** + **MOP-260** dens digs **parked** / playhead
 remapper = **0.1.x firmware gap** (stock PLAYHEAD marches; remapper not
 owning audible/LED; ratchet/reverse blocked until firmware LED/playhead
 remap; catalog already pinned — honesty only; no dens re-dig; no Accept
-invent).
+invent) + **MOP-261** LED/UI call-site dig (`0x4009b2b0`; propose base
+`ev_ui_step`; no Detour/`unit.s` wire).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
@@ -81,7 +82,7 @@ Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 | Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md); mop244 protocol) + reboot persistence **PASS** (mop247) — Undo dual-install ≠ Keep; catalog still **SHUT** |
 | Qual pin-bound review / catalog pin | **PINNED** ([mop248](catalog-pin-mop248-2026-11-25.md)); dens/playhead honesty [mop260](publishability-gates-hub-mop260-2026-11-26.md) — no re-pin |
 | Configurator / `sdk/catalog.json` | **PINNED** `seq-pos` @ `0.1.0-experimental` (mop248); mop260 honesty only |
-| Sparse dens playhead A/B / LED own | **Parked 0.1.x firmware gap** ([mop260](publishability-gates-hub-mop260-2026-11-26.md); mop258/259 Open retained) — no dens re-dig; ratchet/reverse blocked until firmware LED/playhead remap |
+| Sparse dens playhead A/B / LED own | **Parked 0.1.x firmware gap** ([mop260](publishability-gates-hub-mop260-2026-11-26.md); mop258/259 Open retained) — no dens re-dig; ratchet/reverse blocked until firmware LED/playhead remap; call-site dig [mop261](playhead-led-firmware-dig-mop261-2026-11-26.md) pins `0x4009b2b0` / proposes base `ev_ui_step` (no wire) |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
 bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
