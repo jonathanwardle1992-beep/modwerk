@@ -63,3 +63,4 @@ one reverseish pass.
 - Prior: [`usb-reverse-tempo-open-mop295-2026-11-26.md`](usb-reverse-tempo-open-mop295-2026-11-26.md),
   [`usb-tempo-dial-clamp-pass-mop296-2026-11-26.md`](usb-tempo-dial-clamp-pass-mop296-2026-11-26.md),
   [`tempo-dial-clamp-tip-mop297-2026-11-26.md`](tempo-dial-clamp-tip-mop297-2026-11-26.md)
+- Tip path: [`reverse-invert-remapper-tip-mop299-2026-11-26.md`](reverse-invert-remapper-tip-mop299-2026-11-26.md)

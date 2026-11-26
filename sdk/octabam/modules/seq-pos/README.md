@@ -74,6 +74,9 @@ not Proven);
 [mop298](evidence/usb-reverse-remapper-open-mop298-2026-11-26.md) reverse
 USB dig — reverse gate **PASS** on attempt A (highUnique 36,
 reverseish); overall **Open** (isolation Open; not Proven);
+[mop299](evidence/reverse-invert-remapper-tip-mop299-2026-11-26.md) tip —
+`sp_map` still no invert; reverse = LFO high-down; prefer A-class
+`invert-zero-then-func-raise` (B–D Open); not Proven;
 [mop294 dens](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md)
 optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
 PASS). Stock PLAYHEAD marches by design; judge remapped UI via

@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-299 reverse / invert remapper tip
+
+Tip-docs only. After mop297 (`sp_map` monotonic; no invert) + mop298 USB
+reverse gate **PASS** on attempt A only (B forwardish; C/D frozen@64).
+Reverse = LFO driving `sp_pos_w` high **down**; remapper only maps
+high→step. Prefer A-class `invert-zero-then-func-raise` for next Undo
+protocol D. dens parked; reverse/ratchet **not** Proven. No USB /
+Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-reverse-invert-remapper-tip-mop-299).
+Evidence:
+[`evidence/reverse-invert-remapper-tip-mop299-2026-11-26.md`](evidence/reverse-invert-remapper-tip-mop299-2026-11-26.md).
+
 ### MOP-298 reverse remapper USB dig
 
 Keep-safe Undo on DESKTOP-JH92J0W after mop294–297. Stage **PASS**.

@@ -36,7 +36,7 @@ No dens PASS invent. No ratchet Proven invent.** dens playhead remains
 | A | Twin dual; dial SPOS; address mode on (`sp_en`) | tip wire + inventory | Open (infra); Undo; ASK JON PC |
 | B | **Stage reconfirm (STOPPED):** toast 0 then 127 → `sp_ui_shown` 0 then 15 @ len=16 | stick PASS (mop268 class) | Open (infra) — fix latch before ratchet |
 | C | **Ratchet:** PMTR=SPOS; WAVE TRI/SAW or SQR; raise DEP/MULT; PLAY; sample `sp_pos_w` high / `sp_ui_shown` over time | forward walk of addressed steps; words unique rises | **Open** (ratchet) — write what peeks show; do **not** invent PASS |
-| D | **Reverse:** falling WAVE / inverted DEP; PLAY | descending walk | **Open** (reverse) |
+| D | **Reverse:** prefer mop299 A-class `invert-zero-then-func-raise` (park high≈0 → invert → FUNC-raise DEP); PLAY; judge reverseish meanEarly→meanLate | descending walk + words/shown move | **Open** (reverse) — seed127/DEP-neg alone Open (mop298 B–D); `sp_map` has no invert |
 | E | **Peer isolation:** PMTR=TEMPO then PMTR=TSPD (retarget); SPOS words / `sp_ui_shown` must **not** move from those dests; BPM/scale may move on their sites | SPOS latch/words stable under TEMPO/TSPD | **Open** (isolation) |
 | F | Optional: note dens not required; do **not** run dens invent | — | — |
 | G | Undo → `[]`. **ASK JON PC** | leave clean | — |
@@ -73,6 +73,7 @@ ratchet peeks.
 ## Cross links
 
 - Tip dig: [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md)
+- Reverse recipe tip: [`reverse-invert-remapper-tip-mop299-2026-11-26.md`](reverse-invert-remapper-tip-mop299-2026-11-26.md)
 - Tip gates: [`peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md)
 - Publish hub: [`publishability-gates-hub-mop284-2026-11-26.md`](publishability-gates-hub-mop284-2026-11-26.md)
 - Dens Undo protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
