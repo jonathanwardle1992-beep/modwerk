@@ -17,7 +17,7 @@ No dens / ratchet Proven invent.**
 | Remapper miss? | **No** — mop306/307 latch PASS stands |
 | Capture dead? | **No** — mop269 MAIN/T1 peaks ~**0.05–0.19** prove host hears loud bodies |
 | What this tip lands? | Concrete unmute → MAIN → host-bus recipe below |
-| Next dens action? | Jon runs recipe; live peak ≥ ~**0.01** on MAIN / T1 / HOT; then mop285 only |
+| Next dens action? | USB consumer [mop311](usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md) ran recipe tip-side — peak still noise; dens stays parked; ASK JON unmute/MAIN |
 | dens / ratchet Proven / Accept | **No** / **No** / **none** |
 
 ## Tip dig (honest)
