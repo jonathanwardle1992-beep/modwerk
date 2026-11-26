@@ -1,5 +1,15 @@
 # Seq Pos testing
 
+### MOP-265 LED stick tip dig + master remap (pointer)
+
+Why `0x800065b5` marched after #229: stock master-step low byte (not a
+remapper write). Tip glue left master `-1`. Fix: master → `CUR_TRACK` →
+`sp_map`. Next USB must judge panel LEDs / getter return, **not**
+`0x800065b5` unique. Dens parked; no Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-led-stick-tip-dig-mop-265).
+Evidence:
+[`evidence/led-stick-tip-dig-mop265-2026-11-26.md`](evidence/led-stick-tip-dig-mop265-2026-11-26.md).
+
 ### MOP-262 `ev_ui_step` tip wire (pointer)
 
 Base owns `ev_ui_step` at `0x4009b2b0` (mirror `ev_audio_step`). Play

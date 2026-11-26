@@ -1698,11 +1698,11 @@
      "module": "seq-pos",
      "fn": "sp_ev_ui_step",
      "order": 50,
-     "does": "when track is 0..7 and sp_en[t], address-remaps *step via sp_map; master/MIDI leave *step; never writes PLAYHEAD; returns 0 to chain",
-     "evidence": "sdk/octabam/modules/seq-pos/unit.s sp_map; machine-ports subscribe + step_ptr_track_reg_map glue (MOP-262; native unit unchanged); tip assemble only — LED USB peeks deferred"
+     "does": "when track is 0..7 and sp_en[t], address-remaps *step via sp_map; master track -1 remaps via CUR_TRACK 0x100b14cc when that track is audio 0..7; MIDI leave *step; never writes PLAYHEAD or 0x800065b5; returns 0 to chain",
+     "evidence": "sdk/octabam/modules/seq-pos/unit.s sp_map; machine-ports step_ptr_track_reg_map glue (MOP-262 wire; MOP-265 master/-1 via CUR_TRACK); native unit unchanged; reject poking master LED byte"
     }
    ],
-   "orderEvidence": "MOP-261/262: mirror ev_audio_step — Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped shown step. Reject PLAYHEAD write-back. Nonzero take reserved for a future exclusive remapper."
+   "orderEvidence": "MOP-261/262/265: mirror ev_audio_step — Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped shown step. Reject PLAYHEAD write-back and master LED byte 0x800065b5 poke. Nonzero take reserved for a future exclusive remapper."
   }
  ]
 }

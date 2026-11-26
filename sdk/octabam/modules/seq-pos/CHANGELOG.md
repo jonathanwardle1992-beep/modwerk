@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — tip dig + master LED glue 2026-11-26 (MOP-265)
+
+- Tip dig: `0x800065b5` is the stock master-step word (`0x800065b4`) low
+  byte — remappers do not write it; mop263/264 peeks marching that byte
+  cannot prove LED stick. UI LEDs follow `0x4009b2b0` return value.
+  MOP-262 glue left unsigned track `> 7`, so master caller `-1` never
+  reached `sp_map`. Tip fix in `step_ptr_track_reg_map`: master `-1` →
+  `CUR_TRACK` `0x100b14cc` when audio `0..7`, then `sp_map`; MIDI leave;
+  still never write `PLAYHEAD` or `0x800065b5`. Native `unit.s` /
+  `runtime.json` unchanged. **No** USB Accept this pass; dens stay
+  parked. Evidence `led-stick-tip-dig-mop265-2026-11-26.md`.
+
 ## 0.1.0-experimental — tip wire 2026-11-26 (MOP-262)
 
 - Tip (docs / base / machine-ports): base owns `ev_ui_step` at

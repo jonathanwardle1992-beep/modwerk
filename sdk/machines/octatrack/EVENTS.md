@@ -112,7 +112,7 @@ stock runs at once. With no taker stock runs. A **table** has no site: modules c
 | `ev_audio_step` | playmodes | `pm_ev_audio_step` | 40 | maps the raw (or prior) step through the current play mode; returns 0 to chain | sdk/octabam/modules/playmodes/hooks.s pm_ev_audio_step under MODWERK_EVENTS via pm_step_entry / pm_seq_step; runtime.json subscribe order 40 replaces pm_audio_step (MOP-188; Mute Modes/Repitch pattern; MOP-102 callWrappers body) |
 | `ev_audio_step` | seq-pos | `sp_ev_audio_step` | 50 | when sp_en[t], address-remaps *step via sp_map; else leaves it; returns 0 to chain | sdk/octabam/modules/seq-pos/unit.s sp_map; runtime.json subscribe replaces sp_audio_step (MOP-102); draft, not catalog-listed |
 | `ev_ui_step` | playmodes | `pm_ev_ui_step` | 40 | maps the raw (or prior) step through pm_show / pm_show_entry; returns 0 to chain | sdk/octabam/modules/playmodes/hooks.s pm_show_entry / pm_show; machine-ports subscribe replaces pm_step_getter (MOP-262); standalone runtime.json migration is a follow-up owner-approved version |
-| `ev_ui_step` | seq-pos | `sp_ev_ui_step` | 50 | when track is 0..7 and sp_en[t], address-remaps *step via sp_map; master/MIDI leave *step; never writes PLAYHEAD; returns 0 to chain | sdk/octabam/modules/seq-pos/unit.s sp_map; machine-ports subscribe + step_ptr_track_reg_map glue (MOP-262; native unit unchanged); tip assemble only — LED USB peeks deferred |
+| `ev_ui_step` | seq-pos | `sp_ev_ui_step` | 50 | when track is 0..7 and sp_en[t], address-remaps *step via sp_map; master track -1 remaps via CUR_TRACK 0x100b14cc when that track is audio 0..7; MIDI leave *step; never writes PLAYHEAD or 0x800065b5; returns 0 to chain | sdk/octabam/modules/seq-pos/unit.s sp_map; machine-ports step_ptr_track_reg_map glue (MOP-262 wire; MOP-265 master/-1 via CUR_TRACK); native unit unchanged; reject poking master LED byte |
 
 ## Reviewed raisers
 
@@ -153,7 +153,7 @@ A raised event has no stock site: these modules call the base's entry and act on
 - `ev_tail_kill`: Every handler acts only on a track whose FX2 runs its own effect id, so no order is needed between them.
 - `ot_lfo_pmtr_dest`: Coordinator lock indexes 30-38 (Project store lfo-pmtr-index-allocation.md). No catalogue module contributes yet; parked drafts under sdk/drafts/ contribute over USB (MOP-40/48) and still keep package dest lea pending a follow-up drop. MOP-34 twin proved SETUP PMTR=30 LCD PROB under Undo (package f1463b5d…). MOP-37/43 twins: contribute packages reached PROB on a private base.
 - `ev_audio_step`: MOP-101: Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped step. PHAS stays off this list (MOP-99 / #71). Nonzero take reserved for a future exclusive remapper.
-- `ev_ui_step`: MOP-261/262: mirror ev_audio_step — Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped shown step. Reject PLAYHEAD write-back. Nonzero take reserved for a future exclusive remapper.
+- `ev_ui_step`: MOP-261/262/265: mirror ev_audio_step — Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped shown step. Reject PLAYHEAD write-back and master LED byte 0x800065b5 poke. Nonzero take reserved for a future exclusive remapper.
 
 ## The sites
 
