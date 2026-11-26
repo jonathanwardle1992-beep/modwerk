@@ -32,7 +32,9 @@ Unproven/waived mop243 + qual place mop197) —
 [mop248](evidence/catalog-pin-mop248-2026-11-25.md). Address-mode
 playhead A/B (sparse density) **Open**
 ([mop258](evidence/usb-playhead-ab-open-mop258-2026-11-26.md) — toast/step
-map observed; dens null; not Proven). Do **not** invent jump-colour or
+map observed; dens null; not Proven). Stronger sparse TRIG1-only still
+**Open** ([mop259](evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md)
+— grid REC clear unverified; dens null). Do **not** invent jump-colour or
 playhead-motion Proven.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);

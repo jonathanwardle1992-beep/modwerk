@@ -1,5 +1,14 @@
 # Seq Pos testing
 
+### MOP-259 sparse TRIG1 playhead A/B USB (pointer)
+
+After mop258 Open + Jon PC: stronger sparse (grid REC clear TRIG2–16,
+TRIG1-only) Keep-safe Undo on tip twin `775d9322…`. **Playhead motion
+Open** — densA=B=C=5.5/s; grid REC entry unverified (LCD stayed
+SRC+FLEX). Toast/step-map peeks still observed. Jump-colour unchanged
+(Unproven/waived mop243). Undo `[]` → **ASK JON PC**. Evidence:
+[`evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md`](evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md).
+
 ### MOP-258 address-mode playhead A/B USB (pointer)
 
 Keep-safe Undo dig on tip twin `775d9322…` (tip remapper `4ef940ac7942`;
