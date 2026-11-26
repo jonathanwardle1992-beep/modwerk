@@ -573,8 +573,10 @@ does **not** own audible/LED playhead; no dens re-dig; full
 ratchet/reverse blocked until firmware LED/playhead remap under address
 mode; catalog already PINNED — honesty only). Call-site dig
 [MOP-261](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-playhead-led-firmware-dig-mop-261)
-pins UI/LED hook `0x4009b2b0` (Play Modes `pm_step_getter`) and proposes
-base `ev_ui_step` (reject PLAYHEAD write-back; no Detour this tip).
+pins UI/LED hook `0x4009b2b0` (Play Modes `pm_step_getter`);
+[MOP-262](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-ev-ui-step-impl-mop-262)
+lands base `ev_ui_step` (PM 40 → SPOS 50 via `sp_map`; reject PLAYHEAD
+write-back; tip assemble only — LED USB peeks deferred; dens parked).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

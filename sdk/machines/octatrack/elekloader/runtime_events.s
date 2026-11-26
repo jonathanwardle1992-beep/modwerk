@@ -793,6 +793,38 @@ modwerk_stock_400888aa_8:
         .space  8 | the site's own stock bytes
         jmp 0x400888b2
 
+| ---- 0x4009b2b0: ev_ui_step
+        .globl  modwerk_site_4009b2b0
+modwerk_site_4009b2b0:
+        move.l  4(%sp),%d0 | track argument (displaced movel)
+        bge.s   1f
+        mvz.w   0x800065b4,%d0 | master step (track < 0)
+        bra.s   2f
+        1:      move.l  %d0,-(%sp)
+        jsr     0x4009b2be | stock per-track step getter
+        addq.l  #4,%sp
+        2:      | d0 = stock step for *step
+        lea     -20(%sp),%sp
+        movem.l %d0-%d1/%a0-%a2,(%sp)
+| ev_ui_step: int f(unsigned *step, unsigned track)
+        movea.l modwerk_runtime_event_row+116,%a2
+.L4009b2b0_ev_ui_step:
+        move.l  (%a2)+,%d0
+        beq     .L4009b2b0_ev_ui_step_end
+        move.l  24(%sp),-(%sp)
+        pea     4(%sp)
+        movea.l %d0,%a0
+        jsr     (%a0)
+        lea     8(%sp),%sp
+        tst.l   %d0
+        beq     .L4009b2b0_ev_ui_step
+        bra     .L4009b2b0_tail
+.L4009b2b0_ev_ui_step_end:
+.L4009b2b0_tail:
+        movem.l (%sp),%d0-%d1/%a0-%a2
+        lea     20(%sp),%sp
+        rts | return the (possibly remapped) step in d0
+
 | ---- 0x400a2d6a: ev_audio_step
         .globl  modwerk_site_400a2d6a
 modwerk_site_400a2d6a:

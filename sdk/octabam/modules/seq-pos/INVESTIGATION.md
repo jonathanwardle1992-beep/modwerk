@@ -83,23 +83,24 @@ stacking patches — see
 `evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`. MIDI remap and
 rebuild/look-ahead sites (playmodes §4) are **not** wired in 0.1.0.
 
-## LED / UI playhead (MOP-261 dig — not implemented)
+## LED / UI playhead (MOP-261 dig → MOP-262 tip wire)
 
 Stock LEDs, live recording and lock editing call `0x4009b2b0(track)`
 (Play Modes INVESTIGATION round 3). Play Modes Detours that site to
 `pm_step_getter` so the panel shows the *played* step while
-`0x800064d0[t]` keeps counting. SPOS 0.1.x remaps audio only
-(`ev_audio_step` / `sp_map`); it does **not** claim `0x4009b2b0`, so
-under address mode the stock PLAYHEAD / LEDs keep marching (mop258).
+`0x800064d0[t]` keeps counting. Before MOP-262, SPOS remapped audio only
+(`ev_audio_step` / `sp_map`) and did **not** claim `0x4009b2b0`, so under
+address mode the stock PLAYHEAD / LEDs kept marching (mop258).
 
-| Preferred next change | Base-owned `ev_ui_step` @ `0x4009b2b0` (mirror `ev_audio_step`); Play Modes order 40 → SPOS order 50 via existing `sp_map` |
+| Tip wire (MOP-262) | Base-owned `ev_ui_step` @ `0x4009b2b0` (mirror `ev_audio_step`); Play Modes order 40 → SPOS order 50 via existing `sp_map` (both through `machine-ports.json`; native SPOS unit unchanged) |
 | --- | --- |
 | Reject | Writing the mapped step into `0x800064d0[t]` (corrupts stock counter) |
 | Reject as first patch | SPOS-alone private Detour @ `0x4009b2b0` without base event (hard conflict with Play Modes dual-install) |
 | Stock guard (Play Modes cite) | `0x4009b2b0` length 6 → `6b9dc784b6d9954576ec3076f47f503b7e820106be6e2052c973c3ae96b761d0` |
-| Evidence | `evidence/playhead-led-firmware-dig-mop261-2026-11-26.md` |
+| Evidence | `evidence/playhead-led-firmware-dig-mop261-2026-11-26.md`; impl `evidence/base-ev-ui-step-impl-mop262-2026-11-26.md` |
 
-No firmware behaviour change in MOP-261 tip — call sites + plan only.
+MOP-261 = dig only. MOP-262 = tip registry + machine-ports subscribe;
+LED USB peeks / dens reopen still deferred.
 
 ## Panel gestures
 

@@ -155,4 +155,8 @@ struct modwerk_lfo_pmtr_dest {
 #define MODWERK_EV_AUDIO_STEP 32
 typedef int modwerk_ev_audio_step(unsigned *step, unsigned track);
 
+/* ev_ui_step (0x4009b2b0): the UI asks stock step(track) for trig LEDs, live recording or lock editing; remappers may change the step the panel shows. The UI task: short, no firmware call that can block. Base loads the stock step into *step (master 0x800065b4 when track < 0; else stock 0x4009b2be). Change *step to change which step the UI shows for this call. Return nonzero to take the call: no later handler runs. The base returns the final step in d0 via rts. Do not write the remapped step into PLAYHEAD 0x800064d0[t]. d2-d7/a2-a6 are the caller's and must be kept, as C keeps them. */
+#define MODWERK_EV_UI_STEP 33
+typedef int modwerk_ev_ui_step(unsigned *step, unsigned track);
+
 #endif

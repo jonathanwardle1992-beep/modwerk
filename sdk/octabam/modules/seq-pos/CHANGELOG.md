@@ -1,5 +1,18 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — tip wire 2026-11-26 (MOP-262)
+
+- Tip (docs / base / machine-ports): base owns `ev_ui_step` at
+  `0x4009b2b0` (mirror `ev_audio_step`). Seq Pos subscribes order **50**
+  through `machine-ports.json` glue (`sp_ev_ui_step` → existing `sp_map`;
+  audio tracks 0..7 only; master/MIDI leave stock). Native `unit.s` /
+  `runtime.json` **unchanged** (catalog pin / version gate). Play Modes
+  migrates `pm_step_getter` → order **40** through machine-ports
+  (`pm_show_entry` glue). **Never** write remapped step into `PLAYHEAD`
+  `0x800064d0[t]`. No private Detour-only path. Tip assemble / registry
+  only — **no** USB Accept/Keep; dens stay parked; LED USB peeks deferred.
+  Evidence `base-ev-ui-step-impl-mop262-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-261)
 
 - Tip investigation only: pin LED/UI playhead call site

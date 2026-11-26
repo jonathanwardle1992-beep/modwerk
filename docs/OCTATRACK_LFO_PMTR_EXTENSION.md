@@ -2539,30 +2539,55 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS `ev_ui_step` impl (MOP-262)
+
+Tip wire after [MOP-261](#spos-playhead-led-firmware-dig-mop-261). Base
+owns **`ev_ui_step`** at `0x4009b2b0` (mirror `ev_audio_step`; index 33;
+ABI `int f(unsigned *step, unsigned track)`; return via `rts`). Play
+Modes migrates `pm_step_getter` → order **40** via `machine-ports.json`
+(`pm_show_entry` glue). Seq Pos subscribes order **50** via
+`machine-ports.json` glue → existing `sp_map` (audio tracks 0..7 only;
+native `unit.s` / `runtime.json` unchanged). Reject writing remapped
+step into `PLAYHEAD` `0x800064d0[t]`. No private Detour-only path. Tip
+assemble / registry only — **no** USB Accept/Keep; dens stay parked;
+Keep-safe Undo LED peeks deferred. Catalog already **PINNED**. Evidence:
+[`base-ev-ui-step-impl-mop262-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/base-ev-ui-step-impl-mop262-2026-11-26.md).
+
+| Gate | Status after mop262 |
+| --- | --- |
+| Base `ev_ui_step` | **Landed** (tip registry + dispatch) |
+| Play Modes order 40 | **Landed** (machine-ports; native Detour path retained off-events) |
+| SPOS order 50 / `sp_map` | **Landed** (machine-ports glue; native unit unchanged) |
+| PLAYHEAD write-back | **Rejected** |
+| LED USB peeks / dens / Accept | **Deferred** / **parked** / no invent |
+
+**Sources:** impl
+[mop262](../sdk/octabam/modules/seq-pos/evidence/base-ev-ui-step-impl-mop262-2026-11-26.md);
+dig [mop261](../sdk/octabam/modules/seq-pos/evidence/playhead-led-firmware-dig-mop261-2026-11-26.md);
+audio precedent [mop102](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md).
+
 ### SPOS playhead / LED firmware dig (MOP-261)
 
 Tip investigation only after [MOP-260](#spos-playhead-remapper-firmware-gap-mop-260).
 Pin LED/UI call site stock `0x4009b2b0` (Play Modes `pm_step_getter` —
-trig LEDs, live recording, lock editing). SPOS 0.1.x remaps audio via
-`ev_audio_step` / `sp_map` only; it does **not** claim that UI site, so
-stock PLAYHEAD / LEDs keep marching under address mode. Smallest next
-firmware change: owner-reviewed base **`ev_ui_step`** at `0x4009b2b0`
-(mirror `ev_audio_step`; Play Modes order 40 → SPOS order 50 via
-`sp_map`). Reject writing the remapped step into `PLAYHEAD`
-`0x800064d0[t]` (corrupts stock counter). Private Detour alone hard-
-conflicts with Play Modes dual-install — not this pass. **No**
-`unit.s` / Detour / runtime wiring. **No** USB dens re-dig. **No**
-Accept invent. Dens digs stay parked. Catalog already **PINNED**.
-Evidence:
+trig LEDs, live recording, lock editing). SPOS 0.1.x remapped audio via
+`ev_audio_step` / `sp_map` only; it did **not** claim that UI site, so
+stock PLAYHEAD / LEDs kept marching under address mode. Preferred next
+firmware change (implemented tip-only in [MOP-262](#spos-ev-ui-step-impl-mop-262)):
+base **`ev_ui_step`** at `0x4009b2b0` (mirror `ev_audio_step`; Play Modes
+order 40 → SPOS order 50 via `sp_map`). Reject writing the remapped step
+into `PLAYHEAD` `0x800064d0[t]`. Private Detour alone hard-conflicts with
+Play Modes dual-install. Dig pass itself had **no** wiring. Dens digs
+stay parked. Catalog already **PINNED**. Evidence:
 [`playhead-led-firmware-dig-mop261-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).
 
 | Gate | Status after mop261 |
 | --- | --- |
 | LED/UI hook identified | **Yes** — `0x4009b2b0` (Play Modes cite; stock_guard known) |
-| Firmware behaviour change this tip | **No** (investigation-only) |
+| Firmware behaviour change this tip | **No** (investigation-only; wire = mop262) |
 | Preferred next patch | Base `ev_ui_step` + migrate Play Modes + SPOS `sp_map` subscribe |
 | PLAYHEAD write-back | **Rejected** |
-| Dens digs / ratchet USB | Still **parked** / **blocked** until LED remap lands + USB proof |
+| Dens digs / ratchet USB | Still **parked** / **blocked** until LED USB proof |
 | Accept / catalog | Unchanged — no invent |
 
 **Sources:** dig
