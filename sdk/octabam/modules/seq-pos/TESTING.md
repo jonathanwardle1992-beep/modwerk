@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-282 dens audible-body USB Open (pointer)
+
+Keep-safe Undo after mop281 tip. Audible-body hard gate **FAIL**
+(densS0=0; peak ≈ noise) → empty-end rejected as class B false
+empty-end; dens A/B/C **null/null/null** (skipped). STOPPED
+`sp_ui_shown` stick **PASS**. dens **not** Proven; latch-only stands;
+Undo `[]`; ASK JON PC; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-audible-body-usb-open-mop-282).
+Evidence:
+[`evidence/usb-dens-audible-body-open-mop282-2026-11-26.md`](evidence/usb-dens-audible-body-open-mop282-2026-11-26.md).
+
 ### MOP-281 dens re-fixture tip (pointer)
 
 Tip-docs after mop271 dens Open/null (0/0/0) + latch-only. mop271 =
@@ -7,7 +18,8 @@ dens-null **class B** (total silence / false empty-end: densS0=0 too;
 WAVs peak ≈ noise) — not mop258/269 loud-floor class A; not a remapper
 miss. Latch-only **stands**. dens playhead **not** Proven — do **not**
 invent dens PASS. Next: audible-body asymmetric (hard-gate densS0/peakS0
-before empty-end; pin `sp_len=16`). No USB/Accept this tip. Hub:
+before empty-end; pin `sp_len=16`) — **consumed by mop282** USB Open
+(fixture). Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-refixture-tip-mop-281).
 Evidence:
 [`evidence/dens-refixture-tip-mop281-2026-11-26.md`](evidence/dens-refixture-tip-mop281-2026-11-26.md).

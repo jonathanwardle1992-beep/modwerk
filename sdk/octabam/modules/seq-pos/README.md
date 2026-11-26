@@ -41,9 +41,11 @@ empty 2–16) — mop258-class both-ends-loud cannot separate dens B vs C.
 mop271 dens USB **Open/null** (0/0/0) stamped **latch-only** (dens
 playhead **not** Proven). [mop281](evidence/dens-refixture-tip-mop281-2026-11-26.md)
 tip: mop271 was dens-null **class B** (total silence / false empty-end);
-next dens reopen needs audible-body asymmetric hard gate — do **not**
-invent dens PASS. Stock PLAYHEAD marches by design; judge remapped UI
-via `sp_ui_shown` / toast. Peer TEMPO/TSPD → SPOS ratchet/reverse tip
+[mop282](evidence/usb-dens-audible-body-open-mop282-2026-11-26.md)
+USB audible-body hard gate **FAIL** → densA/B/C **null** (skipped);
+`sp_ui_shown` stick PASS; dens still **not** Proven — do **not** invent
+dens PASS. Stock PLAYHEAD marches by design; judge remapped UI via
+`sp_ui_shown` / toast. Peer TEMPO/TSPD → SPOS ratchet/reverse tip
 dig **landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
 gate matrix

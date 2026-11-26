@@ -1,5 +1,15 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-282)
+
+- Docs/evidence note: Keep-safe Undo USB dens with mop281 audible-body
+  asymmetric fixture — hard-gate densS0/peakS0 **failed** (peak ≈ noise);
+  empty-end rejected as mop271 class B false empty-end; dens A/B/C
+  **null/null/null** (skipped — not invent 0/0/0); STOPPED `sp_ui_shown`
+  stick **PASS**; dens playhead **not** Proven; latch-only stands; Undo
+  `[]`; ASK JON PC; no Accept / dens Proven invent. Evidence
+  `usb-dens-audible-body-open-mop282-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-281)
 
 - Docs/evidence tip: dens re-fixture after mop271 Open/null (0/0/0) —
