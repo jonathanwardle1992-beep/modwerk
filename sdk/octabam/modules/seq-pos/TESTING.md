@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-310 publishability hub after mop309 unmute + mop308 latch USB
+
+Tip-docs only. After mop309 unmute recipe tip (dens still **parked**) +
+mop308 Keep-safe Undo non-dens latch + dial-39 rising ratchet reconfirm
+(#276; stage **PASS**; rising ratchet **PASS** highUnique **18**;
+reverse/iso **skipped**). dens stays **parked** until ASK JON unmute peak
+≥ ~0.01; overall **Open** (not Proven); latch-only stands; tip-named next
+dens USB only after unmute recipe (then mop285); optional reverse A
+reconfirm after ASK JON PC. No USB / Accept / Proven invent this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mop309-unmute--mop308-latch-usb-mop-310).
+Evidence:
+[`evidence/publishability-gates-hub-mop310-2026-11-26.md`](evidence/publishability-gates-hub-mop310-2026-11-26.md).
+
 ### MOP-309 dens unmute / MAIN routing recipe tip
 
 Tip-docs only. After mop307 mute/MAIN / USB capture class tip (dens still

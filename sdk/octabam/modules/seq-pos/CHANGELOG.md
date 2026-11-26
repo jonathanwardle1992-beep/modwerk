@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-310)
+
+- Docs/evidence tip: publishability / latch hub refresh after mop309 dens
+  unmute / MAIN recipe tip (#275) + mop308 latch + dial-39 rising ratchet
+  Keep-safe Undo reconfirm (#276) — dens **parked** until ASK JON unmute
+  peak ≥ ~0.01; stage **PASS**; rising ratchet **PASS** (highUnique
+  **18**); reverse/iso **skipped** (mop302 reverse A Open stands); overall
+  **Open** (not Proven); latch-only stands. Tip-named next dens USB only
+  after ASK JON unmute recipe (then mop285); optional reverse A reconfirm
+  after ASK JON PC (dens stays parked). No USB / Accept / Proven invent
+  this tip. Evidence `publishability-gates-hub-mop310-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-309)
 
 - Docs/evidence tip: concrete dens unmute / MAIN routing recipe after
