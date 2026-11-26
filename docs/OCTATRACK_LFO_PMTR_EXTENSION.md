@@ -258,7 +258,11 @@ room 8). Play Modes order 40 via `machine-ports.json` (replaces
 (`sp_ev_audio_step`). Tip assemble evidence
 `sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md`.
 No twin / Accept / catalog pin; standalone Play Modes `.mwrm` still Detours
-until an owner-approved `runtime.json` version.
+until an owner-approved `runtime.json` version. **Upstream** draft
+[#2271](https://github.com/repeat98/modwerk/pull/2271) remaps the same
+event past `ot_midi_generators` to hook index **63** (fork keeps 32) and
+clashes with upstream `ot_lfo_pmtr_dest` [#2261](https://github.com/repeat98/modwerk/pull/2261)
+also at **63** — see [MOP-276/277](#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277).
 
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
@@ -788,7 +792,7 @@ current [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
 | 7 | PHAS | **audibleProven** (onset Δ +707; peaks near-null) | **SHUT** ([MOP-83](../sdk/drafts/track-phase-offset/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop109](../sdk/drafts/track-phase-offset/evidence/next-audible-fixture-mop109-2026-11-24.md); claim [mop154](../sdk/drafts/track-phase-offset/evidence/usb-audible-mop154-2026-11-24.md) ([#126](https://github.com/jonathanwardle1992-beep/modwerk/pull/126)); trial [MOP-132](#queue-7-undo-trial-phas-after-rst-tip-mop-132); handoffs [MOP-144](#post-rst-handoff-to-queue-7-phas-mop-144) / [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) |
 | 8 | SPOS | **audibleProven** (onset Δ −254; peaks near-null; jump-colour gap; Detour-on-twin) | **SHUT** ([MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)) | Fixture [mop110](../sdk/octabam/modules/seq-pos/evidence/next-audible-fixture-mop110-2026-11-24.md); claim [mop157](../sdk/octabam/modules/seq-pos/evidence/usb-audible-mop157-2026-11-24.md) ([#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130)); trial [MOP-133](#queue-8-undo-trial-spos-after-phas-tip-mop-133); tip strengthen [MOP-166](#spos-tip-strengthen-mop157-honesty-and-dual-install-mop-166); dual-install inventory+remapper **Proven** [mop167](../sdk/octabam/modules/seq-pos/evidence/usb-dual-install-mop167-2026-11-24.md); words-move **Proven** [mop184](../sdk/octabam/modules/seq-pos/evidence/usb-words-move-mop184-2026-11-24.md) (mop169 stall cited); fill path [MOP-168](#spos-qualification-stub-fill-path-mop-168); fill recipe [MOP-176](#spos-qualification-stub-fill-recipe-mop-176); cycles recipe [MOP-170](#spos-coldfire-cycles-performance-plan-mop-170); measured/load [MOP-179](#spos-coldfire-cycles-measured-load-stress-dig-mop-179); stress **REACHED** [MOP-181](#spos-coldfire-stress-reached-mop-181); SETUP provenance [MOP-171](#spos-setup-pmtr-monochrome-capturejson-plan-mop-171); hub sync [MOP-173](#spos-publishability-gates-after-tip-fan-out-mop-173); after SETUP [MOP-174](#spos-publishability-gates-after-setup-capture-mop-174); after toast/qual [MOP-177](#spos-publishability-gates-after-toast-miss-and-qual-recipe-mop-177); after cycles static [MOP-180](#spos-publishability-gates-after-cycles-static-mop-180); after cycles measured [MOP-182](#spos-publishability-gates-after-cycles-measured-mop-182); after toast re-probe miss + qual stub [MOP-187](#spos-publishability-gates-after-toast-reprobe-miss-and-qual-stub-mop-187); after Play Modes tip + USB prove [MOP-190](#spos-publishability-gates-after-playmodes-prove-mop-190); after memory measure [MOP-193](#spos-publishability-gates-after-memory-measure-mop-193); after qualification place [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198); handoffs [MOP-150](#post-phas-handoff-to-queue-8-spos-mop-150) / [MOP-151](#post-spos-handoff-to-queue-9-prob-mop-151) |
 | 9 | PROB | USB ran — **dead-end honestNull** ([MOP-160](#queue-9-prob-undo-ran-mop-160) dig) | **SHUT** ([MOP-81](../sdk/drafts/trig-prob/evidence/catalog-gate-mop81-2026-11-24.md) / [MOP-86](../sdk/drafts/trig-prob/evidence/catalog-gate-mop86-2026-11-24.md) / [MOP-90](../sdk/drafts/trig-prob/evidence/catalog-gate-mop90-2026-11-24.md)) | [mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md) (5 fixtures; peaks never move); lineage [mop87](../sdk/drafts/trig-prob/evidence/usb-audible-mop87-2026-11-24.md) / [mop98](../sdk/drafts/trig-prob/evidence/usb-audible-mop98-2026-11-24.md) / [#134](https://github.com/jonathanwardle1992-beep/modwerk/pull/134) |
-| — | **TEMPO** (index **39**, outside audible queue #1–#9) | USB smoke **PASS**; `cycles.static`/`measured` **624**; Keep-safe Undo **audibleProven** (mop252); Keep Accept + reboot **PASS** (mop253/254); qual **Placed** + fork catalog **PINNED** (mop257); upstream first-release **blocked** on `device:price` `cpuPrice` (mop273) | **PINNED** on fork ([MOP-257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md)); upstream **not listed** ([MOP-273](../sdk/octabam/modules/tempo-lfo/evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md)) | Smoke [mop205](../sdk/octabam/modules/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md) / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175); static [mop213](../sdk/octabam/modules/tempo-lfo/evidence/usb-cycles-static-mop213-2026-11-25.md); measured [mop255](../sdk/octabam/modules/tempo-lfo/evidence/otemu-cycles-mop255-2026-11-25.md); audible [mop252](../sdk/octabam/modules/tempo-lfo/evidence/usb-audible-mop252-2026-11-25.md); Keep [mop253](../sdk/octabam/modules/tempo-lfo/evidence/usb-hw-mop253-keep-2026-11-25.md); reboot [mop254](../sdk/octabam/modules/tempo-lfo/evidence/usb-hw-mop254-reboot-2026-11-25.md); place+pin [mop257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md); upstream block [mop273](../sdk/octabam/modules/tempo-lfo/evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md); prior honesty [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226); historical tip [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250) |
+| — | **TEMPO** (index **39**, outside audible queue #1–#9) | USB smoke **PASS**; `cycles.static`/`measured` **624**; Keep-safe Undo **audibleProven** (mop252); Keep Accept + reboot **PASS** (mop253/254); qual **Placed** + fork catalog **PINNED** (mop257); Undo-only `device:price` **cpuPrice 0** written (mop274); upstream listing open [#2268](https://github.com/repeat98/modwerk/pull/2268) — **do not merge** until Base [#2261](https://github.com/repeat98/modwerk/pull/2261) + owner review ([MOP-276](#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277)) | **PINNED** on fork ([MOP-257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md)); upstream listing **open / unmerged** ([#2268](https://github.com/repeat98/modwerk/pull/2268)) | Smoke [mop205](../sdk/octabam/modules/tempo-lfo/evidence/usb-smoke-mop205-2026-11-25.md) / [#175](https://github.com/jonathanwardle1992-beep/modwerk/pull/175); static [mop213](../sdk/octabam/modules/tempo-lfo/evidence/usb-cycles-static-mop213-2026-11-25.md); measured [mop255](../sdk/octabam/modules/tempo-lfo/evidence/otemu-cycles-mop255-2026-11-25.md); audible [mop252](../sdk/octabam/modules/tempo-lfo/evidence/usb-audible-mop252-2026-11-25.md); Keep [mop253](../sdk/octabam/modules/tempo-lfo/evidence/usb-hw-mop253-keep-2026-11-25.md); reboot [mop254](../sdk/octabam/modules/tempo-lfo/evidence/usb-hw-mop254-reboot-2026-11-25.md); place+pin [mop257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md); prior block stamp [mop273](../sdk/octabam/modules/tempo-lfo/evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md); paste pack [mop276](../sdk/octabam/modules/tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md); prior honesty [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226); historical tip [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250) |
 
 **MOP-226 honesty (tip-docs; TEMPO catalog-gate after mop205/213; no
 USB):** Index **39 TEMPO** is **outside** the nine audible-queue levers.
@@ -802,11 +806,18 @@ stamp: [MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226);
 Current stamp: [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250).
 
 **MOP-273 honesty (tip-docs; upstream first-release; no USB):** Fork
-catalog is **PINNED** (MOP-257). Opening the Micro Timing–shaped first-release
-PR to `repeat98/modwerk` is **blocked** until a real
-`npm run device:price` writes `resources.cpuPrice`. mop255 cfmeter is not
-a price — do **not** invent. Evidence:
-[`upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md).
+catalog is **PINNED** (MOP-257). Historical block was missing measured
+`resources.cpuPrice` (mop255 cfmeter is not a price — do **not** invent).
+**Superseded for the open path:** Undo-only `device:price` wrote
+**cpuPrice 0** and listing [#2268](https://github.com/repeat98/modwerk/pull/2268)
+is open — still **do not merge** until Base
+[#2261](https://github.com/repeat98/modwerk/pull/2261) + owner review.
+Agents cannot `gh pr edit` on `repeat98/modwerk` (403); Jon pastes bodies
+from the [MOP-276 pack](#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277).
+Evidence (historical block):
+[`upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md);
+paste pack:
+[`upstream-pr-body-paste-pack-mop276-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md).
 
 A catalog pin still needs Keep-safe Undo audible proof **and**
 owner-reviewed `tests.qualification` + migration step 6 below. On this
@@ -2592,6 +2603,36 @@ Evidence:
 | Peer TEMPO/TSPD → SPOS ratchet tip dig | **Unblocked** via latch-only |
 | Stock PLAYHEAD march | **Expected** (not a fail) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
+### Upstream PR body paste pack and index-63 clash (MOP-276/277)
+
+Tip-docs only. **No USB. Do not merge** upstream Base or listing PRs from
+this note. Agents cannot `gh pr edit` on `repeat98/modwerk` (**403**);
+Jon pastes bodies from the Project pack.
+
+| Upstream PR | Role | Tip index / note |
+| --- | --- | --- |
+| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred) |
+| [#2268](https://github.com/repeat98/modwerk/pull/2268) | Tempo LFO listing | needs #2261; cpuPrice **0** |
+| [#2269](https://github.com/repeat98/modwerk/pull/2269) | Seq Pos listing | needs #2271; doctor cross-compat ✗ until Base lands |
+| [#2271](https://github.com/repeat98/modwerk/pull/2271) | Base `ev_audio_step` | **63** at `0x400a2d6a` |
+
+**Clash:** #2261 and #2271 both claim the next free upstream hook after
+`ev_frame_deadline` (**62**). Contiguous `events.json` indexes — whichever
+Base merges second rebases **63 → 64**. Fork tip still uses
+`ot_lfo_pmtr_dest` **31** / `ev_audio_step` **32**; do not confuse fork
+indexes with upstream drafts.
+
+Project store (hand Jon):
+
+- Paste pack:
+  `/cursor/stores/bc-13426b7a-69ff-4179-b40a-c789304a35d3/internal/mop276-upstream-pr-body-paste-pack.md`
+- Rebase plan (second Base):
+  `/cursor/stores/bc-13426b7a-69ff-4179-b40a-c789304a35d3/internal/mop277-index63-rebase-plan.md`
+
+Repo mirrors:
+[`upstream-pr-body-paste-pack-mop276-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md),
+[`upstream-index63-rebase-mop277-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-rebase-mop277-2026-11-26.md).
 
 ### SPOS dens A/B fixture tip (MOP-270)
 

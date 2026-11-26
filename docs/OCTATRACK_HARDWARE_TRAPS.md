@@ -420,7 +420,13 @@ that each poke the PMTR count and the shared lea collide in one remix.
 The base now owns table `ot_lfo_pmtr_dest` (formatter `0x4003bf64`, count
 `0x400d38a8`, encoder beq own/poke `0x4003923c` length 2: stock `6734` →
 `4e71` nop, fall-through `0x4003923e`; dest lea jmp `0x4000d042` length 8 →
-`mw_lfo_pmtr_dest`, rejoin `0x4000d04a`). FM Synth’s frame-builder LFO3 mute
+`mw_lfo_pmtr_dest`, rejoin `0x4000d04a`). **Upstream draft indexes differ
+from the fork tip:** open `repeat98/modwerk` Base PRs remap
+`ot_lfo_pmtr_dest` and `ev_audio_step` past `ot_midi_generators` to hook
+index **63**, and those two drafts clash with each other — second land
+rebases to **64** (see
+[MOP-276/277](OCTATRACK_LFO_PMTR_EXTENSION.md#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277)).
+Fork tip keeps table index **31** / remapper **32**. FM Synth’s frame-builder LFO3 mute
 (`po_lfo3b`) moved to `0x4000d03a` pad 8 (stock `blt.s`+`movea.l`+depth; not
 `0x4000d03c` alone — that leaves `blt.s` landing mid-jmp) and rejoins at the
 lea (MOP-39). MOP-34/43 proved alone SETUP PMTR=30 LCD PROB; MOP-68 Undo
