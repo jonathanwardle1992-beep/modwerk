@@ -2708,11 +2708,30 @@ second**. ASK JON PC if twin on RAM; ASK JON sample/mixer if dens
 loud-proof fails. dens/ratchet Proven **not** claimed. No USB/Accept this
 tip. Catalog already **PINNED**. Evidence:
 [`usb-resume-order-tip-mop287-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-resume-order-tip-mop287-2026-11-26.md).
+Catalog-gate honesty:
+[MOP-288](#spos-catalog-gate-honesty-mop-288).
 
 | Gate | Status after mop287 |
 | --- | --- |
 | Prefer first Undo | **Peer ratchet** (mop286) |
 | dens Undo | **Optional second** (mop285) |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
+### SPOS catalog-gate honesty (MOP-288)
+
+Tip-docs: refresh
+[`catalog-gate-mop83`](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md)
+after [MOP-284](#spos-publishability-gates-after-latch-only-mop-284)–[MOP-287](#spos-usb-resume-order-tip-mop-287).
+dens optional under loud-proof (not parked forever); peer ratchet tip
+digs via latch-only; LED/PLAYHEAD firmware gap **stands**; catalog
+already **PINNED**; dens/ratchet Proven **not** claimed. No USB/Accept /
+re-pin. Evidence:
+[`catalog-gate-honesty-mop288-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-honesty-mop288-2026-11-26.md).
+
+| Gate | Status after mop288 |
+| --- | --- |
+| mop83 dens-park / ratchet-block rows | **Updated** (honesty) |
+| Catalog | Already **PINNED** — no re-pin |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
 ### SPOS dens re-fixture tip (MOP-281)

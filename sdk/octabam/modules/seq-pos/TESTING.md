@@ -1,5 +1,15 @@
 # Seq Pos testing
 
+### MOP-288 catalog-gate honesty (pointer)
+
+Tip-docs: refresh mop83 rows after mop284–287 — dens optional under
+loud-proof (not parked forever); peer ratchet tip digs via latch-only;
+LED/PLAYHEAD gap stands; catalog already PINNED; dens/ratchet Proven
+**not** claimed. No USB/Accept/re-pin. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288).
+Evidence:
+[`evidence/catalog-gate-honesty-mop288-2026-11-26.md`](evidence/catalog-gate-honesty-mop288-2026-11-26.md).
+
 ### MOP-287 USB resume order tip (pointer)
 
 Tip-docs: Keep-safe USB resume order after tip-only window — prefer peer
