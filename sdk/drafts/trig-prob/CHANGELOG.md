@@ -3,6 +3,14 @@
 Draft notes only. Community `src/community/module-changelogs/` entries are
 added when the module is catalog-listed.
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-291)
+
+- Tip-docs honesty after mop160 dig: catalog **SHUT** remains **current**
+  (no pin superseded mop81/86/90). Tip “next fixture” schedule exhausted;
+  audible digs on this Keep-safe USB path tip-complete. **ASK JON** before
+  alternate / waive / park. Never force-list. Evidence
+  `evidence/catalog-gate-honesty-mop291-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-24 (MOP-162)
 
 - Tip-docs honesty: after #130/#131, **8/9** peers audibleProven; #9 PROB

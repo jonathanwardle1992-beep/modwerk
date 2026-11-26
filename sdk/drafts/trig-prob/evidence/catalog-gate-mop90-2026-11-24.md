@@ -1,5 +1,10 @@
 ﻿# Catalog gate — MOP-90 (honest furtherance, no twin)
 
+**Superseded for schedule:** MOP-160 dig exhausted the tip “next fixture”
+lever (dead-end honestNull). Catalog **SHUT** remains **current** — see
+[catalog-gate-honesty-mop291-2026-11-26.md](catalog-gate-honesty-mop291-2026-11-26.md).
+Historical dig-time “next = …” rows below are not a current USB schedule.
+
 Host tip: `dcb2465a3` (main after #60 / MOP-87). Docs-only; **no** twin boot,
 **no** Accept, **no** lifecycle, **no** `sdk/catalog.json` force-list.
 

@@ -655,7 +655,12 @@ needed) — after SPOS
 [MOP-151 handoff](OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151) →
 [MOP-134 PROB trial](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
 (**MOP-143** stick-abort honesty from mop91/mop98; Keep-safe Undo + ASK JON
-PC; no invented audible claims).
+PC; no invented audible claims). Historical: USB dig
+[MOP-160](OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-prob-undo-ran-mop-160)
+dead-end; current tip honesty
+[MOP-291](OCTATRACK_LFO_PMTR_EXTENSION.md#trig-prob-catalog-gate-honesty-mop-291)
+— catalog **SHUT** still current; tip audible digs exhausted; ASK JON;
+no force-list.
 MOP-70: dest
 resolve must reload frame-builder MACSR (`0x20`) and ACC1/ACC2 clamp
 constants after any C call; take track from a4 (LFO state at `0x80004858`),

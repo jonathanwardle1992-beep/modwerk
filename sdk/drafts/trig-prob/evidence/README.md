@@ -24,7 +24,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `catalog-gate-mop86-2026-11-24.md` | MOP-86: honest catalog furtherance — pin still forbidden after STATIC miss; next = drop-counter preflight on exact candidate before WAV (warn Screen Off soft on twin) |
 | `usb-audible-mop87-2026-11-24.md` | MOP-87: FLEX drop-preflight **passed** (+14239→0); WAV peaks identical; non-`RECORDING1` assign did not stick — audible **not** proven |
 | `static-drop-mop88-2026-11-24.md` | MOP-88: tip diagnosis — STATIC drops+0 at 00% means T1 never entered `tp_trig` (not a roll/toast bug); next = per-track hit histogram / stuck non-`RECORDING1` |
-| `catalog-gate-mop90-2026-11-24.md` | MOP-90: honest catalog furtherance after mop87; next = stuck non-`RECORDING1` / STATIC drop diagnosis / PHAS bias |
+| `catalog-gate-mop90-2026-11-24.md` | MOP-90: honest catalog furtherance after mop87; next = stuck non-`RECORDING1` / STATIC drop diagnosis / PHAS bias — **schedule superseded** by mop160 dig; see mop291 honesty |
+| `catalog-gate-honesty-mop291-2026-11-26.md` | MOP-291: catalog-gate honesty after mop160 dead-end — SHUT still current; tip audible digs exhausted; ASK JON; no force-list |
 | `protocol-mop91-stuck-sample-2026-11-24.md` | MOP-91: tip-only protocol prep — Keep tip24 → stuck non-`RECORDING1` SRC check → drop preflight → WAV; elevated by MOP-111 / MOP-114 |
 | `usb-audible-mop98-2026-11-24.md` | MOP-98: Undo twin — STATIC assign stuck `key gabout`; FLEX select reset to `RECORDING1`; stick abort; drop/WAV skipped — audible **not** proven |
 | `tp-trig-histogram-plan-mop97-2026-11-24.md` | MOP-97: tip-only Undo recipe — private `tp_hits_t[8]` from `d1&7` @ `wordsPtr+28`; STATIC @00% expect T1≈0; FLEX expect T1≈`Δdrops`; no twin / catalog; elevated by MOP-111 |
@@ -34,15 +35,15 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 | `usb-audible-mop160-dig-2026-11-24.md` | MOP-160 dig: five fixtures exhaust; gate pass all; USB peaks never move; RECORDING1 stick fail — **dead end** for audible on this path |
 | `media/` | Twin/unit panel PNGs + mop52 SETUP/DEP stills |
 
-Post-SPOS handoff (tip-only): after SPOS peeks/WAV + Undo `[]` + Jon PC,
-next USB is #9 PROB —
+Post-SPOS handoff (tip-only; **historical**): after SPOS peeks/WAV + Undo
+`[]` + Jon PC, next USB was #9 PROB —
 [MOP-151](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#post-spos-handoff-to-queue-9-prob-mop-151).
-Executable next-USB trial sheet after the SPOS tip (hub, tip-only; mop110 /
-#78 prior queue tip; alone dest **30** OK):
-[MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
-(**MOP-143** strengthen) — mop111 peeks + histogram + stuck-sample + mop98
-abort honesty + WAV plan; Keep-safe Undo + ASK JON PC; no USB / Accept /
-catalog force-list in that tip; do not re-run mop98.
+Trial sheet [MOP-134](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-undo-trial-prob-after-spos-tip-mop-134)
+(**MOP-143**) ran as [MOP-160](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#queue-9-prob-undo-ran-mop-160)
+— dig **dead-end honestNull**. Current tip honesty
+[MOP-291](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#trig-prob-catalog-gate-honesty-mop-291):
+catalog **SHUT** still current; tip audible digs exhausted; **ASK JON**
+(alternate / waive / park); no force-list.
 
 Catalogue still needs a **fixture where USB energy moves with PROB** (MAIN or
 isolated track), a filled `tests.qualification`, and publication OT UI.
