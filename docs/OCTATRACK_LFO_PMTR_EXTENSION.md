@@ -3125,6 +3125,35 @@ Leave: Undo `[]`; twin on RAM → **ASK JON PC** + **ASK JON unmute/MAIN**
 insufficient alone). Evidence:
 [`usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md).
 
+Next dens USB after Jon MAIN unmute signal:
+[MOP-312](#spos-dens-after-jon-main-unmute-loud-proof-usb-open-mop-312).
+
+### SPOS dens after Jon MAIN unmute loud-proof USB Open (MOP-312)
+
+Keep-safe Undo dens after Jon MAIN unmute done / unit free, then
+[MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309) unmute
+recipe tip-side +
+[mop285](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-protocol-mop285-2026-11-26.md)
+loud-proof. Twin `cdfb0c2755afedfd…` (booted from tip Keep `eb667962…`;
+dig-start Keep tip active — twin not on RAM until tip boot). Inventory
+Play Modes + SEQ POS. **No Accept. No dens Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dig-start twin | Keep tip active → twin **not** on RAM; tip booted twin |
+| Jon MAIN unmute signal | received (unit free) |
+| mop309 unmute tip-side | mute=`254` (T1 bit0 clear; no toggle); solo=`0`; fader A; LEVEL up |
+| Loud-proof peak | **FAIL** (densS0=**0**; peakS0 ≈ **8.3e-7** noise; MAIN/HOT same) |
+| densA/B/C | **null / null / null** (skipped) |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| dens / Accept | **parked** / **none** |
+| dens Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC** + **ASK JON unmute/MAIN on
+twin** (Jon MAIN unmute on Keep tip may not survive twin RAM boot; tip
+pad+LEVEL+fader still insufficient alone). Evidence:
+[`usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
