@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-271): Seq Pos Keep-safe Undo dens with mop270 asymmetric
+  TRIG1-only silent-end — empty-end preflight ok; STOPPED `sp_ui_shown[0]`
+  stick 0 then 15 PASS; dens A/B/C **Open/null** (0/0/0). **Latch-only**
+  ratchet fallback stamped; peer LFO tip dig unblocked via latch-only
+  (dens playhead not Proven). No Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-dens-asymmetric-open-mop271-2026-11-26.md`.
+
 - Fix (MOP-274): `npm run device -- serve` accepts `MODWERK_DEV_SOCKET` as a
   TCP port (digits), matching `--socket` / `--share`, so Windows Node is not
   stuck on Unix-path `listen EACCES`. `device-send.py`, `octatrack-measure.py`

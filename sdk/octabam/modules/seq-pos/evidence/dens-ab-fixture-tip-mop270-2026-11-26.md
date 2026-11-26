@@ -103,21 +103,17 @@ above and densA=B=C still (or B≈C with empty step 15 confirmed), stamp:
 > arm/words path. Peer LFO ratchet/reverse/stage gates on **latch/toast +
 > peer LFO plan**, not dens A/B.
 
-Until that verified null (or a dens PASS), preference stays: ratchet
-**blocked** until dens separates. This tip does **not** waive dens or
-unblock ratchet by itself. Tip-gate matrix while dens USB pending:
+mop271 stamped that verified-null fallback. Tip-gate matrix:
 [`peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).
 
-## Next USB protocol (Keep-safe Undo only — later worker)
+## USB outcome (MOP-271)
 
-**No USB this tip pass.** When the unit is free:
-
-1. ASK JON PC if twin still on RAM. Confirm tip24 Keep.
-2. Twin tip remapper + tip dual (Play Modes + SEQ POS latch package).
-3. Engineer asymmetric TRIG1-only empty 2–16; run empty-end preflight.
-4. STOPPED toast 0/127 + `sp_ui_shown` stick (sanity).
-5. PLAY dens A/B/C with gates above.
-6. Undo → `[]`. ASK JON PC. No Accept. No catalog invent.
+Consumed by Keep-safe Undo dens USB
+[`usb-dens-asymmetric-open-mop271-2026-11-26.md`](usb-dens-asymmetric-open-mop271-2026-11-26.md):
+empty-end preflight **ok**; STOPPED `sp_ui_shown` stick 0 then 15
+**PASS**; dens A/B/C **null** (0/0/0) → **Open → dens cannot isolate**;
+**latch-only** ratchet fallback **stamped**. Peer LFO tip dig unblocked
+via latch-only — dens playhead motion still **not** Proven.
 
 ### Outcome classes
 
@@ -125,17 +121,15 @@ unblock ratchet by itself. Tip-gate matrix while dens USB pending:
 | --- | --- | --- |
 | Empty-end preflight fails | **Open (fixture)** | Re-engineer grid; do not park dens |
 | dens gates pass | dens playhead **Proven** (USB claim) | Peer LFO ratchet unblocked for dens gate |
-| Empty verified + dens still null | **Open → dens cannot isolate** | Latch-only ratchet gate + peer LFO plan |
+| Empty verified + dens still null | **Open → dens cannot isolate** | Latch-only ratchet gate + peer LFO plan — **mop271** |
 | Toast / `sp_ui_shown` / remapper fail | **Open (infra)** | Fix latch/toast first |
 
 ## What this tip does **not** claim
 
 - No dens Proven invent; no Accept; no catalog invent.
-- No USB this pass.
 - Does not reopen jump-colour (still Unproven/waived mop243).
 - Does not treat stock PLAYHEAD / `0x800065b5` as remapped UI.
-- Does not unblock peer LFO ratchet until dens PASS **or** owner accepts
-  the latch-only fallback after verified dens null.
+- mop271 stamped latch-only; dens PASS was **not** met.
 
 ## Cross links
 

@@ -2546,57 +2546,76 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS dens asymmetric fixture USB Open (MOP-271)
+
+Keep-safe Undo dens after [MOP-270](#spos-dens-ab-fixture-tip-mop-270)
+asymmetric recipe + TEMPO/SPOS `device:price` (cpuPrice 0). Twin
+`cdfb0c27…`; TRIG1-only empty 2–16; empty-end preflight **ok**; STOPPED
+`sp_ui_shown[0]` stick 0 then 15 **PASS**; dens A/B/C **Open/null**
+(0/0/0). **Latch-only** ratchet fallback **stamped**. dens playhead
+motion **not** Proven. Peer TEMPO/TSPD → SPOS ratchet tip dig
+**unblocked** via latch-only (not dens Proven). Undo `[]`. **ASK JON
+power-cycle.** No Accept. Catalog already **PINNED**. Evidence:
+[`usb-dens-asymmetric-open-mop271-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-asymmetric-open-mop271-2026-11-26.md).
+
+| Gate | Status after mop271 |
+| --- | --- |
+| Empty-end preflight | **ok** (densS0=densS15=0; nearSilent) |
+| `sp_ui_shown` stick 0 then 15 | **PASS** |
+| dens A/B/C | **Open / null** (0/0/0) |
+| Latch-only ratchet fallback | **Stamped** |
+| dens Proven / Accept | **No** / **none** |
+| Peer LFO ratchet tip dig | **Unblocked** via latch-only |
+
 ### SPOS peer LFO ratchet tip gates (MOP-275)
 
-Tip-docs only while dens USB parked (mop271; unit may be off). Honest
-gate matrix after [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268)
-latch **PASS**, [MOP-269](#spos-dens-ab-reopen-mop-269) dens Open (old
-fixture), [MOP-270](#spos-dens-ab-fixture-tip-mop-270) asymmetric dens
-recipe tip. **Intended SPOS:** step-addressable (1–16 / path to 64) for
-peer LFO **ratchet / reverse / stage**; TEMPO/TSPD own tempo vs track
-speed — SPOS tip does not. Stock PLAYHEAD / `0x800065b5` still **march**
-by design (not a PASS metric). **Unblock peer TEMPO/TSPD → SPOS ratchet
-tip dig only when:** (1) dens USB PASS on mop270 fixture, **or** (2)
-mop270 latch-only fallback after verified-empty dens null. Until then
-ratchet tip dig stays **blocked**. Do **not** invent dens PASS; do
-**not** claim ratchet proven. No USB / Accept this tip. Catalog already
-**PINNED**. Evidence:
+Tip-docs after [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268) latch
+**PASS**, [MOP-269](#spos-dens-ab-reopen-mop-269) dens Open (old fixture),
+[MOP-270](#spos-dens-ab-fixture-tip-mop-270) asymmetric dens recipe tip,
+and [MOP-271](#spos-dens-asymmetric-fixture-usb-open-mop-271) dens USB
+**Open → latch-only**. **Intended SPOS:** step-addressable (1–16 / path
+to 64) for peer LFO **ratchet / reverse / stage**; TEMPO/TSPD own tempo
+vs track speed — SPOS tip does not. Stock PLAYHEAD / `0x800065b5` still
+**march** by design (not a PASS metric). Peer TEMPO/TSPD → SPOS ratchet
+tip dig **unblocked** via mop271 latch-only stamp. Do **not** invent dens
+PASS; do **not** claim ratchet proven. Catalog already **PINNED**.
+Evidence:
 [`peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).
 
-| Gate | Status after mop275 |
+| Gate | Status after mop275 (+ mop271) |
 | --- | --- |
 | mop268 `sp_ui_shown` latch | **PASS** (done) |
 | mop269 dens (old fixture) | **Open / null** |
 | mop270 dens fixture tip | **Landed** |
-| mop271 dens USB | **Pending / PARKED** (no invent PASS) |
-| Latch-only ratchet fallback | **Not stamped** (needs verified-empty USB null) |
-| Peer TEMPO/TSPD → SPOS ratchet tip dig | **Blocked** |
+| mop271 dens USB | **Open → latch-only** (densNull 0/0/0) |
+| Latch-only ratchet fallback | **Stamped** (mop271) |
+| Peer TEMPO/TSPD → SPOS ratchet tip dig | **Unblocked** via latch-only |
 | Stock PLAYHEAD march | **Expected** (not a fail) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
 ### SPOS dens A/B fixture tip (MOP-270)
 
-Tip-docs only after [MOP-269](#spos-dens-ab-reopen-mop-269) dens null with
+Tip-docs after [MOP-269](#spos-dens-ab-reopen-mop-269) dens null with
 latch PASS. **Finding:** mop258/269 TRIG1+TRIG16 loud fixtures cannot
 separate dens B vs C (both parked ends re-fire every tick); LEVEL mute
 did not sparsify densA. UI remapper (`sp_ui_shown` / toast) ≠ audible
 onset dens. **Smallest fixture:** asymmetric silent-end — TRIG1 only;
 steps 2–16 **empty** (not LEVEL↓); pass densB ≥ 3× densA **and** densB ≥
-3× densC (or C silent) after stock empty-end preflight. **Latch-only
-ratchet fallback** only after one verified-empty USB still nulls dens —
-gate peer LFO ratchet on latch/toast + peer LFO plan then; until that,
-ratchet stays blocked pending dens PASS. No USB / Accept this tip.
-Catalog already **PINNED**. Peer ratchet tip-gate matrix →
+3× densC (or C silent) after stock empty-end preflight. **Consumed by
+[MOP-271](#spos-dens-asymmetric-fixture-usb-open-mop-271)** — verified
+empty + dens null → latch-only stamped. Catalog already **PINNED**. Peer
+ratchet tip-gate matrix →
 [MOP-275](#spos-peer-lfo-ratchet-tip-gates-mop-275). Evidence:
 [`dens-ab-fixture-tip-mop270-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-ab-fixture-tip-mop270-2026-11-26.md).
 
-| Gate | Status after mop270 |
+| Gate | Status after mop270 (+ mop271) |
 | --- | --- |
 | Why dens null under remap | Fixture class (both ends loud / empty-end unverified) |
 | Separable dens recipe | **Landed** (tip — asymmetric silent-end) |
-| dens Proven / USB this tip | **No** / **none** |
-| Latch-only ratchet | Fallback after verified dens null only |
-| Peer LFO ratchet / Accept | Still **blocked** pending dens PASS or fallback / none |
+| dens USB (mop271) | **Open → latch-only** (null 0/0/0) |
+| dens Proven | **No** |
+| Latch-only ratchet | **Stamped** (mop271) |
+| Peer LFO ratchet / Accept | Tip dig **unblocked** via latch-only / none |
 
 ### SPOS dens A/B reopen (MOP-269)
 

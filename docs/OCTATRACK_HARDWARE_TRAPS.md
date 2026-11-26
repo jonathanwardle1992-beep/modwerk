@@ -590,11 +590,13 @@ grow `sp_len`);
 dens reopen Open/null (5.5/s A=B=C) with latch reconfirmed;
 [MOP-270](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-ab-fixture-tip-mop-270)
 tip dens fixture — mop258/269 both-ends-loud cannot separate dens B vs C;
-asymmetric silent-end recipe; latch-only ratchet fallback only after
-verified dens null; dens USB still pending (mop271 parked);
+asymmetric silent-end recipe;
+[MOP-271](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-asymmetric-fixture-usb-open-mop-271)
+Keep-safe Undo dens Open/null (0/0/0) after empty-end ok; latch-only
+stamped; dens playhead not Proven;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
-peer LFO ratchet tip-gate matrix — latch PASS done; ratchet tip dig
-blocked until dens PASS or latch-only fallback; stock PLAYHEAD march
+peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
+(mop271); tip dig unblocked via latch-only; stock PLAYHEAD march
 expected; no dens/ratchet Proven invent.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
