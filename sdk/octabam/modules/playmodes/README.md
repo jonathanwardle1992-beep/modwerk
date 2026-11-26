@@ -15,7 +15,10 @@ of Detouring the tick audio-step site; see [TESTING.md](TESTING.md).
 Published standalone **0.1.1** `.mwrm` still Detours (`lagsBehind`) —
 upstream #2271 tip/USB coexistence uses machine-ports until an
 owner-approved published-mwrm rebuild; tip dig
-[mop280](../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md).
+[mop280](../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md);
+leftover checklist
+[mop290](evidence/published-mwrm-leftover-checklist-mop290-2026-11-26.md)
+(stop for Jon authorize).
 
 ![Play Modes thumbnail: normal, reversed, pingpong and shuffle playhead paths over 16 steps](presentation/thumbnail.svg)
 

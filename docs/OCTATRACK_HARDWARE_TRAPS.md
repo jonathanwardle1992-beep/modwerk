@@ -645,7 +645,10 @@ deferred; no dens/ratchet Proven invent;
 Play Modes published standalone `.mwrm` follow-up after #2271 —
 machine-ports tip/USB coexist; published 0.1.1 still Detours
 (`lagsBehind`); owner-approved `runtime.json` + recipe rebuild Open; no
-USB/Accept/upstream merge.
+USB/Accept/upstream merge;
+[MOP-290](OCTATRACK_LFO_PMTR_EXTENSION.md#play-modes-published-mwrm-leftover-checklist-mop-290)
+published `.mwrm` leftover checklist (authorize → recipe → drop
+`lagsBehind`) — stop for Jon; no USB/Accept/Proven invent.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

@@ -22,6 +22,17 @@ merge in the mop280 tip dig. Hub:
 Evidence:
 [`../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md`](../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md).
 
+### MOP-290 published `.mwrm` leftover checklist (pointer)
+
+Tip-docs leftover checklist after mop280: authorize → approval refresh →
+standalone recipe including `runtime.json` → packages row drop
+`lagsBehind` → refuse Detour on site-owning base → qualify published
+image. **ASK JON** before any rebuild. No USB/Accept/Proven invent /
+upstream merge this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#play-modes-published-mwrm-leftover-checklist-mop-290).
+Evidence:
+[`evidence/published-mwrm-leftover-checklist-mop290-2026-11-26.md`](evidence/published-mwrm-leftover-checklist-mop290-2026-11-26.md).
+
 ## 0.2.1: the audio-step event (MOP-188, 24 November 2026)
 
 - **Native builds unchanged.** `hooks.s` / `playmodes.s` assembled without
