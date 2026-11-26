@@ -592,17 +592,18 @@ SWING / TSPD / SLIC / TLEN / TSTR / RST / PHAS / SPOS Keep-safe Undo
 — toast LCD OK, T1 words stuck `4000`, WAV peaks null → **audibleProven
 false** (**not** 9/9); **TEMPO** (index 39, outside the nine) has USB smoke
 PASS + static cycles **624** + qual hooks + audible/Keep protocol tips —
-**audibleProven** on Keep-safe Undo ([mop252](../sdk/drafts/tempo-lfo/evidence/usb-audible-mop252-2026-11-25.md)
+**audibleProven** on Keep-safe Undo ([mop252](../sdk/octabam/modules/tempo-lfo/evidence/usb-audible-mop252-2026-11-25.md)
 onset Δ +764), Keep Accept inventory **PASS**
-([mop253](../sdk/drafts/tempo-lfo/evidence/usb-hw-mop253-keep-2026-11-25.md)),
-and reboot persistence **PASS**
-([mop254](../sdk/drafts/tempo-lfo/evidence/usb-hw-mop254-reboot-2026-11-25.md)) —
-still not catalogued (measured/qual Open); never use `device lifecycle`
-accident paths;
-every TEMPO catalog pin stays **SHUT** — coexist dial-max for dest 31–39,
+([mop253](../sdk/octabam/modules/tempo-lfo/evidence/usb-hw-mop253-keep-2026-11-25.md)),
+reboot persistence **PASS**
+([mop254](../sdk/octabam/modules/tempo-lfo/evidence/usb-hw-mop254-reboot-2026-11-25.md)),
+measured **624** ([mop255](../sdk/octabam/modules/tempo-lfo/evidence/otemu-cycles-mop255-2026-11-25.md)),
+and first catalog release **PINNED**
+([mop257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md))
+with `tests.qualification` placed under Jon owner review (G). Never use
+`device lifecycle` accident paths; coexist dial-max for dest 31–39,
 Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under empty twin
-inventory all still apply. Do **not** force-list `sdk/catalog.json` for
-TEMPO. See
+inventory still apply. See
 [Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113)
 and
 [Tempo LFO audible and Keep tip (MOP-250)](OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-audible-and-keep-tip-mop-250).

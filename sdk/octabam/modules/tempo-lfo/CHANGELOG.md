@@ -6,7 +6,7 @@ listed in `sdk/catalog.json`.
 
 ## 0.1.0-experimental — tip scaffold 2026-11-25 (MOP-204)
 
-- New parked draft `sdk/drafts/tempo-lfo/`: LFO PMTR **TEMPO** index **39**,
+- New parked draft `sdk/octabam/modules/tempo-lfo/`: LFO PMTR **TEMPO** index **39**,
   contribute `tm_lfo_pmtr` (order 100), `after_store` → `tm_on_store`
   publishes stock `PROJECT_BPM24` (`0x8000181c`, 30–300 BPM).
 - Does not own track speed (TSPD) and does not claim SPOS / Play Modes

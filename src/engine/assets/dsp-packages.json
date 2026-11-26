@@ -2,7 +2,7 @@
   "schema": 1,
   "revision": "b8deefc88b2c3e5f3c6158e364eb741df1924e1d",
   "license": "/licenses/octabam.txt",
-  "sourceCommit": "c43d2b8b7ddc6e804e541fc5b1a5d83f851ec0dd",
+  "sourceCommit": "7eeca41366a5a0bc26135bf02e05da1540982bb3",
   "moduleVersions": {
     "spectrum": "0.1.1-experimental",
     "modulation": "0.1.1-experimental",
@@ -33,7 +33,8 @@
     "quantize-live-rec-toggle": "0.1.0-experimental",
     "apply-scene": "0.1.0-experimental",
     "micro-timing": "0.1.0-experimental",
-    "seq-pos": "0.1.0-experimental"
+    "seq-pos": "0.1.0-experimental",
+    "tempo-lfo": "0.1.0-experimental"
   },
   "packages": [
     {

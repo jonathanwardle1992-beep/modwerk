@@ -208,7 +208,7 @@
       "sha256": "ccffbf72d45358bde585760b9230c668bf38ebf412ab23efc73732cf96024dca"
     }
   ],
-  "sourceCommit": "c43d2b8b7ddc6e804e541fc5b1a5d83f851ec0dd",
+  "sourceCommit": "7eeca41366a5a0bc26135bf02e05da1540982bb3",
   "moduleVersions": {
     "spectrum": "0.1.1-experimental",
     "modulation": "0.1.1-experimental",
@@ -239,6 +239,7 @@
     "quantize-live-rec-toggle": "0.1.0-experimental",
     "apply-scene": "0.1.0-experimental",
     "micro-timing": "0.1.0-experimental",
-    "seq-pos": "0.1.0-experimental"
+    "seq-pos": "0.1.0-experimental",
+    "tempo-lfo": "0.1.0-experimental"
   }
 }

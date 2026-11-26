@@ -151,6 +151,11 @@
       "id": "seq-pos",
       "version": "0.1.0-experimental",
       "addedAt": "2026-11-25T20:40:00Z"
+    },
+    {
+      "id": "tempo-lfo",
+      "version": "0.1.0-experimental",
+      "addedAt": "2026-11-25T23:35:00Z"
     }
   ]
 }

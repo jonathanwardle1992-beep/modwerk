@@ -1,0 +1,88 @@
+{
+  "moduleVersion": "0.1.0-experimental",
+  "sourceSha256": "e1c385916cd849cf17d0be1e537f81c34c5036c73bc10925bcf658e767cc9438",
+  "imageSha256": "643b46c3e1b694b4c8d290d240762a1f415005e059f986a3ba790be8326c893c",
+  "cycles": [
+    {
+      "processor": "coldfire",
+      "worstCase": 624,
+      "maxConfiguration": 624,
+      "maxInstances": 1,
+      "budget": 4790,
+      "unit": "cycles/event",
+      "method": "emulator",
+      "conditions": {
+        "parameterExtremes": "High byte 0 / 64 / 127 on tm_bpm_w[0]; out-of-range after_store pointer (tm_bpm_w-2) early exit. MOP-255 ot_emu PC-watch: high0/64/127 authored 39 → 624 cycles (matches static); OOR authored 9 → 144. PROJECT_BPM24 clamps cited from map only.",
+        "parameterModulation": "LFO DEP / WAVE / MULT / TRIG into TEMPO; p-locks and scenes that move DEP; MIDI CC unused this place — justified unused.",
+        "modeSwitching": "Undo leave [] (mop252); Keep Accept + reboot (mop253/254). Part / PMTR away / DEP=0 cited as prior smoke, not separate qual stress.",
+        "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop255 stress 62 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). cfmeter load stock/module longest 287.8/287.8 µs under matched flood (TEMPO store-driven; no measurable frame-ISR delta).",
+        "inputConditions": "ot_emu card-backed project; DRAM trampoline into tm_on_store; mop252 audible WAV A/B onset Δ +764. Emulator instruction counts ≠ chip wall-clock. Budget 4790 = 10% of 362.8 µs frame @ 132 MHz (peer cite; owner-reviewed at place)."
+      },
+      "report": "TESTING.md"
+    }
+  ],
+  "memory": {
+    "regions": [
+      {
+        "name": "cpu-ram tm_bpm_w[8] + tm_dirty[8] (.bss authored 24 B)",
+        "space": "cpu-ram",
+        "words": 12,
+        "wordBits": 16,
+        "bytes": 24,
+        "scope": "shared"
+      }
+    ],
+    "perInstanceBytes": 0,
+    "sharedBytes": 24,
+    "maxInstances": 1,
+    "totalBytes": 24,
+    "conditions": "Authored .bss 16+8=24 bytes from unit.s — source-visible (MOP-257 place). Keep USB package 643b46c3… / 724 B cited as package identity only — flash/code size remains unmeasured on tip (no flash region tip-wired). No DSP.",
+    "report": "TESTING.md"
+  },
+  "hardware": {
+    "status": "reported",
+    "model": "MKII",
+    "testedOn": "2026-11-25",
+    "tester": "jonathanwardle1992-beep",
+    "project": {
+      "name": "Keep tip24 package / mop255 ot_emu floods (local)",
+      "sha256": "643b46c3e1b694b4c8d290d240762a1f415005e059f986a3ba790be8326c893c",
+      "recipe": "Cite mop205/252/253/254/255. Functional object is in tests.qualification.hardware."
+    },
+    "durationMinutes": null,
+    "audioTracks": 8,
+    "midiTracks": null,
+    "conditions": {
+      "parameterExtremes": "High byte 0 / 64 / 127 on tm_bpm_w[0]; out-of-range after_store pointer (tm_bpm_w-2) early exit. MOP-255 ot_emu PC-watch: high0/64/127 authored 39 → 624 cycles (matches static); OOR authored 9 → 144. PROJECT_BPM24 clamps cited from map only.",
+      "parameterModulation": "LFO DEP / WAVE / MULT / TRIG into TEMPO; p-locks and scenes that move DEP; MIDI CC unused this place — justified unused.",
+      "modeSwitching": "Undo leave [] (mop252); Keep Accept + reboot (mop253/254). Part / PMTR away / DEP=0 cited as prior smoke, not separate qual stress.",
+      "maxLoad": "Emulator flood ~3000 three-byte/s + clock 240 BPM; mop255 stress 62 s REACHED (170887 frames; hangs 0; dropped 0; no Part callAsMain). cfmeter load stock/module longest 287.8/287.8 µs under matched flood (TEMPO store-driven; no measurable frame-ISR delta).",
+      "inputConditions": "ot_emu card-backed project; DRAM trampoline into tm_on_store; mop252 audible WAV A/B onset Δ +764. Emulator instruction counts ≠ chip wall-clock. Budget 4790 = 10% of 362.8 µs frame @ 132 MHz (peer cite; owner-reviewed at place)."
+    },
+    "checks": {
+      "audioContinuity": "passed",
+      "transport": "passed",
+      "controls": "passed",
+      "memoryIntegrity": "passed",
+      "recovery": "passed"
+    },
+    "report": "TESTING.md",
+    "maxInstances": 1
+  },
+  "documentation": {
+    "tutorial": {
+      "title": "Quick tutorial",
+      "steps": [
+        "Include Tempo LFO in a build; set a known project tempo (for example 120 BPM) on an audio track with a clear rhythm.",
+        "Hold FUNC+LFO; set PMTR=TEMPO, raise DEP, pick WAVE/TRIG; press PLAY and watch project BPM move.",
+        "Set DEP to 0 or change PMTR away from TEMPO; re-edit with the TEMPO key."
+      ]
+    },
+    "screenshots": [
+      "media/ot-setup-pmtr-tempo.png",
+      "media/ot-pmtr-tempo.png",
+      "media/ot-lfo-page-tempo.png"
+    ],
+    "screenshotStyle": "black-and-white"
+  }
+}
