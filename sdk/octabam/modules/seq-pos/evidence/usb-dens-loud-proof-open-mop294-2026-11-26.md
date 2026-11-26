@@ -36,6 +36,8 @@ Not invent dens PASS. Not invent 0/0/0 after false empty-end.
 - Latch PASS same session → remapper not blamed.
 - mop283 Flex loud-proof peak ≥ ~0.01 not cleared tip-side / this USB —
   **ASK JON** loud Flex sample on card/project, mixer/main, USB capture bus.
+  Tip recipe after mop302 dens park:
+  [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md).
 - dens playhead **not** Proven. Peer ratchet session separate
   ([mop294 ratchet](usb-peer-ratchet-open-mop294-2026-11-26.md)).
 
@@ -44,4 +46,5 @@ Not invent dens PASS. Not invent 0/0/0 after false empty-end.
 - Private: `Projects/modwerk-builds/mop294-spos-usb-resume/dens-publish/`
 - Store media: project store `media/mop294-spos-dens-loud-proof/`
 - Protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
+- Sample/mixer tip: [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)
 - Prior dens Open: [`usb-dens-audible-body-open-mop282-2026-11-26.md`](usb-dens-audible-body-open-mop282-2026-11-26.md)

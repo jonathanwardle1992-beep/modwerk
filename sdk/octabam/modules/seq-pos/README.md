@@ -83,11 +83,17 @@ stage Open; overall **Open** (not Proven);
 [mop301](evidence/publishability-gates-hub-mop301-2026-11-26.md) hub tip
 closeout — reverse A PASS + TEMPO dial PROB PASS; dens parked; overall
 still Open; tip-named next USB = same-set dial-39 closeout;
+[mop302](evidence/usb-dial39-closeout-open-mop302-2026-11-26.md) dial-39
+same-set closeout USB — stage/ratchet/isolation **PASS**; reverse A
+**Open** this dig; overall **Open** (not Proven); dens parked;
 [mop294 dens](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md)
 optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
-PASS). Stock PLAYHEAD marches by design; judge remapped UI via
-`sp_ui_shown` / toast. Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
-**landed** under latch-only
+PASS);
+[mop303](evidence/dens-sample-mixer-recipe-tip-mop303-2026-11-26.md) tip
+— ASK JON Flex sample/mixer peak ≥ ~0.01 before dens Undo; dens stays
+**parked** until that clears; no dens Proven invent. Stock PLAYHEAD
+marches by design; judge remapped UI via `sp_ui_shown` / toast. Peer
+TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
 gate matrix
 [mop275](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md)) —

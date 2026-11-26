@@ -65,6 +65,9 @@ PASS after a false empty-end (mop271/281/282).
 - Twin on RAM → **ASK JON power-cycle**.
 - Loud-proof peak fail after Flex+AMP → **ASK JON** (sample on
   card/project, mixer/main, USB capture bus). Tip cannot invent those.
+  Concrete checklist:
+  [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)
+  (after mop294 FAIL + mop302 dens park).
 - dens Proven only if H passes — still no Accept invent.
 
 ## What this tip does **not** claim
@@ -84,3 +87,4 @@ PASS after a false empty-end (mop271/281/282).
 - Docs hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-undo-protocol-mop-285)
 - Peer ratchet Undo (separate): [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)
 - Resume order: [`usb-resume-order-tip-mop287-2026-11-26.md`](usb-resume-order-tip-mop287-2026-11-26.md)
+- Sample/mixer recipe tip: [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)

@@ -43,6 +43,9 @@ Stage stick: modeB=0 / modeC=15; share 1.0; lenT1=16; steps 0 then 15.
 - mop296 TEMPO dial clamp PASS and mop298/300 reverse A PASS remain prior
   slices; this dig is the dial-39 inventory named by mop301.
 - dens **parked**. Stock PLAYHEAD / `0x800065b5` ignored as PASS metric.
+- dens park tip after this dig:
+  [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)
+  (mop294 loud-proof FAIL → ASK JON sample/mixer; no dens invent).
 - No Accept / lifecycle / upstream first-release.
 
 ## Artifacts
@@ -51,3 +54,4 @@ Stage stick: modeB=0 / modeC=15; share 1.0; lenT1=16; steps 0 then 15.
 - Store media: project store `media/mop302-spos-dial39-closeout/`
 - Protocol: [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)
 - Tip hub: [`publishability-gates-hub-mop301-2026-11-26.md`](publishability-gates-hub-mop301-2026-11-26.md)
+- Dens sample/mixer tip: [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)

@@ -638,6 +638,15 @@ Keep-safe USB resume on unit — ratchet overall Open (stage/ratchet PASS;
 reverse Open; TEMPO isolation Open at dial-max 37; TSPD isolation PASS);
 dens optional Open (hard-gate FAIL; dens null/null/null; latch PASS);
 Undo `[]`; ASK JON PC + sample; no Accept / Proven invent;
+[MOP-302](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dial-39-same-set-closeout-usb-open-mop-302)
+Keep-safe dial-39 same-set closeout — stage/ratchet/isolation PASS;
+reverse A Open this dig; overall Open; dens parked; Undo `[]`; ASK JON
+PC; no Accept / Proven invent;
+[MOP-303](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-sample-mixer-recipe-tip-mop-303)
+tip dens sample/mixer recipe after mop302 dens park + mop294 loud-proof
+FAIL — ASK JON Flex + audible sample + mixer/MAIN peak ≥ ~0.01 before
+mop285 dens Undo; dens stays parked; latch-only stands; no USB/Accept /
+dens Proven invent;
 [MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
 tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
 LED gap stands; catalog PINNED; no Proven invent;
