@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-300 reverse re-arm USB dig
+
+Keep-safe Undo on DESKTOP-JH92J0W after mop298 + mop299 (#266). Prefer A
+`invert-zero-then-func-raise` (LFO high-down; not `sp_map` invert). Reverse
+A **PASS** (highUnique **34**; reverseish; desc 40/asc 28). B reverseish
+this run (failure-mode recipe; tip still prefers A); C/D frozen@64. Stage
+**Open** (stick failed). TSPD isolation **PASS**; TEMPO isolation **Open**
+(dial-max 37; mop296 PROB stands). Overall **Open** (not Proven). dens
+parked. Undo `[]`; ASK JON PC; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-reverse-rearm-usb-dig-mop-300).
+Evidence:
+[`evidence/usb-reverse-rearm-open-mop300-2026-11-26.md`](evidence/usb-reverse-rearm-open-mop300-2026-11-26.md).
+
 ### MOP-299 reverse / invert remapper tip
 
 Tip-docs only. After mop297 (`sp_map` monotonic; no invert) + mop298 USB
