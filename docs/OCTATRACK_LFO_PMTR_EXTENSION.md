@@ -2621,6 +2621,8 @@ len-pin dens. Latch-only stamp **stands**. dens playhead **not** Proven
 — do **not** invent dens PASS. ASK JON if loud-proof fails. No
 USB/Accept this tip. Catalog already **PINNED**. Evidence:
 [`dens-loud-proof-tip-mop283-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-tip-mop283-2026-11-26.md).
+Publishability hub sync:
+[MOP-284](#spos-publishability-gates-after-latch-only-mop-284).
 
 | Gate | Status after mop283 |
 | --- | --- |
@@ -2629,6 +2631,28 @@ USB/Accept this tip. Catalog already **PINNED**. Evidence:
 | dens playhead Proven | **No** |
 | Loud-proof → sparsify recipe | **Landed** (tip; USB deferred) |
 | dens / Accept | **No** / **none** |
+
+### SPOS publishability gates after latch-only (MOP-284)
+
+Tip hub after [MOP-260](#spos-playhead-remapper-firmware-gap-mop-260)
+park, latch PASS, mop271 latch-only, mop278 peer tip dig, mop282 dens
+Open, [MOP-283](#spos-dens-loud-proof-tip-mop-283) loud-proof tip.
+mop260 “dens parked / ratchet blocked” **superseded for tip digs** —
+dens optional under loud-proof; peer TEMPO/TSPD → SPOS ratchet tip dig
+via **latch-only** (not dens Proven). LED/stock PLAYHEAD firmware gap
+**stands**. Catalog already **PINNED**. dens/ratchet Proven **not**
+claimed. No USB/Accept. Evidence:
+[`publishability-gates-hub-mop284-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop284-2026-11-26.md).
+
+| Gate | Status after mop284 |
+| --- | --- |
+| Latch / toast remapper | **Proven** path (mop268+) |
+| Latch-only peer tip digs | **Current** (mop271/278) |
+| dens playhead | **Open** — optional mop283 loud-proof USB |
+| LED / PLAYHEAD remap | **0.1.x firmware gap** (stands) |
+| Jump-colour | **Unproven/waived** (mop243) |
+| Catalog | Already **PINNED** |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
 ### SPOS dens re-fixture tip (MOP-281)
 
@@ -3026,19 +3050,24 @@ address mode. Catalog already **PINNED** ([MOP-248](#spos-catalog-pin-mop-248))
 Proven invent. Call-site dig:
 [MOP-261](#spos-playhead-led-firmware-dig-mop-261). Evidence:
 [`publishability-gates-hub-mop260-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop260-2026-11-26.md).
+**Later hub sync:** dens tip digs + latch-only peer tip digs —
+[MOP-284](#spos-publishability-gates-after-latch-only-mop-284)
+(LED/PLAYHEAD firmware gap **stands**; dens playhead still **not**
+Proven).
 
 | Gate | Status after mop260 |
 | --- | --- |
 | Tip-matched remapper + words-move / toast / `sp_len` / SETUP / Play Modes / cycles / Keep / catalog | Unchanged **Proven** / **PINNED** (cite mop248 / mop244) |
 | Jump-colour under address mode | Still **Unproven/waived** ([MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243)) |
-| Sparse dens playhead A/B (mop258/259) | **Open → parked** (Jon decision) |
+| Sparse dens playhead A/B (mop258/259) | **Open → parked** (Jon decision; later optional dens under [MOP-284](#spos-publishability-gates-after-latch-only-mop-284) / [MOP-283](#spos-dens-loud-proof-tip-mop-283)) |
 | LED / stock PLAYHEAD under address | Still marches — not remapped in 0.1.x |
 | Remapper owns audible + LED playhead | **No** — 0.1.x firmware gap |
-| Full LFO ratchet / reverse / stage | **Blocked** until firmware LED/playhead remap under address mode |
+| Full LFO ratchet / reverse / stage | **Blocked** until firmware LED/playhead remap under address mode (peer **tip dig** later via latch-only — [MOP-284](#spos-publishability-gates-after-latch-only-mop-284)) |
 | `sdk/catalog.json` | Already **PINNED** — no re-pin this tip |
 
 **Sources:** hub
 [mop260](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop260-2026-11-26.md);
+current [mop284](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop284-2026-11-26.md);
 dens Open mop258/259; catalog pin [MOP-248](#spos-catalog-pin-mop-248);
 jump waive [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243);
 call-site dig [MOP-261](#spos-playhead-led-firmware-dig-mop-261).

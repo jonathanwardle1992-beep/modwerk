@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-284): Seq Pos publishability hub after latch-only + mop283 —
+  mop260 dens-park/ratchet-block superseded for tip digs; dens optional
+  under loud-proof; peer ratchet tip dig via latch-only; LED/PLAYHEAD
+  firmware gap stands; catalog PINNED; no dens/ratchet Proven invent.
+  Evidence
+  `sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop284-2026-11-26.md`.
+
 - Docs (MOP-283): Seq Pos dens loud-proof → sparsify tip after mop282
   hard-gate FAIL (class B persisted; STATIC/`key gabout` + FLEX+AMP
   still ~noise; latch PASS). Next dens recipe: mop269-class Flex

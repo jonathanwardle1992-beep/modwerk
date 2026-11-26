@@ -90,6 +90,15 @@ Jon DECIDES after mop258/259 dens Open:
 - A firmware behaviour change from the tip alone (no `unit.s` edit).
 - Authorization for ratchet/reverse USB until LED/playhead remap lands.
 
+## Later hub sync (MOP-284)
+
+After mop268 latch PASS + mop271 latch-only + mop278 peer tip dig +
+mop282/283 dens fixture work, current honesty is
+[`publishability-gates-hub-mop284-2026-11-26.md`](publishability-gates-hub-mop284-2026-11-26.md):
+dens tip digs optional under loud-proof; peer ratchet **tip dig** via
+latch-only; LED/PLAYHEAD firmware gap **stands**; dens/ratchet Proven
+still **not** claimed.
+
 ## Cross links
 
 - Dens Open: [`usb-playhead-ab-open-mop258-2026-11-26.md`](usb-playhead-ab-open-mop258-2026-11-26.md),

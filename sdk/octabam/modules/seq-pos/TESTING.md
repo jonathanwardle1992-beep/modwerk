@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-284 publishability hub after latch-only (pointer)
+
+Tip-docs hub sync after mop260 park, mop268 latch PASS, mop271
+latch-only, mop278 peer tip dig, mop282 dens hard-gate FAIL, mop283
+loud-proof tip. mop260 “dens parked / ratchet blocked” **superseded for
+tip digs** — dens optional under mop283 loud-proof; peer ratchet tip dig
+via latch-only (not dens Proven). LED/PLAYHEAD firmware gap **stands**.
+Catalog already **PINNED**. dens/ratchet Proven **not** claimed. No
+USB/Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-latch-only-mop-284).
+Evidence:
+[`evidence/publishability-gates-hub-mop284-2026-11-26.md`](evidence/publishability-gates-hub-mop284-2026-11-26.md).
+
 ### MOP-283 dens loud-proof → sparsify tip (pointer)
 
 Tip-docs after mop282 hard-gate **FAIL** (class B persisted; densA/B/C
