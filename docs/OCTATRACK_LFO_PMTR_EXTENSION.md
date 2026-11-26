@@ -2820,6 +2820,29 @@ Proven invent.**
 
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-reverse-remapper-open-mop298-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-reverse-remapper-open-mop298-2026-11-26.md).
+Tip path after this dig:
+[MOP-299](#spos-reverse-invert-remapper-tip-mop-299).
+
+### SPOS reverse / invert remapper tip (MOP-299)
+
+Tip-docs after [MOP-297](#spos-tempo-dial-clamp-reverse-tip-mop-297)
+(`sp_map` monotonic; no invert) +
+[MOP-298](#spos-reverse-remapper-usb-dig-mop-298) reverse gate **PASS**
+on attempt A only (B/C/D Open). Reverse = LFO driving `sp_pos_w` high
+**down**; remapper only maps high→step. Prefer A-class
+`invert-zero-then-func-raise` for next Undo. dens **parked**. **No USB
+this tip. No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Remapper invert branch? | **No** — mop297 stands |
+| Reverse ownership | **LFO** high-byte trajectory |
+| Preferred reverse recipe | mop298 **A** (`invert-zero-then-func-raise`) |
+| B / C / D tip status | **Open** (forwardish / frozen@64) |
+| Reverse / ratchet / dens Proven | **No** |
+
+Evidence:
+[`reverse-invert-remapper-tip-mop299-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/reverse-invert-remapper-tip-mop299-2026-11-26.md).
 
 ### SPOS catalog-gate honesty (MOP-288)
 

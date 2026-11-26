@@ -1,5 +1,15 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-299)
+
+- Docs/evidence tip: reverse / invert remapper path after mop297 + mop298
+  — `sp_map` still **monotonic** (no invert branch); reverse owned by
+  LFO high-byte trajectory; prefer mop298 attempt **A**
+  (`invert-zero-then-func-raise`; reverseish PASS) over B–D Open
+  (forwardish / frozen@64); A gate PASS ≠ overall Proven; dens parked.
+  No USB / Accept this tip. Evidence
+  `reverse-invert-remapper-tip-mop299-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-298)
 
 - Docs/evidence note: Keep-safe Undo reverse remapper dig after mop294–297

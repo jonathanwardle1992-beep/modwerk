@@ -73,4 +73,5 @@ meanEarly→meanLate stayed **forwardish** — still **Open**, not a missing
 - USB reverse Open: [`usb-reverse-tempo-open-mop295-2026-11-26.md`](usb-reverse-tempo-open-mop295-2026-11-26.md)
 - ABI: [`dial-max-diagnosis-mop122`](../../../drafts/swing-lfo/evidence/dial-max-diagnosis-mop122-2026-11-24.md)
 - Protocol: [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)
+- Reverse path tip: [`reverse-invert-remapper-tip-mop299-2026-11-26.md`](reverse-invert-remapper-tip-mop299-2026-11-26.md)
 - Hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tempo-dial-clamp-reverse-tip-mop-297)
