@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-275)
+
+- Docs/evidence tip: honest peer LFO ratchet tip-gate matrix while dens
+  USB parked — mop268 `sp_ui_shown` latch **PASS**; mop269 dens Open (old
+  fixture); mop270 asymmetric dens recipe landed; mop271 dens USB
+  **pending** (no invent PASS). Peer TEMPO/TSPD → SPOS
+  ratchet/reverse/stage tip dig **blocked** until dens PASS or mop270
+  latch-only fallback after verified-empty null. Stock PLAYHEAD march
+  expected. Do **not** claim ratchet proven. No USB / Accept this tip.
+  Evidence `peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-270)
 
 - Docs/evidence tip: why mop258/269 dens A/B stayed null under remapped

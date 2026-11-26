@@ -2539,6 +2539,34 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS peer LFO ratchet tip gates (MOP-275)
+
+Tip-docs only while dens USB parked (mop271; unit may be off). Honest
+gate matrix after [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268)
+latch **PASS**, [MOP-269](#spos-dens-ab-reopen-mop-269) dens Open (old
+fixture), [MOP-270](#spos-dens-ab-fixture-tip-mop-270) asymmetric dens
+recipe tip. **Intended SPOS:** step-addressable (1–16 / path to 64) for
+peer LFO **ratchet / reverse / stage**; TEMPO/TSPD own tempo vs track
+speed — SPOS tip does not. Stock PLAYHEAD / `0x800065b5` still **march**
+by design (not a PASS metric). **Unblock peer TEMPO/TSPD → SPOS ratchet
+tip dig only when:** (1) dens USB PASS on mop270 fixture, **or** (2)
+mop270 latch-only fallback after verified-empty dens null. Until then
+ratchet tip dig stays **blocked**. Do **not** invent dens PASS; do
+**not** claim ratchet proven. No USB / Accept this tip. Catalog already
+**PINNED**. Evidence:
+[`peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).
+
+| Gate | Status after mop275 |
+| --- | --- |
+| mop268 `sp_ui_shown` latch | **PASS** (done) |
+| mop269 dens (old fixture) | **Open / null** |
+| mop270 dens fixture tip | **Landed** |
+| mop271 dens USB | **Pending / PARKED** (no invent PASS) |
+| Latch-only ratchet fallback | **Not stamped** (needs verified-empty USB null) |
+| Peer TEMPO/TSPD → SPOS ratchet tip dig | **Blocked** |
+| Stock PLAYHEAD march | **Expected** (not a fail) |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
 ### SPOS dens A/B fixture tip (MOP-270)
 
 Tip-docs only after [MOP-269](#spos-dens-ab-reopen-mop-269) dens null with
@@ -2551,7 +2579,8 @@ steps 2–16 **empty** (not LEVEL↓); pass densB ≥ 3× densA **and** densB �
 ratchet fallback** only after one verified-empty USB still nulls dens —
 gate peer LFO ratchet on latch/toast + peer LFO plan then; until that,
 ratchet stays blocked pending dens PASS. No USB / Accept this tip.
-Catalog already **PINNED**. Evidence:
+Catalog already **PINNED**. Peer ratchet tip-gate matrix →
+[MOP-275](#spos-peer-lfo-ratchet-tip-gates-mop-275). Evidence:
 [`dens-ab-fixture-tip-mop270-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-ab-fixture-tip-mop270-2026-11-26.md).
 
 | Gate | Status after mop270 |

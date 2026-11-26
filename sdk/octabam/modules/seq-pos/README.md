@@ -35,10 +35,13 @@ playhead A/B dens **Open** (mop258/259; mop269 reopen null with
 gap**; [mop270](evidence/dens-ab-fixture-tip-mop270-2026-11-26.md) tip
 reopens dens only via **asymmetric silent-end** fixture (TRIG1-only /
 empty 2–16) — mop258-class both-ends-loud cannot separate dens B vs C.
-Latch-only ratchet fallback only after verified dens null. Stock
-PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` / toast.
-Full LFO ratchet/reverse/stage **blocked** until dens PASS or that
-fallback. Do **not** invent jump-colour or playhead-motion Proven.
+Latch-only ratchet fallback only after verified dens null. Dens USB
+(mop271) still **pending**. Stock PLAYHEAD marches by design; judge
+remapped UI via `sp_ui_shown` / toast. Full LFO ratchet/reverse/stage tip
+dig **blocked** until dens PASS or that fallback — tip-gate matrix
+[mop275](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md). Do
+**not** invent dens PASS, jump-colour, playhead-motion, or ratchet
+Proven.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
