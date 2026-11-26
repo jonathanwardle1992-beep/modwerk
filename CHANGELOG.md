@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-290): Play Modes published `.mwrm` leftover checklist after
+  mop280 — authorize → recipe/`runtime.json` → drop `lagsBehind`; stop
+  for Jon; no USB/Accept/Proven invent. Evidence
+  `sdk/octabam/modules/playmodes/evidence/published-mwrm-leftover-checklist-mop290-2026-11-26.md`.
+
 - Docs (MOP-289): Tempo LFO catalog-gate honesty after mop257 pin —
   mop256 SHUT stamp was pre-pin; fork catalog already PINNED; no
   USB/Accept/re-pin/upstream merge. Evidence

@@ -62,7 +62,7 @@ layer. `ev_ui_step` LED migrate remains a separate owner-approved
 | #2271 machine-ports coexist (native unchanged) | **Documented** (upstream open; tip dig) |
 | Fork mop188 tip `runtime.json` + mop189 USB dual | **Prior Proven** (tip/USB — not published mwrm) |
 | Published 0.1.1 `.mwrm` Detours / `lagsBehind` | **Still true** |
-| Owner-approved published-mwrm / recipe rebuild | **Open** |
+| Owner-approved published-mwrm / recipe rebuild | **Open** → leftover checklist [mop290](../playmodes/evidence/published-mwrm-leftover-checklist-mop290-2026-11-26.md) |
 | USB / Accept / upstream merge this tip | **none** |
 
 ## Cross links

@@ -272,7 +272,9 @@ event past `ot_midi_generators` to hook index **63** (fork keeps 32) and
 clashes with upstream `ot_lfo_pmtr_dest` [#2261](https://github.com/repeat98/modwerk/pull/2261)
 also at **63** — see [MOP-276/277](#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277).
 Published `.mwrm` follow-up tip dig:
-[MOP-280](#play-modes-published-standalone-mwrm-follow-up-tip-dig-mop-280).
+[MOP-280](#play-modes-published-standalone-mwrm-follow-up-tip-dig-mop-280);
+leftover checklist
+[MOP-290](#play-modes-published-mwrm-leftover-checklist-mop-290).
 
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
@@ -2836,6 +2838,28 @@ Detour Play Modes `.mwrm` on a site-owning base. Evidence:
 | Fork mop188/189 tip runtime | **Prior Proven** (not published mwrm) |
 | Published 0.1.1 `.mwrm` Detours / `lagsBehind` | **Still true** |
 | Owner-approved published-mwrm / recipe rebuild | **Open** |
+| USB / Accept / upstream merge | **none** |
+
+Leftover checklist (tip; stop for Jon):
+[MOP-290](#play-modes-published-mwrm-leftover-checklist-mop-290).
+
+### Play Modes published `.mwrm` leftover checklist (MOP-290)
+
+Tip-docs only. Consumes mop280 Open gate. **No USB. No Accept. No invent
+Proven. No upstream merge. ASK JON** before any published rebuild.
+
+Executable leftover steps (authorize → approval refresh → standalone
+recipe + `runtime.json` → packages row drop `lagsBehind` → refuse Detour
+on site-owning base → qualify published image). Tip mop188/189 do **not**
+cover the public **0.1.1** Detour row. Evidence:
+[`published-mwrm-leftover-checklist-mop290-2026-11-26.md`](../sdk/octabam/modules/playmodes/evidence/published-mwrm-leftover-checklist-mop290-2026-11-26.md).
+
+| Gate | Status after mop290 |
+| --- | --- |
+| mop280 tip dig | **Done** |
+| Leftover checklist | **Landed** (not executed) |
+| Published 0.1.1 Detours / `lagsBehind` | **Still true** |
+| Owner-approved rebuild | **Open — ASK JON** |
 | USB / Accept / upstream merge | **none** |
 
 ### FM Synth `po_lfo3b` lea-migrate plan (MOP-279)
