@@ -579,7 +579,9 @@ lands base `ev_ui_step` (PM 40 → SPOS 50 via `sp_map`; reject PLAYHEAD
 write-back); [MOP-265](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-led-stick-tip-dig-mop-265)
 remaps master `-1` via `CUR_TRACK`; [MOP-266](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led--getter-peeks-mop-266)
 Keep-safe Undo — toast PASS, panel/getter stick **Open** (`0x800065b5`
-not a stick metric); dens parked.
+not a stick metric); [MOP-267](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led-surface-tip-mop-267)
+latches remapped UI step into `sp_ui_shown` (USB-readable module DRAM;
+master `-1` via live `0x80000000`); dens parked.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

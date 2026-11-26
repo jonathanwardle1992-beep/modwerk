@@ -2539,6 +2539,28 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS panel LED surface tip (MOP-267)
+
+Tip dig after [MOP-266](#spos-panel-led--getter-peeks-mop-266) Open.
+**Finding:** remapped `ev_ui_step` return never lands in stock SRAM
+(mop266 wide scan: no B→0 / C→15 cross); LEDs follow getter `d0`, not
+`0x800065b5`. Battery `CUR_TRACK` `0x100b14cc` is outside USB MEM.
+**Tip fix landed:** `step_ptr_track_reg_map` latches remapped step into
+`sp_ui_shown[track]` (module DRAM, same resolve class as `sp_en`);
+master `-1` uses live `0x80000000` (USB-readable) instead of battery
+`CUR_TRACK`. Never write `PLAYHEAD` / `0x800065b5`. Native unit
+unchanged. **No USB / Accept** this pass; dens parked. Next Undo peeks
+`sp_ui_shown[0]` stick 0 vs 15. Evidence:
+[`panel-led-surface-tip-mop267-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/panel-led-surface-tip-mop267-2026-11-26.md).
+
+| Gate | Status after mop267 |
+| --- | --- |
+| Stock SRAM remapped surface | **None** (by design) |
+| `sp_ui_shown` latch | **Landed** (machine-ports glue) |
+| Master `-1` via live `0x80000000` | **Landed** |
+| PLAYHEAD / `0x800065b5` write | **Rejected** |
+| USB getter stick / dens / Accept | Deferred / parked / none |
+
 ### SPOS panel LED / getter peeks (MOP-266)
 
 Keep-safe Undo after [#232](https://github.com/jonathanwardle1992-beep/modwerk/pull/232) /
@@ -2549,14 +2571,15 @@ Judged **panel / getter** candidates only — `0x800065b5` still marches
 (unique≈14–15) and is **not** a PASS metric. No confirmed SRAM stick to
 remapped 0 vs 15 → **Open** for panel/getter stick. Dens stay parked.
 Undo `[]`. **ASK JON power-cycle.** No Accept. Catalog already
-**PINNED**. Evidence:
+**PINNED**. Surface tip → [MOP-267](#spos-panel-led-surface-tip-mop-267).
+Evidence:
 [`usb-panel-led-peeks-open-mop266-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-panel-led-peeks-open-mop266-2026-11-26.md).
 
 | Gate | Status after mop266 |
 | --- | --- |
 | Tip UI wire + mop265 package | **Yes** |
 | Toast / step-map 0 vs 127 | **PASS** |
-| Panel / getter stick | **Open** |
+| Panel / getter stick | **Open** → tip surface [MOP-267](#spos-panel-led-surface-tip-mop-267) |
 | `0x800065b5` as metric | **Rejected** (still marches) |
 | Dens / Accept | **Parked** / none |
 

@@ -1,5 +1,15 @@
 # Seq Pos testing
 
+### MOP-267 panel LED surface tip (pointer)
+
+After mop266 Open: remapped UI step has no stock SRAM home. Tip latches
+`sp_ui_shown[track]` after `sp_map`; master `-1` via live `0x80000000`.
+**No** USB this pass; next Undo peeks `sp_ui_shown` stick 0 vs 15. Dens
+parked; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led-surface-tip-mop-267).
+Evidence:
+[`evidence/panel-led-surface-tip-mop267-2026-11-26.md`](evidence/panel-led-surface-tip-mop267-2026-11-26.md).
+
 ### MOP-266 panel LED / getter peeks (pointer)
 
 Keep-safe Undo after #232 / mop265 tip. Tip wire + mop265 `CUR_TRACK`

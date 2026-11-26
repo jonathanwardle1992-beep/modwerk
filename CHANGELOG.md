@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Tip (MOP-267): Seq Pos panel LED / remapped-step surface — latch
+  remapped `ev_ui_step` step into `sp_ui_shown[track]` (USB-readable
+  module DRAM); master `-1` via live `0x80000000` (battery `CUR_TRACK`
+  outside USB MEM); never write `PLAYHEAD` / `0x800065b5`. Native unit
+  unchanged. No USB/Accept; dens parked. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/panel-led-surface-tip-mop267-2026-11-26.md`.
+
 - Docs (MOP-266): Seq Pos Keep-safe Undo panel LED / `ev_ui_step` getter
   peeks after #232 / mop265 tip — tip wire + mop265 `CUR_TRACK` package +
   toast/step-map 0 vs 127 **PASS**; panel/getter stick **Open** (correct
