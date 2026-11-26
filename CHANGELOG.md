@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-285): Seq Pos dens loud-proof Keep-safe Undo protocol
+  consuming mop283 — peak gate → sparsify → hard gate → dens; null when
+  skipped; latch-only stands; dens not Proven; ASK JON PC/sample. No
+  USB/Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-protocol-mop285-2026-11-26.md`.
+
 - Docs (MOP-284): Seq Pos publishability hub after latch-only + mop283 —
   mop260 dens-park/ratchet-block superseded for tip digs; dens optional
   under loud-proof; peer ratchet tip dig via latch-only; LED/PLAYHEAD

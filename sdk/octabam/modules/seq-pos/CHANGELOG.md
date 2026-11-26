@@ -1,5 +1,14 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-285)
+
+- Docs/evidence tip: Keep-safe Undo dens loud-proof **protocol** consuming
+  mop283 — live peak ≥ ~0.01 before sparsify; mop281 hard gate; empty-end;
+  len-pin dens; null dens when skipped; latch-only stands; dens playhead
+  **not** Proven — do **not** invent dens PASS. ASK JON PC / sample if
+  loud-proof fails. No USB / Accept this tip. Evidence
+  `dens-loud-proof-protocol-mop285-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-284)
 
 - Docs/evidence tip hub: publishability after latch-only + mop283 —
