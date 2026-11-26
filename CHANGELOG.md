@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Fix (MOP-274): `npm run device -- serve` accepts `MODWERK_DEV_SOCKET` as a
+  TCP port (digits), matching `--socket` / `--share`, so Windows Node is not
+  stuck on Unix-path `listen EACCES`. `device-send.py`, `octatrack-measure.py`
+  and `octatrack-qualify.py` connect the same way. Unblocks the host path for
+  upstream `device:price` / Seq Pos `cpuPrice` once the unit is back (no USB
+  this change). Docs: `OCTATRACK_DRIVING.md`, `OCTATRACK_HARDWARE_TRAPS.md`.
+
 - Docs (MOP-273): Tempo LFO upstream first-release to `repeat98/modwerk`
   (mirror Micro Timing #2193) **blocked** on measured
   `resources.cpuPrice` via `npm run device:price`. Fork pin mop257 /

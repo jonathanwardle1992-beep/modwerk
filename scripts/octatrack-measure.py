@@ -11,15 +11,27 @@ peak frame seen. About 25 s an effect. Run on a Part whose working copy equals i
 (docs/OCTATRACK_DRIVING.md). Prints one JSON object a line; progress on stderr."""
 import argparse, json, os, re, socket, sys
 
-SOCKET = os.environ.get('MODWERK_DEV_SOCKET', '/tmp/modwerk-dev.sock')
+SOCKET = os.environ.get('MODWERK_DEV_SOCKET', '/tmp/modwerk-dev.sock')  # Unix path or TCP port (digits)
 FRAME, SAMPLES = 72520, 16
 PASS = {0: 20.00, 1: 14.48}  # cycles an idle pass (status.c idle_cycles)
 STAT = re.compile(r'stats cpu (\d+) T1-4 (\d+)/(\d+) T5-8 (\d+)/(\d+) passes ([\d.]+) ([\d.]+)')
 
 
+def open_session():
+    if SOCKET.isdigit():
+        s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        s.settimeout(120)
+        s.connect(('127.0.0.1', int(SOCKET)))
+    else:
+        s = socket.socket(socket.AF_UNIX)
+        s.settimeout(120)
+        s.connect(SOCKET)
+    return s
+
+
 def send(sequence, quiet=False):
     if not quiet: print('>', sequence[:100], file=sys.stderr, flush=True)
-    s = socket.socket(socket.AF_UNIX); s.settimeout(120); s.connect(SOCKET)
+    s = open_session()
     s.sendall((sequence + '\n').encode())
     reply = s.makefile().read()
     if 'error:' in reply: raise RuntimeError(sequence + ': ' + reply.strip())

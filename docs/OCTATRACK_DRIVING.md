@@ -60,6 +60,31 @@ it with `Get-CimInstance Win32_Process`; `wmic` is gone). `boot` and `try` on Wi
 2026 or later: older ones send 4,148-byte frames, which WinUSB refuses
 ([traps](OCTATRACK_HARDWARE_TRAPS.md#usb-and-ep0)).
 
+**Windows native `serve` / `MODWERK_DEV_SOCKET` (26 November 2026).** The bridge already takes a TCP port
+(`47811`). `serve`'s own command socket (`MODWERK_DEV_SOCKET`, default `/tmp/modwerk-dev.sock`) and
+`--share` use the same rule as `--socket`: a Unix path, or digits for TCP on `127.0.0.1`. Windows Node
+often fails `listen` on a Unix path with `EACCES`; when WSL cannot reach the host bridge either (connect
+timeout), run bridge + `serve` + clients in Windows Python/Node with TCP for both:
+
+```bat
+REM Windows (cmd), bridge already on 47811:
+set MODWERK_DEV_SOCKET=47812
+:loop
+node scripts\device.mjs serve --socket 47811
+timeout /t 1
+goto loop
+```
+
+```bat
+set MODWERK_DEV_SOCKET=47812
+python -B scripts\device-send.py stats
+REM upstream tip also: npm run device:price -- --socket 47812 --write --base ID --scene TEXT seq-pos
+```
+
+`device-send.py`, `octatrack-measure.py` and `octatrack-qualify.py` open a TCP client when the env is digits.
+Do not invent a `resources.cpuPrice` without that measured run ([MODULE_PERFORMANCE.md](MODULE_PERFORMANCE.md)
+when present on the tip you are publishing against).
+
 ## Send steps
 
 ```sh

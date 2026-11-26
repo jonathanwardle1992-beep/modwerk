@@ -8,6 +8,8 @@
 //   while :; do npm run device -- serve [--share /tmp/modwerk-share.sock]; sleep 1; done   # one long-lived link (starts the bridge
 //       if needed; --share lets the frontend MCP use the unit through it, --device-socket that path); send it
 //       scripts/device-send.py part2 pick:T1:FX2:E-Verb stats png:/tmp/s.png   # or 'try FILE', 'remove FILE', 'boot DIR'
+//       MODWERK_DEV_SOCKET: Unix path (default /tmp/modwerk-dev.sock) or a TCP port (digits), same as --socket / --share;
+//       on Windows Node a Unix path often fails listen EACCES — use e.g. MODWERK_DEV_SOCKET=47812
 //   npm run device -- try MODULE.mwrm [--seconds 5] [--accept]
 //   npm run device -- remove [MODULE.mwrm] [--accept]   # that file's module, else module 0
 //   npm run device -- lifecycle
@@ -444,6 +446,8 @@ async function rebooted() {
 
 if (command === 'serve') {
   // One request per connection: a line in (a do sequence, or try/remove FILE), its output back, then close.
+  // MODWERK_DEV_SOCKET is a Unix path or a TCP port (digits), like --socket / --share: Windows Node often
+  // refuses listen on a Unix path (EACCES); use a free port then (docs/OCTATRACK_DRIVING.md).
   const path = process.env.MODWERK_DEV_SOCKET ?? '/tmp/modwerk-dev.sock'
   let queue = Promise.resolve()
   const serial = task => (queue = queue.then(task, task))
@@ -472,7 +476,7 @@ if (command === 'serve') {
     } catch (error) { out.push('error: ' + error.message + (error.cause ? ' (cause: ' + (error.cause.message ?? error.cause) + ')' : '')) } finally { console.log = log }
     return out.join('\n') + '\n'
   }
-  rmSync(path, { force: true })
+  if (!/^\d+$/.test(path)) rmSync(path, { force: true })
   createServer(c => {
     let line = ''
     c.setEncoding('utf8').on('data', d => {
@@ -488,7 +492,7 @@ if (command === 'serve') {
         return Promise.race([work, wait(limit + 30000)])
       })
     })
-  }).listen(path, () => console.log('serving on ' + path))
+  }).listen(benchEndpoint(path), () => console.log('serving on ' + path))
   // --share PATH: the bench for one more client, such as the frontend MCP (--device-socket PATH), its transfers between
   // this session's (test plan T1). Only one of them may stage or try modules at a time; the session reads and presses keys.
   if (values.share) { if (!/^\d+$/.test(values.share)) rmSync(values.share, { force: true }); shareBench(bench, values.share).on('listening', () => console.log('sharing the unit on ' + values.share)) }
