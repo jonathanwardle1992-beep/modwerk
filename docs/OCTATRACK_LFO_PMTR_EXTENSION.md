@@ -2599,6 +2599,8 @@ then 15 **PASS**. dens playhead **not** Proven. Latch-only **stands**.
 Undo `[]`; ASK JON PC. No Accept / dens Proven invent / upstream
 first-release. Evidence:
 [`usb-dens-audible-body-open-mop282-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-audible-body-open-mop282-2026-11-26.md).
+Next tip: [MOP-283](#spos-dens-loud-proof-tip-mop-283) loud-proof →
+sparsify.
 
 | Gate | Status after mop282 |
 | --- | --- |
@@ -2606,6 +2608,27 @@ first-release. Evidence:
 | densA / densB / densC | **null / null / null** (skipped) |
 | `sp_ui_shown` stick | **PASS** |
 | dens Proven / Accept | **No** / **none** |
+
+### SPOS dens loud-proof tip (MOP-283)
+
+Tip-docs after [MOP-282](#spos-dens-audible-body-usb-open-mop-282)
+hard-gate FAIL (class B persisted). STATIC/`key gabout` + FLEX+AMP
+follow-ups still ~noise while frames advanced — body/project/mixer
+class, not remapper miss (latch PASS). **Next fixture:** loud-proof
+mop269-class Flex TRIG1+TRIG16 with live peak ≥ ~0.01 **before**
+FUNC+PLAY clear; then mop281 audible-body hard gate + empty-end +
+len-pin dens. Latch-only stamp **stands**. dens playhead **not** Proven
+— do **not** invent dens PASS. ASK JON if loud-proof fails. No
+USB/Accept this tip. Catalog already **PINNED**. Evidence:
+[`dens-loud-proof-tip-mop283-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-tip-mop283-2026-11-26.md).
+
+| Gate | Status after mop283 |
+| --- | --- |
+| mop282 null class | **B — hard-gate FAIL / body still silent** |
+| Latch-only fallback | **Stands** (stamped mop271) |
+| dens playhead Proven | **No** |
+| Loud-proof → sparsify recipe | **Landed** (tip; USB deferred) |
+| dens / Accept | **No** / **none** |
 
 ### SPOS dens re-fixture tip (MOP-281)
 

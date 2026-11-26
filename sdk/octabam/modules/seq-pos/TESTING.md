@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-283 dens loud-proof → sparsify tip (pointer)
+
+Tip-docs after mop282 hard-gate **FAIL** (class B persisted; densA/B/C
+null skipped). STATIC/`key gabout` + FLEX+AMP follow-ups still ~noise
+while frames advanced — body/project/mixer class, not remapper miss
+(`sp_ui_shown` stick PASS). Next recipe: **loud-proof then sparsify** —
+mop269-class Flex TRIG1+TRIG16 live peak ≥ ~0.01 **before** FUNC+PLAY
+clear; then mop281 audible-body hard gate + empty-end + len-pin dens.
+Latch-only **stands**. dens playhead **not** Proven — do **not** invent
+dens PASS. ASK JON if loud-proof fails. No USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-tip-mop-283).
+Evidence:
+[`evidence/dens-loud-proof-tip-mop283-2026-11-26.md`](evidence/dens-loud-proof-tip-mop283-2026-11-26.md).
+
 ### MOP-282 dens audible-body USB Open (pointer)
 
 Keep-safe Undo after mop281 tip. Audible-body hard gate **FAIL**

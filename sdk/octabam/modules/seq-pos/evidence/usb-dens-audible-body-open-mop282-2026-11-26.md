@@ -68,6 +68,8 @@ empty-end (densS0=0 accepted as ok). mop282 hard-gate forbids that class.
 - Open (fixture) means re-engineer audible TRIG1 body / capture path;
   dens reopen not owed until densS0/peakS0 clear the hard gate.
 - Stock PLAYHEAD / `0x800065b5` still march by design — not a dens metric.
+- Next tip: [mop283](dens-loud-proof-tip-mop283-2026-11-26.md)
+  loud-proof → sparsify (mop269-class Flex peak gate before clear).
 
 ## Artifacts
 

@@ -4,7 +4,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
-| `usb-dens-audible-body-open-mop282-2026-11-26.md` | MOP-282: Keep-safe Undo mop281 audible-body dens — hard-gate densS0/peakS0 **FAIL**; empty-end rejected (class B); dens A/B/C **null/null/null** (skipped); `sp_ui_shown` stick **PASS**; dens **not** Proven; Undo `[]`; ASK JON PC; no Accept |
+| `dens-loud-proof-tip-mop283-2026-11-26.md` | MOP-283: tip — after mop282 hard-gate FAIL (class B persisted; STATIC/`key gabout` + FLEX+AMP still ~noise); loud-proof mop269-class Flex peak gate **before** sparsify; then mop281 hard gate; latch-only stands; dens playhead **not** Proven; ASK JON if loud-proof fails; no Accept |
+| `usb-dens-audible-body-open-mop282-2026-11-26.md` | MOP-282: Keep-safe Undo mop281 audible-body dens — hard-gate densS0/peakS0 **FAIL**; empty-end rejected (class B); dens A/B/C **null/null/null** (skipped); `sp_ui_shown` stick **PASS**; dens **not** Proven; Undo `[]`; ASK JON PC; no Accept; next tip → mop283 |
 | `dens-refixture-tip-mop281-2026-11-26.md` | MOP-281: tip — after mop271 dens 0/0/0; class B total silence / false empty-end (densS0=0); latch-only stands; audible-body asymmetric next dens recipe — **consumed by mop282**; dens playhead **not** Proven; no Accept |
 | `playmodes-runtime-mwrm-tip-mop280-2026-11-26.md` | MOP-280: tip — Play Modes published standalone `.mwrm` follow-up after #2271; machine-ports tip/USB coexist (native unchanged); published 0.1.1 still Detours (`lagsBehind`); owner-approved `runtime.json` + recipe rebuild **Open**; no USB/Accept/upstream merge |
 | `peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md` | MOP-278: tip — peer TEMPO/TSPD → SPOS ratchet/reverse dig under latch-only; ownership split (TEMPO BPM / TSPD scale / SPOS step address); stage/ratchet/reverse plan + next Undo protocol; dens playhead **not** Proven; ratchet USB deferred; no Accept |
