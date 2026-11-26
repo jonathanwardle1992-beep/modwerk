@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-281)
+
+- Docs/evidence tip: dens re-fixture after mop271 Open/null (0/0/0) —
+  mop271 was dens-null **class B** (total silence / false empty-end:
+  densS0=densS15=0; WAVs peak ≈ noise), not mop258/269 loud-floor class
+  A and not a remapper miss. Latch-only stamp **stands**; dens playhead
+  **not** Proven — do **not** invent dens PASS. Next recipe:
+  audible-body asymmetric (hard-gate densS0/peakS0 above floor before
+  empty-end; pin `sp_len=16` for PLAY dens). No USB / Accept this tip.
+  Evidence `dens-refixture-tip-mop281-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-278)
 
 - Docs/evidence tip: peer TEMPO/TSPD → SPOS ratchet/reverse tip dig under

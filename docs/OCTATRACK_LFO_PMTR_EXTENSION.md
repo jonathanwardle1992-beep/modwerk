@@ -2568,15 +2568,40 @@ motion **not** Proven. Peer TEMPO/TSPD → SPOS ratchet tip dig
 **unblocked** via latch-only (not dens Proven). Undo `[]`. **ASK JON
 power-cycle.** No Accept. Catalog already **PINNED**. Evidence:
 [`usb-dens-asymmetric-open-mop271-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-asymmetric-open-mop271-2026-11-26.md).
+Honesty follow-up: [MOP-281](#spos-dens-refixture-tip-mop-281) tip —
+mop271 empty-end was **false** (densS0=0 too; total silence class B);
+latch-only **stands**; dens still **not** Proven.
 
 | Gate | Status after mop271 |
 | --- | --- |
-| Empty-end preflight | **ok** (densS0=densS15=0; nearSilent) |
+| Empty-end preflight | **ok** (densS0=densS15=0; nearSilent) — later tip: **false empty-end** ([MOP-281](#spos-dens-refixture-tip-mop-281)) |
 | `sp_ui_shown` stick 0 then 15 | **PASS** |
 | dens A/B/C | **Open / null** (0/0/0) |
 | Latch-only ratchet fallback | **Stamped** |
 | dens Proven / Accept | **No** / **none** |
 | Peer LFO ratchet tip dig | **Unblocked** via latch-only |
+
+### SPOS dens re-fixture tip (MOP-281)
+
+Tip-docs after [MOP-271](#spos-dens-asymmetric-fixture-usb-open-mop-271)
+dens Open/null (0/0/0) + latch-only. **Finding:** mop271 is dens-null
+**class B** (total silence / false empty-end) — densS0=densS15=0 and
+WAVs peak ≈ noise — not the mop258/269 loud-floor class A, and not a
+remapper miss. Latch-only stamp **stands**. dens playhead **not**
+Proven — do **not** invent dens PASS. **Next fixture:** audible-body
+asymmetric — hard-gate densS0/peakS0 above floor **before** empty-end;
+pin `sp_len=16` for PLAY dens; optional mirror TRIG16-only only after
+audible body works. No USB/Accept this tip. Catalog already **PINNED**.
+Evidence:
+[`dens-refixture-tip-mop281-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-refixture-tip-mop281-2026-11-26.md).
+
+| Gate | Status after mop281 |
+| --- | --- |
+| mop271 null class | **B — total silence / false empty-end** |
+| Latch-only fallback | **Stands** (stamped mop271) |
+| dens playhead Proven | **No** |
+| Audible-body asymmetric recipe | **Landed** (tip only) |
+| dens / Accept | **No** / **none** |
 
 ### SPOS peer TEMPO/TSPD → SPOS ratchet tip dig (MOP-278)
 

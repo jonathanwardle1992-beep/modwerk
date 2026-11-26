@@ -93,6 +93,10 @@ Store status: project `internal/mop271-spos-dens-usb-result.md`
 
 - dens USB complete for mop270 recipe — **Open** (null), latch-only
   stamped; dens may reopen only with a new separable audible fixture.
+- Honesty tip [mop281](dens-refixture-tip-mop281-2026-11-26.md): this
+  session’s empty-end “ok” was **false** (densS0=0; total silence class
+  B). Latch-only **stands**; dens still **not** Proven — do **not**
+  invent dens PASS.
 - Peer TEMPO/TSPD → SPOS ratchet tip dig **landed** under latch-only →
   [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md)
   (do **not** claim dens Proven or ratchet Proven).

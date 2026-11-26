@@ -600,6 +600,10 @@ asymmetric silent-end recipe;
 [MOP-271](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-asymmetric-fixture-usb-open-mop-271)
 Keep-safe Undo dens Open/null (0/0/0) after empty-end ok; latch-only
 stamped; dens playhead not Proven;
+[MOP-281](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-refixture-tip-mop-281)
+tip dens re-fixture — mop271 class B total silence / false empty-end
+(densS0=0); latch-only stands; audible-body asymmetric next; no dens
+PASS invent;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march
