@@ -2843,6 +2843,29 @@ this tip. No Accept. No Proven invent.**
 
 Evidence:
 [`reverse-invert-remapper-tip-mop299-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/reverse-invert-remapper-tip-mop299-2026-11-26.md).
+USB re-arm after this tip:
+[MOP-300](#spos-reverse-rearm-usb-dig-mop-300).
+
+### SPOS reverse re-arm USB dig (MOP-300)
+
+Keep-safe Undo after [MOP-298](#spos-reverse-remapper-usb-dig-mop-298) +
+[MOP-299](#spos-reverse-invert-remapper-tip-mop-299) (#266). Prefer A
+`invert-zero-then-func-raise` (LFO high-down; not `sp_map` invert).
+B/C/D stay Open failure-mode recipes. dens **parked**. **No Accept. No
+Proven invent.**
+
+| Gate | Result | Key numbers |
+| --- | --- | --- |
+| Stage stick | **Open** | shown mode 8/8; peeks high stuck 64 |
+| Reverse A (preferred) | **PASS** | highUnique **34**; reverseish; meanEarly≈74.9 → meanLate≈59.8; desc **40** / asc **28** |
+| Reverse B (failure-mode) | reverseish this run | highUnique 35; tip still prefers A |
+| Reverse C / D | frozen@64 | Open failure modes confirmed |
+| Isolation TEMPO (PM dual) | **Open** | dial-max **37**; mop296 PROB PASS stands |
+| Isolation TSPD | **PASS** | scaleUnique **7**; SPOS words/shown stable |
+| Overall / Proven | **Open** / **No** | stage Open; A PASS ≠ Proven |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-reverse-rearm-open-mop300-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-reverse-rearm-open-mop300-2026-11-26.md).
 
 ### SPOS catalog-gate honesty (MOP-288)
 

@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-300)
+
+- Docs/evidence note: Keep-safe Undo reverse re-arm after mop298 + mop299
+  (#266) — prefer A `invert-zero-then-func-raise` (LFO high-down; not
+  `sp_map` invert); reverse A **PASS** (highUnique **34**; reverseish;
+  desc 40/asc 28; meanEarly≈74.9 → meanLate≈59.8); B reverseish this run
+  (failure-mode recipe; tip still prefers A); C/D frozen@64; stage
+  **Open** (stick failed); TSPD isolation **PASS**; TEMPO isolation
+  **Open** (dial-max 37; mop296 PROB stands); overall **Open** (not
+  Proven); dens parked. Undo `[]`; ASK JON PC; no Accept. Evidence
+  `usb-reverse-rearm-open-mop300-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-299)
 
 - Docs/evidence tip: reverse / invert remapper path after mop297 + mop298
