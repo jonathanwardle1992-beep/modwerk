@@ -34,7 +34,7 @@ Proven until a future USB actually clears dens gates.
 | --- | --- | --- | --- |
 | A | RAM-boot tip twin; stage dual; dial SPOS; park PMTR away | tip wire + inventory dual | Open (infra); Undo; ASK JON PC |
 | B | **Loud-proof body:** Flex T1; sample assigned; AMP VOL up; mute off; DIR forward; **TRIG1 + TRIG16** loud (temp class A OK) | panel shows sample + trigs | Open (fixture); do not dens |
-| C | **Live peak gate** address OFF (PLAY or LIVE): T1 **or** hot peak ≥ ~**0.01**; densS0 ≥ 1/s preferred | peak/dens clear floor | **Open (fixture)** — **ASK JON** sample/mixer/capture; stop |
+| C | **Live peak gate** address OFF (PLAY or LIVE): dens-judged host pairs (MAIN/T1/HOT per dig `hostBusMap`, mop306/314) peak ≥ ~**0.01**; densS0 ≥ 1/s preferred | peak/dens clear floor | **Open (fixture)** — **ASK JON** sample/mixer/**host USB capture** ([mop314](dens-host-usb-capture-path-tip-mop314-2026-11-26.md)); stop |
 | D | Sparsify: FUNC+PLAY clear steps **2–16**; keep TRIG1; RTRG/RTIM off; LOOP OFF | TRIG1 remains; 2–16 empty | Open (fixture); re-loud-proof |
 | E | Pin `sp_len=16` STOPPED (toast / peek); optional `sp_ui_shown` stick 0 then 15 | len=16; latch optional PASS | Open (infra) if latch fails |
 | F | **Audible-body hard gate** (mop281): densS0 + peakS0 above floor under OFF and remapped S0 | densS0/peakS0 pass | Open (fixture) — false empty-end **forbidden** |

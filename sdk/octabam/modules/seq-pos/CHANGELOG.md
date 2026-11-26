@@ -1,5 +1,28 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs tip 2026-11-26 (MOP-314)
+
+- Docs/evidence tip: host USB capture path after mop313 dens twin-live
+  MAIN unmute loud-proof **FAIL** — Jon heard T1 on live twin MAIN; tip
+  mute=`254` / LEVEL / latch PASS; dens MAIN/T1/HOT still ≈ noise
+  (~8.3e-7). Residual class is host capture (dens `hostBusMap` MAIN=0/1
+  T1=2/3 HOT=12/13; classic 20-ch mix MAIN at 16/17; WASAPI /
+  multichannel open). mop269 peaks prove same host+pairs can hear. dens
+  stays **parked** until ASK JON clears peak ≥ ~0.01, then mop285 only.
+  Latch-only stands. No USB / Accept / dens Proven invent this tip.
+  Evidence `dens-host-usb-capture-path-tip-mop314-2026-11-26.md`.
+
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-313)
+
+- Docs/evidence note: Keep-safe Undo dens twin-first + Jon MAIN unmute on
+  **live twin** (hear T1) then mop309 tip-side + mop285 loud-proof —
+  mute=`254` (T1 clear); solo `0`; fader A; LEVEL raised; live peak
+  **FAIL** (densS0=0; peak ≈ 8.3e-7; MAIN/HOT same; 4 Flex candidates);
+  densA/B/C **null/null/null**; `sp_ui_shown` stick **PASS**; dens
+  **not** Proven; latch-only stands. Undo `[]`; ASK JON PC; no Accept /
+  dens PASS invent. Evidence
+  `usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-311)
 
 - Docs/evidence note: Keep-safe Undo dens unmute MAIN recipe (mop309)

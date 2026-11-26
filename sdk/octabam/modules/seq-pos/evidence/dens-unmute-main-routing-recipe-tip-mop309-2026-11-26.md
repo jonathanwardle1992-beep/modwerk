@@ -53,7 +53,7 @@ first Fail row.
 | 5 | **Track LEVEL up** | Select T1; raise **LEVEL** encoder (mixer LEVEL — distinct from AMP VOL) | T1 LEVEL not floored | raise LEVEL |
 | 6 | **AB → MAIN** | Assign T1 AB so the track feeds **MAIN** (not CUE-only); set crossfader so that AB reaches MAIN at the dens fader position | MAIN meters / ear on MAIN move with T1 trigs | ASK JON mixer AB |
 | 7 | **MAIN (and CUE) up** | Raise **MAIN** level; if dens host also listens on **CUE**, raise CUE too | MAIN not silent | ASK JON MAIN/CUE |
-| 8 | **USB host bus map** | Host captures dens-judged buses as mop306 WAV pairs: **MAIN**, **T1**, **HOT** | channel map matches those buses | ASK JON USB capture |
+| 8 | **USB host bus map** | Host captures dens-judged buses as mop306 WAV pairs: **MAIN=0/1**, **T1=2/3**, **HOT=12/13** (see [mop314](dens-host-usb-capture-path-tip-mop314-2026-11-26.md) after mop313 ear≠USB) | channel map + multichannel/WASAPI open match those pairs | ASK JON USB capture |
 | 9 | **Keep mop303 Flex panel** | Flex T1; known-audible non-RECORDING1 sample; AMP VOL up; DIR forward; RTRG/RTIM **off**; LOOP **OFF**; RATE usable (mop306 used +63) | panel matches | fix panel ([mop303](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)) |
 | 10 | **Loud-proof trigs** | Temporary **TRIG1 + TRIG16** loud (class A OK for loud-proof only) | both ends fire | fixture Open |
 | 11 | **Live peak gate** | Address **OFF** (PLAY or LIVE): any of MAIN / T1 / HOT peak ≥ ~**0.01** (mop269 ballpark); densS0 ≥ 1/s preferred | peak clears floor | **stop** — dens still parked |

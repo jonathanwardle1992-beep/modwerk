@@ -671,6 +671,15 @@ tip publishability/latch hub after mop309 unmute + mop308 latch USB —
 dens parked until unmute peak ≥ ~0.01; latch/ratchet PASS reconfirm;
 reverse still Open; overall Open (not Proven); tip-named next dens USB
 only after ASK JON unmute (then mop285); no USB/Accept / Proven invent;
+[MOP-313](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313)
+Keep-safe dens twin-first + Jon live-twin MAIN unmute — peak FAIL
+(~8.3e-7) after hear-T1; dens null; latch PASS; Undo `[]`; ASK JON PC;
+no Accept / dens PASS invent;
+[MOP-314](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-host-usb-capture-path-tip-mop-314)
+tip dens host USB capture path after mop313 FAIL — ear MAIN ≠ dens
+pairs (MAIN=0/1 T1=2/3 HOT=12/13); ASK JON multichannel/WASAPI/map so
+peak ≥ ~0.01 before mop285; dens stays parked; no USB/Accept / dens
+Proven invent;
 [MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
 tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
 LED gap stands; catalog PINNED; no Proven invent;
