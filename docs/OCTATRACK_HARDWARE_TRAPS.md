@@ -611,6 +611,9 @@ stamped; dens playhead not Proven;
 tip dens re-fixture — mop271 class B total silence / false empty-end
 (densS0=0); latch-only stands; audible-body asymmetric next; no dens
 PASS invent;
+[MOP-282](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-audible-body-usb-open-mop-282)
+Keep-safe Undo audible-body dens — hard-gate FAIL; densA/B/C null
+(skipped); `sp_ui_shown` stick PASS; dens not Proven; ASK JON PC;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march

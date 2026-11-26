@@ -2588,6 +2588,25 @@ latch-only **stands**; dens still **not** Proven.
 | dens Proven / Accept | **No** / **none** |
 | Peer LFO ratchet tip dig | **Unblocked** via latch-only |
 
+### SPOS dens audible-body USB Open (MOP-282)
+
+Keep-safe Undo USB after [MOP-281](#spos-dens-refixture-tip-mop-281)
+audible-body recipe. Twin `cdfb0c2755afedfd…`. Hard-gate densS0/peakS0
+**failed** (peak ≈ noise; densS0=0 under OFF and remapped S0) → empty-end
+**rejected** as mop271 class B false empty-end; dens A/B/C **skipped**
+(**null/null/null** — not invent 0/0/0). STOPPED `sp_ui_shown` stick 0
+then 15 **PASS**. dens playhead **not** Proven. Latch-only **stands**.
+Undo `[]`; ASK JON PC. No Accept / dens Proven invent / upstream
+first-release. Evidence:
+[`usb-dens-audible-body-open-mop282-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-audible-body-open-mop282-2026-11-26.md).
+
+| Gate | Status after mop282 |
+| --- | --- |
+| Audible-body hard gate | **FAIL** (Open fixture) |
+| densA / densB / densC | **null / null / null** (skipped) |
+| `sp_ui_shown` stick | **PASS** |
+| dens Proven / Accept | **No** / **none** |
+
 ### SPOS dens re-fixture tip (MOP-281)
 
 Tip-docs after [MOP-271](#spos-dens-asymmetric-fixture-usb-open-mop-271)
@@ -2598,8 +2617,9 @@ remapper miss. Latch-only stamp **stands**. dens playhead **not**
 Proven — do **not** invent dens PASS. **Next fixture:** audible-body
 asymmetric — hard-gate densS0/peakS0 above floor **before** empty-end;
 pin `sp_len=16` for PLAY dens; optional mirror TRIG16-only only after
-audible body works. No USB/Accept this tip. Catalog already **PINNED**.
-Evidence:
+audible body works. Consumed by
+[MOP-282](#spos-dens-audible-body-usb-open-mop-282) USB Open (fixture).
+Catalog already **PINNED**. Evidence:
 [`dens-refixture-tip-mop281-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-refixture-tip-mop281-2026-11-26.md).
 
 | Gate | Status after mop281 |
@@ -2607,7 +2627,7 @@ Evidence:
 | mop271 null class | **B — total silence / false empty-end** |
 | Latch-only fallback | **Stands** (stamped mop271) |
 | dens playhead Proven | **No** |
-| Audible-body asymmetric recipe | **Landed** (tip only) |
+| Audible-body asymmetric recipe | **Landed** (tip; USB mop282) |
 | dens / Accept | **No** / **none** |
 
 ### SPOS peer TEMPO/TSPD → SPOS ratchet tip dig (MOP-278)
