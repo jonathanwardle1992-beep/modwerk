@@ -91,9 +91,13 @@ optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
 PASS);
 [mop303](evidence/dens-sample-mixer-recipe-tip-mop303-2026-11-26.md) tip
 — ASK JON Flex sample/mixer peak ≥ ~0.01 before dens Undo; dens stays
-**parked** until that clears; no dens Proven invent. Stock PLAYHEAD
-marches by design; judge remapped UI via `sp_ui_shown` / toast. Peer
-TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under latch-only
+**parked** until that clears; no dens Proven invent;
+[mop304](evidence/usb-dens-loud-proof-open-mop304-2026-11-26.md) dens
+loud-proof USB — Flex peak **FAIL** without Jon sample; dens **null**;
+latch PASS; capture not dead (mop269); **ASK JON sample**; no dens PASS
+invent. Stock PLAYHEAD marches by design; judge remapped UI via
+`sp_ui_shown` / toast. Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
+**landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
 gate matrix
 [mop275](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md)) —
