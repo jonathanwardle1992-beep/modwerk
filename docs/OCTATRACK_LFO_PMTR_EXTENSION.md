@@ -39,10 +39,15 @@ the extension sites, tip-matched private packages, and `modules:compat`
 proof before conflict-list cleanup.
 
 FM Synth’s frame-builder depth mute (`po_lfo3b`) used to sit at `0x4000d03e`
-pad 8 and overlapped the lea. It now starts at `0x4000d03a` pad 8 (stock
-`blt.s` + `movea.l a5,a0` + depth) and rejoins at `0x4000d042`, so the base
-can own the lea. A plant at `0x4000d03c` alone is unsafe: stock `blt.s` at
-`0x4000d03a` targets `0x4000d03e` (mid-jmp).
+pad 8 and overlapped the lea. **Fork tip** (MOP-39) starts it at
+`0x4000d03a` pad 8 (stock `blt.s` + `movea.l a5,a0` + depth) and rejoins at
+`0x4000d042`, so the base can own the lea. **Live published**
+0.1.5-experimental still uses `0x4000d03e` — upstream Base
+[#2261](https://github.com/repeat98/modwerk/pull/2261) therefore leaves
+dest lea unclaimed until an owner-approved migrate
+([MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279)). A plant at
+`0x4000d03c` alone is unsafe: stock `blt.s` at `0x4000d03a` targets
+`0x4000d03e` (mid-jmp).
 
 ## What the base owns today
 
@@ -2625,15 +2630,40 @@ invent dens PASS; do **not** claim ratchet proven. Catalog already
 | Stock PLAYHEAD march | **Expected** (not a fail) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+### FM Synth `po_lfo3b` lea-migrate plan (MOP-279)
+
+Tip-docs only. **No USB. No invent Accept. No merge upstream.** Why
+upstream Base [#2261](https://github.com/repeat98/modwerk/pull/2261)
+leaves dest lea **`0x4000d042` unclaimed**: live published FM Synth
+(**0.1.5-experimental** on modwerk.app) still plants `po_lfo3b` at
+**`0x4000d03e`** pad 8 and overlaps the lea. Fork tip already migrated
+(MOP-39 / `6210dacde`) to **`0x4000d03a`** pad 8 (stock `blt.s` +
+`movea.l` + depth), rejoining at `0x4000d042` — tip “0.1.3” does **not**
+supersede live 0.1.5. Owner-approved release must carry the migrate onto
+the live lineage; only then a Base follow-up claims the lea. Do **not**
+plant at `0x4000d03c` alone. Index-63 clash with #2271 is orthogonal
+([MOP-276/277](#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277)).
+Evidence:
+[`fm-synth-lea-migrate-tip-mop279-2026-11-26.md`](../sdk/octabam/modules/synth/evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md).
+
+| Gate | Status after mop279 |
+| --- | --- |
+| Live published `po_lfo3b` | **`0x4000d03e`** (0.1.5-experimental) |
+| Fork tip migrate source | **`0x4000d03a`** (MOP-39) |
+| Owner-approved live migrate | **Open** (plan only) |
+| Base #2261 dest lea claim | **Deferred** |
+| USB / Accept / upstream merge | **none** |
+
 ### Upstream PR body paste pack and index-63 clash (MOP-276/277)
 
 Tip-docs only. **No USB. Do not merge** upstream Base or listing PRs from
 this note. Agents cannot `gh pr edit` on `repeat98/modwerk` (**403**);
-Jon pastes bodies from the Project pack.
+Jon pastes bodies from the Project pack. Dest lea still deferred —
+[MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279).
 
 | Upstream PR | Role | Tip index / note |
 | --- | --- | --- |
-| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred) |
+| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred → [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279)) |
 | [#2268](https://github.com/repeat98/modwerk/pull/2268) | Tempo LFO listing | needs #2261; cpuPrice **0** |
 | [#2269](https://github.com/repeat98/modwerk/pull/2269) | Seq Pos listing | needs #2271; doctor cross-compat ✗ until Base lands |
 | [#2271](https://github.com/repeat98/modwerk/pull/2271) | Base `ev_audio_step` | **63** at `0x400a2d6a` |
@@ -4073,7 +4103,7 @@ decision. Evidence:
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
-2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Done (MOP-39 source + MOP-43 twin).**
+2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Fork tip Done (MOP-39 source + MOP-43 twin).** Upstream publish of the migrate + Base lea claim still open — [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279) (live 0.1.5 still at `0x4000d03e`; Base #2261 lea deferred).
 3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
    (`trig-prob` is MOP-40/49 lea-free; peers 31–32 + 35–38 Undo alone→30 on
    MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after

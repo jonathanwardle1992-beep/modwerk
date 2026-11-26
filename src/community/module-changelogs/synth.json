@@ -5,7 +5,8 @@
     "changes": [
       "Move frame-builder LFO 3 depth mute (`po_lfo3b`) to `0x4000d03a` pad 8 (stock `blt.s` + `movea.l` + depth; not `0x4000d03c` alone) and rejoin at `0x4000d042`, so the base-owned `ot_lfo_pmtr_dest` lea claim no longer overlaps. Routine-copy site `0x40003ca4` unchanged.",
       "Source coexistence with the LFO PMTR table (MOP-39 / #25). USB package rebuilt on twin prove (`d3ac64bb…`, 29854 B) from OS 1.40C recipe `2eadab75…`.",
-      "Packaging/fingerprint-only (23 November 2026, Europe/London; module source and version unchanged): refresh card `modules:build` import so `module-build.json` pins synth `0.1.3-experimental` (source tree `70942566…` at `97c23d540…`) and refresh `sdk/native-comparisons/synth.json` (138 selections, 48 built / 90 refused, 0 mismatches). No catalog pin. Committed `octatrack-base.elemod` `--write` / flash not done (Keep left on production `6d23e888…`)."
+      "Packaging/fingerprint-only (23 November 2026, Europe/London; module source and version unchanged): refresh card `modules:build` import so `module-build.json` pins synth `0.1.3-experimental` (source tree `70942566…` at `97c23d540…`) and refresh `sdk/native-comparisons/synth.json` (138 selections, 48 built / 90 refused, 0 mismatches). No catalog pin. Committed `octatrack-base.elemod` `--write` / flash not done (Keep left on production `6d23e888…`).",
+      "Documentation/evidence tip (MOP-279, 26 November 2026, Europe/London; firmware unchanged): plan for owner-approved `po_lfo3b` migrate onto the live published lineage so Base #2261 can claim dest lea `0x4000d042`. Live 0.1.5-experimental still at `0x4000d03e`; fork tip MOP-39 source already at `0x4000d03a` and does not supersede live. No USB/Accept/upstream merge from this tip."
     ]
   },
   {

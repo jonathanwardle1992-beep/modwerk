@@ -46,6 +46,15 @@ Trigs, note starts and stops come from the instrument’s existing sequencer and
 
 ## Compatibility and limitations
 
+**LFO PMTR dest lea coexistence (MOP-279 tip):** live published
+0.1.5-experimental still uses frame-builder `po_lfo3b` at `0x4000d03e`,
+which overlaps the base dest lea at `0x4000d042`. Fork tip source (MOP-39)
+already moves that mute to `0x4000d03a` and rejoins at the lea; an
+owner-approved release onto the live lineage is still required before
+Base [#2261](https://github.com/repeat98/modwerk/pull/2261) claims the
+lea. Plan:
+[evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md](evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md).
+
 OS 1.40C only. Parts store internal FLEX kind 1 plus `FM/1` in unused NEIGHBOR bytes, in both the live Part and its battery-RAM shadow. The chooser keeps the ordinary sample slots unchanged. A stock build reads the track as FLEX and cannot synthesize FM; select a stock machine explicitly before downgrading. Saved-file reload and migration from upstream marker projects are not tested.
 
 The matching quantizer is bundled privately because FM shares its mailbox and scale accessor. Do not combine with the public Scale Quantizer or Analog BD: their hooks/caves overlap. The shared builders agree across 110 current configurations (31 built, 79 refused), including compatible companion modules. Only standalone FM playback is audio-tested; mixed builds have byte-parity evidence, not audio stress evidence. Legacy marker recognition remains in the upstream engine, but the verified route uses the dedicated chooser.

@@ -426,10 +426,17 @@ from the fork tip:** open `repeat98/modwerk` Base PRs remap
 index **63**, and those two drafts clash with each other — second land
 rebases to **64** (see
 [MOP-276/277](OCTATRACK_LFO_PMTR_EXTENSION.md#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277)).
-Fork tip keeps table index **31** / remapper **32**. FM Synth’s frame-builder LFO3 mute
-(`po_lfo3b`) moved to `0x4000d03a` pad 8 (stock `blt.s`+`movea.l`+depth; not
-`0x4000d03c` alone — that leaves `blt.s` landing mid-jmp) and rejoins at the
-lea (MOP-39). MOP-34/43 proved alone SETUP PMTR=30 LCD PROB; MOP-68 Undo
+Fork tip keeps table index **31** / remapper **32**. FM Synth’s
+frame-builder LFO3 mute (`po_lfo3b`): **live published**
+`0.1.5-experimental` still sits at `0x4000d03e` pad 8 and overlaps the
+lea — that is why upstream Base
+[#2261](https://github.com/repeat98/modwerk/pull/2261) leaves dest lea
+unclaimed ([MOP-279](OCTATRACK_LFO_PMTR_EXTENSION.md#fm-synth-polfo3b-lea-migrate-plan-mop-279)).
+Fork tip source (MOP-39) already moved to `0x4000d03a` pad 8 (stock
+`blt.s`+`movea.l`+depth; not `0x4000d03c` alone — that leaves `blt.s`
+landing mid-jmp) and rejoins at the lea; owner-approved publish onto the
+live lineage is still required before Base claims `0x4000d042`. MOP-34/43
+proved alone SETUP PMTR=30 LCD PROB; MOP-68 Undo
 MWMS of all nine lea-free contributors on twin `b20f20f1…` reached planned
 indexes **30–38** with count `0x27` (alone still dial-max 30). MOP-69: with
 PMTR equal to a contributed index and a moving LFO window, contributed
