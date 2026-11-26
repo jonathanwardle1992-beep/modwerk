@@ -68,6 +68,9 @@ Proven);
 clamp A/B **PASS** (A explain dial-max 38; B reach 39 without Play Modes;
 Play Modes+Trig Prob refusal 3; isolation PASS on B; reverse still Open;
 not Proven);
+[mop297](evidence/tempo-dial-clamp-tip-mop297-2026-11-26.md) tip ABI why
+(dial = 30+N contiguous; align #263) + reverse remapper tip **clean**
+(`sp_map` monotonic; reverse still Open; not Proven);
 [mop294 dens](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md)
 optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
 PASS). Stock PLAYHEAD marches by design; judge remapped UI via

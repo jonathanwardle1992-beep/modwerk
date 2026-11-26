@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-297 TEMPO dial clamp + reverse tip
+
+Tip-docs only. Aligns mop296/#263 USB: dial clamp = mop122 ABI (count
+**30 + N**; A Play Modes dual no PROB → dial-max **38**; B +PROB no Play
+Modes → dial-max **39**). Reverse remapper tip clean — `sp_map`
+monotonic; reverse still **Open**. dens parked; not Proven. No USB /
+Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tempo-dial-clamp-reverse-tip-mop-297).
+Evidence:
+[`evidence/tempo-dial-clamp-tip-mop297-2026-11-26.md`](evidence/tempo-dial-clamp-tip-mop297-2026-11-26.md).
+
 ### MOP-296 TEMPO dial clamp A/B
 
 Keep-safe Undo on DESKTOP-JH92J0W after mop295. A (Play Modes dual; no

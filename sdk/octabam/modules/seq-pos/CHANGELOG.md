@@ -1,5 +1,15 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-297)
+
+- Docs/evidence tip: TEMPO dial clamp ABI why after mop296/#263 — count
+  = **30 + N**; Play Modes dual without PROB → N=9 → dial-max **38**
+  (dest 39 present unreachable); +PROB no Play Modes → N=10 → dial-max
+  **39**; Play Modes+Trig Prob refusal **3**. Reverse remapper tip
+  **clean** (`sp_map` monotonic; no invert) — reverse still **Open**
+  (LFO drive). dens parked; dial-clamp PASS ≠ ratchet Proven. No USB /
+  Accept this tip. Evidence `tempo-dial-clamp-tip-mop297-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-296)
 
 - Docs/evidence note: Keep-safe Undo TEMPO dial clamp A/B after mop295 —

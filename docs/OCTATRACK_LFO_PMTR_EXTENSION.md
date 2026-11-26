@@ -780,8 +780,12 @@ current [MOP-198](#spos-publishability-gates-after-qualification-place-mop-198).
    **30** (count `0x1f`); tip-matched coexist MWMS hits dial-max **38** /
    count `0x27` so SETUP can reach the contribute index
    ([MOP-122](#alone-dial-max-30-vs-dest-33-mop-122)). PROB dest **30** may
-   run alone. **TEMPO** dest **39** needs coexist that includes
-   `tempo-lfo` (mop205 dial-max **39**); alone still caps at **30**.
+   run alone. **TEMPO** dest **39** needs **N unique indexes ≥ 10** so
+   count reaches **40** / dial-max **39** (mop205; mop296 B with PROB, no
+   Play Modes). Play Modes dual without PROB is N=9 → dial-max **38** even
+   when Tempo’s dest **39** is present ([MOP-296](#spos-tempo-dial-clamp-ab-mop-296)
+   / tip [MOP-297](#spos-tempo-dial-clamp-reverse-tip-mop-297)); alone still
+   caps at **30**.
 2. **Keep-safe Undo only** — never Accept / lifecycle / `device lifecycle`
    (MOP-67 / MOP-74 wiped Keep). Undo → inventory `[]`, then **ASK JON
    power-cycle** before the next twin or before judging Keep soft
@@ -2780,6 +2784,23 @@ unreachable. Twin `cdfb0c2755afedfd…`. dens **parked**. Reverse still
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-tempo-dial-clamp-pass-mop296-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-tempo-dial-clamp-pass-mop296-2026-11-26.md).
 ABI: [MOP-122](#alone-dial-max-30-vs-dest-33-mop-122).
+
+### SPOS TEMPO dial clamp + reverse tip (MOP-297)
+
+Tip-docs after [MOP-296](#spos-tempo-dial-clamp-ab-mop-296) / [#263](https://github.com/jonathanwardle1992-beep/modwerk/pull/263).
+ABI why dial-max **38** with dest **39** present (count = **30 + N**;
+dial contiguous) plus clean reverse-remapper tip (`sp_map` monotonic;
+no invert). Reverse remains **Open**. dens **parked**. **No USB this
+tip. No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial clamp tip (align mop296) | **PASS** explain — A N=9→38; B N=10→39; Play Modes+PROB refusal 3 |
+| Reverse remapper tip | **Clean** — forward-only `sp_map`; reverse Open is LFO drive |
+| Ratchet / reverse / dens Proven | **No** |
+
+Evidence:
+[`tempo-dial-clamp-tip-mop297-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/tempo-dial-clamp-tip-mop297-2026-11-26.md).
 
 ### SPOS catalog-gate honesty (MOP-288)
 
