@@ -2965,6 +2965,33 @@ sample/mixer** (Flex + known-audible non-RECORDING1 + AMP/mute/DIR +
 mixer so peak ≥ ~0.01). Evidence:
 [`usb-dens-loud-proof-open-mop304-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-loud-proof-open-mop304-2026-11-26.md).
 
+Hub tip refresh after this dens FAIL:
+[MOP-305](#spos-publishability-gates-after-mop304-dens-fail-mop-305).
+
+### SPOS publishability gates after mop304 dens FAIL (MOP-305)
+
+Tip hub after [MOP-304](#spos-dens-loud-proof-usb-open-mop-304) dens
+loud-proof **FAIL** + [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302)
+dial-39 closeout + [MOP-303](#spos-dens-sample-mixer-recipe-tip-mop-303)
+sample tip. **dens parked** until Jon sample/mixer clears peak ≥ ~0.01.
+Dial-39: stage/ratchet/isolation **PASS**; reverse A **Open** this dig
+(prior mop298/300 A PASS stands as slice only); overall **Open** (not
+Proven). Latch-only stands; LED/PLAYHEAD firmware gap **stands**; catalog
+already **PINNED**. Tip-named next dens USB only after ASK JON sample
+recipe ready (then mop285); optional reverse A reconfirm on dial-39 after
+**ASK JON PC** (dens stays parked). **No USB this tip. No Accept. No
+Proven invent.** Evidence:
+[`publishability-gates-hub-mop305-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop305-2026-11-26.md).
+
+| Gate | Status after mop305 |
+| --- | --- |
+| dens | **parked** until Jon sample (mop304 FAIL) |
+| Dial-39 stage / ratchet / isolation | **PASS** / **PASS** / **PASS** (mop302) |
+| Dial-39 reverse A | **Open** (mop302 forwardish) |
+| Overall / Proven | **Open** / **No** |
+| Tip-named next dens USB | mop285 only after ASK JON sample |
+| Accept | **none** |
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh

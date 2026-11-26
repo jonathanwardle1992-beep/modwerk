@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-305 publishability hub after mop304 dens FAIL
+
+Tip-docs only. After mop304 dens loud-proof **FAIL** (peak ≈ noise; dens
+null) + mop302 dial-39 closeout (stage/ratchet/isolation **PASS**;
+reverse A **Open**; overall **Open**) + mop303 sample tip. dens
+**parked** until Jon sample/mixer peak ≥ ~0.01. Latch-only stands;
+LED/PLAYHEAD gap stands; catalog PINNED. Tip-named next dens USB only
+after ASK JON sample (then mop285); optional reverse A reconfirm on
+dial-39 after ASK JON PC (dens stays parked). No USB / Accept / Proven
+invent this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mop304-dens-fail-mop-305).
+Evidence:
+[`evidence/publishability-gates-hub-mop305-2026-11-26.md`](evidence/publishability-gates-hub-mop305-2026-11-26.md).
+
 ### MOP-303 dens sample/mixer recipe tip
 
 Tip-docs only. After mop302 dial-39 Open (dens still **parked**) + mop294

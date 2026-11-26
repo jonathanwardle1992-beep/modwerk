@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-305)
+
+- Docs/evidence tip: publishability hub refresh after mop304 dens
+  loud-proof **FAIL** (#271) + mop302 dial-39 closeout (#269) + mop303
+  sample tip (#270) — dens **parked** until Jon sample/mixer peak ≥
+  ~0.01; dial-39 stage/ratchet/isolation **PASS**; reverse A **Open** on
+  that set (mop298/300 A PASS stands as prior slice); overall **Open**
+  (not Proven); latch-only stands. Tip-named next dens USB only after
+  ASK JON sample (then mop285); optional reverse A reconfirm on dial-39
+  after ASK JON PC (dens stays parked). No USB / Accept / Proven invent
+  this tip. Evidence `publishability-gates-hub-mop305-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-304)
 
 - Docs/evidence note: Keep-safe Undo dens loud-proof after dens park +
