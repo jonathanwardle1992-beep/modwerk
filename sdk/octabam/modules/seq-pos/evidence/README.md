@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `usb-panel-led-peeks-open-mop266-2026-11-26.md` | MOP-266: Keep-safe Undo after #232 — tip wire + mop265 CUR_TRACK package + toast/step-map PASS; panel/getter stick **Open** (correct metrics; `0x800065b5` ignored); dens parked; Undo `[]`; ASK JON PC; no Accept |
 | `led-stick-tip-dig-mop265-2026-11-26.md` | MOP-265: tip dig — `0x800065b5` = stock master-step low byte (not remapper write); mop263/264 peeks wrong metric; glue left master `-1`; tip fix maps master via `CUR_TRACK`→`sp_map`; no USB Accept; dens parked |
 | `usb-led-repeeks-open-mop264-2026-11-26.md` | MOP-264: tip24 Keep confirmed after PC; Keep-safe Undo twin LED re-peek — tip wire + toast/step-map PASS; LED `0x800065b5` still marches → **Open**; tip dig skipped; dens parked; Undo `[]`; ASK JON PC; no Accept |
 | `usb-led-peeks-open-mop263-2026-11-26.md` | MOP-263: Keep-safe Undo LED peeks after #229 — tip wire loaded + toast/step-map PASS; LED byte `0x800065b5` still marches under address → **Open**; dens parked; Undo `[]`; ASK JON PC; no Accept |

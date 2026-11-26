@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-266): Seq Pos Keep-safe Undo panel LED / `ev_ui_step` getter
+  peeks after #232 / mop265 tip — tip wire + mop265 `CUR_TRACK` package +
+  toast/step-map 0 vs 127 **PASS**; panel/getter stick **Open** (correct
+  metrics; `0x800065b5` ignored); dens parked; no Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-panel-led-peeks-open-mop266-2026-11-26.md`.
+
 - Base (MOP-262): `ev_ui_step` at `0x4009b2b0` (mirror `ev_audio_step`;
   Play Modes order 40 via machine-ports `pm_show_entry`; Seq Pos order 50
   via machine-ports glue → `sp_map`; native Seq Pos unit unchanged).

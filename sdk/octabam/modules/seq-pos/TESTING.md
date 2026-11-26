@@ -1,11 +1,21 @@
 # Seq Pos testing
 
+### MOP-266 panel LED / getter peeks (pointer)
+
+Keep-safe Undo after #232 / mop265 tip. Tip wire + mop265 `CUR_TRACK`
+package + toast/step-map 0 vs 127 **PASS**. Panel / getter stick under
+address still **Open** (correct metrics; `0x800065b5` ignored and still
+marches). Dens parked; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led--getter-peeks-mop-266).
+Evidence:
+[`evidence/usb-panel-led-peeks-open-mop266-2026-11-26.md`](evidence/usb-panel-led-peeks-open-mop266-2026-11-26.md).
+
 ### MOP-265 LED stick tip dig + master remap (pointer)
 
 Why `0x800065b5` marched after #229: stock master-step low byte (not a
 remapper write). Tip glue left master `-1`. Fix: master → `CUR_TRACK` →
-`sp_map`. Next USB must judge panel LEDs / getter return, **not**
-`0x800065b5` unique. Dens parked; no Accept this tip. Hub:
+`sp_map`. USB peeks → [MOP-266](#mop-266-panel-led--getter-peeks-pointer)
+**Open** for panel/getter stick. Dens parked; no Accept this tip. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-led-stick-tip-dig-mop-265).
 Evidence:
 [`evidence/led-stick-tip-dig-mop265-2026-11-26.md`](evidence/led-stick-tip-dig-mop265-2026-11-26.md).
