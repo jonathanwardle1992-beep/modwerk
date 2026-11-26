@@ -82,3 +82,4 @@ PASS after a false empty-end (mop271/281/282).
 - mop281 hard gate: [`dens-refixture-tip-mop281-2026-11-26.md`](dens-refixture-tip-mop281-2026-11-26.md)
 - Latch PASS: [`usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](usb-ui-shown-peeks-pass-mop268-2026-11-26.md)
 - Docs hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-undo-protocol-mop-285)
+- Peer ratchet Undo (separate): [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)

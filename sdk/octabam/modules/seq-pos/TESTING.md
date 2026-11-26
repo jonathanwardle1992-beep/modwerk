@@ -1,5 +1,15 @@
 # Seq Pos testing
 
+### MOP-286 peer ratchet Undo protocol (pointer)
+
+Tip-docs: Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage
+**protocol** under latch-only, consuming mop278. dens not required;
+ratchet Proven **not** claimed — do **not** invent. ASK JON PC. No
+USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-ratchet-undo-protocol-mop-286).
+Evidence:
+[`evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md`](evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md).
+
 ### MOP-285 dens loud-proof Undo protocol (pointer)
 
 Tip-docs: Keep-safe Undo dens **protocol sheet** consuming mop283

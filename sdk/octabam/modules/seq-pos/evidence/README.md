@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `peer-ratchet-undo-protocol-mop286-2026-11-26.md` | MOP-286: tip — Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage protocol under latch-only (consumes mop278); dens not required; ratchet Proven **not** claimed; ASK JON PC; no Accept |
 | `dens-loud-proof-protocol-mop285-2026-11-26.md` | MOP-285: tip — Keep-safe Undo dens loud-proof protocol sheet consuming mop283; peak gate → sparsify → mop281 hard gate → dens; null dens when skipped; latch-only stands; dens **not** Proven; ASK JON PC / sample; no Accept |
 | `publishability-gates-hub-mop284-2026-11-26.md` | MOP-284: tip hub — publishability after latch-only + mop283; mop260 dens-park/ratchet-block **superseded for tip digs**; dens optional under loud-proof; peer ratchet tip dig via latch-only; dens/LED gaps honest; catalog PINNED; no Accept / dens Proven invent |
 | `dens-loud-proof-tip-mop283-2026-11-26.md` | MOP-283: tip — after mop282 hard-gate FAIL (class B persisted; STATIC/`key gabout` + FLEX+AMP still ~noise); loud-proof mop269-class Flex peak gate **before** sparsify; then mop281 hard gate; latch-only stands; dens playhead **not** Proven; ASK JON if loud-proof fails; no Accept — **consumed by mop285** protocol |
