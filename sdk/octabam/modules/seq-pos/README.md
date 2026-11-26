@@ -105,7 +105,11 @@ on 4 candidates; RATE +63); dens **null**; latch PASS; capture not dead
 (mop269); **ASK JON sample/mixer** still; no dens PASS invent;
 [mop307](evidence/dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)
 tip — mute / MAIN routing / USB capture path after mop306 (SRC/AMP
-insufficient alone; dens parked until peak ≥ ~0.01); no dens PASS invent.
+insufficient alone; dens parked until peak ≥ ~0.01); no dens PASS invent;
+[mop309](evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)
+tip — concrete dens unmute / MAIN recipe after mop307 (pad≠AMP VOL; LEVEL;
+AB→MAIN; host bus; peak ≥ ~0.01 before mop285); dens stays parked; no dens
+PASS invent.
 Stock PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` /
 toast.
 Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under

@@ -656,6 +656,11 @@ tip dens USB capture / mute / MAIN routing after mop306 FAIL — SRC/AMP
 panel insufficient alone; ASK JON mute + MAIN/AB/LEVEL + host bus map so
 peak ≥ ~0.01 before mop285; dens stays parked; no USB/Accept / dens
 Proven invent;
+[MOP-309](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-unmute-main-routing-recipe-tip-mop-309)
+tip dens unmute / MAIN routing recipe after mop307 — ordered unmute
+(pad≠AMP VOL, solo, scene/AB, LEVEL, MAIN/CUE, host bus) then peak ≥
+~0.01 before mop285; dens stays parked; no USB/Accept / dens Proven
+invent;
 [MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
 tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
 LED gap stands; catalog PINNED; no Proven invent;

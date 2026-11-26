@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-309 dens unmute / MAIN routing recipe tip
+
+Tip-docs only. After mop307 mute/MAIN / USB capture class tip (dens still
+**parked**). Tip dig: mop307 checklist was high-level; land ordered unmute
+recipe — T1 mute pad (not AMP VOL), solo clear, scene/AB park, Mute Modes
+honesty, track LEVEL, AB→MAIN, MAIN/CUE up, host bus map MAIN/T1/HOT, then
+mop303 Flex panel + TRIG1+TRIG16 peak ≥ ~0.01 before mop285 dens Undo.
+dens stays **parked**; latch-only stands; dens/ratchet Proven **not**
+claimed. No USB / Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-unmute-main-routing-recipe-tip-mop-309).
+Evidence:
+[`evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md).
+
 ### MOP-307 dens USB capture / mute / MAIN routing tip
 
 Tip-docs only. After mop306 dens loud-proof **FAIL** with Jon samples
