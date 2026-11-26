@@ -80,6 +80,9 @@ reverseish); overall **Open** (isolation Open; not Proven);
 [mop300](evidence/usb-reverse-rearm-open-mop300-2026-11-26.md) reverse
 re-arm USB — prefer A **PASS** (highUnique 34, reverseish); C/D frozen;
 stage Open; overall **Open** (not Proven);
+[mop301](evidence/publishability-gates-hub-mop301-2026-11-26.md) hub tip
+closeout — reverse A PASS + TEMPO dial PROB PASS; dens parked; overall
+still Open; tip-named next USB = same-set dial-39 closeout;
 [mop294 dens](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md)
 optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
 PASS). Stock PLAYHEAD marches by design; judge remapped UI via

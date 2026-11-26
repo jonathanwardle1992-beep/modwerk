@@ -63,3 +63,4 @@ still prefers A; do **not** invent overall Proven or promote B.
 - Protocol: [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)
 - Tip: [`reverse-invert-remapper-tip-mop299-2026-11-26.md`](reverse-invert-remapper-tip-mop299-2026-11-26.md)
 - Prior: [`usb-reverse-remapper-open-mop298-2026-11-26.md`](usb-reverse-remapper-open-mop298-2026-11-26.md)
+- Hub tip closeout / next USB: [`publishability-gates-hub-mop301-2026-11-26.md`](publishability-gates-hub-mop301-2026-11-26.md)

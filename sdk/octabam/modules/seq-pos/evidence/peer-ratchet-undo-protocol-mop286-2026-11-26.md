@@ -37,9 +37,14 @@ No dens PASS invent. No ratchet Proven invent.** dens playhead remains
 | B | **Stage reconfirm (STOPPED):** toast 0 then 127 → `sp_ui_shown` 0 then 15 @ len=16 | stick PASS (mop268 class) | Open (infra) — fix latch before ratchet |
 | C | **Ratchet:** PMTR=SPOS; WAVE TRI/SAW or SQR; raise DEP/MULT; PLAY; sample `sp_pos_w` high / `sp_ui_shown` over time | forward walk of addressed steps; words unique rises | **Open** (ratchet) — write what peeks show; do **not** invent PASS |
 | D | **Reverse:** prefer mop299 A-class `invert-zero-then-func-raise` (park high≈0 → invert → FUNC-raise DEP); PLAY; judge reverseish meanEarly→meanLate | descending walk + words/shown move | **Open** (reverse) — seed127/DEP-neg alone Open (mop298 B–D); `sp_map` has no invert |
-| E | **Peer isolation:** PMTR=TEMPO then PMTR=TSPD (retarget); SPOS words / `sp_ui_shown` must **not** move from those dests; BPM/scale may move on their sites | SPOS latch/words stable under TEMPO/TSPD | **Open** (isolation) |
+| E | **Peer isolation:** prefer mop296-B dial-39 set (SPOS+Tempo+Trig Prob; no Play Modes) so TEMPO dest 39 is reachable; PMTR=TEMPO then TSPD; SPOS words / `sp_ui_shown` must **not** move | SPOS latch/words stable under TEMPO/TSPD | **Open** (isolation) — PM dual leaves TEMPO Open (mop298/300) |
 | F | Optional: note dens not required; do **not** run dens invent | — | — |
 | G | Undo → `[]`. **ASK JON PC** | leave clean | — |
+
+Same-set closeout recipe (after mop300): hub
+[mop301](publishability-gates-hub-mop301-2026-11-26.md) — stage
+reconfirm + rising ratchet + optional reverse A + isolation on dial-39;
+overall Proven only on that one inventory.
 
 ### Honesty rules
 
