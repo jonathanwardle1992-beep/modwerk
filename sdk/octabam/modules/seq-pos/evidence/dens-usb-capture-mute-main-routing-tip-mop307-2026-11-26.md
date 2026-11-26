@@ -96,3 +96,4 @@ Peer latch-only dial-39 path (mop302/305) **stands** independently.
 - mop269 loud floor (capture works): [`usb-dens-ab-reopen-open-mop269-2026-11-26.md`](usb-dens-ab-reopen-open-mop269-2026-11-26.md)
 - Hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-usb-capture-mute-main-routing-tip-mop-307)
 - Concrete unmute recipe (mop309): [`dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)
+- Host USB capture path tip after mop313 (mop314): [`dens-host-usb-capture-path-tip-mop314-2026-11-26.md`](dens-host-usb-capture-path-tip-mop314-2026-11-26.md)

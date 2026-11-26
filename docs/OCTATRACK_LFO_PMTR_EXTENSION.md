@@ -3185,14 +3185,39 @@ pad+LEVEL+fader + unmute signal still insufficient alone for USB peak
 ≥ ~0.01. Evidence:
 [`usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md).
 
+Host USB capture path tip after this FAIL:
+[MOP-314](#spos-dens-host-usb-capture-path-tip-mop-314).
 Non-dens Keep-safe reconfirm of mop302 / mop308 latch + rising ratchet
 while dens stays parked after mop313:
 [MOP-315](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-315).
 
+### SPOS dens host USB capture path tip (MOP-314)
+
+Tip-docs after [MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313)
+dens loud-proof **FAIL** with twin-first boot + Jon live-twin MAIN unmute
+(hear T1). Tip mute/LEVEL + Jon ear still left dens MAIN/T1/HOT ≈ noise
+(~**8.3e-7**; identical across 4 Flex candidates). Narrows residual ASK
+JON to the **host USB capture path** (dens `hostBusMap` MAIN=0/1 T1=2/3
+HOT=12/13; classic 20-ch layout puts mix MAIN at 16/17; WASAPI format /
+multichannel open). Latch PASS → not remapper; mop269 peaks prove the
+same host+pairs can hear. dens stays **parked** until ASK JON clears
+peak ≥ ~0.01 on dens-judged pairs, then mop285 only. Latch-only stands;
+dens/ratchet Proven **not** claimed. **No USB. No Accept.** Evidence:
+[`dens-host-usb-capture-path-tip-mop314-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-host-usb-capture-path-tip-mop314-2026-11-26.md).
+
+| Gate | Status after mop314 |
+| --- | --- |
+| dens | **parked** until host USB capture peak ≥ ~0.01 |
+| mop313 loud-proof | **FAIL** stands (Jon ear MAIN ≠ dens USB pairs) |
+| Remapper / capture dead | **No** / **No** (mop269) |
+| Next dens USB | mop285 only after ASK JON host capture ready |
+| dens / ratchet Proven / Accept | **No** / **No** / **none** |
+
 ### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-315)
 
 Keep-safe Undo **non-dens** after dens park
-([MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313)).
+([MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313) /
+[MOP-314](#spos-dens-host-usb-capture-path-tip-mop-314)).
 Reconfirm [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302) /
 [MOP-308](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308)
 latch + dial-39 rising ratchet only. Twin `cdfb0c2755afedfd…`

@@ -1,5 +1,31 @@
 # Seq Pos testing
 
+### MOP-314 dens host USB capture path tip
+
+Tip-docs only. After mop313 dens twin-live MAIN unmute loud-proof
+**FAIL** (Jon hear T1; tip mute/LEVEL; peak still ≈ 8.3e-7). Tip dig:
+ear MAIN ≠ dens USB pairs; dens `hostBusMap` MAIN=0/1 T1=2/3 HOT=12/13;
+classic 20-ch mix MAIN at 16/17; WASAPI / multichannel host open owed.
+Latch PASS → not remapper; mop269 peaks prove capture. dens stays
+**parked** until ASK JON host capture peak ≥ ~0.01, then mop285 only.
+No USB / Accept / dens Proven invent this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-host-usb-capture-path-tip-mop-314).
+Evidence:
+[`evidence/dens-host-usb-capture-path-tip-mop314-2026-11-26.md`](evidence/dens-host-usb-capture-path-tip-mop314-2026-11-26.md).
+
+### MOP-313 dens twin-live MAIN unmute loud-proof USB (mop309 + mop285)
+
+Keep-safe Undo dens: boot twin **first**, Jon MAIN unmute on live twin
+(hear T1), then mop309 tip-side + mop285 loud-proof on DESKTOP-JH92J0W.
+mute=`254` (T1 bit0 clear; no toggle); solo=`0`; fader A; LEVEL raised;
+Flex+AMP+RATE+TRIG1+TRIG16 live peak **FAIL** (densS0=0; peak ≈ 8.3e-7
+noise; MAIN/HOT same); densA/B/C **null/null/null**; `sp_ui_shown` stick
+**PASS**; dens **not** Proven; latch-only stands. Undo `[]`; ASK JON PC;
+no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313).
+Evidence:
+[`evidence/usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md`](evidence/usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md).
+
 ### MOP-312 dens after Jon MAIN unmute loud-proof USB (mop309 + mop285)
 
 Keep-safe Undo dens after Jon MAIN unmute done / unit free on

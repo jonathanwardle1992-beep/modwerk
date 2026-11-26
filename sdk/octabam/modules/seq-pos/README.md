@@ -124,7 +124,15 @@ Keep-safe Undo dens unmute recipe tip-side then loud-proof — peak
 [mop312](evidence/usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md)
 Keep-safe Undo dens after Jon MAIN unmute signal — peak still **FAIL**
 after twin boot; dens **null**; latch PASS; ASK JON unmute/MAIN on twin;
-no dens PASS invent.
+no dens PASS invent;
+[mop313](evidence/usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md)
+Keep-safe Undo dens twin-first + Jon live-twin MAIN unmute — peak still
+**FAIL** after hear-T1; dens **null**; latch PASS; ASK JON PC; no dens
+PASS invent;
+[mop314](evidence/dens-host-usb-capture-path-tip-mop314-2026-11-26.md)
+tip — host USB capture path after mop313 (ear MAIN ≠ dens pairs
+MAIN=0/1 T1=2/3 HOT=12/13; WASAPI/multichannel; dens parked until peak
+≥ ~0.01); no dens PASS invent.
 Stock PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` /
 toast.
 Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under
