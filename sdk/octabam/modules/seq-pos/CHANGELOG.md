@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-294)
+
+- Docs/evidence note: Keep-safe Undo USB resume per mop287 — (1) peer
+  ratchet under latch-only: stage **PASS**; ratchet **PASS** (highUnique
+  29); reverse **Open**; TEMPO isolation **Open** (twin dial-max 37, dest
+  39 unreachable); TSPD isolation **PASS**; overall **Open** (not Proven);
+  (2) dens loud-proof optional: hard-gate FAIL (densS0=0; peak ≈ noise);
+  densA/B/C **null/null/null**; `sp_ui_shown` stick **PASS**; dens **not**
+  Proven. Undo `[]` both; ASK JON PC + sample/mixer; no Accept. Evidence
+  `usb-peer-ratchet-open-mop294-2026-11-26.md`,
+  `usb-dens-loud-proof-open-mop294-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-288)
 
 - Docs/evidence tip: catalog-gate mop83 honesty after latch-only tip

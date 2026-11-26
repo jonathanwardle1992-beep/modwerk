@@ -4,6 +4,8 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `usb-peer-ratchet-open-mop294-2026-11-26.md` | MOP-294: Keep-safe Undo mop286 peer ratchet under latch-only (mop287 #1) — stage **PASS**; ratchet **PASS** (highUnique 29); reverse **Open**; TEMPO isolation **Open** (dial-max 37, dest 39 unreachable); TSPD isolation **PASS**; overall **Open** (not Proven); Undo `[]`; ASK JON PC; no Accept |
+| `usb-dens-loud-proof-open-mop294-2026-11-26.md` | MOP-294: Keep-safe Undo mop285 dens loud-proof optional (mop287 #2) — hard-gate densS0/peakS0 **FAIL** (peak ≈ noise); dens A/B/C **null/null/null**; `sp_ui_shown` stick **PASS**; dens **not** Proven; Undo `[]`; ASK JON PC + sample/mixer; no Accept |
 | `catalog-gate-honesty-mop288-2026-11-26.md` | MOP-288: tip — catalog-gate mop83 honesty after latch-only tip window; dens optional (not parked forever); ratchet tip digs via latch-only; LED gap stands; catalog PINNED; no dens/ratchet Proven invent; no Accept |
 | `usb-resume-order-tip-mop287-2026-11-26.md` | MOP-287: tip — Keep-safe USB resume order after tip-only window; prefer peer ratchet mop286 first (latch-only); dens mop285 optional second; ASK JON PC / sample; dens/ratchet **not** Proven; no Accept |
 | `peer-ratchet-undo-protocol-mop286-2026-11-26.md` | MOP-286: tip — Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage protocol under latch-only (consumes mop278); dens not required; ratchet Proven **not** claimed; ASK JON PC; no Accept |

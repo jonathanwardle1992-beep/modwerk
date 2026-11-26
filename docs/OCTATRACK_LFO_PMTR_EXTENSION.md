@@ -2722,6 +2722,30 @@ Catalog-gate honesty:
 | dens Undo | **Optional second** (mop285) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+### SPOS USB resume mop287 ratchet then dens (MOP-294)
+
+Keep-safe Undo on DESKTOP-JH92J0W after Jon PC restored tip24 Keep.
+Resume order [MOP-287](#spos-usb-resume-order-tip-mop-287): **(1)** peer
+ratchet under latch-only ([MOP-286](#spos-peer-ratchet-undo-protocol-mop-286));
+**(2)** dens loud-proof optional
+([MOP-285](#spos-dens-loud-proof-undo-protocol-mop-285)). Twin
+`cdfb0c2755afedfd…`. **No Accept. No dens/ratchet Proven invent.**
+
+| Session | Verdict | Key numbers |
+| --- | --- | --- |
+| Peer ratchet | **Open** (not Proven) | stage **PASS**; ratchet **PASS** (highUnique **29** / shownUnique **22**); reverse **Open**; TEMPO isolation **Open** (dial-max **37**, dest 39 unreachable); TSPD isolation **PASS** (`tr+0x51` 0..6) |
+| Dens loud-proof | **Open** (fixture) | densA/B/C **null/null/null**; densS0=**0**; peakS0 ≈ **8.3e-7**; `sp_ui_shown` stick **PASS**; class B hard-gate blocked |
+
+Leave: Undo `[]` both sessions; twin on RAM → **ASK JON PC**; dens loud-proof fail → **ASK JON sample/mixer**. Latch-only **stands**. Catalog already **PINNED**. Evidence:
+[`usb-peer-ratchet-open-mop294-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-peer-ratchet-open-mop294-2026-11-26.md),
+[`usb-dens-loud-proof-open-mop294-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md).
+
+| Gate | Status after mop294 |
+| --- | --- |
+| Ratchet Proven | **No** (overall Open) |
+| dens Proven | **No** (null dens) |
+| Latch / Accept | **Stands** / **none** |
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
