@@ -1014,6 +1014,12 @@ What `ot_emu` does not show:
   Instead run `while :; do npm run device -- serve; sleep 1; done` in a
   terminal. It starts the bridge, keeps the link open, sends a request every
   4 s so the popup shows once, and comes back after a RAM boot (`boot DIR`).
+- *Windows `serve` socket.* `MODWERK_DEV_SOCKET` is a Unix path or a TCP port
+  (digits), same as the bridge and `--share`. Windows Node `listen` on a Unix
+  path often returns `EACCES` (observed before 26 November 2026); set e.g.
+  `MODWERK_DEV_SOCKET=47812` and run bridge + serve on Windows. A WSL→host
+  TCP timeout to the bridge is a separate networking failure — mirrored
+  networking or native Windows clients, not a Unix-path workaround.
 - *Sending.* `scripts/device-send.py 'part2 pick:T1:FX2:E-Verb stats'`
   replies in well under a second: `pick` by name (scrolled with LEVEL, done
   once the track runs it, about 1.4 s), `part1`-`part4`, `ui` (effects,

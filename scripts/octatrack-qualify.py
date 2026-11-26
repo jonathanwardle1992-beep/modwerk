@@ -15,7 +15,7 @@ Part from its saved copy (checked byte for byte), goes back to the bank and patt
 set. Prints one JSON summary; exit status 1 on a failure. The power cycle of the plan stays the owner's."""
 import argparse, json, os, re, socket, subprocess, sys, time
 
-SOCKET = os.environ.get('MODWERK_DEV_SOCKET', '/tmp/modwerk-dev.sock')
+SOCKET = os.environ.get('MODWERK_DEV_SOCKET', '/tmp/modwerk-dev.sock')  # Unix path or TCP port (digits)
 PEAK_LIMIT = 900  # per mille of a frame
 # A package's ABI 6 header: name at 50 (15 bytes), slots at 39 (1 FX1, 2 FX2, 3 both); no DSP code below ABI 5.
 def package(path):
@@ -28,11 +28,21 @@ def package(path):
 def log(*a): print(*a, file=sys.stderr, flush=True)
 
 
+def open_session():
+    if SOCKET.isdigit():
+        s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        s.settimeout(40)  # the session answers within 20 s; never wait for ever
+        s.connect(('127.0.0.1', int(SOCKET)))
+    else:
+        s = socket.socket(socket.AF_UNIX)
+        s.settimeout(40)
+        s.connect(SOCKET)
+    return s
+
+
 def send(sequence):
     log('>', sequence)
-    s = socket.socket(socket.AF_UNIX)
-    s.settimeout(40)  # the session answers within 20 s; never wait for ever
-    s.connect(SOCKET)
+    s = open_session()
     s.sendall((sequence + '\n').encode())
     reply = s.makefile().read()
     if 'error:' in reply: raise RuntimeError(sequence + ': ' + reply.strip())
