@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-303 dens sample/mixer recipe tip
+
+Tip-docs only. After mop302 dial-39 Open (dens still **parked**) + mop294
+dens loud-proof **FAIL** (peakS0 ≈ 8.3e-7; dens null). Tip dig: mop294
+dens reused STATIC/`~key gabout` (skipped Flex loud-proof); latch PASS →
+not remapper; mop269 peaks prove capture hears loud bodies. ASK JON Flex
++ known-audible non-RECORDING1 sample + AMP/mute/DIR + mixer/MAIN so
+peak ≥ ~0.01 before mop285 dens Undo. Latch-only dial-39 path stands;
+dens/ratchet Proven **not** claimed. No USB / Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-sample-mixer-recipe-tip-mop-303).
+Evidence:
+[`evidence/dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](evidence/dens-sample-mixer-recipe-tip-mop303-2026-11-26.md).
+
 ### MOP-301 peer ratchet hub tip closeout
 
 Tip-docs only. After mop294–300 latch-only peer ratchet lineage + mop299

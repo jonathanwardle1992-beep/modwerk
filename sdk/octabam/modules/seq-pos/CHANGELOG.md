@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-303)
+
+- Docs/evidence tip: dens sample/mixer recipe after mop302 dial-39 Open
+  (dens still **parked**) + mop294 loud-proof **FAIL** (peakS0 ≈ 8.3e-7;
+  dens null) — mop294 dens reused STATIC/`~key gabout` (skipped Flex
+  loud-proof); latch PASS → not remapper; mop269 peaks prove capture
+  hears loud bodies. ASK JON Flex + known-audible non-RECORDING1 sample
+  + AMP/mute/DIR + mixer/MAIN so peak ≥ ~0.01 before mop285 dens Undo.
+  Latch-only dial-39 path stands; dens/ratchet Proven **not** claimed.
+  No USB / Accept this tip. Evidence
+  `dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-301)
 
 - Docs/evidence tip: publishability hub tip closeout after mop294–300 —

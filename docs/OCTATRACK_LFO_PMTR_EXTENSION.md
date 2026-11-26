@@ -2915,6 +2915,31 @@ Modes). dens **parked**. Optional reverse A only. Twin
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-dial39-closeout-open-mop302-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dial39-closeout-open-mop302-2026-11-26.md).
 
+dens park honesty + sample/mixer tip:
+[MOP-303](#spos-dens-sample-mixer-recipe-tip-mop-303).
+
+### SPOS dens sample/mixer recipe tip (MOP-303)
+
+Tip-docs after [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302)
+dial-39 Open (dens still **parked**) +
+[MOP-294](#spos-usb-resume-mop287-ratchet-then-dens-mop-294) dens
+loud-proof **FAIL** (peakS0 ≈ **8.3e-7**; dens null). **Finding:** dens
+stays parked because mop283 live peak ≥ ~**0.01** never cleared;
+mop294 dens reused STATIC/`~key gabout` (skipped Flex loud-proof);
+latch PASS → not remapper; mop269 peaks prove capture hears loud bodies.
+**ASK JON** Flex + known-audible non-RECORDING1 sample + AMP/mute/DIR +
+mixer/MAIN so capture can see peak ≥ ~0.01 **before** mop285 dens Undo.
+Latch-only dial-39 path **stands**. dens/ratchet Proven **not** claimed.
+No USB/Accept this tip. Evidence:
+[`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-sample-mixer-recipe-tip-mop303-2026-11-26.md).
+
+| Gate | Status after mop303 |
+| --- | --- |
+| dens | **parked** until sample/mixer peak gate |
+| Next dens USB | mop285 only after ASK JON recipe ready |
+| Latch-only / dial-39 | **stands** (independent of dens) |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
