@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-269): Seq Pos dens A/B reopen after #235 / mop268 — Keep-safe
+  Undo twin; STOPPED `sp_ui_shown[0]` stick 0 then 15 **reconfirmed**;
+  mop258-class sparse dens **Open/null** (5.5/s A=B=C). Peer LFO ratchet
+  still blocked; no Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md`.
+
 - Docs (MOP-268): Seq Pos Keep-safe Undo `sp_ui_shown` peeks after #234 /
   mop267 latch — resolve like `sp_en` (`wordsPtr-0x28`); toast 0 vs 127;
   **`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Dens parked (ask

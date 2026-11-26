@@ -1,12 +1,21 @@
 # Seq Pos testing
 
+### MOP-269 dens A/B reopen (pointer)
+
+Keep-safe Undo dens reopen after #235 / mop268 (Jon ask). STOPPED
+`sp_ui_shown[0]` stick 0 then 15 **reconfirmed**. mop258-class sparse
+dens A/B **Open/null** (5.5/s A=B=C). Judge remapped UI via
+`sp_ui_shown` / toast — not `0x800065b5`. Peer LFO ratchet still
+blocked; no Accept. Evidence:
+[`evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md`](evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md).
+
 ### MOP-268 `sp_ui_shown` Keep-safe peeks (pointer)
 
 Keep-safe Undo after #234 / mop267 latch. Resolve `sp_ui_shown` like
 `sp_en` (`wordsPtr-0x28`). Toast dest 0 vs 127 with `len=16`;
 **`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Sample while STOPPED
 so `sp_map` PLAYHEAD length-learn does not grow `sp_len`. Dens parked
-(ask before reopen); no Accept. Hub:
+until mop269 ask; no Accept. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp_ui_shown-keep-safe-peeks-mop-268).
 Evidence:
 [`evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md).
