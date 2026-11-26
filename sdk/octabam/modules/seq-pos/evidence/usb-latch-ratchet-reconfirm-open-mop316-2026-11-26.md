@@ -1,0 +1,52 @@
+# SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-316 / mop315 class)
+
+Europe/London · 26 November 2026. Tracker **MOP-316**. Host
+DESKTOP-JH92J0W. Keep-safe Undo **non-dens** mop315-class reconfirm of
+mop302 / mop308 / mop315 latch + dial-39 rising ratchet while dens stays
+parked after mop313. Twin `cdfb0c2755afedfd…` (RAM-booted from tip Keep
+`eb667962…`; dig-start Keep tip active — twin not on RAM until tip boot).
+Inventory: SPOS + Tempo + Trig Prob (**no** Play Modes). dens
+**parked**. Reverse / TEMPO·TSPD isolation **skipped**. **No Accept.
+No Proven invent. No upstream.**
+
+## Verdict
+
+| Gate | Result |
+| --- | --- |
+| Keep tip twin on RAM | OK (`cdfb0c2755afedfd…`; tip Keep was `eb667962…` before boot) |
+| Inventory dial-39 | SPOS + Tempo + Trig Prob; no Play Modes; tip-matched |
+| Dial-max | **39** |
+| Stage / latch (`sp_ui_shown` 0 then 15 @ len=16) | **PASS** (modes 0/15; share 1.0; steps 0 then 15) |
+| Rising-drive ratchet (PMTR=SPOS) | **Open** — highUnique **20**; shownUnique **27**; **reverseish** this dig (meanEarly≈67.5 → meanLate≈59.9); do not invent PASS |
+| Reverse / isolation | **skipped** (out of mop316 scope) |
+| dens Proven / Accept | **No** (parked) / **none** |
+| Overall / Proven | scoped latch **PASS**; rising ratchet **Open**; ratchet/overall Proven **No** (not invented) |
+| Leave | Undo `[]`; twin on RAM → **ASK JON PC** |
+
+## Numbers (honest)
+
+| Peek | highUnique | shownUnique | note |
+| --- | ---: | ---: | --- |
+| Ratchet | 20 | 27 | reverseish meanEarly≈67.5 → meanLate≈59.9; wordsMoved |
+
+Stage stick: modeB=0 / modeC=15; share 1.0; lenT1=16; steps 0 then 15.
+
+## Honesty
+
+- Latch reconfirm **PASS** on the same dial-39 inventory (mop302/mop308/
+  mop315 class). dens **stays parked**.
+- Rising ratchet this dig was **reverseish** despite the forward arm —
+  gate **Open**; mop308/mop315 rising **PASS** stand as prior slices only.
+- Reverse A and TEMPO/TSPD isolation were **not** re-run — do **not**
+  invent those gates or overall Proven from this slice.
+- Stock PLAYHEAD / `0x800065b5` ignored as PASS metric.
+- No Accept / lifecycle / upstream first-release.
+
+## Artifacts
+
+- Private: `Projects/modwerk-builds/mop316-spos-latch-reconfirm/publish/`
+- Store media: project store `media/mop316-spos-latch-reconfirm/`
+- Protocol: [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)
+- Prior reconfirm: [`usb-latch-ratchet-reconfirm-pass-mop315-2026-11-26.md`](usb-latch-ratchet-reconfirm-pass-mop315-2026-11-26.md)
+- Prior reconfirm: [`usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md`](usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md)
+- Prior closeout: [`usb-dial39-closeout-open-mop302-2026-11-26.md`](usb-dial39-closeout-open-mop302-2026-11-26.md)
