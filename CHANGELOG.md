@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-273): Tempo LFO upstream first-release to `repeat98/modwerk`
+  (mirror Micro Timing #2193) **blocked** on measured
+  `resources.cpuPrice` via `npm run device:price`. Fork pin mop257 /
+  Keep/qual/cycles cites retained; mop255 cfmeter is not a price — no
+  invent; no USB. Evidence
+  `sdk/octabam/modules/tempo-lfo/evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md`.
+
 - Docs (MOP-269): Seq Pos dens A/B reopen after #235 / mop268 — Keep-safe
   Undo twin; STOPPED `sp_ui_shown[0]` stick 0 then 15 **reconfirmed**;
   mop258-class sparse dens **Open/null** (5.5/s A=B=C). Peer LFO ratchet

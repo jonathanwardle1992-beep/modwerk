@@ -142,16 +142,34 @@ Catalog remains **SHUT**.
 
 ### MOP-257 qualification place + catalog pin (25 Nov 2026)
 
-Jon AUTHORIZES owner review (G) + catalog pin. 	ests.qualification
-**Placed**; sdk/catalog.json **PINNED**; promoted to
-sdk/octabam/modules/tempo-lfo/.
+Jon AUTHORIZES owner review (G) + catalog pin. `tests.qualification`
+**Placed**; `sdk/catalog.json` **PINNED**; promoted to
+`sdk/octabam/modules/tempo-lfo/`.
 
 | Gate | Result |
 | --- | --- |
-| Place | **PASS** � cycles **624** / budget **4790** / bss **24** |
-| Catalog pin | **PINNED** |
+| Place | **PASS** — cycles **624** / budget **4790** / bss **24** |
+| Catalog pin | **PINNED** (fork) |
 | Accept invent | none |
 
 Evidence:
-[evidence/qualification-place-mop257-2026-11-25.md](evidence/qualification-place-mop257-2026-11-25.md),
-[evidence/catalog-pin-mop257-2026-11-25.md](evidence/catalog-pin-mop257-2026-11-25.md).
+[`evidence/qualification-place-mop257-2026-11-25.md`](evidence/qualification-place-mop257-2026-11-25.md),
+[`evidence/catalog-pin-mop257-2026-11-25.md`](evidence/catalog-pin-mop257-2026-11-25.md).
+
+### MOP-273 upstream first-release blocked on `cpuPrice` (26 Nov 2026)
+
+Tip-docs only. **No USB. No Accept.** Intended mirror of Micro Timing
+[#2193](https://github.com/repeat98/modwerk/pull/2193) to `repeat98/modwerk`
+**not opened**: upstream tip requires `resources.cpuPrice` with
+`tool` starting `npm run device:price`. Fork pin has none. mop255 cfmeter
+load (287.8/287.8) is **not** a price — do not relabel. Same gate as
+Seq Pos MOP-249.
+
+| Gate | Result |
+| --- | --- |
+| Fork pin / Keep / qual / cycles | **PASS** (cite mop253–257) |
+| Upstream listing PR | **Blocked** — no forged `cpuPrice` |
+| Accept invent | none |
+
+Evidence:
+[`evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md`](evidence/upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md).
