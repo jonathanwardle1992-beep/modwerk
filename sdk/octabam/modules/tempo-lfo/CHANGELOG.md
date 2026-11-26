@@ -1,8 +1,14 @@
-# Tempo LFO — draft release notes
+# Tempo LFO — release notes
 
-Catalog `src/community/module-changelogs/` entries are for listed modules
-only. Keep this file until the module is promoted out of `sdk/drafts/` and
-listed in `sdk/catalog.json`.
+Module promoted / fork catalog **PINNED** (MOP-257). Community notes also
+live in `src/community/module-changelogs/tempo-lfo.json`.
+
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-289)
+
+- Docs/evidence tip: catalog-gate honesty after mop257 pin — mop256
+  **SHUT** stamp was pre-pin; fork catalog already **PINNED**; no
+  USB/Accept/re-pin/upstream merge. Evidence
+  `catalog-gate-honesty-mop289-2026-11-26.md`.
 
 ## 0.1.0-experimental — tip scaffold 2026-11-25 (MOP-204)
 

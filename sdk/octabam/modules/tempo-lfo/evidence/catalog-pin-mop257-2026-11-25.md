@@ -37,3 +37,4 @@ qual place mop257.
 - Keep: [`usb-hw-mop253-keep-2026-11-25.md`](usb-hw-mop253-keep-2026-11-25.md)
 - Measured: [`otemu-cycles-mop255-2026-11-25.md`](otemu-cycles-mop255-2026-11-25.md)
 - Upstream first-release (blocked on `cpuPrice`): [`upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md`](upstream-first-release-blocked-cpu-price-mop273-2026-11-26.md)
+- Later honesty (mop256 SHUT stamp): [`catalog-gate-honesty-mop289-2026-11-26.md`](catalog-gate-honesty-mop289-2026-11-26.md)

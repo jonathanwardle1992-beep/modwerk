@@ -156,6 +156,15 @@ Evidence:
 [`evidence/qualification-place-mop257-2026-11-25.md`](evidence/qualification-place-mop257-2026-11-25.md),
 [`evidence/catalog-pin-mop257-2026-11-25.md`](evidence/catalog-pin-mop257-2026-11-25.md).
 
+### MOP-289 catalog-gate honesty after pin (26 Nov 2026)
+
+Tip-docs: mop256 catalog-gate **SHUT** stamp was pre-pin; fork catalog
+already **PINNED** mop257. Honesty sibling (no re-pin / USB / Accept).
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-catalog-gate-honesty-mop-289).
+Evidence:
+[`evidence/catalog-gate-honesty-mop289-2026-11-26.md`](evidence/catalog-gate-honesty-mop289-2026-11-26.md).
+
 ### MOP-273 upstream first-release blocked on `cpuPrice` (26 Nov 2026)
 
 Tip-docs only. **No USB. No Accept.** Intended mirror of Micro Timing
