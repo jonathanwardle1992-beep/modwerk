@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-298 reverse remapper USB dig
+
+Keep-safe Undo on DESKTOP-JH92J0W after mop294–297. Stage **PASS**.
+Reverse gate **PASS** on attempt A (highUnique **36**; reverseish;
+desc 39/asc 32); B forwardish; C/D frozen@64. TEMPO isolation **Open**
+on Play Modes dual (mop296 PROB PASS stands); TSPD isolation **Open**.
+Overall **Open** (not Proven). dens parked. Undo `[]`; ASK JON PC; no
+Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-reverse-remapper-usb-dig-mop-298).
+Evidence:
+[`evidence/usb-reverse-remapper-open-mop298-2026-11-26.md`](evidence/usb-reverse-remapper-open-mop298-2026-11-26.md).
+
 ### MOP-297 TEMPO dial clamp + reverse tip
 
 Tip-docs only. Aligns mop296/#263 USB: dial clamp = mop122 ABI (count

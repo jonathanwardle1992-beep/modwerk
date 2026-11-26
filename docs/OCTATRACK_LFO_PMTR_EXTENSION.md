@@ -2802,6 +2802,25 @@ tip. No Accept. No Proven invent.**
 Evidence:
 [`tempo-dial-clamp-tip-mop297-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/tempo-dial-clamp-tip-mop297-2026-11-26.md).
 
+### SPOS reverse remapper USB dig (MOP-298)
+
+Keep-safe Undo after mop294–297 (reverse Open/forwardish; mop296 TEMPO
+dial clamp **PASS** with PROB; mop297 remapper tip clean). Jon PC done;
+tip24 Keep; twin `cdfb0c2755afedfd…`. dens **parked**. **No Accept. No
+Proven invent.**
+
+| Gate | Result | Key numbers |
+| --- | --- | --- |
+| Stage stick | **PASS** | `sp_ui_shown` 0 then 15 @ len=16 |
+| Reverse (best of 4) | **PASS** | attempt A highUnique **36**; reverseish; meanEarly≈65.4 → meanLate≈59.8; desc **39** / asc **32** |
+| Reverse other attempts | B forwardish; C/D frozen@64 | do not invent from A alone for Proven |
+| Isolation TEMPO (PM dual) | **Open** | dial-max **38**; mop296 PROB PASS stands |
+| Isolation TSPD | **Open** | words stable; shownUnique **6** |
+| Overall / Proven | **Open** / **No** | reverse gate PASS ≠ ratchet Proven |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-reverse-remapper-open-mop298-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-reverse-remapper-open-mop298-2026-11-26.md).
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh

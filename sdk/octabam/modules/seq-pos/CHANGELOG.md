@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-298)
+
+- Docs/evidence note: Keep-safe Undo reverse remapper dig after mop294–297
+  — stage **PASS**; reverse gate **PASS** on attempt A (highUnique **36**;
+  reverseish; desc 39/asc 32; meanEarly≈65.4 → meanLate≈59.8); B
+  forwardish; C/D frozen@64; TEMPO isolation **Open** on Play Modes dual
+  (mop296 PROB dial-clamp PASS stands); TSPD isolation **Open** (shown
+  moved); overall **Open** (not Proven); dens parked. Undo `[]`; ASK JON
+  PC; no Accept. Evidence
+  `usb-reverse-remapper-open-mop298-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-297)
 
 - Docs/evidence tip: TEMPO dial clamp ABI why after mop296/#263 — count
