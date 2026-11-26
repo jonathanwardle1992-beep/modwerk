@@ -2539,6 +2539,27 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS Keep-restore LED re-peek (MOP-264)
+
+After Jon power-cycle: tip24 Keep `eb667962…` **confirmed** (inv 25;
+SEQ POS absent) — tip-only LED call-site dig **skipped**. Keep-safe Undo
+re-boot tip twin `cdfb0c27…`; tip wire `0x4009b2b0` loaded
+(`4ef940ac791e`); toast/step-map 0→step0 / 127→step15 **PASS** again.
+Master LED byte `0x800065b5` still **marched** under address
+(unique≈12 A/B/C; mode≈3–4). This run’s stock PLAYHEAD sample stayed
+uniqueT1=1 while LED marched — still **Open** for LED stick; do not
+invent PASS. Dens stay parked. Undo `[]`. **ASK JON power-cycle.** No
+Accept. Catalog already **PINNED**. Evidence:
+[`usb-led-repeeks-open-mop264-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-led-repeeks-open-mop264-2026-11-26.md).
+
+| Gate | Status after mop264 |
+| --- | --- |
+| tip24 Keep after PC | **Present** (`eb667962…`) |
+| Tip UI wire loaded | **Yes** |
+| Toast / step-map 0 vs 127 | **PASS** |
+| LED byte stick | **Open** (same class as mop263) |
+| Tip dig / Dens / Accept | **Skipped** / **Parked** / none |
+
 ### SPOS Keep-safe LED peeks (MOP-263)
 
 Keep-safe Undo after [MOP-262](#spos-ev-ui-step-impl-mop-262) / #229.
@@ -2547,7 +2568,8 @@ mid-trial UI handler room had **2** subscribers (Play Modes + Seq Pos).
 Toast/step-map SPOS 0→step0 / 127→step15 **PASS**. Master LED byte
 `0x800065b5` still **marched** under address (unique≈12 A/B/C; same as
 OFF) while stock PLAYHEAD marched by design — **Open** for LED stick;
-do not invent PASS. Dens stay parked. Undo `[]`. **ASK JON power-cycle.**
+do not invent PASS. Dens stay parked. Undo `[]`. Power-cycle + Keep
+restore + re-peek → [MOP-264](#spos-keep-restore-led-re-peek-mop-264).
 No Accept. Catalog already **PINNED**. Evidence:
 [`usb-led-peeks-open-mop263-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-led-peeks-open-mop263-2026-11-26.md).
 
@@ -2579,11 +2601,12 @@ Catalog already **PINNED**. Evidence:
 | Play Modes order 40 | **Landed** (machine-ports; native Detour path retained off-events) |
 | SPOS order 50 / `sp_map` | **Landed** (machine-ports glue; native unit unchanged) |
 | PLAYHEAD write-back | **Rejected** |
-| LED USB peeks / dens / Accept | mop263 **Open** / **parked** / no invent |
+| LED USB peeks / dens / Accept | mop263/264 **Open** / **parked** / no invent |
 
 **Sources:** impl
 [mop262](../sdk/octabam/modules/seq-pos/evidence/base-ev-ui-step-impl-mop262-2026-11-26.md);
-USB [mop263](../sdk/octabam/modules/seq-pos/evidence/usb-led-peeks-open-mop263-2026-11-26.md);
+USB [mop263](../sdk/octabam/modules/seq-pos/evidence/usb-led-peeks-open-mop263-2026-11-26.md),
+[mop264](../sdk/octabam/modules/seq-pos/evidence/usb-led-repeeks-open-mop264-2026-11-26.md);
 dig [mop261](../sdk/octabam/modules/seq-pos/evidence/playhead-led-firmware-dig-mop261-2026-11-26.md);
 audio precedent [mop102](../sdk/octabam/modules/seq-pos/evidence/base-ev-audio-step-impl-mop102-2026-11-24.md).
 
