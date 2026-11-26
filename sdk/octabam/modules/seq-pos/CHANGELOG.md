@@ -1,5 +1,13 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-286)
+
+- Docs/evidence tip: Keep-safe Undo peer TEMPO/TSPD → SPOS
+  ratchet/reverse/stage **protocol** under latch-only (consumes mop278).
+  dens not required; ratchet Proven **not** claimed — do **not** invent.
+  ASK JON PC. No USB / Accept this tip. Evidence
+  `peer-ratchet-undo-protocol-mop286-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-285)
 
 - Docs/evidence tip: Keep-safe Undo dens loud-proof **protocol** consuming

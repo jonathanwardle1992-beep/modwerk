@@ -2669,6 +2669,8 @@ do **not** invent. Latch-only stands. ASK JON PC / sample-mixer if
 loud-proof fails. No USB/Accept this tip. Catalog already **PINNED**.
 Evidence:
 [`dens-loud-proof-protocol-mop285-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-protocol-mop285-2026-11-26.md).
+Peer ratchet Undo protocol (separate, latch-only):
+[MOP-286](#spos-peer-ratchet-undo-protocol-mop-286).
 
 | Gate | Status after mop285 |
 | --- | --- |
@@ -2676,6 +2678,23 @@ Evidence:
 | dens playhead Proven | **No** (USB deferred) |
 | Latch-only | **Stands** |
 | dens / Accept | **No** / **none** |
+
+### SPOS peer ratchet Undo protocol (MOP-286)
+
+Tip-docs: Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage
+**protocol** under latch-only, consuming
+[MOP-278](#spos-peer-tempo-tspd--spos-ratchet-tip-dig-mop-278). dens not
+required (mop285 dens path separate). Ratchet Proven **not** claimed —
+do **not** invent. ASK JON PC. No USB/Accept this tip. Catalog already
+**PINNED**. Evidence:
+[`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md).
+
+| Gate | Status after mop286 |
+| --- | --- |
+| mop278 tip dig | **Consumed** into Undo protocol |
+| dens required? | **No** (latch-only) |
+| ratchet Proven | **No** (USB deferred) |
+| Accept | **none** |
 
 ### SPOS dens re-fixture tip (MOP-281)
 
@@ -2711,13 +2730,15 @@ Keep-safe Undo protocol landed; ratchet/reverse/stage USB **deferred**.
 Do **not** invent dens PASS; do **not** claim ratchet Proven. No
 USB/Accept this tip. Catalog already **PINNED**. Evidence:
 [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md).
+Undo protocol:
+[MOP-286](#spos-peer-ratchet-undo-protocol-mop-286).
 
 | Gate | Status after mop278 |
 | --- | --- |
 | Latch-only fallback (mop271) | **Stamped** |
 | dens playhead Proven | **No** (0/0/0 stands) |
 | Peer ownership + ratchet plan tip | **Landed** |
-| Ratchet / reverse / stage USB | **Deferred** |
+| Ratchet / reverse / stage USB | **Deferred** (protocol → mop286) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
 ### SPOS peer LFO ratchet tip gates (MOP-275)

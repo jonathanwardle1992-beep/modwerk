@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-286): Seq Pos peer TEMPO/TSPD → SPOS ratchet Keep-safe Undo
+  protocol under latch-only (consumes mop278). dens not required;
+  ratchet not Proven; ASK JON PC. No USB/Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md`.
+
 - Docs (MOP-285): Seq Pos dens loud-proof Keep-safe Undo protocol
   consuming mop283 — peak gate → sparsify → hard gate → dens; null when
   skipped; latch-only stands; dens not Proven; ASK JON PC/sample. No
