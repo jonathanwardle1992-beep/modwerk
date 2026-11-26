@@ -9,6 +9,17 @@
   deferred. No USB/Accept/Proven invent. Evidence
   `sdk/octabam/modules/seq-pos/evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`.
 
+- Docs (MOP-276/277): Upstream PR body paste pack for Jon (agents cannot
+  `gh pr edit` on `repeat98/modwerk` — 403) covering open [#2261](https://github.com/repeat98/modwerk/pull/2261)
+  / [#2268](https://github.com/repeat98/modwerk/pull/2268) /
+  [#2269](https://github.com/repeat98/modwerk/pull/2269) /
+  [#2271](https://github.com/repeat98/modwerk/pull/2271); notes Base
+  index-63 clash (`ot_lfo_pmtr_dest` vs `ev_audio_step`) and second-land
+  rebase **63 → 64**. No USB; do not merge. Hub
+  `docs/OCTATRACK_LFO_PMTR_EXTENSION.md`; evidence
+  `sdk/octabam/modules/tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md`,
+  `sdk/octabam/modules/seq-pos/evidence/upstream-index63-rebase-mop277-2026-11-26.md`.
+
 - Docs (MOP-271): Seq Pos Keep-safe Undo dens with mop270 asymmetric
   TRIG1-only silent-end — empty-end preflight ok; STOPPED `sp_ui_shown[0]`
   stick 0 then 15 PASS; dens A/B/C **Open/null** (0/0/0). **Latch-only**
