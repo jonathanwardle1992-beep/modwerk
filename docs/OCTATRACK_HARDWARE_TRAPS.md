@@ -618,7 +618,12 @@ expected; no dens/ratchet Proven invent;
 [MOP-278](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-tempo-tspd--spos-ratchet-tip-dig-mop-278)
 peer TEMPO/TSPD → SPOS ratchet/reverse tip dig under latch-only —
 ownership split landed; dens playhead still not Proven; ratchet USB
-deferred; no dens/ratchet Proven invent.
+deferred; no dens/ratchet Proven invent;
+[MOP-280](OCTATRACK_LFO_PMTR_EXTENSION.md#play-modes-published-standalone-mwrm-follow-up-tip-dig-mop-280)
+Play Modes published standalone `.mwrm` follow-up after #2271 —
+machine-ports tip/USB coexist; published 0.1.1 still Detours
+(`lagsBehind`); owner-approved `runtime.json` + recipe rebuild Open; no
+USB/Accept/upstream merge.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

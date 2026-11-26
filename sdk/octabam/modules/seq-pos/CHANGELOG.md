@@ -11,6 +11,16 @@
   empty-end; pin `sp_len=16` for PLAY dens). No USB / Accept this tip.
   Evidence `dens-refixture-tip-mop281-2026-11-26.md`.
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-280)
+
+- Docs/evidence tip: Play Modes published standalone `.mwrm` follow-up
+  after upstream #2271 — tip/USB coexistence uses machine-ports for
+  `ev_audio_step` (order 40; native sources unchanged); published 0.1.1
+  `.mwrm` still Detours (`lagsBehind` 0.2.1) until owner-approved
+  `runtime.json` + reviewed recipe rebuild. Fork mop188/189 tip runtime
+  Proven; published rebuild **Open**. No USB / Accept / upstream merge.
+  Evidence `playmodes-runtime-mwrm-tip-mop280-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-278)
 
 - Docs/evidence tip: peer TEMPO/TSPD → SPOS ratchet/reverse tip dig under

@@ -268,6 +268,8 @@ until an owner-approved `runtime.json` version. **Upstream** draft
 event past `ot_midi_generators` to hook index **63** (fork keeps 32) and
 clashes with upstream `ot_lfo_pmtr_dest` [#2261](https://github.com/repeat98/modwerk/pull/2261)
 also at **63** — see [MOP-276/277](#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277).
+Published `.mwrm` follow-up tip dig:
+[MOP-280](#play-modes-published-standalone-mwrm-follow-up-tip-dig-mop-280).
 
 MOP-74 (DESKTOP-JH92J0W, tip after #46): `track-phase-offset` wires
 `after_store` → `po_on_store` (broadcast written halfword across all eight
@@ -2655,6 +2657,35 @@ invent dens PASS; do **not** claim ratchet proven. Catalog already
 | Stock PLAYHEAD march | **Expected** (not a fail) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+### Play Modes published standalone `.mwrm` follow-up tip dig (MOP-280)
+
+Tip-docs only after upstream
+[#2271](https://github.com/repeat98/modwerk/pull/2271) (Base
+`ev_audio_step`; Play Modes coexistence via **machine-ports** order 40;
+native sources unchanged). **No USB. No Accept. Do not merge upstream.**
+
+Three layers stay distinct:
+
+| Layer | Path | `0x400a2d6a` |
+| --- | --- | --- |
+| Base + machine-ports (#2271 / mop102) | Tip/USB Modwerk sets | Subscribe order 40; native Play Modes unchanged |
+| Tip module `runtime.json` (fork mop188) | Play Modes **0.2.1** + owner approval | Subscribe in package; machine-ports audio retired on fork tip |
+| Published standalone `.mwrm` | Public **0.1.1** row | Still **Detours** (`lagsBehind` **0.2.1**) |
+
+Fork mop188 tip + mop189 USB dual-install prove layer 2 — **not** a
+published `.mwrm` rebuild. Owner-approved `runtime.json` + reviewed
+standalone recipe rebuild remain **Open**; do **not** invent. Refuse
+Detour Play Modes `.mwrm` on a site-owning base. Evidence:
+[`playmodes-runtime-mwrm-tip-mop280-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md).
+
+| Gate | Status after mop280 |
+| --- | --- |
+| #2271 machine-ports coexist | **Documented** (upstream open) |
+| Fork mop188/189 tip runtime | **Prior Proven** (not published mwrm) |
+| Published 0.1.1 `.mwrm` Detours / `lagsBehind` | **Still true** |
+| Owner-approved published-mwrm / recipe rebuild | **Open** |
+| USB / Accept / upstream merge | **none** |
+
 ### FM Synth `po_lfo3b` lea-migrate plan (MOP-279)
 
 Tip-docs only. **No USB. No invent Accept. No merge upstream.** Why
@@ -2677,7 +2708,6 @@ Evidence:
 | Fork tip migrate source | **`0x4000d03a`** (MOP-39) |
 | Owner-approved live migrate | **Open** (plan only) |
 | Base #2261 dest lea claim | **Deferred** |
-| USB / Accept / upstream merge | **none** |
 
 ### Upstream PR body paste pack and index-63 clash (MOP-276/277)
 

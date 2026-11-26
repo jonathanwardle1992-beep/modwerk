@@ -12,6 +12,10 @@ track. ColdFire-only (no DSP code, no effect slot), for original OS 1.40C.
 been played on a unit. 0.2.1 is a runtime-package wire only: on a Modwerk
 base that owns `ev_audio_step`, the module subscribes (order 40) instead
 of Detouring the tick audio-step site; see [TESTING.md](TESTING.md).
+Published standalone **0.1.1** `.mwrm` still Detours (`lagsBehind`) —
+upstream #2271 tip/USB coexistence uses machine-ports until an
+owner-approved published-mwrm rebuild; tip dig
+[mop280](../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md).
 
 ![Play Modes thumbnail: normal, reversed, pingpong and shuffle playhead paths over 16 steps](presentation/thumbnail.svg)
 
