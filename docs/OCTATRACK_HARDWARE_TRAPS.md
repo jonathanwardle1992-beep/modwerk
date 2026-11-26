@@ -633,6 +633,11 @@ mop278; dens not required; ratchet not Proven; ASK JON PC; no Accept;
 [MOP-287](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-usb-resume-order-tip-mop-287)
 tip USB resume order — prefer ratchet mop286 first; dens mop285 optional
 second; ASK JON PC/sample; no dens/ratchet Proven invent; no Accept;
+[MOP-294](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-usb-resume-mop287-ratchet-then-dens-mop-294)
+Keep-safe USB resume on unit — ratchet overall Open (stage/ratchet PASS;
+reverse Open; TEMPO isolation Open at dial-max 37; TSPD isolation PASS);
+dens optional Open (hard-gate FAIL; dens null/null/null; latch PASS);
+Undo `[]`; ASK JON PC + sample; no Accept / Proven invent;
 [MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
 tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
 LED gap stands; catalog PINNED; no Proven invent;

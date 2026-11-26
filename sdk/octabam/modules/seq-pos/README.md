@@ -57,13 +57,20 @@ peer ratchet Undo protocol under latch-only consumes mop278.
 [mop287](evidence/usb-resume-order-tip-mop287-2026-11-26.md) USB resume
 order prefers ratchet first, dens optional second.
 [mop288](evidence/catalog-gate-honesty-mop288-2026-11-26.md) refreshes
-mop83 dens-park/ratchet-block honesty. Stock PLAYHEAD marches by
-design; judge remapped UI via `sp_ui_shown` / toast. Peer TEMPO/TSPD →
-SPOS ratchet/reverse tip dig **landed** under latch-only
+mop83 dens-park/ratchet-block honesty.
+[mop294](evidence/usb-peer-ratchet-open-mop294-2026-11-26.md) USB resume
+ran that order — ratchet overall **Open** (stage/ratchet PASS; reverse
+Open; TEMPO isolation Open at dial-max 37; TSPD isolation PASS; not
+Proven);
+[mop294 dens](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md)
+optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
+PASS). Stock PLAYHEAD marches by design; judge remapped UI via
+`sp_ui_shown` / toast. Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
+**landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
 gate matrix
 [mop275](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md)) —
-ratchet USB deferred; do **not** invent dens PASS, jump-colour,
+ratchet USB Open (not Proven); do **not** invent dens PASS, jump-colour,
 playhead-motion, or ratchet Proven.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);

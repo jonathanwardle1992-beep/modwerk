@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-294 USB resume mop287 ratchet then dens
+
+Keep-safe Undo on DESKTOP-JH92J0W after Jon PC. (1) Peer ratchet under
+latch-only — stage **PASS**; ratchet **PASS** (highUnique 29 /
+shownUnique 22); reverse **Open**; TEMPO isolation **Open** (dial-max 37);
+TSPD isolation **PASS**; overall **Open** (not Proven). (2) Dens
+loud-proof optional — hard-gate FAIL; densA/B/C **null**; latch stick
+**PASS**; dens **not** Proven. Undo `[]`; ASK JON PC + sample; no Accept.
+Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-usb-resume-mop287-ratchet-then-dens-mop-294).
+Evidence:
+[`evidence/usb-peer-ratchet-open-mop294-2026-11-26.md`](evidence/usb-peer-ratchet-open-mop294-2026-11-26.md),
+[`evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md`](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md).
+
 ### MOP-288 catalog-gate honesty (pointer)
 
 Tip-docs: refresh mop83 rows after mop284–287 — dens optional under
