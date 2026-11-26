@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Docs (MOP-280): Play Modes published standalone `.mwrm` follow-up tip
+  dig after upstream [#2271](https://github.com/repeat98/modwerk/pull/2271)
+  — native tip/USB coexistence uses **machine-ports** for `ev_audio_step`
+  (order 40); published **0.1.1** `.mwrm` still Detours (`lagsBehind`
+  0.2.1) until owner-approved `runtime.json` + reviewed recipe rebuild.
+  Fork mop188/189 tip runtime Proven; published rebuild **Open**. No
+  USB/Accept/upstream merge. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md`.
+
 - Docs (MOP-279): FM Synth `po_lfo3b` lea-migrate tip / plan so Base
   [#2261](https://github.com/repeat98/modwerk/pull/2261) can later claim
   dest lea `0x4000d042`. Live published 0.1.5 still at `0x4000d03e`;

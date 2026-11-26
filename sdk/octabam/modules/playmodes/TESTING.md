@@ -8,6 +8,20 @@ site. The historical evidence below is retained; no new hardware or DSP
 qualification is claimed for this tip alone. USB Undo dual-install with Seq
 Pos is a follow-up after tip lands (MOP-188).
 
+### MOP-280 published standalone `.mwrm` follow-up (pointer)
+
+Upstream [#2271](https://github.com/repeat98/modwerk/pull/2271) lands base
+`ev_audio_step` with Play Modes coexistence via **machine-ports** (native
+sources unchanged). That is tip/USB-set coexistence only. Published
+standalone **0.1.1** `.mwrm` still Detours (`lagsBehind` this 0.2.1 tip
+package) until an owner-approved `runtime.json` version ships a reviewed
+standalone recipe rebuild. Fork mop188 tip + mop189 USB dual prove the
+tip package path — **not** the published `.mwrm`. No USB/Accept/upstream
+merge in the mop280 tip dig. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#play-modes-published-standalone-mwrm-follow-up-tip-dig-mop-280).
+Evidence:
+[`../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md`](../seq-pos/evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md).
+
 ## 0.2.1: the audio-step event (MOP-188, 24 November 2026)
 
 - **Native builds unchanged.** `hooks.s` / `playmodes.s` assembled without

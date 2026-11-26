@@ -20,7 +20,10 @@ measured/load/stress cycles **Filled (emulator)** mop178/179/181;
 inventory+remapper Proven mop167; SETUP PMTR=SPOS label Proven mop172;
 FUNC+TRACK toast USB **Proven** mop196; Play Modes Detours → runtime
 **Proven** mop188 tip + mop189 USB (0.1.1 `.mwrm` still Detours /
-`lagsBehind`); jump-colour **Unproven/waived** (mop243 owner waive — not
+`lagsBehind` — published-mwrm follow-up tip
+[mop280](evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md);
+upstream #2271 uses machine-ports until owner-approved `runtime.json`);
+jump-colour **Unproven/waived** (mop243 owner waive — not
 Proven; mop219 SLICE/STRT S0≈S15 `slice-strt-mute-isolation` Open fixture
 retained; mop223 protocol **consumed**; mop216 `shared-Flex-attr-lock`;
 mop211 S0≈S15 abort C/D; mop203 `sp_len=16` + toast bound / C≈D; mop209

@@ -12,6 +12,18 @@ before empty-end; pin `sp_len=16`). No USB/Accept this tip. Hub:
 Evidence:
 [`evidence/dens-refixture-tip-mop281-2026-11-26.md`](evidence/dens-refixture-tip-mop281-2026-11-26.md).
 
+### MOP-280 Play Modes published `.mwrm` follow-up (pointer)
+
+Tip-docs after upstream #2271: tip/USB coexistence uses **machine-ports**
+for `ev_audio_step` (order 40; native Play Modes unchanged). Published
+standalone **0.1.1** `.mwrm` still Detours (`lagsBehind` 0.2.1) until
+owner-approved `runtime.json` + reviewed recipe rebuild. Fork mop188/189
+tip runtime Proven; published rebuild **Open**. No USB/Accept/upstream
+merge. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#play-modes-published-standalone-mwrm-follow-up-tip-dig-mop-280).
+Evidence:
+[`evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md`](evidence/playmodes-runtime-mwrm-tip-mop280-2026-11-26.md).
+
 ### MOP-278 peer TEMPO/TSPD → SPOS ratchet tip dig (pointer)
 
 Tip-docs under mop271 **latch-only** (dens Open/null 0/0/0 — dens
