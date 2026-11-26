@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-283)
+
+- Docs/evidence tip: dens loud-proof → sparsify after mop282 hard-gate
+  FAIL (class B persisted; STATIC/`key gabout` + FLEX+AMP still ~noise;
+  frames alive; latch PASS). Restore mop269-class Flex TRIG1+TRIG16 and
+  pass live peak ≥ ~0.01 **before** FUNC+PLAY clear; then mop281
+  audible-body hard gate. Latch-only stamp **stands**; dens playhead
+  **not** Proven — do **not** invent dens PASS. ASK JON if loud-proof
+  fails. No USB / Accept this tip. Evidence
+  `dens-loud-proof-tip-mop283-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-282)
 
 - Docs/evidence note: Keep-safe Undo USB dens with mop281 audible-body

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Docs (MOP-283): Seq Pos dens loud-proof → sparsify tip after mop282
+  hard-gate FAIL (class B persisted; STATIC/`key gabout` + FLEX+AMP
+  still ~noise; latch PASS). Next dens recipe: mop269-class Flex
+  TRIG1+TRIG16 live peak ≥ ~0.01 **before** FUNC+PLAY clear; then
+  mop281 audible-body hard gate. Latch-only stands; dens playhead not
+  Proven; ASK JON if loud-proof fails. No USB/Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-tip-mop283-2026-11-26.md`.
+
 - Docs (MOP-280): Play Modes published standalone `.mwrm` follow-up tip
   dig after upstream [#2271](https://github.com/repeat98/modwerk/pull/2271)
   — native tip/USB coexistence uses **machine-ports** for `ev_audio_step`

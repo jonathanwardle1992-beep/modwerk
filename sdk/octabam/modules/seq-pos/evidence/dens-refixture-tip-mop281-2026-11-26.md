@@ -122,3 +122,4 @@ do **not** reopen them as dens substitutes.
 - mop268 latch PASS / len trap: [`usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](usb-ui-shown-peeks-pass-mop268-2026-11-26.md)
 - Peer latch-only ratchet tip: [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md)
 - Hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-refixture-tip-mop-281)
+- After mop282 hard-gate FAIL: [`dens-loud-proof-tip-mop283-2026-11-26.md`](dens-loud-proof-tip-mop283-2026-11-26.md)
