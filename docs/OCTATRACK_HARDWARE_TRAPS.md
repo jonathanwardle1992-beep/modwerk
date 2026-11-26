@@ -617,6 +617,10 @@ Keep-safe Undo audible-body dens — hard-gate FAIL; densA/B/C null
 [MOP-283](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-tip-mop-283)
 tip dens loud-proof → sparsify — mop269-class Flex peak gate before
 clear; latch-only stands; dens not Proven; ASK JON if loud-proof fails;
+[MOP-284](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-latch-only-mop-284)
+tip publishability hub — mop260 dens-park/ratchet-block superseded for
+tip digs; latch-only peer tip digs; dens optional under loud-proof;
+LED/PLAYHEAD gap stands; no dens/ratchet Proven invent;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march

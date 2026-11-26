@@ -1,5 +1,15 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-284)
+
+- Docs/evidence tip hub: publishability after latch-only + mop283 —
+  mop260 dens-park / ratchet-block **superseded for tip digs**; dens
+  optional under loud-proof → sparsify; peer TEMPO/TSPD → SPOS ratchet
+  tip dig via latch-only (not dens Proven); LED/PLAYHEAD firmware gap
+  stands; catalog already PINNED. dens/ratchet Proven **not** claimed.
+  No USB / Accept. Evidence
+  `publishability-gates-hub-mop284-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-283)
 
 - Docs/evidence tip: dens loud-proof → sparsify after mop282 hard-gate
