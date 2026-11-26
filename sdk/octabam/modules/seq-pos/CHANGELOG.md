@@ -1,5 +1,13 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-287)
+
+- Docs/evidence tip: Keep-safe USB resume order after tip-only window —
+  prefer peer ratchet mop286 first (latch-only); dens mop285 optional
+  second; ASK JON PC / sample; dens/ratchet Proven **not** claimed. No
+  USB / Accept this tip. Evidence
+  `usb-resume-order-tip-mop287-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-286)
 
 - Docs/evidence tip: Keep-safe Undo peer TEMPO/TSPD → SPOS

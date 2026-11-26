@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-287): Seq Pos Keep-safe USB resume order after tip-only
+  window — prefer peer ratchet mop286 first; dens mop285 optional
+  second; ASK JON PC/sample; dens/ratchet not Proven. No USB/Accept.
+  Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-resume-order-tip-mop287-2026-11-26.md`.
+
 - Docs (MOP-286): Seq Pos peer TEMPO/TSPD → SPOS ratchet Keep-safe Undo
   protocol under latch-only (consumes mop278). dens not required;
   ratchet not Proven; ASK JON PC. No USB/Accept. Evidence

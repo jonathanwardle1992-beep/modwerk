@@ -627,6 +627,9 @@ PC/sample; dens not Proven; no Accept;
 [MOP-286](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-ratchet-undo-protocol-mop-286)
 tip peer ratchet Keep-safe Undo protocol under latch-only — consumes
 mop278; dens not required; ratchet not Proven; ASK JON PC; no Accept;
+[MOP-287](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-usb-resume-order-tip-mop-287)
+tip USB resume order — prefer ratchet mop286 first; dens mop285 optional
+second; ASK JON PC/sample; no dens/ratchet Proven invent; no Accept;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march
