@@ -2539,6 +2539,25 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS `sp_ui_shown` Keep-safe peeks (MOP-268)
+
+Keep-safe Undo after [#234](https://github.com/jonathanwardle1992-beep/modwerk/pull/234) /
+[MOP-267](#spos-panel-led-surface-tip-mop-267). Tip twin `cdfb0c27…`;
+mop267 seq-pos `091d58558a…` (1312 B); resolve `sp_ui_shown` like `sp_en`
+(`wordsPtr-0x28` → `0x40d28804`); toast dest 0 vs 127 with `len=16`;
+**`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Sample while STOPPED
+so `sp_map` PLAYHEAD length-learn does not grow `sp_len`. Dens stay
+parked (ask before reopen). Undo `[]`. **ASK JON power-cycle.** No
+Accept. Catalog already **PINNED**. Evidence:
+[`usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md).
+
+| Gate | Status after mop268 |
+| --- | --- |
+| Tip UI wire + mop267 package | **Yes** |
+| Toast / step-map 0 vs 127 | **PASS** |
+| `sp_ui_shown[0]` stick 0 then 15 | **PASS** |
+| Dens / Accept | **Parked** (ask before reopen) / none |
+
 ### SPOS panel LED surface tip (MOP-267)
 
 Tip dig after [MOP-266](#spos-panel-led--getter-peeks-mop-266) Open.
@@ -2549,8 +2568,8 @@ Tip dig after [MOP-266](#spos-panel-led--getter-peeks-mop-266) Open.
 `sp_ui_shown[track]` (module DRAM, same resolve class as `sp_en`);
 master `-1` uses live `0x80000000` (USB-readable) instead of battery
 `CUR_TRACK`. Never write `PLAYHEAD` / `0x800065b5`. Native unit
-unchanged. **No USB / Accept** this pass; dens parked. Next Undo peeks
-`sp_ui_shown[0]` stick 0 vs 15. Evidence:
+unchanged. USB stick → [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268)
+**PASS**. Dens parked; no Accept this tip pass. Evidence:
 [`panel-led-surface-tip-mop267-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/panel-led-surface-tip-mop267-2026-11-26.md).
 
 | Gate | Status after mop267 |
@@ -2559,7 +2578,7 @@ unchanged. **No USB / Accept** this pass; dens parked. Next Undo peeks
 | `sp_ui_shown` latch | **Landed** (machine-ports glue) |
 | Master `-1` via live `0x80000000` | **Landed** |
 | PLAYHEAD / `0x800065b5` write | **Rejected** |
-| USB getter stick / dens / Accept | Deferred / parked / none |
+| USB getter stick / dens / Accept | [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268) **PASS** / parked / none |
 
 ### SPOS panel LED / getter peeks (MOP-266)
 
@@ -2579,7 +2598,7 @@ Evidence:
 | --- | --- |
 | Tip UI wire + mop265 package | **Yes** |
 | Toast / step-map 0 vs 127 | **PASS** |
-| Panel / getter stick | **Open** → tip surface [MOP-267](#spos-panel-led-surface-tip-mop-267) |
+| Panel / getter stick | **Open** → tip [MOP-267](#spos-panel-led-surface-tip-mop-267) → USB [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268) **PASS** |
 | `0x800065b5` as metric | **Rejected** (still marches) |
 | Dens / Accept | **Parked** / none |
 

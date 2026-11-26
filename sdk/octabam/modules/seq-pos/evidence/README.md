@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `usb-ui-shown-peeks-pass-mop268-2026-11-26.md` | MOP-268: Keep-safe Undo after #234 — `sp_ui_shown` resolve + toast 0 vs 127; **`sp_ui_shown[0]` stick 0 then 15 PASS**; dens parked (ask before reopen); Undo `[]`; ASK JON PC; no Accept |
 | `panel-led-surface-tip-mop267-2026-11-26.md` | MOP-267: tip dig + glue — remapped UI step has no stock SRAM home; latch `sp_ui_shown[track]`; master `-1` via live `0x80000000`; no USB Accept; dens parked |
 | `usb-panel-led-peeks-open-mop266-2026-11-26.md` | MOP-266: Keep-safe Undo after #232 — tip wire + mop265 CUR_TRACK package + toast/step-map PASS; panel/getter stick **Open** (correct metrics; `0x800065b5` ignored); dens parked; Undo `[]`; ASK JON PC; no Accept |
 | `led-stick-tip-dig-mop265-2026-11-26.md` | MOP-265: tip dig — `0x800065b5` = stock master-step low byte (not remapper write); mop263/264 peeks wrong metric; glue left master `-1`; tip fix maps master via `CUR_TRACK`→`sp_map`; no USB Accept; dens parked |

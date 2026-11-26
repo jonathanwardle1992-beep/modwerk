@@ -581,7 +581,11 @@ remaps master `-1` via `CUR_TRACK`; [MOP-266](OCTATRACK_LFO_PMTR_EXTENSION.md#sp
 Keep-safe Undo — toast PASS, panel/getter stick **Open** (`0x800065b5`
 not a stick metric); [MOP-267](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led-surface-tip-mop-267)
 latches remapped UI step into `sp_ui_shown` (USB-readable module DRAM;
-master `-1` via live `0x80000000`); dens parked.
+master `-1` via live `0x80000000`);
+[MOP-268](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp_ui_shown-keep-safe-peeks-mop-268)
+Keep-safe Undo — `sp_ui_shown[0]` stick 0 then 15 **PASS** (resolve
+`wordsPtr-0x28`; sample STOPPED so `sp_map` PLAYHEAD length-learn does not
+grow `sp_len`); dens parked (ask before reopen).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS
