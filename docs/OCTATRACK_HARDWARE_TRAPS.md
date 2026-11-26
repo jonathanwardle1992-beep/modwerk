@@ -431,7 +431,10 @@ frame-builder LFO3 mute (`po_lfo3b`): **live published**
 `0.1.5-experimental` still sits at `0x4000d03e` pad 8 and overlaps the
 lea — that is why upstream Base
 [#2261](https://github.com/repeat98/modwerk/pull/2261) leaves dest lea
-unclaimed ([MOP-279](OCTATRACK_LFO_PMTR_EXTENSION.md#fm-synth-polfo3b-lea-migrate-plan-mop-279)).
+unclaimed ([MOP-279](OCTATRACK_LFO_PMTR_EXTENSION.md#fm-synth-polfo3b-lea-migrate-plan-mop-279);
+leftover checklist
+[MOP-292](OCTATRACK_LFO_PMTR_EXTENSION.md#fm-synth-lea-leftover-checklist-mop-292)
+— stop for Jon authorize).
 Fork tip source (MOP-39) already moved to `0x4000d03a` pad 8 (stock
 `blt.s`+`movea.l`+depth; not `0x4000d03c` alone — that leaves `blt.s`
 landing mid-jmp) and rejoins at the lea; owner-approved publish onto the
