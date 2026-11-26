@@ -1,15 +1,27 @@
 # Seq Pos testing
 
+### MOP-278 peer TEMPO/TSPD → SPOS ratchet tip dig (pointer)
+
+Tip-docs under mop271 **latch-only** (dens Open/null 0/0/0 — dens
+playhead **not** Proven). Ownership: TEMPO = project BPM; TSPD = track
+scale; SPOS = step address for stage/ratchet/reverse via `sp_map`. Tip
+plan + next Keep-safe Undo protocol **landed**; ratchet USB **deferred**.
+Do **not** invent dens PASS; do **not** claim ratchet Proven. No
+USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-tempo-tspd--spos-ratchet-tip-dig-mop-278).
+Evidence:
+[`evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md).
+
 ### MOP-275 peer LFO ratchet tip gates (pointer)
 
-Tip-docs only while dens USB parked (mop271; unit may be off). Honest
-gate matrix: mop268 `sp_ui_shown` latch **PASS**; mop269 dens Open (old
-fixture); mop270 asymmetric dens recipe **landed**; mop271 dens USB
-**pending** — no dens PASS invent. Peer TEMPO/TSPD → SPOS
-ratchet/reverse/stage tip dig **blocked** until dens PASS **or** mop270
-latch-only fallback after verified-empty null. Stock PLAYHEAD /
-`0x800065b5` march **expected**. Do **not** claim ratchet proven. No
-USB/Accept this tip. Hub:
+Honest gate matrix after mop271 dens USB **Open → latch-only**: mop268
+`sp_ui_shown` latch **PASS**; mop269 dens Open (old fixture); mop270
+asymmetric dens recipe **landed**; mop271 dens null 0/0/0 + latch-only
+**stamped**. Peer TEMPO/TSPD → SPOS ratchet tip dig →
+[MOP-278](#mop-278-peer-tempo-tspd--spos-ratchet-tip-dig-pointer)
+**landed** under latch-only. dens playhead **not** Proven. Stock
+PLAYHEAD / `0x800065b5` march **expected**. Do **not** claim ratchet
+proven. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275).
 Evidence:
 [`evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).

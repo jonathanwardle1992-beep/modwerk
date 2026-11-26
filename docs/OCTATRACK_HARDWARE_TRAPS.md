@@ -597,7 +597,11 @@ stamped; dens playhead not Proven;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march
-expected; no dens/ratchet Proven invent.
+expected; no dens/ratchet Proven invent;
+[MOP-278](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-tempo-tspd--spos-ratchet-tip-dig-mop-278)
+peer TEMPO/TSPD → SPOS ratchet/reverse tip dig under latch-only —
+ownership split landed; dens playhead still not Proven; ratchet USB
+deferred; no dens/ratchet Proven invent.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

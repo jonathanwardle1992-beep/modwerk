@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-278): Seq Pos peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
+  under mop271 **latch-only** (dens Open/null 0/0/0 — dens playhead not
+  Proven). Ownership: TEMPO = BPM; TSPD = track scale; SPOS = step
+  address for stage/ratchet/reverse. Tip plan landed; ratchet USB
+  deferred. No USB/Accept/Proven invent. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`.
+
 - Docs (MOP-271): Seq Pos Keep-safe Undo dens with mop270 asymmetric
   TRIG1-only silent-end — empty-end preflight ok; STOPPED `sp_ui_shown[0]`
   stick 0 then 15 PASS; dens A/B/C **Open/null** (0/0/0). **Latch-only**
