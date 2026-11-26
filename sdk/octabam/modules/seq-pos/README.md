@@ -49,7 +49,9 @@ loud-proof mop269-class Flex peak gate **before** sparsify; dens still
 **not** Proven — do **not** invent dens PASS.
 [mop284](evidence/publishability-gates-hub-mop284-2026-11-26.md) hub —
 mop260 dens-park/ratchet-block superseded for tip digs; peer tip dig via
-latch-only; LED/PLAYHEAD firmware gap stands. Stock PLAYHEAD marches by
+latch-only; LED/PLAYHEAD firmware gap stands.
+[mop285](evidence/dens-loud-proof-protocol-mop285-2026-11-26.md)
+Keep-safe Undo dens loud-proof protocol consumes mop283. Stock PLAYHEAD marches by
 design; judge remapped UI via `sp_ui_shown` / toast. Peer TEMPO/TSPD →
 SPOS ratchet/reverse tip dig **landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);

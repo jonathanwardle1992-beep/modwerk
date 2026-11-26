@@ -1,5 +1,16 @@
 # Seq Pos testing
 
+### MOP-285 dens loud-proof Undo protocol (pointer)
+
+Tip-docs: Keep-safe Undo dens **protocol sheet** consuming mop283
+loud-proof → sparsify. Peak gate → clear 2–16 → mop281 hard gate →
+empty-end → len-pin dens A/B/C. dens **null** when skipped; dens Proven
+only if dens gates pass — do **not** invent. Latch-only stands. ASK JON
+PC / sample-mixer if loud-proof fails. No USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-undo-protocol-mop-285).
+Evidence:
+[`evidence/dens-loud-proof-protocol-mop285-2026-11-26.md`](evidence/dens-loud-proof-protocol-mop285-2026-11-26.md).
+
 ### MOP-284 publishability hub after latch-only (pointer)
 
 Tip-docs hub sync after mop260 park, mop268 latch PASS, mop271

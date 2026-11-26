@@ -2623,6 +2623,8 @@ USB/Accept this tip. Catalog already **PINNED**. Evidence:
 [`dens-loud-proof-tip-mop283-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-tip-mop283-2026-11-26.md).
 Publishability hub sync:
 [MOP-284](#spos-publishability-gates-after-latch-only-mop-284).
+Undo protocol:
+[MOP-285](#spos-dens-loud-proof-undo-protocol-mop-285).
 
 | Gate | Status after mop283 |
 | --- | --- |
@@ -2643,6 +2645,8 @@ via **latch-only** (not dens Proven). LED/stock PLAYHEAD firmware gap
 **stands**. Catalog already **PINNED**. dens/ratchet Proven **not**
 claimed. No USB/Accept. Evidence:
 [`publishability-gates-hub-mop284-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop284-2026-11-26.md).
+Next dens Undo protocol:
+[MOP-285](#spos-dens-loud-proof-undo-protocol-mop-285).
 
 | Gate | Status after mop284 |
 | --- | --- |
@@ -2653,6 +2657,25 @@ claimed. No USB/Accept. Evidence:
 | Jump-colour | **Unproven/waived** (mop243) |
 | Catalog | Already **PINNED** |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
+### SPOS dens loud-proof Undo protocol (MOP-285)
+
+Tip-docs: Keep-safe Undo dens **protocol sheet** consuming
+[MOP-283](#spos-dens-loud-proof-tip-mop-283) loud-proof → sparsify after
+[MOP-284](#spos-publishability-gates-after-latch-only-mop-284). Live peak
+≥ ~0.01 → clear 2–16 → mop281 hard gate → empty-end → len-pin dens;
+write dens **null** when skipped; dens Proven only if dens gates pass —
+do **not** invent. Latch-only stands. ASK JON PC / sample-mixer if
+loud-proof fails. No USB/Accept this tip. Catalog already **PINNED**.
+Evidence:
+[`dens-loud-proof-protocol-mop285-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-protocol-mop285-2026-11-26.md).
+
+| Gate | Status after mop285 |
+| --- | --- |
+| mop283 recipe | **Consumed** into Undo protocol |
+| dens playhead Proven | **No** (USB deferred) |
+| Latch-only | **Stands** |
+| dens / Accept | **No** / **none** |
 
 ### SPOS dens re-fixture tip (MOP-281)
 

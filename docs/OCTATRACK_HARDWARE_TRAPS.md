@@ -621,6 +621,9 @@ clear; latch-only stands; dens not Proven; ASK JON if loud-proof fails;
 tip publishability hub — mop260 dens-park/ratchet-block superseded for
 tip digs; latch-only peer tip digs; dens optional under loud-proof;
 LED/PLAYHEAD gap stands; no dens/ratchet Proven invent;
+[MOP-285](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-undo-protocol-mop-285)
+tip dens loud-proof Keep-safe Undo protocol — consumes mop283; ASK JON
+PC/sample; dens not Proven; no Accept;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march
