@@ -3,8 +3,9 @@
 Host tip after #228 / MOP-261 dig (`4cbb30fe1`). Implements the MOP-261
 preferred path. **No USB Accept / Keep / dens re-dig / catalog invent.**
 Dens A/B stay parked (mop260). Peer LFO ratchet remains blocked until
-Keep-safe Undo LED peeks ran in MOP-263: tip wire loaded + toast/step-map
-PASS; LED byte stick **Open** (see usb-led-peeks-open-mop263).
+Keep-safe Undo LED peeks ran in MOP-263 and Keep-restore re-peek in
+MOP-264: tip wire loaded + toast/step-map PASS; LED byte stick **Open**
+(see usb-led-peeks-open-mop263 / usb-led-repeeks-open-mop264).
 
 ## What landed
 
@@ -40,7 +41,7 @@ Generated: `runtime_events.s` / `.h`, `modwerk_events.h`, `EVENTS.md`,
 
 ## Limits (honest)
 
-- Keep-safe Undo LED peeks: **Open** in MOP-263 (wire loaded; LED byte still marches).
+- Keep-safe Undo LED peeks: **Open** in MOP-263 / MOP-264 (wire loaded; LED byte still marches).
 - **No** dens A/B reopen; dens stay parked until LED USB proves address stick.
 - **No** Accept / catalog invent / Seq Pos version bump.
 - Rebuild / MIDI sites (`0x4009dc86` / `0x400a39b6`) still Play Modes private /

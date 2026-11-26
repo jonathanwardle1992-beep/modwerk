@@ -57,6 +57,8 @@ Tip wire + machine-ports subscribe are on the unit; toast/step-map 1–16 peeks 
 2. Dens A/B stay **parked** until LED stick PASS.
 3. Owner-approved Seq Pos / Play Modes `runtime.json` migrations for `ev_ui_step`.
 
+Follow-up Keep-restore re-peek: [`usb-led-repeeks-open-mop264-2026-11-26.md`](usb-led-repeeks-open-mop264-2026-11-26.md) (same Open class; tip dig skipped because Keep present).
+
 ## Artifacts
 
 Private: `Projects/modwerk-builds/mop263-spos-led-peeks/publish/`  
