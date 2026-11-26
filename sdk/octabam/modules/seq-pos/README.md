@@ -106,6 +106,10 @@ on 4 candidates; RATE +63); dens **null**; latch PASS; capture not dead
 [mop307](evidence/dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)
 tip — mute / MAIN routing / USB capture path after mop306 (SRC/AMP
 insufficient alone; dens parked until peak ≥ ~0.01); no dens PASS invent;
+[mop308](evidence/usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md)
+Keep-safe Undo non-dens — latch + dial-39 rising ratchet **PASS**
+reconfirm (highUnique 18); reverse/iso skipped; dens parked; overall
+Proven **No**;
 [mop309](evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)
 tip — concrete dens unmute / MAIN recipe after mop307 (pad≠AMP VOL; LEVEL;
 AB→MAIN; host bus; peak ≥ ~0.01 before mop285); dens stays parked; no dens

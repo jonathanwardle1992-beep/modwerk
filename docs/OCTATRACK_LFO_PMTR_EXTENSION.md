@@ -3046,7 +3046,34 @@ tip. Evidence:
 | Latch-only / dial-39 | **stands** (independent of dens) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
-Concrete unmute recipe that consumes that checklist:
+Non-dens Keep-safe reconfirm of mop302 latch + rising ratchet while dens
+stays parked:
+[MOP-308](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-308)
+
+Keep-safe Undo **non-dens** after dens park
+([MOP-306](#spos-dens-loud-proof-usb-open-mop-306) /
+[MOP-307](#spos-dens-usb-capture-mute-main-routing-tip-mop-307)).
+Reconfirm [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302)
+latch + dial-39 rising ratchet only. Twin `cdfb0c2755afedfd…`
+(RAM-booted from tip Keep `eb667962…`). Inventory SPOS + Tempo + Trig
+Prob (**no** Play Modes). Reverse / TEMPO·TSPD isolation **skipped**.
+**No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **18**; forwardish) |
+| Reverse / isolation | **skipped** |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** (scoped reconfirm only; not invent) |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md).
+
+Concrete unmute recipe that consumes the mop307 checklist:
 [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309).
 
 ### SPOS dens unmute / MAIN routing recipe tip (MOP-309)
