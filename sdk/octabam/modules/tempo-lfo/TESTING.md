@@ -165,6 +165,14 @@ Hub:
 Evidence:
 [`evidence/catalog-gate-honesty-mop289-2026-11-26.md`](evidence/catalog-gate-honesty-mop289-2026-11-26.md).
 
+### MOP-293 publish-closeout honesty (26 Nov 2026)
+
+Tip-docs: evidence README mop250–256 SHUT narrative marked dig-time;
+current closeout **PINNED** mop257. Sibling to Micro Timing mop241. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-publish-closeout-honesty-mop-293).
+Evidence:
+[`evidence/publish-closeout-honesty-mop293-2026-11-26.md`](evidence/publish-closeout-honesty-mop293-2026-11-26.md).
+
 ### MOP-273 upstream first-release blocked on `cpuPrice` (26 Nov 2026)
 
 Tip-docs only. **No USB. No Accept.** Intended mirror of Micro Timing

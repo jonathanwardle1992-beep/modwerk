@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-293): Tempo LFO evidence-README publish-closeout honesty —
+  mop250–256 SHUT narrative is dig-time; current PINNED mop257; no
+  USB/Accept/re-pin. Evidence
+  `sdk/octabam/modules/tempo-lfo/evidence/publish-closeout-honesty-mop293-2026-11-26.md`.
+
 - Docs (MOP-292): FM Synth lea-migrate leftover checklist after mop279 —
   authorize → port `0x4000d03a` → publish → Base lea; stop for Jon; no
   USB/Accept/Proven invent. Evidence

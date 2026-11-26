@@ -4395,6 +4395,21 @@ Evidence:
 | Upstream first-release | **Open** (#2268 — leave for Jannik) |
 | USB / Accept | **none** |
 
+### Tempo LFO publish-closeout honesty (MOP-293)
+
+Tip-docs after mop289: evidence README mop250–256 narrative still said
+catalog **SHUT** / ask-Jon-before-pin as if current. Those lines are
+**dig-time / pre-pin**. Current closeout: fork **PINNED** mop257. No
+USB/Accept/re-pin/upstream merge. Evidence:
+[`publish-closeout-honesty-mop293-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/publish-closeout-honesty-mop293-2026-11-26.md).
+
+| Gate | Status after mop293 |
+| --- | --- |
+| Evidence README current | **PINNED** (mop257) |
+| mop250–256 SHUT narrative | **Historical dig-time** |
+| Upstream first-release | **Open** (#2268 — leave for Jannik) |
+| USB / Accept | **none** |
+
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
