@@ -2885,6 +2885,29 @@ Evidence:
 | Owner-approved live migrate | **Open** (plan only) |
 | Base #2261 dest lea claim | **Deferred** |
 
+Leftover checklist (tip; stop for Jon):
+[MOP-292](#fm-synth-lea-leftover-checklist-mop-292).
+
+### FM Synth lea-migrate leftover checklist (MOP-292)
+
+Tip-docs only. Consumes mop279 Open gate. **No USB. No Accept. No invent
+Proven. No upstream merge. ASK JON** before any live migrate / Base lea
+claim.
+
+Executable leftover steps (authorize → port `0x4000d03a` → version-
+matched notes → owner publish → Base lea follow-up → OS rebuild). Fork tip
+“0.1.3” does **not** supersede live **0.1.5**. Evidence:
+[`fm-synth-lea-leftover-checklist-mop292-2026-11-26.md`](../sdk/octabam/modules/synth/evidence/fm-synth-lea-leftover-checklist-mop292-2026-11-26.md).
+
+| Gate | Status after mop292 |
+| --- | --- |
+| mop279 tip plan | **Done** |
+| Leftover checklist | **Landed** (not executed) |
+| Live `po_lfo3b` | Still **`0x4000d03e`** |
+| Owner-approved migrate | **Open — ASK JON** |
+| Base #2261 lea | **Deferred** |
+| USB / Accept / upstream merge | **none** |
+
 ### Upstream PR body paste pack and index-63 clash (MOP-276/277)
 
 Tip-docs only. **No USB. Do not merge** upstream Base or listing PRs from
@@ -4375,7 +4398,7 @@ Evidence:
 ## Migration path
 
 1. Owner rebuilds/flashes a base from this source (`npm run octatrack:base`).
-2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Fork tip Done (MOP-39 source + MOP-43 twin).** Upstream publish of the migrate + Base lea claim still open — [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279) (live 0.1.5 still at `0x4000d03e`; Base #2261 lea deferred).
+2. ~~Owner-reviewed synth LFO-depth pad migration; claim dest lea `0x4000d042`.~~ **Fork tip Done (MOP-39 source + MOP-43 twin).** Upstream publish of the migrate + Base lea claim still open — [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279) / leftover checklist [MOP-292](#fm-synth-lea-leftover-checklist-mop-292) (live 0.1.5 still at `0x4000d03e`; Base #2261 lea deferred; **ASK JON**).
 3. Port each draft to contribute; drop private count/formatter/beq/lea; USB Undo twin.
    (`trig-prob` is MOP-40/49 lea-free; peers 31–32 + 35–38 Undo alone→30 on
    MOP-63; `swing-lfo` / `track-speed-lfo` Undo alone→30 on MOP-67 after

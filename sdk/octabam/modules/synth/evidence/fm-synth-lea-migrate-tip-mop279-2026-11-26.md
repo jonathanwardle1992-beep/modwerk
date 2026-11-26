@@ -12,7 +12,7 @@ and mop273 / mop276–277. **No USB. No invent Accept. No merge upstream.**
 | Why does Base #2261 omit dest lea? | Published FM Synth `po_lfo3b` still at `0x4000d03e` overlaps `0x4000d042` |
 | Live published version? | **0.1.5-experimental** (modwerk.app) — still `0x4000d03e` |
 | Fork tip migrate (MOP-39 / `6210dacde`)? | **Source yes** — `0x4000d03a` → rejoin `0x4000d042` |
-| Owner-approved live migrate shipped? | **No** — plan only |
+| Owner-approved live migrate shipped? | **No** — plan only → leftover checklist [mop292](fm-synth-lea-leftover-checklist-mop292-2026-11-26.md) |
 | Base can claim lea `0x4000d042`? | **Deferred** until migrate is live-published |
 | USB / Accept / upstream merge? | **none** |
 
@@ -47,6 +47,9 @@ carry the migrate onto the live lineage (exact semver at owner release
 time — do not invent here).
 
 ## Owner-approved migrate steps (later — not this tip)
+
+Executable leftover checklist:
+[mop292](fm-synth-lea-leftover-checklist-mop292-2026-11-26.md).
 
 1. Owner authorizes FM Synth release that includes the site move and
    supersedes live 0.1.5.

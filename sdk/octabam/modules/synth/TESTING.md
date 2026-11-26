@@ -12,6 +12,16 @@ migrate onto the live lineage is still open before Base
 Evidence:
 [`evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md`](evidence/fm-synth-lea-migrate-tip-mop279-2026-11-26.md).
 
+### MOP-292 lea-migrate leftover checklist (pointer)
+
+Tip-docs leftover checklist after mop279: authorize → port `0x4000d03a` →
+version-matched notes → owner publish → Base lea follow-up → OS rebuild.
+**ASK JON** before any live migrate. No USB/Accept/Proven invent /
+upstream merge this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#fm-synth-lea-leftover-checklist-mop-292).
+Evidence:
+[`evidence/fm-synth-lea-leftover-checklist-mop292-2026-11-26.md`](evidence/fm-synth-lea-leftover-checklist-mop292-2026-11-26.md).
+
 This is the experimental 0.1.2 update for [#264](https://github.com/repeat98/modwerk/issues/264) and [#273](https://github.com/repeat98/modwerk/issues/273), tested on 8 October 2026. It is included in the catalog. Current hardware, chip worst-case timing and complete stack/memory bounds remain unknown. The owner explicitly authorized this new release and issue closure without current hardware validation: “please release them and close. I green light no hardware validation for now”. This is a new exact-source update approval; the 0.1.1 approval is historical.
 
 ## Changes and reproduced failure
