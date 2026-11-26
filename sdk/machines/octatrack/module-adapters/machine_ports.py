@@ -115,8 +115,10 @@ def ported(module, registry=None, path=PORTS):
 
 # Call-event wrappers the glue unit emits so a machine port can subscribe without editing module sources.
 # shape step_ptr_track: int f(unsigned *step, unsigned track) -> call `via`(track, *step), store result, return 0.
-# shape step_ptr_track_reg_map: same ABI, but `via` is register-form (d0=track, d1=raw -> d0); track > 7 leaves *step
-# (Seq Pos UI path: master/MIDI stay stock; never writes PLAYHEAD — via must not write it).
+# shape step_ptr_track_reg_map: same ABI, but `via` is register-form (d0=track, d1=raw -> d0).
+# Seq Pos UI (MOP-265): tracks 0..7 map; master track -1 (0xffffffff) remaps via CUR_TRACK
+# 0x100b14cc when that track is audio 0..7 (Play Modes LED callers use -1 or current track);
+# MIDI (8+) leave *step. Never write PLAYHEAD / master LED byte 0x800065b5 — via must not write them.
 CALL_WRAPPERS = {
     'step_ptr_track': (
         'int f(unsigned *step, unsigned track): call %(via)s(track, *step), store into *step, return 0\n'
@@ -133,13 +135,18 @@ CALL_WRAPPERS = {
         '        .balign 4\n'
     ),
     'step_ptr_track_reg_map': (
-        'int f(unsigned *step, unsigned track): track>7 leave; else %(via)s(d0=track,d1=*step), store, return 0\n'
+        'int f(unsigned *step, unsigned track): 0..7 map; master -1 via CUR_TRACK 0x100b14cc if audio; else leave; %(via)s(d0,d1=*step)\n'
         '        .global %(fn)s\n%(fn)s:\n'
         '        movea.l 4(%%sp),%%a0\n'
         '        move.l  8(%%sp),%%d0\n'
         '        cmpi.l  #7,%%d0\n'
+        '        bls.s   2f\n'
+        '        cmpi.l  #-1,%%d0\n'
+        '        bne.s   1f\n'
+        '        mvz.b   0x100b14cc,%%d0\n'
+        '        cmpi.l  #7,%%d0\n'
         '        bhi.s   1f\n'
-        '        move.l  (%%a0),%%d1\n'
+        '2:      move.l  (%%a0),%%d1\n'
         '        jsr     %(via)s\n'
         '        movea.l 4(%%sp),%%a0\n'
         '        move.l  %%d0,(%%a0)\n'

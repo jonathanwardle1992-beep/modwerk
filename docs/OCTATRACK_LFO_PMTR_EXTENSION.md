@@ -2539,6 +2539,27 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS LED stick tip dig (MOP-265)
+
+Tip dig after mop263/264 Open. **Root cause:** `0x800065b5` is the stock
+master-step word (`0x800065b4`) low byte — remappers never write it
+(same reject class as `PLAYHEAD` write-back), so peeping that byte
+cannot prove LED stick. Visual LEDs follow `0x4009b2b0` `ev_ui_step`
+return. MOP-262 glue left unsigned track `> 7`, so master caller `-1`
+never hit `sp_map`. **Tip fix landed:** `step_ptr_track_reg_map` remaps
+master `-1` via `CUR_TRACK` `0x100b14cc` when audio `0..7`, then
+`sp_map`; MIDI leave; never write `PLAYHEAD` / `0x800065b5`. Native unit
+unchanged. **No USB/Accept** this pass; dens parked. Next Undo judges
+panel LEDs / getter return, not `0x800065b5` unique. Evidence:
+[`led-stick-tip-dig-mop265-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/led-stick-tip-dig-mop265-2026-11-26.md).
+
+| Gate | Status after mop265 |
+| --- | --- |
+| Why `0x800065b5` marches | Stock master-step byte — wrong stick metric |
+| Master `-1` → `sp_map` | **Landed** (via `CUR_TRACK`) |
+| PLAYHEAD / `0x800065b5` write | **Rejected** |
+| USB LED stick / dens / Accept | Deferred / parked / none |
+
 ### SPOS Keep-restore LED re-peek (MOP-264)
 
 After Jon power-cycle: tip24 Keep `eb667962…` **confirmed** (inv 25;
@@ -2549,7 +2570,8 @@ Master LED byte `0x800065b5` still **marched** under address
 (unique≈12 A/B/C; mode≈3–4). This run’s stock PLAYHEAD sample stayed
 uniqueT1=1 while LED marched — still **Open** for LED stick; do not
 invent PASS. Dens stay parked. Undo `[]`. **ASK JON power-cycle.** No
-Accept. Catalog already **PINNED**. Evidence:
+Accept. Catalog already **PINNED**. Follow-up tip dig + glue:
+[MOP-265](#spos-led-stick-tip-dig-mop-265). Evidence:
 [`usb-led-repeeks-open-mop264-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-led-repeeks-open-mop264-2026-11-26.md).
 
 | Gate | Status after mop264 |

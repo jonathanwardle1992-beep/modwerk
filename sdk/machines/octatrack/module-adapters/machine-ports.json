@@ -869,7 +869,7 @@
      "shape": "step_ptr_track_reg_map"
     }
    ],
-   "why": "MOP-262: base owns 0x4009b2b0 as ev_ui_step. Catalog-pinned Seq Pos keeps native unit/runtime.json byte-identical (no version bump); this port adds order-50 subscribe with glue that calls existing sp_map (register ABI; track>7 leave; never writes PLAYHEAD). runtime.json already owns ev_audio_step. Tip assemble only — LED USB peeks deferred."
+   "why": "MOP-262/265: base owns 0x4009b2b0 as ev_ui_step. Catalog-pinned Seq Pos keeps native unit/runtime.json byte-identical (no version bump); order-50 glue calls existing sp_map (register ABI). MOP-265: tracks 0..7 map; master track -1 remaps via CUR_TRACK 0x100b14cc when audio; MIDI leave; never writes PLAYHEAD or master LED byte 0x800065b5 (stock counter low byte — peeping it cannot prove LED stick). runtime.json already owns ev_audio_step."
   }
  }
 }
