@@ -116,9 +116,12 @@ def ported(module, registry=None, path=PORTS):
 # Call-event wrappers the glue unit emits so a machine port can subscribe without editing module sources.
 # shape step_ptr_track: int f(unsigned *step, unsigned track) -> call `via`(track, *step), store result, return 0.
 # shape step_ptr_track_reg_map: same ABI, but `via` is register-form (d0=track, d1=raw -> d0).
-# Seq Pos UI (MOP-265): tracks 0..7 map; master track -1 (0xffffffff) remaps via CUR_TRACK
-# 0x100b14cc when that track is audio 0..7 (Play Modes LED callers use -1 or current track);
-# MIDI (8+) leave *step. Never write PLAYHEAD / master LED byte 0x800065b5 — via must not write them.
+# Seq Pos UI (MOP-265/267): tracks 0..7 map; master track -1 (0xffffffff) remaps via live current
+# track 0x80000000 when that track is audio 0..7 (Play Modes LED callers use -1 or current track;
+# battery CUR_TRACK 0x100b14cc is outside USB MEM — mop266 null); MIDI (8+) leave *step.
+# After a remap, latch the remapped step byte into sp_ui_shown[track] (USB-readable module DRAM,
+# same class as sp_en / sp_len) so getter stick can be peeped without writing PLAYHEAD /
+# master LED byte 0x800065b5 — via must not write those either (MOP-267).
 CALL_WRAPPERS = {
     'step_ptr_track': (
         'int f(unsigned *step, unsigned track): call %(via)s(track, *step), store into *step, return 0\n'
@@ -135,7 +138,7 @@ CALL_WRAPPERS = {
         '        .balign 4\n'
     ),
     'step_ptr_track_reg_map': (
-        'int f(unsigned *step, unsigned track): 0..7 map; master -1 via CUR_TRACK 0x100b14cc if audio; else leave; %(via)s(d0,d1=*step)\n'
+        'int f(unsigned *step, unsigned track): 0..7 map; master -1 via live 0x80000000 if audio; latch sp_ui_shown; else leave; %(via)s(d0,d1=*step)\n'
         '        .global %(fn)s\n%(fn)s:\n'
         '        movea.l 4(%%sp),%%a0\n'
         '        move.l  8(%%sp),%%d0\n'
@@ -143,15 +146,23 @@ CALL_WRAPPERS = {
         '        bls.s   2f\n'
         '        cmpi.l  #-1,%%d0\n'
         '        bne.s   1f\n'
-        '        mvz.b   0x100b14cc,%%d0\n'
+        '        mvz.b   0x80000000,%%d0\n'
         '        cmpi.l  #7,%%d0\n'
         '        bhi.s   1f\n'
-        '2:      move.l  (%%a0),%%d1\n'
+        '2:      move.l  %%d0,-(%%sp)\n'
+        '        movea.l 8(%%sp),%%a0\n'
+        '        move.l  (%%a0),%%d1\n'
         '        jsr     %(via)s\n'
+        '        move.l  (%%sp)+,%%d1\n'
         '        movea.l 4(%%sp),%%a0\n'
         '        move.l  %%d0,(%%a0)\n'
+        '        lea     sp_ui_shown,%%a1\n'
+        '        move.b  %%d0,(0,%%a1,%%d1.l)\n'
         '1:      moveq   #0,%%d0\n'
         '        rts\n'
+        '        .global sp_ui_shown\n'
+        'sp_ui_shown:\n'
+        '        .byte   0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff\n'
         '        .balign 4\n'
     ),
 }

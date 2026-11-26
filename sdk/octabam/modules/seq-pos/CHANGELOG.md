@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — tip surface 2026-11-26 (MOP-267)
+
+- Tip dig + glue after mop266 Open: remapped `ev_ui_step` return has no
+  stock SRAM home (wide scan null); LEDs follow getter `d0`. Battery
+  `CUR_TRACK` `0x100b14cc` outside USB MEM. Tip fix in
+  `step_ptr_track_reg_map`: latch remapped step into `sp_ui_shown[track]`;
+  master `-1` via live `0x80000000`; never write `PLAYHEAD` /
+  `0x800065b5`. Native `unit.s` / `runtime.json` unchanged. **No** USB
+  Accept this pass; dens parked. Evidence
+  `panel-led-surface-tip-mop267-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-266)
 
 - Docs/evidence: Keep-safe Undo panel LED / `ev_ui_step` getter peeks after
