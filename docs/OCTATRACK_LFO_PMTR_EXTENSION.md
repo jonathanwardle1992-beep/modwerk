@@ -2746,6 +2746,23 @@ Leave: Undo `[]` both sessions; twin on RAM → **ASK JON PC**; dens loud-proof 
 | dens Proven | **No** (null dens) |
 | Latch / Accept | **Stands** / **none** |
 
+### SPOS reverse + TEMPO dest dig (MOP-295)
+
+Keep-safe Undo after mop294 Open (reverse / TEMPO). Jon PC done; tip24
+Keep; twin `cdfb0c2755afedfd…`. dens **parked** (do not re-run dens
+invent). Latch stands. **No Accept. No Proven invent.**
+
+| Gate | Result | Key numbers |
+| --- | --- | --- |
+| Stage stick | **PASS** | `sp_ui_shown` 0 then 15 @ len=16 |
+| Reverse | **Open** | highUnique **35**; forwardish; descPairs 45 / asc 26 — not invent PASS |
+| TEMPO isolation | **Open** | Tempo peer loaded; dial-max **38**; dest **39** in LFO row; dial unreachable |
+| TSPD isolation | **PASS** | SPOS stable; scale 0..6 |
+| Overall / Proven | **Open** / **No** | reverse + TEMPO Open |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-reverse-tempo-open-mop295-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-reverse-tempo-open-mop295-2026-11-26.md).
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
