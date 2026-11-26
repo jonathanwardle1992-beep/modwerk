@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-296 TEMPO dial clamp A/B
+
+Keep-safe Undo on DESKTOP-JH92J0W after mop295. A (Play Modes dual; no
+PROB): dial-max **38** / count **39** / dest 39 present — clamp
+**explained**. B (+PROB; no Play Modes): dial-max **39** / TEMPO reached;
+TEMPO isolation **PASS** (bpmUnique 21); TSPD **PASS** (scaleUnique 7).
+Play Modes+Trig Prob refuse verify **3**. Reverse deferred; dens parked;
+not Proven. Undo `[]`; ASK JON PC; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-tempo-dial-clamp-ab-mop-296).
+Evidence:
+[`evidence/usb-tempo-dial-clamp-pass-mop296-2026-11-26.md`](evidence/usb-tempo-dial-clamp-pass-mop296-2026-11-26.md).
+
 ### MOP-294 USB resume mop287 ratchet then dens
 
 Keep-safe Undo on DESKTOP-JH92J0W after Jon PC. (1) Peer ratchet under
