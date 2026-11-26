@@ -48,6 +48,8 @@ Not invent dens PASS. Not invent 0/0/0 after loud-proof FAIL.
   PASS from latch PASS or “samples ready” alone.
 - dens reopen **not owed** until Flex + known-audible non-RECORDING1 +
   AMP/mute/DIR/RATE + mixer clears live peak ≥ ~0.01.
+- Tip dig of this leave (mute/MAIN routing): 
+  [`dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md).
 
 ## Artifacts
 
@@ -55,6 +57,7 @@ Not invent dens PASS. Not invent 0/0/0 after loud-proof FAIL.
 - Store media: project store `media/mop306-spos-dens-jon-sample/`
 - Protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
 - Sample tip: [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)
+- Capture/mute/MAIN tip: [`dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)
 - Prior dens Open: [`usb-dens-loud-proof-open-mop304-2026-11-26.md`](usb-dens-loud-proof-open-mop304-2026-11-26.md),
   [`usb-dens-loud-proof-open-mop294-2026-11-26.md`](usb-dens-loud-proof-open-mop294-2026-11-26.md),
   [`usb-dens-audible-body-open-mop282-2026-11-26.md`](usb-dens-audible-body-open-mop282-2026-11-26.md)

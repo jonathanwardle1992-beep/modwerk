@@ -3021,6 +3021,31 @@ Leave: Undo `[]`; twin on RAM → **ASK JON PC**; peak still fail →
 peak ≥ ~0.01). Evidence:
 [`usb-dens-loud-proof-open-mop306-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-loud-proof-open-mop306-2026-11-26.md).
 
+Tip dig of that leave (mute/MAIN routing):
+[MOP-307](#spos-dens-usb-capture-mute-main-routing-tip-mop-307).
+
+### SPOS dens USB capture / mute / MAIN routing tip (MOP-307)
+
+Tip-docs after [MOP-306](#spos-dens-loud-proof-usb-open-mop-306) dens
+loud-proof **FAIL** with Jon samples ready (#273). **Finding:** tip
+Flex+AMP+RATE + 4 Flex candidates still left MAIN/T1/HOT ≈ noise
+(~**8.3e-7**); latch PASS → not remapper; mop269 peaks prove capture
+hears loud bodies. Remaining class is **mute / MAIN routing / USB
+capture path** — track mute, AB/LEVEL into MAIN, MAIN (and CUE if used),
+host bus map — not SRC/AMP panel alone. dens stays **parked** until
+ASK JON clears live peak ≥ ~0.01, then mop285 only. Latch-only dial-39
+path **stands**. dens/ratchet Proven **not** claimed. No USB/Accept this
+tip. Evidence:
+[`dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md).
+
+| Gate | Status after mop307 |
+| --- | --- |
+| dens | **parked** until mute/MAIN routing peak gate |
+| mop306 loud-proof | **FAIL** stands (Jon samples; dens null) |
+| Next dens USB | mop285 only after ASK JON mute/MAIN routing ready |
+| Latch-only / dial-39 | **stands** (independent of dens) |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
