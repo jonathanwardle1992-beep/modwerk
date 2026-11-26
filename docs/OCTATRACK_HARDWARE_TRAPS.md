@@ -630,6 +630,9 @@ mop278; dens not required; ratchet not Proven; ASK JON PC; no Accept;
 [MOP-287](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-usb-resume-order-tip-mop-287)
 tip USB resume order — prefer ratchet mop286 first; dens mop285 optional
 second; ASK JON PC/sample; no dens/ratchet Proven invent; no Accept;
+[MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
+tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
+LED gap stands; catalog PINNED; no Proven invent;
 [MOP-275](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275)
 peer LFO ratchet tip-gate matrix — latch PASS done; latch-only stamped
 (mop271); tip dig unblocked via latch-only; stock PLAYHEAD march

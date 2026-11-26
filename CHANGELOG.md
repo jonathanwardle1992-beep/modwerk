@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-288): Seq Pos catalog-gate mop83 honesty after latch-only tip
+  window — dens optional; latch-only ratchet tip digs; LED gap stands;
+  catalog PINNED; no dens/ratchet Proven invent. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/catalog-gate-honesty-mop288-2026-11-26.md`.
+
 - Docs (MOP-287): Seq Pos Keep-safe USB resume order after tip-only
   window — prefer peer ratchet mop286 first; dens mop285 optional
   second; ASK JON PC/sample; dens/ratchet not Proven. No USB/Accept.

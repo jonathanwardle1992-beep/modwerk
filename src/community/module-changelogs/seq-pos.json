@@ -28,7 +28,8 @@
       "Docs/evidence tip (MOP-284): publishability hub after latch-only + mop283 — mop260 dens-park/ratchet-block superseded for tip digs; dens optional under loud-proof; peer TEMPO/TSPD → SPOS ratchet tip dig via latch-only (not dens Proven); LED/PLAYHEAD firmware gap stands; catalog already PINNED. dens/ratchet Proven not claimed. No USB/Accept this tip.",
       "Docs/evidence tip (MOP-285): Keep-safe Undo dens loud-proof protocol consuming mop283 — live peak ≥ ~0.01 before sparsify; mop281 hard gate; empty-end; len-pin dens; null dens when skipped; latch-only stands; dens playhead not Proven — do not invent dens PASS. ASK JON PC/sample if loud-proof fails. No USB/Accept this tip.",
       "Docs/evidence tip (MOP-286): Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage protocol under latch-only (consumes mop278). dens not required; ratchet Proven not claimed — do not invent. ASK JON PC. No USB/Accept this tip.",
-      "Docs/evidence tip (MOP-287): Keep-safe USB resume order after tip-only window — prefer peer ratchet mop286 first under latch-only; dens mop285 optional second; ASK JON PC/sample; dens/ratchet Proven not claimed. No USB/Accept this tip."
+      "Docs/evidence tip (MOP-287): Keep-safe USB resume order after tip-only window — prefer peer ratchet mop286 first under latch-only; dens mop285 optional second; ASK JON PC/sample; dens/ratchet Proven not claimed. No USB/Accept this tip.",
+      "Docs/evidence tip (MOP-288): catalog-gate mop83 honesty after latch-only tip window — dens optional (not parked forever); peer ratchet tip digs via latch-only; LED/PLAYHEAD gap stands; catalog PINNED; dens/ratchet Proven not claimed. No USB/Accept/re-pin."
     ]
   }
 ]

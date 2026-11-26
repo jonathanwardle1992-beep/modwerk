@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `catalog-gate-honesty-mop288-2026-11-26.md` | MOP-288: tip — catalog-gate mop83 honesty after latch-only tip window; dens optional (not parked forever); ratchet tip digs via latch-only; LED gap stands; catalog PINNED; no dens/ratchet Proven invent; no Accept |
 | `usb-resume-order-tip-mop287-2026-11-26.md` | MOP-287: tip — Keep-safe USB resume order after tip-only window; prefer peer ratchet mop286 first (latch-only); dens mop285 optional second; ASK JON PC / sample; dens/ratchet **not** Proven; no Accept |
 | `peer-ratchet-undo-protocol-mop286-2026-11-26.md` | MOP-286: tip — Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage protocol under latch-only (consumes mop278); dens not required; ratchet Proven **not** claimed; ASK JON PC; no Accept |
 | `dens-loud-proof-protocol-mop285-2026-11-26.md` | MOP-285: tip — Keep-safe Undo dens loud-proof protocol sheet consuming mop283; peak gate → sparsify → mop281 hard gate → dens; null dens when skipped; latch-only stands; dens **not** Proven; ASK JON PC / sample; no Accept |

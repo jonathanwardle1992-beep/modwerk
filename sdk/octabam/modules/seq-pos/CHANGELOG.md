@@ -1,5 +1,13 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-288)
+
+- Docs/evidence tip: catalog-gate mop83 honesty after latch-only tip
+  window — dens optional (not parked forever); peer ratchet tip digs via
+  latch-only; LED/PLAYHEAD gap stands; catalog PINNED; dens/ratchet
+  Proven **not** claimed. No USB / Accept / re-pin. Evidence
+  `catalog-gate-honesty-mop288-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-287)
 
 - Docs/evidence tip: Keep-safe USB resume order after tip-only window —

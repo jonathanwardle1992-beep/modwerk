@@ -55,7 +55,9 @@ Keep-safe Undo dens loud-proof protocol consumes mop283.
 [mop286](evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md)
 peer ratchet Undo protocol under latch-only consumes mop278.
 [mop287](evidence/usb-resume-order-tip-mop287-2026-11-26.md) USB resume
-order prefers ratchet first, dens optional second. Stock PLAYHEAD marches by
+order prefers ratchet first, dens optional second.
+[mop288](evidence/catalog-gate-honesty-mop288-2026-11-26.md) refreshes
+mop83 dens-park/ratchet-block honesty. Stock PLAYHEAD marches by
 design; judge remapped UI via `sp_ui_shown` / toast. Peer TEMPO/TSPD →
 SPOS ratchet/reverse tip dig **landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
