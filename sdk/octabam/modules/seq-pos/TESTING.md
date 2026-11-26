@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-275 peer LFO ratchet tip gates (pointer)
+
+Tip-docs only while dens USB parked (mop271; unit may be off). Honest
+gate matrix: mop268 `sp_ui_shown` latch **PASS**; mop269 dens Open (old
+fixture); mop270 asymmetric dens recipe **landed**; mop271 dens USB
+**pending** — no dens PASS invent. Peer TEMPO/TSPD → SPOS
+ratchet/reverse/stage tip dig **blocked** until dens PASS **or** mop270
+latch-only fallback after verified-empty null. Stock PLAYHEAD /
+`0x800065b5` march **expected**. Do **not** claim ratchet proven. No
+USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-lfo-ratchet-tip-gates-mop-275).
+Evidence:
+[`evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).
+
 ### MOP-270 dens A/B fixture tip (pointer)
 
 Tip-docs after mop269 dens null + latch PASS. mop258/269 both-ends-loud
@@ -7,7 +21,8 @@ fixtures cannot separate dens B vs C; LEVEL mute did not sparsify.
 Asymmetric silent-end recipe (TRIG1 only; empty 2–16; densB ≫ densA and
 densB ≫ densC after empty-end preflight). Latch-only ratchet fallback
 only after verified-empty USB still nulls. No USB/Accept this tip;
-ratchet still blocked. Hub:
+ratchet still blocked. Peer ratchet tip-gate matrix →
+[MOP-275](#mop-275-peer-lfo-ratchet-tip-gates-pointer). Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-ab-fixture-tip-mop-270).
 Evidence:
 [`evidence/dens-ab-fixture-tip-mop270-2026-11-26.md`](evidence/dens-ab-fixture-tip-mop270-2026-11-26.md).

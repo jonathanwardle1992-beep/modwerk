@@ -105,7 +105,8 @@ above and densA=B=C still (or B≈C with empty step 15 confirmed), stamp:
 
 Until that verified null (or a dens PASS), preference stays: ratchet
 **blocked** until dens separates. This tip does **not** waive dens or
-unblock ratchet by itself.
+unblock ratchet by itself. Tip-gate matrix while dens USB pending:
+[`peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).
 
 ## Next USB protocol (Keep-safe Undo only — later worker)
 
