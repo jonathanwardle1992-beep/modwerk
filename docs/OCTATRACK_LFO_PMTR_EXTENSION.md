@@ -3154,6 +3154,37 @@ twin** (Jon MAIN unmute on Keep tip may not survive twin RAM boot; tip
 pad+LEVEL+fader still insufficient alone). Evidence:
 [`usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md).
 
+Next dens USB after twin-first boot + Jon live-twin MAIN unmute:
+[MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313).
+
+### SPOS dens twin-live MAIN unmute loud-proof USB Open (MOP-313)
+
+Keep-safe Undo dens: **boot twin FIRST**, pause for Jon MAIN unmute on
+the **live twin** (hear T1), then
+[MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309) unmute
+recipe tip-side +
+[mop285](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-protocol-mop285-2026-11-26.md)
+loud-proof. Twin `cdfb0c2755afedfd…` (booted from tip Keep `eb667962…`;
+dig-start Keep tip active — twin not on RAM until tip boot). Inventory
+Play Modes + SEQ POS. **No Accept. No dens Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dig-start twin | Keep tip active → twin **not** on RAM; tip booted twin **first** |
+| Jon MAIN unmute on **live twin** | received after twin boot (hear T1) |
+| mop309 unmute tip-side | mute=`254` (T1 bit0 clear; no toggle); solo=`0`; fader A; LEVEL up |
+| Loud-proof peak | **FAIL** (densS0=**0**; peakS0 ≈ **8.3e-7** noise; MAIN/HOT same) |
+| densA/B/C | **null / null / null** (skipped) |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| dens / Accept | **parked** / **none** |
+| dens Proven | **No** |
+
+Leave: Undo `[]`; twin still on RAM → **ASK JON PC**. Peak still noise
+**after** Jon live-twin unmute — same class as mop311/mop312; tip
+pad+LEVEL+fader + unmute signal still insufficient alone for USB peak
+≥ ~0.01. Evidence:
+[`usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-twin-live-main-unmute-loud-proof-open-mop313-2026-11-26.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
