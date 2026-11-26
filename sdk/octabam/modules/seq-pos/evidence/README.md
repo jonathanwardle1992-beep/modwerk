@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `upstream-index63-rebase-mop277-2026-11-26.md` | MOP-277 item: tip — upstream Base #2261 vs #2271 both claim hook index **63**; second land rebases **63 → 64**; no USB / merge |
 | `usb-dens-asymmetric-open-mop271-2026-11-26.md` | MOP-271: Keep-safe Undo mop270 asymmetric TRIG1-only dens — empty-end ok; `sp_ui_shown` stick PASS; dens A/B/C **Open/null** (0/0/0); **latch-only** stamped; peer LFO tip dig unblocked via latch-only (not dens Proven); Undo `[]`; ASK JON PC; no Accept |
 | `peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md` | MOP-275: tip — honest peer LFO ratchet tip-gate matrix (mop268 latch PASS; mop269 dens Open; mop270 fixture landed; mop271 dens USB Open→latch-only); TEMPO/TSPD→SPOS ratchet tip dig **unblocked** via latch-only; dens/ratchet Proven **not** claimed; stock PLAYHEAD march expected; no Accept |
 | `dens-ab-fixture-tip-mop270-2026-11-26.md` | MOP-270: tip — why mop258/269 dens null (both ends loud / empty-end unverified); asymmetric silent-end dens recipe; latch-only after verified null — **consumed by mop271** |
