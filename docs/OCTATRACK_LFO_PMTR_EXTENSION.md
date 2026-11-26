@@ -2539,6 +2539,24 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS dens A/B reopen (MOP-269)
+
+Keep-safe Undo dens reopen after [#235](https://github.com/jonathanwardle1992-beep/modwerk/pull/235) /
+[MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268) (Jon ask). Tip twin
+`cdfb0c27…`; mop267/268 seq-pos `091d58558a…`; STOPPED `sp_ui_shown[0]`
+stick 0 then 15 **reconfirmed**; mop258-class sparse dens A/B
+**Open/null** (5.5/s A=B=C). Judge remapped UI via `sp_ui_shown` / toast
+— not `0x800065b5`. Peer LFO ratchet still blocked. Undo `[]`. **ASK
+JON power-cycle.** No Accept. Catalog already **PINNED**. Evidence:
+[`usb-dens-ab-reopen-open-mop269-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md).
+
+| Gate | Status after mop269 |
+| --- | --- |
+| Tip UI wire + latch package | **Yes** |
+| `sp_ui_shown[0]` stick 0 then 15 | **Reconfirmed** |
+| Sparse dens A/B | **Open** (null 5.5/s) |
+| Peer LFO ratchet / Accept | **Blocked** / none |
+
 ### SPOS `sp_ui_shown` Keep-safe peeks (MOP-268)
 
 Keep-safe Undo after [#234](https://github.com/jonathanwardle1992-beep/modwerk/pull/234) /
@@ -2546,9 +2564,9 @@ Keep-safe Undo after [#234](https://github.com/jonathanwardle1992-beep/modwerk/p
 mop267 seq-pos `091d58558a…` (1312 B); resolve `sp_ui_shown` like `sp_en`
 (`wordsPtr-0x28` → `0x40d28804`); toast dest 0 vs 127 with `len=16`;
 **`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Sample while STOPPED
-so `sp_map` PLAYHEAD length-learn does not grow `sp_len`. Dens stay
-parked (ask before reopen). Undo `[]`. **ASK JON power-cycle.** No
-Accept. Catalog already **PINNED**. Evidence:
+so `sp_map` PLAYHEAD length-learn does not grow `sp_len`. Dens reopened
+under [MOP-269](#spos-dens-ab-reopen-mop-269) (Open/null). Undo `[]`.
+**ASK JON power-cycle.** No Accept. Catalog already **PINNED**. Evidence:
 [`usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md).
 
 | Gate | Status after mop268 |
@@ -2556,7 +2574,7 @@ Accept. Catalog already **PINNED**. Evidence:
 | Tip UI wire + mop267 package | **Yes** |
 | Toast / step-map 0 vs 127 | **PASS** |
 | `sp_ui_shown[0]` stick 0 then 15 | **PASS** |
-| Dens / Accept | **Parked** (ask before reopen) / none |
+| Dens / Accept | Reopened [MOP-269](#spos-dens-ab-reopen-mop-269) **Open** / none |
 
 ### SPOS panel LED surface tip (MOP-267)
 
