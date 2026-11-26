@@ -585,7 +585,13 @@ master `-1` via live `0x80000000`);
 [MOP-268](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp_ui_shown-keep-safe-peeks-mop-268)
 Keep-safe Undo — `sp_ui_shown[0]` stick 0 then 15 **PASS** (resolve
 `wordsPtr-0x28`; sample STOPPED so `sp_map` PLAYHEAD length-learn does not
-grow `sp_len`); dens parked (ask before reopen).
+grow `sp_len`);
+[MOP-269](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-ab-reopen-mop-269)
+dens reopen Open/null (5.5/s A=B=C) with latch reconfirmed;
+[MOP-270](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-ab-fixture-tip-mop-270)
+tip dens fixture — mop258/269 both-ends-loud cannot separate dens B vs C;
+asymmetric silent-end recipe; latch-only ratchet fallback only after
+verified dens null; ratchet still blocked pending dens PASS or fallback.
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

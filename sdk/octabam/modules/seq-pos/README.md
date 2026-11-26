@@ -30,14 +30,15 @@ mop227/mop242 decision path cited); Keep Accept inventory/card-save
 Catalog **PINNED** (MOP-248; cite Keep mop245/247 + jump-colour
 Unproven/waived mop243 + qual place mop197) —
 [mop248](evidence/catalog-pin-mop248-2026-11-25.md). Address-mode
-playhead A/B dens **Open** then **parked** as a **0.1.x firmware gap**
-([mop260](evidence/publishability-gates-hub-mop260-2026-11-26.md) after
-[mop258](evidence/usb-playhead-ab-open-mop258-2026-11-26.md) /
-[mop259](evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md) —
-toast/step-map observed; dens null; stock PLAYHEAD marches; remapper does
-**not** own audible/LED playhead). Full LFO ratchet/reverse/stage
-**blocked** until firmware LED/playhead remap under address mode. Do
-**not** invent jump-colour or playhead-motion Proven; no dens re-dig.
+playhead A/B dens **Open** (mop258/259; mop269 reopen null with
+`sp_ui_shown` PASS mop268). mop260 parked dens as a **0.1.x firmware
+gap**; [mop270](evidence/dens-ab-fixture-tip-mop270-2026-11-26.md) tip
+reopens dens only via **asymmetric silent-end** fixture (TRIG1-only /
+empty 2–16) — mop258-class both-ends-loud cannot separate dens B vs C.
+Latch-only ratchet fallback only after verified dens null. Stock
+PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` / toast.
+Full LFO ratchet/reverse/stage **blocked** until dens PASS or that
+fallback. Do **not** invent jump-colour or playhead-motion Proven.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen

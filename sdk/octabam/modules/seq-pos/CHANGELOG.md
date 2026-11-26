@@ -1,5 +1,24 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-270)
+
+- Docs/evidence tip: why mop258/269 dens A/B stayed null under remapped
+  steps — TRIG1+TRIG16 loud fixtures cannot separate dens B vs C; LEVEL
+  mute did not sparsify densA; UI latch (`sp_ui_shown` / toast) ≠ audible
+  onset dens. Smallest separable dens recipe: asymmetric silent-end
+  (TRIG1 only; steps 2–16 empty; densB ≥ 3× densA and densB ≥ 3× densC
+  after empty-end preflight). Latch-only peer LFO ratchet fallback only
+  after one verified-empty USB still nulls dens. **No** USB / Accept this
+  tip; ratchet still blocked pending dens PASS or fallback. Evidence
+  `dens-ab-fixture-tip-mop270-2026-11-26.md`.
+
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-269)
+
+- Docs/evidence: Keep-safe Undo dens A/B reopen after mop268 (Jon ask) —
+  STOPPED `sp_ui_shown[0]` stick 0 then 15 **reconfirmed**; mop258-class
+  sparse dens **Open/null** (5.5/s A=B=C). Peer LFO ratchet still blocked;
+  no Accept. Evidence `usb-dens-ab-reopen-open-mop269-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-268)
 
 - Docs/evidence: Keep-safe Undo USB peeks of mop267 `sp_ui_shown` latch —
