@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-291): Trig Prob catalog-gate honesty after mop160 dead-end —
+  SHUT still current; tip audible digs exhausted; ASK JON; no
+  USB/Accept/force-list. Evidence
+  `sdk/drafts/trig-prob/evidence/catalog-gate-honesty-mop291-2026-11-26.md`.
+
 - Docs (MOP-290): Play Modes published `.mwrm` leftover checklist after
   mop280 — authorize → recipe/`runtime.json` → drop `lagsBehind`; stop
   for Jon; no USB/Accept/Proven invent. Evidence

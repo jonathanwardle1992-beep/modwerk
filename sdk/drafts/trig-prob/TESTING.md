@@ -1,5 +1,15 @@
 ﻿# Trig Prob testing
 
+### MOP-291 catalog-gate honesty (docs-only, no twin)
+
+After mop160 dig dead-end: catalog **SHUT** remains **current** (no pin
+superseded it). Tip “next fixture” schedule from mop90 is exhausted; tip
+audible digs on this USB path are complete. **ASK JON** before alternate
+path / waive / park. Never force-list. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#trig-prob-catalog-gate-honesty-mop-291).
+Evidence:
+[`evidence/catalog-gate-honesty-mop291-2026-11-26.md`](evidence/catalog-gate-honesty-mop291-2026-11-26.md).
+
 ### MOP-162 catalog gate (docs-only, no twin)
 
 After SPOS audible [#130](https://github.com/jonathanwardle1992-beep/modwerk/pull/130),

@@ -15,7 +15,10 @@ plain LEVEL pad_to=8). Still conflicts with Mute Modes (trig) and Play Modes
 proven). Catalog pin stays **SHUT** — do **not** force-list or invent
 readiness. Checklist:
 [MOP-113 / MOP-162](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113).
-Keep-safe audible protocol tip:
+Honesty after mop160 dig:
+[MOP-291](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#trig-prob-catalog-gate-honesty-mop-291)
+(tip audible digs exhausted; **ASK JON**). Keep-safe audible protocol tip
+(historical; dig ran):
 [MOP-111 fixture](evidence/next-audible-fixture-mop111-2026-11-24.md)
 (queue lever #9 after MOP-100; catalog gates MOP-81/86/90). See
 [TESTING.md](TESTING.md) and [INVESTIGATION.md](INVESTIGATION.md).

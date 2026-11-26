@@ -4069,6 +4069,24 @@ move; RECORDING1 stick fail — **dead end** for audible on this path —
 [mop160-dig](../sdk/drafts/trig-prob/evidence/usb-audible-mop160-dig-2026-11-24.md).
 Undo `[]` → **ASK JON PC**. Catalog stays **SHUT**.
 
+### Trig Prob catalog-gate honesty (MOP-291)
+
+Tip-docs after mop160 dig: catalog **SHUT** remains **current** (no pin
+superseded mop81/86/90). Tip “next fixture” schedule is **exhausted**;
+audible furtherance on this Keep-safe USB path is tip-complete
+(dead-end honestNull). **ASK JON** before alternate path / waive / park.
+Never force-list. Evidence:
+[`catalog-gate-honesty-mop291-2026-11-26.md`](../sdk/drafts/trig-prob/evidence/catalog-gate-honesty-mop291-2026-11-26.md).
+
+| Gate | Status after mop291 |
+| --- | --- |
+| mop160 dig | **Dead-end** (peaks never moved) |
+| mop90 schedule | **Exhausted** (historical) |
+| Fork catalog | **SHUT** (still current) |
+| Tip audible digs left | **None** |
+| Next | **ASK JON** |
+| USB / Accept / force-list | **none** |
+
 ### Final PROB Undo tip ready (MOP-159)
 
 Tip-docs only. Short hub stamp: after queue #8 **SPOS** Keep-safe Undo
