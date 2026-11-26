@@ -161,12 +161,15 @@ remapper sites. USB smoke **PASS**
 **624** + qualification recipe hooked
 ([MOP-213](#tempo-lfo-tip-publish-gates-mop-213)). Audible Keep-safe Undo
 + Keep Accept protocols tip-ready
-([MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250)); measured / WAV result
-/ Keep / `tests.qualification` place / catalog still **SHUT** — current
-stamp [MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250). No Accept invent /
-force-list. Do not invent Proven. See also
+([MOP-250](#tempo-lfo-audible-and-keep-tip-mop-250)); measured / Keep /
+`tests.qualification` place / fork catalog **PINNED** (mop257) — mop256
+SHUT stamp historical
+([MOP-289](#tempo-lfo-catalog-gate-honesty-mop-289)). Upstream listing
+[#2268](https://github.com/repeat98/modwerk/pull/2268) still open for
+Jannik. No Accept invent. Do not invent Proven. See also
 [MOP-204](#tempo-lfo-tip-scaffold-mop-204) /
-[MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226).
+[MOP-226](#tempo-lfo-catalog-gate-honesty-mop-226) /
+[MOP-257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md).
 
 MOP-65: `swing-lfo` and `track-speed-lfo` store handlers used illegal
 ColdFire `move.b #1,(%a0,%d0.l)` (assembler `operands mismatch`). Both now
@@ -4306,8 +4309,26 @@ reboot → cycles → qual → catalog. Stop for Jon on unit-busy / PC /
 decision. Evidence:
 [`publishability-gates-hub-mop250-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/publishability-gates-hub-mop250-2026-11-25.md),
 [`catalog-gate-mop250-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/catalog-gate-mop250-2026-11-25.md)
-(current stamp; supersedes mop226 as the live checklist pointer),
+(historical tip stamp; mop257 pin +
+[MOP-289](#tempo-lfo-catalog-gate-honesty-mop-289) current honesty),
 [`usb-park-mop251-2026-11-25.md`](../sdk/drafts/tempo-lfo/evidence/usb-park-mop251-2026-11-25.md).
+
+### Tempo LFO catalog-gate honesty (MOP-289)
+
+Tip-docs after mop257 pin: mop256 catalog-gate **SHUT** / ask-Jon stamp
+was **pre-pin**. Fork `sdk/catalog.json` tempo-lfo is already **PINNED**;
+`tests.qualification` **Placed**. Upstream [#2268](https://github.com/repeat98/modwerk/pull/2268)
+still open for Jannik — do **not** merge here. No USB/Accept/re-pin.
+Evidence:
+[`catalog-gate-honesty-mop289-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/catalog-gate-honesty-mop289-2026-11-26.md).
+
+| Gate | Status after mop289 |
+| --- | --- |
+| mop256 SHUT stamp | **Historical** (superseded) |
+| Fork catalog pin | **PINNED** (mop257) |
+| `tests.qualification` | **Placed** (mop257) |
+| Upstream first-release | **Open** (#2268 — leave for Jannik) |
+| USB / Accept | **none** |
 
 ## Migration path
 

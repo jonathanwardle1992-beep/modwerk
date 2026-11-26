@@ -11,7 +11,9 @@ Original OS 1.40C.
 **Catalog PINNED** (MOP-257). First Modwerk catalog release at
 `0.1.0-experimental`. `tests.qualification` placed under Jon owner review
 (G). Cite Keep mop253/254, measured **624** mop255, qual tip mop256.
-Evidence: [`evidence/catalog-pin-mop257-2026-11-25.md`](evidence/catalog-pin-mop257-2026-11-25.md),
+mop256 catalog-gate **SHUT** stamp is historical — honesty
+[mop289](evidence/catalog-gate-honesty-mop289-2026-11-26.md). Evidence:
+[`evidence/catalog-pin-mop257-2026-11-25.md`](evidence/catalog-pin-mop257-2026-11-25.md),
 [`evidence/qualification-place-mop257-2026-11-25.md`](evidence/qualification-place-mop257-2026-11-25.md).
 Release notes: [CHANGELOG.md](CHANGELOG.md) / community `tempo-lfo.json`. See
 [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).

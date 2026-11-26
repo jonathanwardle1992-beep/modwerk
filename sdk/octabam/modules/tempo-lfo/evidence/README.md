@@ -5,11 +5,14 @@ measured cycles, audible destination, or SETUP OCR Proven.
 
 | Path | Purpose |
 | --- | --- |
+| `catalog-gate-honesty-mop289-2026-11-26.md` | MOP-289: tip — mop256 SHUT stamp superseded; fork catalog **PINNED** mop257; no USB/Accept/upstream merge |
+| `catalog-pin-mop257-2026-11-25.md` | MOP-257: Jon AUTHORIZES catalog pin + promote; fork **PINNED** |
+| `qualification-place-mop257-2026-11-25.md` | MOP-257: `tests.qualification` **Placed** (owner review G) |
 | `upstream-pr-body-paste-pack-mop276-2026-11-26.md` | MOP-276: tip — Jon paste pack for open upstream #2261/#2268/#2269/#2271 (agents cannot `gh pr edit` on repeat98); index-63 clash pointer; no USB / merge |
 | `performance.json` | ColdFire `schema: 1` — static/measured **624**, budget **4790**, load + stress filled (MOP-255) |
 | `otemu-cycles-mop255-2026-11-25.md` | MOP-255 ot_emu PC-watch + cfmeter load + ≥60 s stress |
-| `qualification-gate-mop256-2026-11-25.md` | MOP-256 A–G honesty; place blocked; catalog **SHUT** |
-| `catalog-gate-mop256-2026-11-25.md` | Current catalog-gate stamp (still **SHUT**; ask Jon before pin) |
+| `qualification-gate-mop256-2026-11-25.md` | MOP-256 A–G honesty; place blocked; catalog **SHUT** (pre-pin) |
+| `catalog-gate-mop256-2026-11-25.md` | Historical catalog-gate stamp (**SHUT** at dig; superseded by mop257 pin / mop289 honesty) |
 | `usb-cycles-static-mop213-2026-11-25.md` | Objdump static authored dig (39 → 624) |
 | `cycles-performance-plan-mop213-2026-11-25.md` | Recipe for ot_emu / cfmeter fill (B/C done in MOP-255) |
 | `qualification-fill-recipe-mop213-2026-11-25.md` | QLR-shaped `tests.qualification` fill hooks (object absent) |

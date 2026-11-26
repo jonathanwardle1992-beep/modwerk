@@ -685,10 +685,12 @@ reboot persistence **PASS**
 measured **624** ([mop255](../sdk/octabam/modules/tempo-lfo/evidence/otemu-cycles-mop255-2026-11-25.md)),
 and first catalog release **PINNED**
 ([mop257](../sdk/octabam/modules/tempo-lfo/evidence/catalog-pin-mop257-2026-11-25.md))
-with `tests.qualification` placed under Jon owner review (G). Never use
-`device lifecycle` accident paths; coexist dial-max for dest 31–39,
-Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under empty twin
-inventory still apply. See
+with `tests.qualification` placed under Jon owner review (G); mop256
+catalog-gate **SHUT** stamp is historical
+([mop289](../sdk/octabam/modules/tempo-lfo/evidence/catalog-gate-honesty-mop289-2026-11-26.md)).
+Never use `device lifecycle` accident paths; coexist dial-max for dest
+31–39, Keep-safe Undo + power-cycle, and Screen Off `UP+NO` soft under
+empty twin inventory still apply. See
 [Catalog gate checklist (MOP-113)](OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113)
 and
 [Tempo LFO audible and Keep tip (MOP-250)](OCTATRACK_LFO_PMTR_EXTENSION.md#tempo-lfo-audible-and-keep-tip-mop-250).

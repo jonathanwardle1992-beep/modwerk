@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-289): Tempo LFO catalog-gate honesty after mop257 pin —
+  mop256 SHUT stamp was pre-pin; fork catalog already PINNED; no
+  USB/Accept/re-pin/upstream merge. Evidence
+  `sdk/octabam/modules/tempo-lfo/evidence/catalog-gate-honesty-mop289-2026-11-26.md`.
+
 - Docs (MOP-288): Seq Pos catalog-gate mop83 honesty after latch-only tip
   window — dens optional; latch-only ratchet tip digs; LED gap stands;
   catalog PINNED; no dens/ratchet Proven invent. Evidence
