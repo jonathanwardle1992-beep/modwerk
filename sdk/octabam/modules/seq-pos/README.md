@@ -95,9 +95,12 @@ PASS);
 [mop304](evidence/usb-dens-loud-proof-open-mop304-2026-11-26.md) dens
 loud-proof USB — Flex peak **FAIL** without Jon sample; dens **null**;
 latch PASS; capture not dead (mop269); **ASK JON sample**; no dens PASS
-invent. Stock PLAYHEAD marches by design; judge remapped UI via
-`sp_ui_shown` / toast. Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
-**landed** under latch-only
+invent;
+[mop305](evidence/publishability-gates-hub-mop305-2026-11-26.md) hub tip
+— dens **parked** until Jon sample; dial-39 stage/ratchet/isolation
+PASS; reverse A Open; overall Open (not Proven). Stock PLAYHEAD marches
+by design; judge remapped UI via `sp_ui_shown` / toast. Peer TEMPO/TSPD
+→ SPOS ratchet/reverse tip dig **landed** under latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);
 gate matrix
 [mop275](evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md)) —
