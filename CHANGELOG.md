@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Docs (MOP-268): Seq Pos Keep-safe Undo `sp_ui_shown` peeks after #234 /
+  mop267 latch — resolve like `sp_en` (`wordsPtr-0x28`); toast 0 vs 127;
+  **`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Dens parked (ask
+  before reopen); no Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md`.
+
 - Tip (MOP-267): Seq Pos panel LED / remapped-step surface — latch
   remapped `ev_ui_step` step into `sp_ui_shown[track]` (USB-readable
   module DRAM); master `-1` via live `0x80000000` (battery `CUR_TRACK`

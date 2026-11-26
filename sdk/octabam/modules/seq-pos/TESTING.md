@@ -1,11 +1,22 @@
 # Seq Pos testing
 
+### MOP-268 `sp_ui_shown` Keep-safe peeks (pointer)
+
+Keep-safe Undo after #234 / mop267 latch. Resolve `sp_ui_shown` like
+`sp_en` (`wordsPtr-0x28`). Toast dest 0 vs 127 with `len=16`;
+**`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Sample while STOPPED
+so `sp_map` PLAYHEAD length-learn does not grow `sp_len`. Dens parked
+(ask before reopen); no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-sp_ui_shown-keep-safe-peeks-mop-268).
+Evidence:
+[`evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](evidence/usb-ui-shown-peeks-pass-mop268-2026-11-26.md).
+
 ### MOP-267 panel LED surface tip (pointer)
 
 After mop266 Open: remapped UI step has no stock SRAM home. Tip latches
 `sp_ui_shown[track]` after `sp_map`; master `-1` via live `0x80000000`.
-**No** USB this pass; next Undo peeks `sp_ui_shown` stick 0 vs 15. Dens
-parked; no Accept. Hub:
+USB stick → [MOP-268](#mop-268-sp_ui_shown-keep-safe-peeks-pointer) **PASS**.
+Dens parked; no Accept. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-panel-led-surface-tip-mop-267).
 Evidence:
 [`evidence/panel-led-surface-tip-mop267-2026-11-26.md`](evidence/panel-led-surface-tip-mop267-2026-11-26.md).

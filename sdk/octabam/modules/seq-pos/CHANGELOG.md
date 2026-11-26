@@ -1,5 +1,14 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-268)
+
+- Docs/evidence: Keep-safe Undo USB peeks of mop267 `sp_ui_shown` latch —
+  resolve like `sp_en` (`wordsPtr-0x28`); toast dest 0 vs 127 with `len=16`;
+  **`sp_ui_shown[0]` sticks to 0 then 15** (**PASS**). Sample while STOPPED
+  so `sp_map` PLAYHEAD length-learn does not grow `sp_len`. Dens parked
+  (ask before reopen); no Accept. Evidence
+  `usb-ui-shown-peeks-pass-mop268-2026-11-26.md`.
+
 ## 0.1.0-experimental — tip surface 2026-11-26 (MOP-267)
 
 - Tip dig + glue after mop266 Open: remapped `ev_ui_step` return has no

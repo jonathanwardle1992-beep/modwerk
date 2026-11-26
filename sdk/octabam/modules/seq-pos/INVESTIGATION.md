@@ -95,7 +95,8 @@ address mode the stock PLAYHEAD / LEDs kept marching (mop258).
 | Tip wire (MOP-262) | Base-owned `ev_ui_step` @ `0x4009b2b0` (mirror `ev_audio_step`); Play Modes order 40 → SPOS order 50 via existing `sp_map` (both through `machine-ports.json`; native SPOS unit unchanged) |
 | LED stick dig (MOP-265) | `0x800065b5` = stock master-step low byte (not remapper write); mop262 glue left master `-1`; tip glue remaps master via `CUR_TRACK`→`sp_map` |
 | Panel / getter peeks (MOP-266) | Keep-safe Undo after #232 — tip + mop265 package + toast PASS; panel/getter stick **Open** (`0x800065b5` ignored); dens parked |
-| Panel LED surface (MOP-267) | Remapped UI step has no stock SRAM home; latch `sp_ui_shown[track]`; master `-1` via live `0x80000000`; USB stick deferred; dens parked |
+| Panel LED surface (MOP-267) | Remapped UI step has no stock SRAM home; latch `sp_ui_shown[track]`; master `-1` via live `0x80000000`; dens parked |
+| `sp_ui_shown` peeks (MOP-268) | Keep-safe Undo after #234 — resolve `wordsPtr-0x28`; toast 0 vs 127; **`sp_ui_shown[0]` stick 0 then 15 PASS**; dens parked (ask before reopen) |
 | --- | --- |
 | Reject | Writing the mapped step into `0x800064d0[t]` (corrupts stock counter) |
 | Reject as first patch | SPOS-alone private Detour @ `0x4009b2b0` without base event (hard conflict with Play Modes dual-install) |
