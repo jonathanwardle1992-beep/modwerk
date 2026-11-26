@@ -2539,6 +2539,29 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS dens A/B fixture tip (MOP-270)
+
+Tip-docs only after [MOP-269](#spos-dens-ab-reopen-mop-269) dens null with
+latch PASS. **Finding:** mop258/269 TRIG1+TRIG16 loud fixtures cannot
+separate dens B vs C (both parked ends re-fire every tick); LEVEL mute
+did not sparsify densA. UI remapper (`sp_ui_shown` / toast) ≠ audible
+onset dens. **Smallest fixture:** asymmetric silent-end — TRIG1 only;
+steps 2–16 **empty** (not LEVEL↓); pass densB ≥ 3× densA **and** densB ≥
+3× densC (or C silent) after stock empty-end preflight. **Latch-only
+ratchet fallback** only after one verified-empty USB still nulls dens —
+gate peer LFO ratchet on latch/toast + peer LFO plan then; until that,
+ratchet stays blocked pending dens PASS. No USB / Accept this tip.
+Catalog already **PINNED**. Evidence:
+[`dens-ab-fixture-tip-mop270-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-ab-fixture-tip-mop270-2026-11-26.md).
+
+| Gate | Status after mop270 |
+| --- | --- |
+| Why dens null under remap | Fixture class (both ends loud / empty-end unverified) |
+| Separable dens recipe | **Landed** (tip — asymmetric silent-end) |
+| dens Proven / USB this tip | **No** / **none** |
+| Latch-only ratchet | Fallback after verified dens null only |
+| Peer LFO ratchet / Accept | Still **blocked** pending dens PASS or fallback / none |
+
 ### SPOS dens A/B reopen (MOP-269)
 
 Keep-safe Undo dens reopen after [#235](https://github.com/jonathanwardle1992-beep/modwerk/pull/235) /
@@ -2547,14 +2570,15 @@ Keep-safe Undo dens reopen after [#235](https://github.com/jonathanwardle1992-be
 stick 0 then 15 **reconfirmed**; mop258-class sparse dens A/B
 **Open/null** (5.5/s A=B=C). Judge remapped UI via `sp_ui_shown` / toast
 — not `0x800065b5`. Peer LFO ratchet still blocked. Undo `[]`. **ASK
-JON power-cycle.** No Accept. Catalog already **PINNED**. Evidence:
+JON power-cycle.** No Accept. Catalog already **PINNED**. Next dens
+fixture tip → [MOP-270](#spos-dens-ab-fixture-tip-mop-270). Evidence:
 [`usb-dens-ab-reopen-open-mop269-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md).
 
 | Gate | Status after mop269 |
 | --- | --- |
 | Tip UI wire + latch package | **Yes** |
 | `sp_ui_shown[0]` stick 0 then 15 | **Reconfirmed** |
-| Sparse dens A/B | **Open** (null 5.5/s) |
+| Sparse dens A/B | **Open** (null 5.5/s) → fixture tip [MOP-270](#spos-dens-ab-fixture-tip-mop-270) |
 | Peer LFO ratchet / Accept | **Blocked** / none |
 
 ### SPOS `sp_ui_shown` Keep-safe peeks (MOP-268)

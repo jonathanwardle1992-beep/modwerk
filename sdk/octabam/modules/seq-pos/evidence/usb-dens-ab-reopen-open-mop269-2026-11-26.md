@@ -63,7 +63,16 @@ Private: `Projects/modwerk-builds/mop269-spos-dens-reopen/publish/`
 Store media: project `media/mop269-spos-dens-reopen/`  
 Store status: project `internal/mop269-spos-dens-reopen.md`
 
+## Leave / next
+
+Peer LFO ratchet still **blocked**. Do **not** re-run mop258-class
+TRIG1+TRIG16 loud dens. Next dens USB must use the asymmetric silent-end
+fixture tip ([MOP-270](dens-ab-fixture-tip-mop270-2026-11-26.md)) — TRIG1
+only; steps 2–16 empty; empty-end preflight before dens A/B/C. Latch-only
+ratchet fallback only after that verified fixture still nulls dens.
+
 ## Cross links
 
 - mop268 PASS: [`usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](usb-ui-shown-peeks-pass-mop268-2026-11-26.md)
+- Dens fixture tip: [`dens-ab-fixture-tip-mop270-2026-11-26.md`](dens-ab-fixture-tip-mop270-2026-11-26.md)
 - Prior dens Open: [`usb-playhead-ab-open-mop258-2026-11-26.md`](usb-playhead-ab-open-mop258-2026-11-26.md), [`usb-playhead-sparse-trig1-open-mop259-2026-11-26.md`](usb-playhead-sparse-trig1-open-mop259-2026-11-26.md)

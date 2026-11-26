@@ -1,12 +1,25 @@
 # Seq Pos testing
 
+### MOP-270 dens A/B fixture tip (pointer)
+
+Tip-docs after mop269 dens null + latch PASS. mop258/269 both-ends-loud
+fixtures cannot separate dens B vs C; LEVEL mute did not sparsify.
+Asymmetric silent-end recipe (TRIG1 only; empty 2–16; densB ≫ densA and
+densB ≫ densC after empty-end preflight). Latch-only ratchet fallback
+only after verified-empty USB still nulls. No USB/Accept this tip;
+ratchet still blocked. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-ab-fixture-tip-mop-270).
+Evidence:
+[`evidence/dens-ab-fixture-tip-mop270-2026-11-26.md`](evidence/dens-ab-fixture-tip-mop270-2026-11-26.md).
+
 ### MOP-269 dens A/B reopen (pointer)
 
 Keep-safe Undo dens reopen after #235 / mop268 (Jon ask). STOPPED
 `sp_ui_shown[0]` stick 0 then 15 **reconfirmed**. mop258-class sparse
 dens A/B **Open/null** (5.5/s A=B=C). Judge remapped UI via
 `sp_ui_shown` / toast — not `0x800065b5`. Peer LFO ratchet still
-blocked; no Accept. Evidence:
+blocked; no Accept. Next fixture tip →
+[MOP-270](#mop-270-dens-ab-fixture-tip-pointer). Evidence:
 [`evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md`](evidence/usb-dens-ab-reopen-open-mop269-2026-11-26.md).
 
 ### MOP-268 `sp_ui_shown` Keep-safe peeks (pointer)
