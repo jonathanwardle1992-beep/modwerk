@@ -352,6 +352,26 @@
     "jmp 0x400a2d74 | movel %d0,%sp@- (the step argument to 0x4009d1e8)"
    ],
    "done": null
+  },
+  {
+   "site": "0x4009b2b0",
+   "length": 6,
+   "guard": "6b9dc784b6d9954576ec3076f47f503b7e820106be6e2052c973c3ae96b761d0",
+   "routine": "stock step(track) for the UI: track < 0 returns master step 0x800065b4; otherwise the per-track branch at 0x4009b2be. Callers are trig LEDs, live recording and lock editing (Play Modes pm_step_getter). Remappers mutate the shown step; stock PLAYHEAD 0x800064d0[t] is not written",
+   "head": [
+    "move.l  4(%sp),%d0 | track argument (displaced movel)",
+    "bge.s   1f",
+    "mvz.w   0x800065b4,%d0 | master step (track < 0)",
+    "bra.s   2f",
+    "1:      move.l  %d0,-(%sp)",
+    "jsr     0x4009b2be | stock per-track step getter",
+    "addq.l  #4,%sp",
+    "2:      | d0 = stock step for *step"
+   ],
+   "tail": [
+    "rts | return the (possibly remapped) step in d0"
+   ],
+   "done": null
   }
  ],
  "events": [
@@ -1646,6 +1666,43 @@
     }
    ],
    "orderEvidence": "MOP-101: Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped step. PHAS stays off this list (MOP-99 / #71). Nonzero take reserved for a future exclusive remapper."
+  },
+  {
+   "event": "ev_ui_step",
+   "index": 33,
+   "site": "0x4009b2b0",
+   "length": 6,
+   "room": 8,
+   "prototype": "int f(unsigned *step, unsigned track)",
+   "args": [
+    "&d0",
+    "site+4"
+   ],
+   "results": {
+    "0": "next",
+    "*": "tail"
+   },
+   "when": "the UI asks stock step(track) for trig LEDs, live recording or lock editing; remappers may change the step the panel shows",
+   "context": "the UI task: short, no firmware call that can block",
+   "contract": "Base loads the stock step into *step (master 0x800065b4 when track < 0; else stock 0x4009b2be). Change *step to change which step the UI shows for this call. Return nonzero to take the call: no later handler runs. The base returns the final step in d0 via rts. Do not write the remapped step into PLAYHEAD 0x800064d0[t]. d2-d7/a2-a6 are the caller's and must be kept, as C keeps them.",
+   "order": "lower first, then module id. 40: Keep Play Modes mode map (pm_show); 50: Seq Pos address remap when enabled (audio tracks 0..7 only). v1 remappers return 0 to chain.",
+   "subscribers": [
+    {
+     "module": "playmodes",
+     "fn": "pm_ev_ui_step",
+     "order": 40,
+     "does": "maps the raw (or prior) step through pm_show / pm_show_entry; returns 0 to chain",
+     "evidence": "sdk/octabam/modules/playmodes/hooks.s pm_show_entry / pm_show; machine-ports subscribe replaces pm_step_getter (MOP-262); standalone runtime.json migration is a follow-up owner-approved version"
+    },
+    {
+     "module": "seq-pos",
+     "fn": "sp_ev_ui_step",
+     "order": 50,
+     "does": "when track is 0..7 and sp_en[t], address-remaps *step via sp_map; master/MIDI leave *step; never writes PLAYHEAD; returns 0 to chain",
+     "evidence": "sdk/octabam/modules/seq-pos/unit.s sp_map; machine-ports subscribe + step_ptr_track_reg_map glue (MOP-262; native unit unchanged); tip assemble only — LED USB peeks deferred"
+    }
+   ],
+   "orderEvidence": "MOP-261/262: mirror ev_audio_step — Play Modes order 40 then Seq Pos order 50 so address-mode modulates the play-mode-mapped shown step. Reject PLAYHEAD write-back. Nonzero take reserved for a future exclusive remapper."
   }
  ]
 }

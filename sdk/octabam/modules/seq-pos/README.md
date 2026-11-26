@@ -190,16 +190,14 @@ store for SPOS in 0.1.0.
   panel path exists. Prefer a base-owned LFO-destination table for count/labels.
 - Length defaults to 16 and may grow from the observed playhead; reading
   the exact pattern-blob length is not wired yet.
-- Look-ahead, rebuild, LED playhead and MIDI sites described in Play
-  Modes’ investigation are **not** remapped in 0.1.x (mop260 firmware
-  gap after mop258/259 dens Open + stock PLAYHEAD marches — tip remapper
-  does **not** own audible/LED playhead; dens digs parked; full
-  ratchet/reverse blocked until firmware LED/playhead remap under
-  address mode). MOP-261 pins the LED/UI hook at stock `0x4009b2b0`
-  (Play Modes `pm_step_getter`) and proposes a base-owned `ev_ui_step`
-  (mirror `ev_audio_step`); writing the remapped step into
-  `PLAYHEAD` is rejected — see
-  [playhead-led dig](evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).
+- Look-ahead, rebuild and MIDI sites described in Play Modes’
+  investigation remain unwired in SPOS 0.1.x. LED/UI playhead tip-wires
+  base `ev_ui_step` at `0x4009b2b0` (MOP-262: Play Modes 40 → SPOS 50 via
+  machine-ports → `sp_map`; native unit unchanged; never write remapped
+  step into `PLAYHEAD`). Dens digs stay parked (mop260 after mop258/259);
+  LED USB peeks deferred before dens / ratchet reopen — see
+  [ev_ui_step impl](evidence/base-ev-ui-step-impl-mop262-2026-11-26.md)
+  and [playhead-led dig](evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).
 - Opening a project that somehow stored PMTR=37 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
@@ -214,9 +212,9 @@ measured **752**, load 287.8/287.8, stress **62 s REACHED** (mop178/179/181).
 `tests.qualification` **placed** (mop197). Keep Accept + reboot **PASS**
 (mop245/247). Jump-colour **Unproven/waived** (mop243). Catalog **PINNED**
 (mop248) — [catalog-pin](evidence/catalog-pin-mop248-2026-11-25.md).
-Playhead remapper audible/LED = **0.1.x firmware gap** (mop260; dens
-parked after mop258/259). LED/UI call-site dig mop261 (investigation-
-only; no firmware wire).
+Playhead remapper audible dens = still **parked** (mop260 after
+mop258/259). LED/UI tip wire mop262 (`ev_ui_step`); LED USB peeks
+deferred.
 
 ## Authorship and licences
 

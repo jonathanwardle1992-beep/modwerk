@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `base-ev-ui-step-impl-mop262-2026-11-26.md` | MOP-262: tip — base `ev_ui_step` @ `0x4009b2b0`; PM machine-ports order 40; SPOS `sp_ev_ui_step`/`sp_map` order 50; reject PLAYHEAD write-back; no USB Accept/Keep; dens parked; LED peeks deferred |
 | `playhead-led-firmware-dig-mop261-2026-11-26.md` | MOP-261: tip investigation — pin LED/UI hook `0x4009b2b0`; propose base `ev_ui_step` (mirror `ev_audio_step`); reject PLAYHEAD write-back; **no** Detour/`unit.s` wiring; dens stay parked; no Accept invent |
 | `publishability-gates-hub-mop260-2026-11-26.md` | MOP-260: tip hub honesty — dens digs **parked**; playhead remapping = **0.1.x firmware gap** (mop258/259 dens Open + stock PLAYHEAD marches = remapper not owning audible/LED); ratchet/reverse blocked until firmware LED/playhead remap; catalog already **PINNED**; no dens re-dig; no Accept invent |
 | `usb-playhead-sparse-trig1-open-mop259-2026-11-26.md` | MOP-259: stronger sparse TRIG1-only playhead A/B — grid REC unverified; dens **Open** (later parked mop260); Undo `[]`; ASK JON PC; store `media/mop259-spos-sparse-trig1/` |

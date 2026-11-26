@@ -1,13 +1,26 @@
 # Seq Pos testing
 
+### MOP-262 `ev_ui_step` tip wire (pointer)
+
+Base owns `ev_ui_step` at `0x4009b2b0` (mirror `ev_audio_step`). Play
+Modes migrates `pm_step_getter` → order 40 via machine-ports
+(`pm_show_entry`). Seq Pos subscribes order 50 via machine-ports glue →
+`sp_map` (audio 0..7 only; native unit unchanged). Reject `PLAYHEAD`
+write-back. Tip assemble / registry only — **no** USB Accept/Keep; dens
+stay parked; LED USB peeks deferred. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-ev-ui-step-impl-mop-262).
+Evidence:
+[`evidence/base-ev-ui-step-impl-mop262-2026-11-26.md`](evidence/base-ev-ui-step-impl-mop262-2026-11-26.md).
+Prior dig:
+[MOP-261](#mop-261-playhead--led-firmware-dig-pointer-tip-only).
+
 ### MOP-261 playhead / LED firmware dig (pointer, tip-only)
 
 Investigation after mop260 park: pin UI/LED call site
 `0x4009b2b0` (Play Modes `pm_step_getter`) and propose smallest next
 change = base `ev_ui_step` (mirror `ev_audio_step`; order 40 → SPOS 50
-via `sp_map`). Reject `PLAYHEAD` write-back. **No** firmware behaviour
-change / Detour / USB dens re-dig / Accept invent this tip. Dens digs
-stay parked. Hub:
+via `sp_map`). Reject `PLAYHEAD` write-back. **Implemented as tip wire in
+MOP-262** (LED USB still deferred). Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-playhead-led-firmware-dig-mop-261).
 Evidence:
 [`evidence/playhead-led-firmware-dig-mop261-2026-11-26.md`](evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).

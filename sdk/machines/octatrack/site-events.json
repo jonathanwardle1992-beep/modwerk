@@ -172,6 +172,12 @@
    "event": "ev_audio_step",
    "kind": "call",
    "room": 8
+  },
+  {
+   "index": 33,
+   "event": "ev_ui_step",
+   "kind": "call",
+   "room": 8
   }
  ]
 }

@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Base (MOP-262): `ev_ui_step` at `0x4009b2b0` (mirror `ev_audio_step`;
+  Play Modes order 40 via machine-ports `pm_show_entry`; Seq Pos order 50
+  via machine-ports glue → `sp_map`; native Seq Pos unit unchanged).
+  Reject PLAYHEAD write-back. Tip assemble only — no USB Accept/Keep;
+  dens parked; LED peeks deferred. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/base-ev-ui-step-impl-mop262-2026-11-26.md`.
+  Folded: refresh stale `octatrack-base-sources.json` hashes for current
+  elekloader/chooser files (inventory sync only; committed `.elemod` still
+  needs owner `octatrack:base --write` with stock OS).
+
 - Docs (MOP-259): Seq Pos stronger sparse TRIG1-only playhead A/B Undo dig
   after mop258 — grid REC clear unverified; onset-density still **Open**;
   toast/step-map peeks observed; no Accept. Evidence

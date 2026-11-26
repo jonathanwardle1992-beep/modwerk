@@ -826,6 +826,50 @@
     "modwerk_controller_write_end"
    ],
    "why": "Every Analog BD chooser, page and renderer seam is the base registry's. Its package links the analog-bd lane's controller (analog_bd_runtime.port: no writes to stock's descriptor row 5; analog_bd_write_lease.port: render only under the board's write lease, else the stock silent source), whose two lease functions are the exact base's exports. ab_type and ab_engine_right are not descriptor fields: both assume chooser row 5, and the registry's signature lookup and RIGHT dispatch do the same with the machine's actual row."
+  },
+  "playmodes": {
+   "sources": {
+    "sdk/octabam/modules/playmodes/manifest.py": "36c814b0157ca9a694ccd13cfe5ee871eb43379cbef7a9ad982010588956c0f1",
+    "sdk/octabam/modules/playmodes/hooks.s": "22d2d76e6aaf1f35c965dcef4e4f944dae6629044a906c568efd18711ba423fc"
+   },
+   "subscribe": [
+    {
+     "event": "ev_ui_step",
+     "fn": "pm_ev_ui_step",
+     "order": 40,
+     "replaces": "pm_step_getter"
+    }
+   ],
+   "callWrappers": [
+    {
+     "fn": "pm_ev_ui_step",
+     "via": "pm_show_entry",
+     "shape": "step_ptr_track"
+    }
+   ],
+   "why": "MOP-262: base owns 0x4009b2b0 as ev_ui_step. This port replaces pm_step_getter so modules:compat and USB sets subscribe instead of Detour; glue wraps pm_show_entry (same shape as MOP-102 audio). Play Modes runtime.json already owns ev_audio_step (MOP-188). Standalone --octabam packages still Detour the LED site until a follow-up owner-approved playmodes version adds ev_ui_step to runtime.json. MIDI/rebuild/project Detours stay Play Modes' own."
+  },
+  "seq-pos": {
+   "sources": {
+    "sdk/octabam/modules/seq-pos/manifest.py": "6483d6d57fbaa818d88ded2951c3f297b03a70c198a831f67639c2579e0fdacb",
+    "sdk/octabam/modules/seq-pos/unit.s": "4404b4695f58afb539659936928fd8346819531d613e92f8e665b7d6484ddbe3",
+    "sdk/octabam/modules/seq-pos/runtime.json": "a45a189d723740a84ba022c441e6e33b4e1546b00f4833a6aae9045b826db525"
+   },
+   "subscribe": [
+    {
+     "event": "ev_ui_step",
+     "fn": "sp_ev_ui_step",
+     "order": 50
+    }
+   ],
+   "callWrappers": [
+    {
+     "fn": "sp_ev_ui_step",
+     "via": "sp_map",
+     "shape": "step_ptr_track_reg_map"
+    }
+   ],
+   "why": "MOP-262: base owns 0x4009b2b0 as ev_ui_step. Catalog-pinned Seq Pos keeps native unit/runtime.json byte-identical (no version bump); this port adds order-50 subscribe with glue that calls existing sp_map (register ABI; track>7 leave; never writes PLAYHEAD). runtime.json already owns ev_audio_step. Tip assemble only — LED USB peeks deferred."
   }
  }
 }
