@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-258 address-mode playhead A/B USB (pointer)
+
+Keep-safe Undo dig on tip twin `775d9322…` (tip remapper `4ef940ac7942`;
+seq-pos `97de37e6…`). Sparse density A/B (TRIG1+16 loud / 2–15 LEVEL↓) +
+toast-bind SPOS 0 / 127. **Lead claim playhead motion: Open** — onset
+density A=B=C (5.5/s); do **not** invent Proven. Observed: toast
+`T1 SPOS 00` / `127`; peeks `enT1`/`lenT1=16` / expected step 0 and 15;
+stock PLAYHEAD still marches (LED not remapped in 0.1.0). Jump-colour
+remains **Unproven/waived** (mop243) — not this dig. Catalog already
+pinned (mop248). Undo `[]` → **ASK JON PC**. Evidence:
+[`evidence/usb-playhead-ab-open-mop258-2026-11-26.md`](evidence/usb-playhead-ab-open-mop258-2026-11-26.md).
+Next levers: stronger sparse / reboot Enable survival / peer LFO
+ratchet-reverse.
+
 ### MOP-248 catalog pin (pointer)
 
 Jon AUTHORIZES `sdk/catalog.json` pin + promote to

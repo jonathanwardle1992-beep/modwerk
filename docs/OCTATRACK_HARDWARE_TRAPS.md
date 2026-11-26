@@ -561,6 +561,9 @@ catalog **PINNED** (MOP-248 Jon auth; cite Keep mop245/247 + jump-colour
 Unproven/waived mop243 + qual place mop197) —
 [`catalog-pin-mop248-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md).
 Jump-colour remains **Unproven/waived** — do not invent Proven).
+Address-mode playhead A/B (sparse density) **Open**
+[MOP-258](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-ab-open-mop258-2026-11-26.md)
+(toast/step-map observed; dens null; LED playhead still marches in 0.1.0).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

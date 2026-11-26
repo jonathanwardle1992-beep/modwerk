@@ -4,6 +4,7 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
+| `usb-playhead-ab-open-mop258-2026-11-26.md` | MOP-258: address-mode playhead A/B Undo dig — toast/step-map observed; sparse density **Open**; jump-colour not re-opened; Undo `[]`; ASK JON PC; no Accept (frames/WAVs in project store `media/mop258-spos-playhead/`, not under module tree) |
 | `performance.json` | ColdFire `schema: 1` — static/measured **752**; load stock/module longest **287.8** µs (idle 0); stress **62 s REACHED** (mop181; mop179 Part path ILLEGAL) |
 | `cycles-performance-plan-mop170-2026-11-24.md` | MOP-170: tip-only ColdFire cycles / `performance.json` recipe (compose, static ×16, ot_emu PC-watch, cfmeter load, ≥60 s stress) |
 | `usb-cycles-mop178-2026-11-24.md` | MOP-178: Keep-safe USB dig — tip remapper + static **752**; measured/cfmeter/stress open; Undo `[]`; no Accept |

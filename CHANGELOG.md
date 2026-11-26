@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-258): Seq Pos Keep-safe Undo address-mode playhead A/B dig —
+  toast-bind + step-map peeks observed (SPOS 0→step 0, 127→step 15);
+  sparse onset-density playhead motion **Open** (dens null); jump-colour
+  unchanged (Unproven/waived mop243); no Accept; catalog already pinned.
+  Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-playhead-ab-open-mop258-2026-11-26.md`.
+
 - Module (MOP-257): Tempo LFO first catalog release — Jon-authorized
   `tests.qualification` place (owner review G) + `sdk/catalog.json` pin +
   promote `sdk/drafts/tempo-lfo/` → `sdk/octabam/modules/tempo-lfo/` at

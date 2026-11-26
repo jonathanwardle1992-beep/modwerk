@@ -1,5 +1,14 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs / evidence note 2026-11-26 (MOP-258)
+
+- Documentation / evidence only: Keep-safe Undo address-mode playhead A/B
+  dig on tip twin — toast-bind + step-map peeks observed (SPOS 0→step 0,
+  127→step 15, `len=16`); sparse onset-density playhead motion **Open**
+  (dens null). Jump-colour unchanged (**Unproven/waived** mop243). No
+  Accept; catalog already pinned mop248. Evidence
+  `usb-playhead-ab-open-mop258-2026-11-26.md`. ASK JON PC after twin.
+
 ## 0.1.0-experimental — 2026-11-25 (MOP-248 catalog pin)
 
 - First Modwerk catalog release: promote `sdk/drafts/seq-pos/` →

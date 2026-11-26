@@ -29,8 +29,11 @@ mop227/mop242 decision path cited); Keep Accept inventory/card-save
 **PASS** + reboot persistence **PASS** (mop245 / mop247; mop244 protocol).
 Catalog **PINNED** (MOP-248; cite Keep mop245/247 + jump-colour
 Unproven/waived mop243 + qual place mop197) —
-[mop248](evidence/catalog-pin-mop248-2026-11-25.md). Do **not** invent
-jump-colour Proven.
+[mop248](evidence/catalog-pin-mop248-2026-11-25.md). Address-mode
+playhead A/B (sparse density) **Open**
+([mop258](evidence/usb-playhead-ab-open-mop258-2026-11-26.md) — toast/step
+map observed; dens null; not Proven). Do **not** invent jump-colour or
+playhead-motion Proven.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
