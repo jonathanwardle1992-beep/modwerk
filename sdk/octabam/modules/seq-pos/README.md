@@ -62,6 +62,12 @@ mop83 dens-park/ratchet-block honesty.
 ran that order — ratchet overall **Open** (stage/ratchet PASS; reverse
 Open; TEMPO isolation Open at dial-max 37; TSPD isolation PASS; not
 Proven);
+[mop295](evidence/usb-reverse-tempo-open-mop295-2026-11-26.md) reverse
+**Open** / TEMPO dial-max **38** (dest 39 unreachable);
+[mop296](evidence/usb-tempo-dial-clamp-pass-mop296-2026-11-26.md) dial
+clamp A/B **PASS** (A explain dial-max 38; B reach 39 without Play Modes;
+Play Modes+Trig Prob refusal 3; isolation PASS on B; reverse still Open;
+not Proven);
 [mop294 dens](evidence/usb-dens-loud-proof-open-mop294-2026-11-26.md)
 optional dens loud-proof **Open** (hard-gate FAIL; dens null; latch
 PASS). Stock PLAYHEAD marches by design; judge remapped UI via

@@ -2763,6 +2763,24 @@ invent). Latch stands. **No Accept. No Proven invent.**
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-reverse-tempo-open-mop295-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-reverse-tempo-open-mop295-2026-11-26.md).
 
+### SPOS TEMPO dial clamp A/B (MOP-296)
+
+Keep-safe Undo after mop295 TEMPO dial-max **38** / dest **39**
+unreachable. Twin `cdfb0c2755afedfd…`. dens **parked**. Reverse still
+**Open** — deferred. **No Accept. No Proven invent.**
+
+| Gate | Result | Key numbers |
+| --- | --- | --- |
+| A (Play Modes dual; no PROB) | **PASS** explain | unique **9**; count **39**; dial-max **38**; dest 39 present |
+| B (+PROB; no Play Modes) | **PASS** reach | unique **10**; count **40**; dial-max **39**; PMTR=TEMPO |
+| Isolation TEMPO / TSPD (B) | **PASS** / **PASS** | SPOS stable; bpmUnique **21**; scaleUnique **7** |
+| Play Modes + Trig Prob | verify **refusal 3** | TRACK key conflict — dual cannot fill index 30 |
+| Ratchet / reverse Proven | **No** | dial-clamp PASS ≠ overall Proven |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-tempo-dial-clamp-pass-mop296-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-tempo-dial-clamp-pass-mop296-2026-11-26.md).
+ABI: [MOP-122](#alone-dial-max-30-vs-dest-33-mop-122).
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh
