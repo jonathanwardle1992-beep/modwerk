@@ -3294,6 +3294,36 @@ Proven invent.**
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-latch-ratchet-reconfirm-open-mop317-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-open-mop317-2026-11-26.md).
 
+Non-dens Keep-safe mop315–317-class reconfirm again while dens stays parked:
+[MOP-318](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-318).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-318)
+
+Keep-safe Undo **non-dens** mop315–317-class after dens park
+([MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313)).
+Reconfirm [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302) /
+[MOP-308](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308) /
+[MOP-315](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-315) /
+[MOP-316](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-316) /
+[MOP-317](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-317)
+latch + dial-39 rising ratchet only. Twin `cdfb0c2755afedfd…`
+(RAM-booted from tip Keep `eb667962…`; dig-start Keep tip active).
+Inventory SPOS + Tempo + Trig Prob (**no** Play Modes). Reverse /
+TEMPO·TSPD isolation **skipped**. dens **parked**. **No Accept. No
+Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **20**; forwardish this dig; mop308/315 PASS align; mop316/317 Open reverseish stand as prior only) |
+| Reverse / isolation | **skipped** |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** (latch PASS scoped; ratchet PASS scoped; not invent overall Proven) |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-latch-ratchet-reconfirm-pass-mop318-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop318-2026-11-26.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
