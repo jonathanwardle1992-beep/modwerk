@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-312 dens after Jon MAIN unmute loud-proof USB (mop309 + mop285)
+
+Keep-safe Undo dens after Jon MAIN unmute done / unit free on
+DESKTOP-JH92J0W. Dig-start Keep tip active (twin not on RAM) → tip booted
+twin Undo-only. mop309 tip-side mute=`254` (T1 bit0 clear; no toggle);
+solo=`0`; fader A; LEVEL raised; Flex+AMP+RATE+TRIG1+TRIG16 live peak
+**FAIL** (densS0=0; peak ≈ 8.3e-7 noise; MAIN/HOT same); densA/B/C
+**null/null/null**; `sp_ui_shown` stick **PASS**; dens **not** Proven;
+latch-only stands. Undo `[]`; ASK JON unmute/MAIN on twin + PC; no
+Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-after-jon-main-unmute-loud-proof-usb-open-mop-312).
+Evidence:
+[`evidence/usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md`](evidence/usb-dens-main-unmute-loud-proof-open-mop312-2026-11-26.md).
+
 ### MOP-311 dens unmute loud-proof USB (mop309 + mop285)
 
 Keep-safe Undo dens unmute MAIN recipe tip-side then loud-proof on
