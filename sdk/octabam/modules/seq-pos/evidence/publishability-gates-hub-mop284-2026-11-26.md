@@ -123,3 +123,4 @@ dens PASS or ratchet Proven.
 - Catalog pin: [`catalog-pin-mop248-2026-11-25.md`](catalog-pin-mop248-2026-11-25.md)
 - Hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-latch-only-mop-284)
 - Dens Undo protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
+- Later hub tip closeout (mop294–300): [`publishability-gates-hub-mop301-2026-11-26.md`](publishability-gates-hub-mop301-2026-11-26.md)

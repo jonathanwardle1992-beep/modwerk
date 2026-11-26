@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-301)
+
+- Docs/evidence tip: publishability hub tip closeout after mop294–300 —
+  reverse A **PASS** (mop298 + mop300 re-arm); TEMPO dial clamp with
+  PROB **PASS** (mop296); dens **parked**; overall peer ratchet still
+  **Open** (not Proven). Tip-named next USB: same-set closeout on
+  mop296-B dial-39 inventory (stage reconfirm + rising ratchet +
+  optional reverse A + TEMPO/TSPD isolation; dens parked; Undo;
+  ASK JON PC). No USB / Accept / Proven invent this tip. Evidence
+  `publishability-gates-hub-mop301-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-300)
 
 - Docs/evidence note: Keep-safe Undo reverse re-arm after mop298 + mop299

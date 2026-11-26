@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-301 peer ratchet hub tip closeout
+
+Tip-docs only. After mop294–300 latch-only peer ratchet lineage + mop299
+reverse tip. Reverse A **PASS** (mop298 + mop300 re-arm); TEMPO dial
+clamp with PROB **PASS** (mop296); dens **parked**; overall **Open**
+(not Proven). Tip-named next USB: same-set closeout on mop296-B dial-39
+inventory (SPOS+Tempo+Trig Prob; no Play Modes) — stage reconfirm,
+rising ratchet, optional reverse A, TEMPO/TSPD isolation; dens parked;
+Undo; ASK JON PC. No USB / Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-ratchet-closeout-mop-301).
+Evidence:
+[`evidence/publishability-gates-hub-mop301-2026-11-26.md`](evidence/publishability-gates-hub-mop301-2026-11-26.md).
+
 ### MOP-300 reverse re-arm USB dig
 
 Keep-safe Undo on DESKTOP-JH92J0W after mop298 + mop299 (#266). Prefer A

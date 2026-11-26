@@ -2866,6 +2866,31 @@ Proven invent.**
 
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-reverse-rearm-open-mop300-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-reverse-rearm-open-mop300-2026-11-26.md).
+Hub tip closeout after this dig:
+[MOP-301](#spos-publishability-gates-after-ratchet-closeout-mop-301).
+
+### SPOS publishability gates after ratchet closeout (MOP-301)
+
+Tip hub after peer ratchet USB lineage mop294–300 + reverse tip
+[MOP-299](#spos-reverse-invert-remapper-tip-mop-299). Reverse A **PASS**
+(mop298 + mop300 re-arm); TEMPO dial clamp with PROB **PASS** (mop296);
+dens **parked**; overall peer ratchet still **Open** (not Proven).
+Latch-only stands; LED/PLAYHEAD firmware gap **stands**; catalog already
+**PINNED**. Tip-named next USB: same-set closeout on mop296-B dial-39
+inventory (SPOS+Tempo+Trig Prob; no Play Modes) — stage reconfirm +
+rising ratchet + optional reverse A + TEMPO/TSPD isolation; dens parked;
+Undo; **ASK JON PC**. **No USB this tip. No Accept. No Proven invent.**
+Evidence:
+[`publishability-gates-hub-mop301-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop301-2026-11-26.md).
+
+| Gate | Status after mop301 |
+| --- | --- |
+| Reverse A (preferred) | **PASS** (mop298 + mop300) |
+| TEMPO dial with PROB | **PASS** (mop296 B) |
+| dens | **parked** |
+| Overall / Proven | **Open** / **No** |
+| Tip-named next USB | Same-set dial-39 closeout (stage + ratchet + isolation) |
+| Accept | **none** |
 
 ### SPOS catalog-gate honesty (MOP-288)
 
