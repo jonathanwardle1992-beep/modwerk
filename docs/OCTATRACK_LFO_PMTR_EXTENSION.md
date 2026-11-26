@@ -3096,8 +3096,34 @@ dens/ratchet Proven **not** claimed. No USB/Accept this tip. Evidence:
 | Latch-only / dial-39 | **stands** (independent of dens) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+USB consumer of the unmute recipe:
+[MOP-311](#spos-dens-unmute-loud-proof-usb-open-mop-311).
 Hub tip refresh after mop309 unmute + mop308 latch USB:
 [MOP-310](#spos-publishability-gates-after-mop309-unmute--mop308-latch-usb-mop-310).
+
+### SPOS dens unmute loud-proof USB Open (MOP-311)
+
+Keep-safe Undo dens after
+[MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309) unmute /
+MAIN recipe tip-side, then
+[mop285](../sdk/octabam/modules/seq-pos/evidence/dens-loud-proof-protocol-mop285-2026-11-26.md)
+loud-proof. Twin `cdfb0c2755afedfd…` (booted from tip Keep `eb667962…`;
+dig-start Keep tip active — twin not on RAM until tip boot). Inventory
+Play Modes + SEQ POS. **No Accept. No dens Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| mop309 unmute tip-side | mute=`254` (T1 bit0 clear; no toggle); solo=`0`; fader A; LEVEL up |
+| Loud-proof peak | **FAIL** (densS0=**0**; peakS0 ≈ **8.3e-7** noise; MAIN/HOT same) |
+| densA/B/C | **null / null / null** (skipped) |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| dens / Accept | **parked** / **none** |
+| dens Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC** + **ASK JON unmute/MAIN**
+(project MAIN / AB→MAIN / audible body still owed — tip pad+LEVEL+fader
+insufficient alone). Evidence:
+[`usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md).
 
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
@@ -3108,19 +3134,20 @@ parked** until ASK JON unmute recipe clears peak ≥ ~0.01. Latch stage
 **PASS**; rising ratchet **PASS** reconfirm (highUnique **18**);
 reverse/iso **skipped** (mop302 reverse A **Open** stands); overall
 **Open** / Proven **No**. Latch-only stands; LED/PLAYHEAD firmware gap
-**stands**; catalog already **PINNED**. Tip-named next dens USB only
-after ASK JON unmute recipe ready (then mop285); optional reverse A
-reconfirm on dial-39 after **ASK JON PC** (dens stays parked). **No USB
-this tip. No Accept. No Proven invent.** Evidence:
+**stands**; catalog already **PINNED**. Tip-named next dens USB
+[MOP-311](#spos-dens-unmute-loud-proof-usb-open-mop-311) (Open/FAIL;
+peak still noise); optional reverse A reconfirm on dial-39 after
+**ASK JON PC** (dens stays parked). **No Accept. No Proven invent.**
+Evidence:
 [`publishability-gates-hub-mop310-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop310-2026-11-26.md).
 
 | Gate | Status after mop310 |
 | --- | --- |
-| dens | **parked** until unmute recipe peak gate (mop309) |
+| dens | **parked** until unmute recipe peak gate (mop309 / mop311 FAIL stands) |
 | mop308 latch / rising ratchet | **PASS** / **PASS** (highUnique **18**) |
 | Reverse / isolation (mop308) | **skipped** (mop302 reverse Open stands) |
 | Overall / Proven | **Open** / **No** |
-| Tip-named next dens USB | mop285 only after ASK JON unmute recipe |
+| Tip-named next dens USB | [mop311](#spos-dens-unmute-loud-proof-usb-open-mop-311) Open (peak FAIL) |
 | Accept | **none** |
 
 ### SPOS catalog-gate honesty (MOP-288)

@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-311 dens unmute loud-proof USB (mop309 + mop285)
+
+Keep-safe Undo dens unmute MAIN recipe tip-side then loud-proof on
+DESKTOP-JH92J0W after mop309 tip. mute=`254` (T1 bit0 clear; no toggle);
+solo=`0`; fader A; LEVEL raised; Flex+AMP+RATE+TRIG1+TRIG16 live peak
+**FAIL** (densS0=0; peak ≈ 8.3e-7 noise; MAIN/HOT same); densA/B/C
+**null/null/null**; `sp_ui_shown` stick **PASS**; dens **not** Proven;
+latch-only stands. Undo `[]`; ASK JON unmute/MAIN + PC; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-unmute-loud-proof-usb-open-mop-311).
+Evidence:
+[`evidence/usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md`](evidence/usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md).
+
 ### MOP-310 publishability hub after mop309 unmute + mop308 latch USB
 
 Tip-docs only. After mop309 unmute recipe tip (dens still **parked**) +
@@ -7,8 +19,8 @@ mop308 Keep-safe Undo non-dens latch + dial-39 rising ratchet reconfirm
 (#276; stage **PASS**; rising ratchet **PASS** highUnique **18**;
 reverse/iso **skipped**). dens stays **parked** until ASK JON unmute peak
 ≥ ~0.01; overall **Open** (not Proven); latch-only stands; tip-named next
-dens USB only after unmute recipe (then mop285); optional reverse A
-reconfirm after ASK JON PC. No USB / Accept / Proven invent this tip. Hub:
+dens USB mop311 (Open/FAIL); optional reverse A reconfirm after ASK JON
+PC. No USB / Accept / Proven invent this tip. Hub:
 [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mop309-unmute--mop308-latch-usb-mop-310).
 Evidence:
 [`evidence/publishability-gates-hub-mop310-2026-11-26.md`](evidence/publishability-gates-hub-mop310-2026-11-26.md).

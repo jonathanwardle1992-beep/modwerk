@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-311)
+
+- Docs/evidence note: Keep-safe Undo dens unmute MAIN recipe (mop309)
+  tip-side then mop285 loud-proof — mute word `254` (T1 bit0 clear; no
+  toggle); solo `0`; fader A; LEVEL raised; Flex+AMP+RATE+TRIG1+TRIG16
+  live peak **FAIL** (densS0=0; peakS0 ≈ 8.3e-7 noise on 4 candidates;
+  MAIN/HOT same); densA/B/C **null/null/null** (skipped); STOPPED
+  `sp_ui_shown` stick **PASS**; capture **not** dead (mop269); dens
+  **not** Proven; latch-only stands. Undo `[]`; **ASK JON unmute/MAIN**
+  + PC; no Accept / dens PASS invent. Evidence
+  `usb-dens-unmute-loud-proof-open-mop311-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-310)
 
 - Docs/evidence tip: publishability / latch hub refresh after mop309 dens
@@ -7,8 +19,8 @@
   Keep-safe Undo reconfirm (#276) — dens **parked** until ASK JON unmute
   peak ≥ ~0.01; stage **PASS**; rising ratchet **PASS** (highUnique
   **18**); reverse/iso **skipped** (mop302 reverse A Open stands); overall
-  **Open** (not Proven); latch-only stands. Tip-named next dens USB only
-  after ASK JON unmute recipe (then mop285); optional reverse A reconfirm
+  **Open** (not Proven); latch-only stands. Tip-named next dens USB
+  mop311 (Open/FAIL; peak still noise); optional reverse A reconfirm
   after ASK JON PC (dens stays parked). No USB / Accept / Proven invent
   this tip. Evidence `publishability-gates-hub-mop310-2026-11-26.md`.
 
