@@ -1,5 +1,12 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs / evidence note 2026-11-26 (MOP-259)
+
+- Documentation / evidence only: stronger sparse TRIG1-only playhead A/B
+  Undo dig after mop258 — grid REC clear unverified; onset-density still
+  **Open** (dens null). Toast/step-map peeks observed. No Accept. Evidence
+  `usb-playhead-sparse-trig1-open-mop259-2026-11-26.md`. ASK JON PC.
+
 ## 0.1.0-experimental — docs / evidence note 2026-11-26 (MOP-258)
 
 - Documentation / evidence only: Keep-safe Undo address-mode playhead A/B

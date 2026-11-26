@@ -564,6 +564,9 @@ Jump-colour remains **Unproven/waived** — do not invent Proven).
 Address-mode playhead A/B (sparse density) **Open**
 [MOP-258](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-ab-open-mop258-2026-11-26.md)
 (toast/step-map observed; dens null; LED playhead still marches in 0.1.0).
+Stronger sparse TRIG1-only still **Open**
+[MOP-259](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md)
+(grid REC entry unverified on twin SRC+FLEX path; dens null).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs (MOP-259): Seq Pos stronger sparse TRIG1-only playhead A/B Undo dig
+  after mop258 — grid REC clear unverified; onset-density still **Open**;
+  toast/step-map peeks observed; no Accept. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md`.
+
 - Docs (MOP-258): Seq Pos Keep-safe Undo address-mode playhead A/B dig —
   toast-bind + step-map peeks observed (SPOS 0→step 0, 127→step 15);
   sparse onset-density playhead motion **Open** (dens null); jump-colour
