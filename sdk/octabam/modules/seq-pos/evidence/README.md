@@ -4,8 +4,9 @@ Self-hosted / USB workers drop real results here. Do not invent Keep, cycles, au
 
 | Path | Purpose |
 | --- | --- |
-| `peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md` | MOP-275: tip — honest peer LFO ratchet tip-gate matrix (mop268 latch PASS; mop269 dens Open; mop270 fixture landed; mop271 dens USB pending); unblock TEMPO/TSPD→SPOS ratchet tip dig only on dens PASS or latch-only fallback after verified-empty null; stock PLAYHEAD march expected; no dens/ratchet Proven invent; no USB/Accept |
-| `dens-ab-fixture-tip-mop270-2026-11-26.md` | MOP-270: tip — why mop258/269 dens null (both ends loud / empty-end unverified); asymmetric silent-end dens recipe; latch-only ratchet fallback after verified null; no USB/Accept |
+| `usb-dens-asymmetric-open-mop271-2026-11-26.md` | MOP-271: Keep-safe Undo mop270 asymmetric TRIG1-only dens — empty-end ok; `sp_ui_shown` stick PASS; dens A/B/C **Open/null** (0/0/0); **latch-only** stamped; peer LFO tip dig unblocked via latch-only (not dens Proven); Undo `[]`; ASK JON PC; no Accept |
+| `peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md` | MOP-275: tip — honest peer LFO ratchet tip-gate matrix (mop268 latch PASS; mop269 dens Open; mop270 fixture landed; mop271 dens USB Open→latch-only); TEMPO/TSPD→SPOS ratchet tip dig **unblocked** via latch-only; dens/ratchet Proven **not** claimed; stock PLAYHEAD march expected; no Accept |
+| `dens-ab-fixture-tip-mop270-2026-11-26.md` | MOP-270: tip — why mop258/269 dens null (both ends loud / empty-end unverified); asymmetric silent-end dens recipe; latch-only after verified null — **consumed by mop271** |
 | `usb-dens-ab-reopen-open-mop269-2026-11-26.md` | MOP-269: dens A/B reopen after #235 / mop268 — STOPPED `sp_ui_shown` stick **reconfirmed**; mop258-class sparse dens **Open/null** (5.5/s A=B=C); peer LFO ratchet still blocked; Undo `[]`; ASK JON PC; no Accept; next fixture tip mop270 |
 | `usb-ui-shown-peeks-pass-mop268-2026-11-26.md` | MOP-268: Keep-safe Undo after #234 — `sp_ui_shown` resolve + toast 0 vs 127; **`sp_ui_shown[0]` stick 0 then 15 PASS**; dens parked (ask before reopen); Undo `[]`; ASK JON PC; no Accept |
 | `panel-led-surface-tip-mop267-2026-11-26.md` | MOP-267: tip dig + glue — remapped UI step has no stock SRAM home; latch `sp_ui_shown[track]`; master `-1` via live `0x80000000`; no USB Accept; dens parked |
