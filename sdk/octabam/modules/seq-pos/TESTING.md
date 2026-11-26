@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-306 dens loud-proof USB with Jon sample (mop285 + mop303/304)
+
+Keep-safe Undo dens loud-proof after Jon unit+samples ready (mop303 tip /
+mop304 leave). Flex+AMP+RATE+TRIG1+TRIG16 live peak **before** sparsify
+**FAIL** (densS0=0; peak ≈ noise on 4 Flex candidates); densA/B/C
+**null**; latch stick **PASS**; capture **not** dead (mop269); dens
+**not** Proven — honest Open/null; **ASK JON sample/mixer** still; no
+dens PASS invent. Undo `[]`; ASK JON PC + sample; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-usb-open-mop-306).
+Evidence:
+[`evidence/usb-dens-loud-proof-open-mop306-2026-11-26.md`](evidence/usb-dens-loud-proof-open-mop306-2026-11-26.md).
+
 ### MOP-305 publishability hub after mop304 dens FAIL
 
 Tip-docs only. After mop304 dens loud-proof **FAIL** (peak ≈ noise; dens
