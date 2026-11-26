@@ -20,7 +20,7 @@ latch-only** (verified empty ends; densA=B=C=0).
 | Dens fixture tip mop270 | **Landed** (asymmetric silent-end recipe) |
 | Dens USB mop271 (mop270 recipe) | **Open → dens cannot isolate** (densNull A=B=C=0) |
 | Latch-only ratchet fallback | **Stamped** (mop271) |
-| Peer LFO ratchet / reverse / stage tip dig | **Unblocked** via latch-only (not dens Proven) |
+| Peer LFO ratchet / reverse / stage tip dig | **Landed** (mop278) under latch-only (not dens Proven) |
 | Stock PLAYHEAD / `0x800065b5` | Still **marches** by design — not a PASS metric |
 | dens Proven / ratchet Proven / Accept | **No** / **no** / **none** |
 
@@ -43,7 +43,7 @@ behaviour is proven.
 | Separable dens recipe | mop270 tip | **Landed** | Enabled dens USB |
 | Dens USB (asymmetric) | mop271 | **Open / null** (0/0/0) + empty-end ok | dens gate **failed**; latch-only stamped |
 | Latch-only fallback | mop271 stamp | **Stamped** | **Unblocks** tip dig (not dens Proven) |
-| Peer LFO plan (TEMPO/TSPD → SPOS) | — | Tip dig **may open** under latch-only | Do not invent ratchet Proven |
+| Peer LFO plan (TEMPO/TSPD → SPOS) | mop278 tip | Tip dig **landed** under latch-only | Do not invent ratchet Proven |
 
 ### What unblocks peer TEMPO/TSPD → SPOS ratchet tip dig
 
@@ -75,12 +75,13 @@ fail.
 
 | When | Do |
 | --- | --- |
-| Peer LFO tip dig | May open under latch-only (TEMPO/TSPD → SPOS ratchet plan) |
+| Peer LFO tip dig | **Landed** under latch-only — [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md) |
 | dens reopen | Only with a new separable audible fixture; do not invent PASS |
 | Accept / catalog | Still separate owner auth |
 
 ## Cross links
 
+- mop278 peer tip dig: [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md)
 - mop271 dens Open + latch-only: [`usb-dens-asymmetric-open-mop271-2026-11-26.md`](usb-dens-asymmetric-open-mop271-2026-11-26.md)
 - mop270 fixture tip: [`dens-ab-fixture-tip-mop270-2026-11-26.md`](dens-ab-fixture-tip-mop270-2026-11-26.md)
 - mop269 dens Open: [`usb-dens-ab-reopen-open-mop269-2026-11-26.md`](usb-dens-ab-reopen-open-mop269-2026-11-26.md)

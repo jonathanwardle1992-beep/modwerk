@@ -1,15 +1,25 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-278)
+
+- Docs/evidence tip: peer TEMPO/TSPD → SPOS ratchet/reverse tip dig under
+  mop271 **latch-only** fallback (dens Open/null 0/0/0 — dens playhead
+  **not** Proven). Ownership split: TEMPO = project BPM; TSPD = track
+  scale; SPOS = step address for stage/ratchet/reverse via `sp_map`. Tip
+  plan + next Keep-safe Undo protocol landed; ratchet USB deferred. Do
+  **not** invent dens PASS; do **not** claim ratchet Proven. No USB /
+  Accept this tip. Evidence
+  `peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-275)
 
-- Docs/evidence tip: honest peer LFO ratchet tip-gate matrix while dens
-  USB parked — mop268 `sp_ui_shown` latch **PASS**; mop269 dens Open (old
-  fixture); mop270 asymmetric dens recipe landed; mop271 dens USB
-  **pending** (no invent PASS). Peer TEMPO/TSPD → SPOS
-  ratchet/reverse/stage tip dig **blocked** until dens PASS or mop270
-  latch-only fallback after verified-empty null. Stock PLAYHEAD march
-  expected. Do **not** claim ratchet proven. No USB / Accept this tip.
-  Evidence `peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`.
+- Docs/evidence tip: honest peer LFO ratchet tip-gate matrix — mop268
+  `sp_ui_shown` latch **PASS**; mop269 dens Open (old fixture); mop270
+  asymmetric dens recipe landed; mop271 dens USB Open → latch-only
+  (updated after dens USB). Peer TEMPO/TSPD → SPOS tip dig unblocked via
+  latch-only; mop278 lands that dig. Stock PLAYHEAD march expected. Do
+  **not** claim ratchet proven. No USB / Accept this tip. Evidence
+  `peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`.
 
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-270)
 

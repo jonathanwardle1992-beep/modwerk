@@ -93,7 +93,8 @@ Store status: project `internal/mop271-spos-dens-usb-result.md`
 
 - dens USB complete for mop270 recipe — **Open** (null), latch-only
   stamped; dens may reopen only with a new separable audible fixture.
-- Peer TEMPO/TSPD → SPOS ratchet tip dig **may open** under latch-only
+- Peer TEMPO/TSPD → SPOS ratchet tip dig **landed** under latch-only →
+  [`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md)
   (do **not** claim dens Proven or ratchet Proven).
 - **ASK JON power-cycle.** No Accept. No catalog invent.
 

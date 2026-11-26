@@ -2578,6 +2578,26 @@ power-cycle.** No Accept. Catalog already **PINNED**. Evidence:
 | dens Proven / Accept | **No** / **none** |
 | Peer LFO ratchet tip dig | **Unblocked** via latch-only |
 
+### SPOS peer TEMPO/TSPD → SPOS ratchet tip dig (MOP-278)
+
+Tip-docs under [MOP-271](#spos-dens-asymmetric-fixture-usb-open-mop-271)
+**latch-only** fallback (dens Open/null 0/0/0 — dens playhead **not**
+Proven). Ownership split: **TEMPO** owns project BPM; **TSPD** owns
+track scale; **SPOS** owns step address for **stage / ratchet / reverse**
+via `sp_map` — peers do not share remapper hooks. Tip plan + next
+Keep-safe Undo protocol landed; ratchet/reverse/stage USB **deferred**.
+Do **not** invent dens PASS; do **not** claim ratchet Proven. No
+USB/Accept this tip. Catalog already **PINNED**. Evidence:
+[`peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md).
+
+| Gate | Status after mop278 |
+| --- | --- |
+| Latch-only fallback (mop271) | **Stamped** |
+| dens playhead Proven | **No** (0/0/0 stands) |
+| Peer ownership + ratchet plan tip | **Landed** |
+| Ratchet / reverse / stage USB | **Deferred** |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
 ### SPOS peer LFO ratchet tip gates (MOP-275)
 
 Tip-docs after [MOP-268](#spos-sp_ui_shown-keep-safe-peeks-mop-268) latch
@@ -2588,19 +2608,20 @@ and [MOP-271](#spos-dens-asymmetric-fixture-usb-open-mop-271) dens USB
 to 64) for peer LFO **ratchet / reverse / stage**; TEMPO/TSPD own tempo
 vs track speed — SPOS tip does not. Stock PLAYHEAD / `0x800065b5` still
 **march** by design (not a PASS metric). Peer TEMPO/TSPD → SPOS ratchet
-tip dig **unblocked** via mop271 latch-only stamp. Do **not** invent dens
-PASS; do **not** claim ratchet proven. Catalog already **PINNED**.
-Evidence:
+tip dig **landed** under latch-only →
+[MOP-278](#spos-peer-tempo-tspd--spos-ratchet-tip-dig-mop-278). Do **not**
+invent dens PASS; do **not** claim ratchet proven. Catalog already
+**PINNED**. Evidence:
 [`peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-lfo-ratchet-tip-gates-mop275-2026-11-26.md).
 
-| Gate | Status after mop275 (+ mop271) |
+| Gate | Status after mop275 (+ mop271 / mop278) |
 | --- | --- |
 | mop268 `sp_ui_shown` latch | **PASS** (done) |
 | mop269 dens (old fixture) | **Open / null** |
 | mop270 dens fixture tip | **Landed** |
 | mop271 dens USB | **Open → latch-only** (densNull 0/0/0) |
 | Latch-only ratchet fallback | **Stamped** (mop271) |
-| Peer TEMPO/TSPD → SPOS ratchet tip dig | **Unblocked** via latch-only |
+| Peer TEMPO/TSPD → SPOS ratchet tip dig | **Landed** ([MOP-278](#spos-peer-tempo-tspd--spos-ratchet-tip-dig-mop-278)) |
 | Stock PLAYHEAD march | **Expected** (not a fail) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 

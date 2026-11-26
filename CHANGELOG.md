@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Docs (MOP-278): Seq Pos peer TEMPO/TSPD → SPOS ratchet/reverse tip dig
+  under mop271 **latch-only** (dens Open/null 0/0/0 — dens playhead not
+  Proven). Ownership: TEMPO = BPM; TSPD = track scale; SPOS = step
+  address for stage/ratchet/reverse. Tip plan landed; ratchet USB
+  deferred. No USB/Accept/Proven invent. Evidence
+  `sdk/octabam/modules/seq-pos/evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md`.
+
 - Docs (MOP-276/277): Upstream PR body paste pack for Jon (agents cannot
   `gh pr edit` on `repeat98/modwerk` — 403) covering open [#2261](https://github.com/repeat98/modwerk/pull/2261)
   / [#2268](https://github.com/repeat98/modwerk/pull/2268) /
