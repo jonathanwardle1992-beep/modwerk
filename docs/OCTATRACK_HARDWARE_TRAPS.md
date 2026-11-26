@@ -561,12 +561,17 @@ catalog **PINNED** (MOP-248 Jon auth; cite Keep mop245/247 + jump-colour
 Unproven/waived mop243 + qual place mop197) —
 [`catalog-pin-mop248-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md).
 Jump-colour remains **Unproven/waived** — do not invent Proven).
-Address-mode playhead A/B (sparse density) **Open**
+Address-mode playhead dens A/B **Open** then **parked** as a **0.1.x
+firmware gap**
+[MOP-260](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-playhead-remapper-firmware-gap-mop-260)
+after
 [MOP-258](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-ab-open-mop258-2026-11-26.md)
-(toast/step-map observed; dens null; LED playhead still marches in 0.1.0).
-Stronger sparse TRIG1-only still **Open**
+/
 [MOP-259](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md)
-(grid REC entry unverified on twin SRC+FLEX path; dens null).
+(toast/step-map observed; dens null; stock PLAYHEAD marches; tip remapper
+does **not** own audible/LED playhead; no dens re-dig; full
+ratchet/reverse blocked until firmware LED/playhead remap under address
+mode; catalog already PINNED — honesty only).
 Alone `trig-prob` dest **30** matches alone dial-max **30**, so queue #9
 may run alone (histogram + stuck-sample + WAV; coexist dial only if peers
 needed) — after SPOS

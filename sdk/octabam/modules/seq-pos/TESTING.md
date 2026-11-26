@@ -1,12 +1,30 @@
 # Seq Pos testing
 
+### MOP-260 playhead remapper firmware gap (pointer, tip-only)
+
+Jon **DECIDES**: park dens digs; treat SPOS playhead remapping as a
+**0.1.x firmware gap**. Cite dens A/B **Open** (mop258/259) + stock
+PLAYHEAD marches under address = tip remapper does **not** own
+audible/LED playhead. Full LFO ratchet/reverse/stage through pattern
+**blocked** until firmware LED/playhead remap under address mode.
+Catalog already **PINNED** (mop248) — honesty only. No USB dens re-dig;
+no Accept invent; no playhead-motion Proven invent. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-playhead-remapper-firmware-gap-mop-260).
+Evidence:
+[`evidence/publishability-gates-hub-mop260-2026-11-26.md`](evidence/publishability-gates-hub-mop260-2026-11-26.md).
+Prior dens Open:
+[MOP-259](#mop-259-sparse-trig1-playhead-ab-usb-pointer) /
+[MOP-258](#mop-258-address-mode-playhead-ab-usb-pointer).
+
 ### MOP-259 sparse TRIG1 playhead A/B USB (pointer)
 
 After mop258 Open + Jon PC: stronger sparse (grid REC clear TRIG2–16,
 TRIG1-only) Keep-safe Undo on tip twin `775d9322…`. **Playhead motion
 Open** — densA=B=C=5.5/s; grid REC entry unverified (LCD stayed
 SRC+FLEX). Toast/step-map peeks still observed. Jump-colour unchanged
-(Unproven/waived mop243). Undo `[]` → **ASK JON PC**. Evidence:
+(Unproven/waived mop243). Undo `[]` → **ASK JON PC**. Dens digs
+**parked** after [MOP-260](#mop-260-playhead-remapper-firmware-gap-pointer-tip-only).
+Evidence:
 [`evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md`](evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md).
 
 ### MOP-258 address-mode playhead A/B USB (pointer)
@@ -18,10 +36,11 @@ density A=B=C (5.5/s); do **not** invent Proven. Observed: toast
 `T1 SPOS 00` / `127`; peeks `enT1`/`lenT1=16` / expected step 0 and 15;
 stock PLAYHEAD still marches (LED not remapped in 0.1.0). Jump-colour
 remains **Unproven/waived** (mop243) — not this dig. Catalog already
-pinned (mop248). Undo `[]` → **ASK JON PC**. Evidence:
+pinned (mop248). Undo `[]` → **ASK JON PC**. Dens digs **parked** /
+playhead remap = **0.1.x firmware gap** after
+[MOP-260](#mop-260-playhead-remapper-firmware-gap-pointer-tip-only).
+Evidence:
 [`evidence/usb-playhead-ab-open-mop258-2026-11-26.md`](evidence/usb-playhead-ab-open-mop258-2026-11-26.md).
-Next levers: stronger sparse / reboot Enable survival / peer LFO
-ratchet-reverse.
 
 ### MOP-248 catalog pin (pointer)
 

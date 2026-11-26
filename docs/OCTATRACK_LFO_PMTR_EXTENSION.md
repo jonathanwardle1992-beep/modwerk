@@ -2539,6 +2539,36 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS playhead remapper firmware gap (MOP-260)
+
+Tip-docs only. Jon **DECIDES**: park dens digs; treat SPOS playhead
+remapping as a **0.1.x firmware gap**. Cite dens A/B **Open**
+[MOP-258](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-ab-open-mop258-2026-11-26.md)
+/
+[MOP-259](../sdk/octabam/modules/seq-pos/evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md)
++ stock PLAYHEAD still marches under address mode = tip remapper does
+**not** own audible/LED playhead. Full LFO ratchet / reverse / stage
+through pattern **blocked** until firmware LED/playhead remap under
+address mode. Catalog already **PINNED** ([MOP-248](#spos-catalog-pin-mop-248))
+— honesty only. No USB dens re-dig. No Accept invent. No playhead-motion
+Proven invent. Evidence:
+[`publishability-gates-hub-mop260-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop260-2026-11-26.md).
+
+| Gate | Status after mop260 |
+| --- | --- |
+| Tip-matched remapper + words-move / toast / `sp_len` / SETUP / Play Modes / cycles / Keep / catalog | Unchanged **Proven** / **PINNED** (cite mop248 / mop244) |
+| Jump-colour under address mode | Still **Unproven/waived** ([MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243)) |
+| Sparse dens playhead A/B (mop258/259) | **Open → parked** (Jon decision) |
+| LED / stock PLAYHEAD under address | Still marches — not remapped in 0.1.x |
+| Remapper owns audible + LED playhead | **No** — 0.1.x firmware gap |
+| Full LFO ratchet / reverse / stage | **Blocked** until firmware LED/playhead remap under address mode |
+| `sdk/catalog.json` | Already **PINNED** — no re-pin this tip |
+
+**Sources:** hub
+[mop260](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop260-2026-11-26.md);
+dens Open mop258/259; catalog pin [MOP-248](#spos-catalog-pin-mop-248);
+jump waive [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+
 ### SPOS catalog pin (MOP-248)
 
 Jon AUTHORIZES catalog pin for Seq Pos after Keep Accept mop245 + reboot
@@ -2549,6 +2579,8 @@ persistence mop247 + jump-colour owner waive mop243 +
 **Unproven/waived** — **do not** invent Proven. No Accept invent. Pattern:
 Micro Timing mop238/239/240. Evidence:
 [`catalog-pin-mop248-2026-11-25.md`](../sdk/octabam/modules/seq-pos/evidence/catalog-pin-mop248-2026-11-25.md).
+Playhead dens/LED honesty after pin:
+[MOP-260](#spos-playhead-remapper-firmware-gap-mop-260).
 
 | Gate | Status after mop248 |
 | --- | --- |

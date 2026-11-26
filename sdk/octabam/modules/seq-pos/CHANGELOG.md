@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-260)
+
+- Tip-docs hub honesty after Jon decision: park dens digs; treat SPOS
+  playhead remapping (audible dens + LED) as a **0.1.x firmware gap**.
+  Cite mop258/259 dens Open + stock PLAYHEAD marches = remapper does
+  **not** own audible/LED playhead. Full LFO ratchet/reverse/stage
+  through pattern **blocked** until firmware LED/playhead remap under
+  address mode. Catalog already **PINNED** (mop248) — honesty only. No
+  USB dens re-dig; no Accept invent. Evidence
+  `publishability-gates-hub-mop260-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs / evidence note 2026-11-26 (MOP-259)
 
 - Documentation / evidence only: stronger sparse TRIG1-only playhead A/B

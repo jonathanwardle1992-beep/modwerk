@@ -50,7 +50,12 @@ Sparse density A/B (not jump-colour):
 **ASK JON power-cycle.** Twin `775d9322…` on RAM; tip24 Keep returns after PC.  
 Note: pre-dig tip24 inventory lacked SEQ POS / Micro Timing (Tempo LFO present) — PC restores Keep card state; do not invent Enable/SPOS DRAM reboot survival.
 
-**Next levers (if Proven later):** reboot Enable/SPOS survival; then peer LFO ratchet/reverse/stage through pattern (1–16 / path to 64). Tip does not own tempo.
+**Next levers:** dens digs **parked** after Jon mop260 — playhead remapping
+= **0.1.x firmware gap** (stock PLAYHEAD marches; remapper not owning
+audible/LED). Full peer LFO ratchet/reverse/stage through pattern
+**blocked** until firmware LED/playhead remap under address mode. Reboot
+Enable/SPOS survival remains a separate 0.1.0 gap. Tip does not own tempo.
+See [`publishability-gates-hub-mop260-2026-11-26.md`](publishability-gates-hub-mop260-2026-11-26.md).
 
 ## Artifacts
 

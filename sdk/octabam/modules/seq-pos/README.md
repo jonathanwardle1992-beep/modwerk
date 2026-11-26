@@ -30,12 +30,14 @@ mop227/mop242 decision path cited); Keep Accept inventory/card-save
 Catalog **PINNED** (MOP-248; cite Keep mop245/247 + jump-colour
 Unproven/waived mop243 + qual place mop197) —
 [mop248](evidence/catalog-pin-mop248-2026-11-25.md). Address-mode
-playhead A/B (sparse density) **Open**
-([mop258](evidence/usb-playhead-ab-open-mop258-2026-11-26.md) — toast/step
-map observed; dens null; not Proven). Stronger sparse TRIG1-only still
-**Open** ([mop259](evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md)
-— grid REC clear unverified; dens null). Do **not** invent jump-colour or
-playhead-motion Proven.
+playhead A/B dens **Open** then **parked** as a **0.1.x firmware gap**
+([mop260](evidence/publishability-gates-hub-mop260-2026-11-26.md) after
+[mop258](evidence/usb-playhead-ab-open-mop258-2026-11-26.md) /
+[mop259](evidence/usb-playhead-sparse-trig1-open-mop259-2026-11-26.md) —
+toast/step-map observed; dens null; stock PLAYHEAD marches; remapper does
+**not** own audible/LED playhead). Full LFO ratchet/reverse/stage
+**blocked** until firmware LED/playhead remap under address mode. Do
+**not** invent jump-colour or playhead-motion Proven; no dens re-dig.
 Checklist:
 [MOP-113 / MOP-162 / MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#catalog-gate-checklist-mop-113);
 tip strengthen
@@ -107,7 +109,9 @@ hub honesty after MT resume (park vs Jon decision)
 hub honesty after jump-colour owner waive (Unproven/waived; Keep/qual/pin SHUT)
 [MOP-243](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-jump-colour-waive-mop-243);
 Keep of Seq Pos publish tip (Open; needs Accept/`device_keep` auth)
-[MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-keep-publish-tip-mop-244).
+[MOP-244](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-keep-publish-tip-mop-244);
+playhead remapper 0.1.x firmware gap (dens parked)
+[MOP-260](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-playhead-remapper-firmware-gap-mop-260).
 See [INVESTIGATION.md](INVESTIGATION.md) and [TESTING.md](TESTING.md).
 
 ![Seq Pos thumbnail: LFO addressing sequencer steps](presentation/thumbnail.svg)
@@ -187,8 +191,11 @@ store for SPOS in 0.1.0.
 - Length defaults to 16 and may grow from the observed playhead; reading
   the exact pattern-blob length is not wired yet.
 - Look-ahead, rebuild, LED playhead and MIDI sites described in Play
-  Modes’ investigation are **not** remapped in 0.1.0 (possible LED /
-  micro-timing mismatch while address mode is on).
+  Modes’ investigation are **not** remapped in 0.1.x (mop260 firmware
+  gap after mop258/259 dens Open + stock PLAYHEAD marches — tip remapper
+  does **not** own audible/LED playhead; dens digs parked; full
+  ratchet/reverse blocked until firmware LED/playhead remap under
+  address mode).
 - Opening a project that somehow stored PMTR=37 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
@@ -203,6 +210,8 @@ measured **752**, load 287.8/287.8, stress **62 s REACHED** (mop178/179/181).
 `tests.qualification` **placed** (mop197). Keep Accept + reboot **PASS**
 (mop245/247). Jump-colour **Unproven/waived** (mop243). Catalog **PINNED**
 (mop248) — [catalog-pin](evidence/catalog-pin-mop248-2026-11-25.md).
+Playhead remapper audible/LED = **0.1.x firmware gap** (mop260; dens
+parked after mop258/259).
 
 ## Authorship and licences
 

@@ -35,9 +35,12 @@ unconfirmed. Do **not** invent Proven.
 ## Leave / next
 
 **ASK JON power-cycle.** Twin on RAM.  
-Next levers (if any): confirmed grid-REC entry recipe (owner tip), or  
-alternate TRIG1-only build (card pattern with only step 1 filled); then  
-reboot Enable/SPOS survival; peer LFO ratchet/reverse.
+Dens digs **parked** after Jon mop260 — playhead remapping = **0.1.x
+firmware gap** (stock PLAYHEAD marches; remapper not owning audible/LED).
+Full ratchet/reverse **blocked** until firmware LED/playhead remap under
+address mode. Reboot Enable/SPOS survival remains a separate 0.1.0 gap.
+See
+[`publishability-gates-hub-mop260-2026-11-26.md`](publishability-gates-hub-mop260-2026-11-26.md).
 
 ## Artifacts
 
