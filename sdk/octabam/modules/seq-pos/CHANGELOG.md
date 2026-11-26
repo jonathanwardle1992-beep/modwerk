@@ -1,5 +1,17 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-307)
+
+- Docs/evidence tip: USB capture / mute / MAIN routing after mop306 dens
+  loud-proof **FAIL** with Jon samples (#273) — Flex+AMP+RATE tip-side
+  still left MAIN/T1/HOT ≈ noise (~8.3e-7); latch PASS → not remapper;
+  mop269 peaks prove capture hears loud bodies. Remaining class is track
+  mute / AB·LEVEL into MAIN / MAIN (and CUE if used) / USB host bus map —
+  not SRC/AMP panel alone. dens stays **parked** until ASK JON clears
+  peak ≥ ~0.01, then mop285 only. Latch-only stands. No USB / Accept /
+  dens Proven invent this tip. Evidence
+  `dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-306)
 
 - Docs/evidence note: Keep-safe Undo dens loud-proof after Jon

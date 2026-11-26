@@ -88,3 +88,4 @@ PASS after a false empty-end (mop271/281/282).
 - Peer ratchet Undo (separate): [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](peer-ratchet-undo-protocol-mop286-2026-11-26.md)
 - Resume order: [`usb-resume-order-tip-mop287-2026-11-26.md`](usb-resume-order-tip-mop287-2026-11-26.md)
 - Sample/mixer recipe tip: [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)
+- Mute/MAIN routing tip (after mop306): [`dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)

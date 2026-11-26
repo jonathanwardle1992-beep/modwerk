@@ -102,8 +102,12 @@ PASS; reverse A Open; overall Open (not Proven);
 [mop306](evidence/usb-dens-loud-proof-open-mop306-2026-11-26.md) dens
 loud-proof USB after Jon unit+samples ready — Flex peak **FAIL** (noise
 on 4 candidates; RATE +63); dens **null**; latch PASS; capture not dead
-(mop269); **ASK JON sample/mixer** still; no dens PASS invent. Stock
-PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` / toast.
+(mop269); **ASK JON sample/mixer** still; no dens PASS invent;
+[mop307](evidence/dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)
+tip — mute / MAIN routing / USB capture path after mop306 (SRC/AMP
+insufficient alone; dens parked until peak ≥ ~0.01); no dens PASS invent.
+Stock PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` /
+toast.
 Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under
 latch-only
 ([mop278](evidence/peer-tempo-tspd-spos-ratchet-tip-mop278-2026-11-26.md);

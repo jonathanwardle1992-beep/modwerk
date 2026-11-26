@@ -647,6 +647,15 @@ tip dens sample/mixer recipe after mop302 dens park + mop294 loud-proof
 FAIL — ASK JON Flex + audible sample + mixer/MAIN peak ≥ ~0.01 before
 mop285 dens Undo; dens stays parked; latch-only stands; no USB/Accept /
 dens Proven invent;
+[MOP-306](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-loud-proof-usb-open-mop-306)
+Keep-safe dens loud-proof with Jon samples — Flex peak FAIL (noise on 4
+candidates); dens null; latch PASS; capture not dead; Undo `[]`; ASK JON
+sample/mixer + PC; no Accept / dens PASS invent;
+[MOP-307](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-usb-capture-mute-main-routing-tip-mop-307)
+tip dens USB capture / mute / MAIN routing after mop306 FAIL — SRC/AMP
+panel insufficient alone; ASK JON mute + MAIN/AB/LEVEL + host bus map so
+peak ≥ ~0.01 before mop285; dens stays parked; no USB/Accept / dens
+Proven invent;
 [MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
 tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
 LED gap stands; catalog PINNED; no Proven invent;

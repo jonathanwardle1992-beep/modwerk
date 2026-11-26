@@ -1,5 +1,18 @@
 # Seq Pos testing
 
+### MOP-307 dens USB capture / mute / MAIN routing tip
+
+Tip-docs only. After mop306 dens loud-proof **FAIL** with Jon samples
+(Flex+AMP+RATE tip-side; MAIN/T1/HOT ≈ noise; dens null; latch PASS).
+Tip dig: SRC/AMP panel half insufficient alone; remaining class is mute /
+MAIN routing / USB capture path. ASK JON track mute + AB/LEVEL into MAIN
++ MAIN (and CUE if used) + host bus map so peak ≥ ~0.01 before mop285
+dens Undo. dens stays **parked**; latch-only stands; dens/ratchet Proven
+**not** claimed. No USB / Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-usb-capture-mute-main-routing-tip-mop-307).
+Evidence:
+[`evidence/dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](evidence/dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md).
+
 ### MOP-306 dens loud-proof USB with Jon sample (mop285 + mop303/304)
 
 Keep-safe Undo dens loud-proof after Jon unit+samples ready (mop303 tip /
