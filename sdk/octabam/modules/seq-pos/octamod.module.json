@@ -70,7 +70,7 @@
       "Audio tracks only; MIDI step remap and MIDI LFOs unwired in 0.1.0.",
       "Conflicts with Play Modes on the tick audio step remap site until a shared step-map event exists.",
       "Length defaults to 16 and learns from the observed playhead; exact pattern-blob length read is not wired.",
-      "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.0.",
+      "Look-ahead, rebuild, LED playhead and MIDI sites from Play Modes \u00a74 are not remapped in 0.1.x (mop260 firmware gap after mop258/259 dens Open + stock PLAYHEAD marches \u2014 remapper does not own audible/LED playhead; dens digs parked; full LFO ratchet/reverse blocked until firmware LED/playhead remap under address mode).",
       "Enable / SPOS words are DRAM-only in 0.1.0 and do not survive reboot (known gap; mop247 proves inventory presence only).",
       "Keep Accept + reboot persistence Proven on tip package 97de37e6\u2026 (mop245/247). Catalog conflicts list playmodes only; peer LFO drafts stay parked."
     ]

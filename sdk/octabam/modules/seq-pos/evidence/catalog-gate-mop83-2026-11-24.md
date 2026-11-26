@@ -49,7 +49,13 @@ remaining Keep / qual / catalog pin still need separate auth; catalog still
 **SHUT**; tip-only; no new USB fixture; no Accept invent) + **MOP-244** Keep
 of Seq Pos publish-gate honesty + authorized Keep USB protocol (pattern
 mop228; Keep still **Open** — needs Jon Accept / `device_keep` auth before
-USB; catalog still **SHUT**; tip-only; no Accept invent).
+USB; catalog still **SHUT**; tip-only; no Accept invent) + **MOP-245/247**
+Keep Accept+reboot **PASS** + **MOP-248** catalog **PINNED** + **MOP-258/259**
+dens playhead A/B **Open** + **MOP-260** dens digs **parked** / playhead
+remapper = **0.1.x firmware gap** (stock PLAYHEAD marches; remapper not
+owning audible/LED; ratchet/reverse blocked until firmware LED/playhead
+remap; catalog already pinned — honesty only; no dens re-dig; no Accept
+invent).
 Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 #141 / #142 / #143 / #144 / #145 / #146 / #147 / #148 / #149 / #150 / #151 /
 #152 / #153 / #154 / #155 / #156 / #157 / #158 / #159 / #160 / #161 / #162 /
@@ -65,7 +71,7 @@ Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 | Base `ev_audio_step` remapper (Play Modes order 40 → SPOS 50) | Code landed (MOP-102 / #75); dual-install inventory + tip remapper **Proven** (mop167); words-move **Proven** (mop184) |
 | Tip-matched base remapper (no private Detour) | **Proven** (mop167 — `4ef940ac7942` on twin `775d9322…`); mop157 Detour-on-twin honesty retained |
 | Dual-install words-move peek | **Proven** ([#153](https://github.com/jonathanwardle1992-beep/modwerk/pull/153) / [mop184](usb-words-move-mop184-2026-11-24.md) — T1 unique **33**; mop169 stall unique=1 @ `0x4000`) |
-| Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap** |
+| Audible address-mode / playhead remap delta | **audibleProven** Keep-safe Undo coexist WAV ([mop157](usb-audible-mop157-2026-11-24.md) / #130 — onset Δ −254; peaks near-null); **jump-colour gap**; dens A/B + LED playhead = **0.1.x firmware gap** ([mop260](publishability-gates-hub-mop260-2026-11-26.md) after mop258/259 dens Open + stock PLAYHEAD marches — remapper not owning audible/LED; dens digs parked) |
 | Measured cycles (`performance.json`) | **Filled (emulator)** — static/measured **752**; load 287.8/287.8 idle 0 ([mop179](usb-cycles-mop179-2026-11-24.md)); stress **62 s Proven REACHED** ([#152](https://github.com/jonathanwardle1992-beep/modwerk/pull/152) / [mop181](usb-stress-mop181-2026-11-24.md)); ≠ chip; recipe [MOP-170](cycles-performance-plan-mop170-2026-11-24.md) |
 | Monochrome SETUP PMTR=SPOS `media/` + provenance | **Proven** hardware SETUP label ([mop172](usb-setup-pmtr-mop172-2026-11-24.md); recipe [MOP-171](setup-pmtr-provenance-plan-mop171-2026-11-24.md)) |
 | FUNC+TRACK toast pages | USB **Proven** ([mop196](usb-toasts-prove-mop196-2026-11-25.md) — `T1 SPOS 127` / `T1 SPOS OFF`; tip wire [mop195](toast-tip-wire-mop195-2026-11-25.md); prior miss/stall [mop175](usb-toasts-miss-mop175-2026-11-24.md) / [mop185](usb-toasts-reprobe-mop185-2026-11-24.md) / [mop194](usb-toasts-alt-stall-mop194-2026-11-24.md)) |
@@ -73,8 +79,9 @@ Docs refresh after #130 / #131 / #133 / #136 / #137 / #138 / #139 / #140 /
 | `tests.qualification` filled + owner review | **Placed** ([mop197](qualification-place-mop197-2026-11-25.md)) — cycles + functional + memory tip-wired **944** (mop202; mop195 **908** / mop192 **372** lineage) + toast Proven mop196; recipe [MOP-176](qualification-fill-recipe-mop176-2026-11-24.md) |
 | Jump-colour under address mode | **Unproven/waived** ([mop243](publishability-gates-hub-mop243-2026-11-25.md) owner waive — not Proven; [mop242](publishability-gates-hub-mop242-2026-11-25.md) park-vs-waive menu; [mop227](publishability-gates-hub-mop227-2026-11-25.md); [mop219](usb-jump-colour-open-mop219-2026-11-25.md) SLICE/STRT USB S0≈S15 `slice-strt-mute-isolation` Open fixture retained after [mop223](jump-colour-slice-fixture-tip-mop223-2026-11-25.md) protocol **consumed** / [mop216](jump-colour-deadend-tip-mop216-2026-11-25.md) `shared-Flex-attr-lock` / [mop211](usb-jump-colour-open-mop211-2026-11-25.md) PTCH S0≈S15; mop209 remapper-colour **not** reached; [mop203](usb-jump-colour-open-mop203-2026-11-25.md) toast+len OK / C≈D; LEVEL/filter exhausted; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md); mop201 `sp_len=0`; tip init [mop202](sp-len-init-tip-mop202-2026-11-25.md); mop199 C≈D; tip dig [mop200](jump-colour-tip-dig-mop200-2026-11-25.md); mop157 peaks near-null cited) |
 | Keep of Seq Pos (Accept / `device_keep`) | Inventory/card-save **PASS** ([mop245](usb-hw-mop245-keep-2026-11-25.md); mop244 protocol) + reboot persistence **PASS** (mop247) — Undo dual-install ≠ Keep; catalog still **SHUT** |
-| Qual pin-bound review / catalog pin | Still need **separate** Jon authorization — catalog **SHUT** until then |
-| Configurator / `sdk/catalog.json` | **Must stay absent** / **SHUT** |
+| Qual pin-bound review / catalog pin | **PINNED** ([mop248](catalog-pin-mop248-2026-11-25.md)); dens/playhead honesty [mop260](publishability-gates-hub-mop260-2026-11-26.md) — no re-pin |
+| Configurator / `sdk/catalog.json` | **PINNED** `seq-pos` @ `0.1.0-experimental` (mop248); mop260 honesty only |
+| Sparse dens playhead A/B / LED own | **Parked 0.1.x firmware gap** ([mop260](publishability-gates-hub-mop260-2026-11-26.md); mop258/259 Open retained) — no dens re-dig; ratchet/reverse blocked until firmware LED/playhead remap |
 
 AudibleProven is not a catalog pin. Peeks ≠ audible claim. mop157 Detour
 bytes ≠ tip-matched remapper proof (mop167 closed that half). Words-move
@@ -178,8 +185,11 @@ still **Open**; catalog still **SHUT**).
    toast+len OK / C≈D; [mop209](jump-colour-fixture-tip-mop209-2026-11-25.md);
    mop157 cited). Do **not** invent Proven or a dig.
 6. Keep of Seq Pos / qualification pin-bound owner review / catalog pin —
-   each needs **separate** Jon authorization; never force-list; no Accept
-   invent.
+   Keep Accept+reboot **PASS** mop245/247; catalog **PINNED** mop248.
+7. Address-mode dens playhead + LED remap — **0.1.x firmware gap**
+   ([mop260](publishability-gates-hub-mop260-2026-11-26.md) after mop258/259
+   dens Open); dens digs **parked**; full ratchet/reverse **blocked** until
+   firmware LED/playhead remap under address mode; no Accept invent.
 
 Audible fixture retained:
 [`next-audible-fixture-mop110-2026-11-24.md`](next-audible-fixture-mop110-2026-11-24.md).
@@ -193,7 +203,8 @@ Audible fixture retained:
   MOP-186 / MOP-187 / MOP-188 / MOP-189 / MOP-190 / MOP-191 / MOP-192 /
   MOP-193 / MOP-194 / MOP-195 / MOP-196 / MOP-197 / MOP-198 / MOP-199 /
   MOP-200 / MOP-201 / MOP-202 / MOP-203 / MOP-209 / MOP-211 / MOP-216 /
-  MOP-219 / MOP-223 / MOP-224 / MOP-227 / MOP-242 / **MOP-243**)
+  MOP-219 / MOP-223 / MOP-224 / MOP-227 / MOP-242 / MOP-243 / MOP-244 /
+  MOP-248 / MOP-258 / MOP-259 / **MOP-260**)
 - `docs/OCTATRACK_HARDWARE_TRAPS.md` (pointer)
 
-No catalog entry, no public package from this note alone.
+Catalog pin is mop248; mop260 is honesty-only (no re-pin / no package).

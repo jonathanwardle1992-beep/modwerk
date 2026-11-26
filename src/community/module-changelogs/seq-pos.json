@@ -7,7 +7,8 @@
       "Publication cites Keep Accept inventory/card-save + physical reboot persistence on tip package 97de37e6… (MOP-245/247), owner-waived jump-colour publish gate remaining Unproven (MOP-243; mop219 Open fixture retained), and tests.qualification place with measured 752 cycles/event, budget 4790, and tip-wired memory 944 bytes (MOP-197/202). Catalog pin authorized separately (MOP-248).",
       "Limitations remain honest: jump-colour under address mode is Unproven/waived (not Proven); Enable/SPOS words are DRAM-only in 0.1.0 and do not survive reboot; MIDI step remap unwired; conflicts with Play Modes and peer LFO drafts on shared sites; emulator instruction counts are not chip wall-clock.",
       "Docs/evidence note (MOP-258): Keep-safe Undo address-mode playhead A/B dig — toast-bind and step-map peeks observed for steps 1 and 16; sparse onset-density playhead motion remains Open (not Proven). Jump-colour unchanged (Unproven/waived).",
-      "Docs/evidence note (MOP-259): stronger sparse TRIG1-only playhead A/B Undo dig — grid REC clear unverified on twin UI path; onset-density still Open; toast/step-map peeks observed."
+      "Docs/evidence note (MOP-259): stronger sparse TRIG1-only playhead A/B Undo dig — grid REC clear unverified on twin UI path; onset-density still Open; toast/step-map peeks observed.",
+      "Docs note (MOP-260): dens digs parked; address-mode playhead remapping (audible dens + LED) classified as a 0.1.x firmware gap after mop258/259 dens Open plus stock PLAYHEAD marches — tip remapper does not own audible/LED playhead; full LFO ratchet/reverse/stage blocked until firmware LED/playhead remap under address mode. Catalog already pinned — honesty only."
     ]
   }
 ]
