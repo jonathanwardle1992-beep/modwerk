@@ -2688,6 +2688,8 @@ required (mop285 dens path separate). Ratchet Proven **not** claimed —
 do **not** invent. ASK JON PC. No USB/Accept this tip. Catalog already
 **PINNED**. Evidence:
 [`peer-ratchet-undo-protocol-mop286-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md).
+Resume order:
+[MOP-287](#spos-usb-resume-order-tip-mop-287).
 
 | Gate | Status after mop286 |
 | --- | --- |
@@ -2695,6 +2697,23 @@ do **not** invent. ASK JON PC. No USB/Accept this tip. Catalog already
 | dens required? | **No** (latch-only) |
 | ratchet Proven | **No** (USB deferred) |
 | Accept | **none** |
+
+### SPOS USB resume order tip (MOP-287)
+
+Tip-docs after mop283–286: when the unit is free again, prefer Keep-safe
+Undo **peer ratchet** ([MOP-286](#spos-peer-ratchet-undo-protocol-mop-286))
+first under latch-only; run dens loud-proof
+([MOP-285](#spos-dens-loud-proof-undo-protocol-mop-285)) **optional
+second**. ASK JON PC if twin on RAM; ASK JON sample/mixer if dens
+loud-proof fails. dens/ratchet Proven **not** claimed. No USB/Accept this
+tip. Catalog already **PINNED**. Evidence:
+[`usb-resume-order-tip-mop287-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-resume-order-tip-mop287-2026-11-26.md).
+
+| Gate | Status after mop287 |
+| --- | --- |
+| Prefer first Undo | **Peer ratchet** (mop286) |
+| dens Undo | **Optional second** (mop285) |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
 ### SPOS dens re-fixture tip (MOP-281)
 

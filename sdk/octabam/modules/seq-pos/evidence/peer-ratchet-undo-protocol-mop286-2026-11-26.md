@@ -78,3 +78,4 @@ ratchet peeks.
 - Dens Undo protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
 - Latch PASS: [`usb-ui-shown-peeks-pass-mop268-2026-11-26.md`](usb-ui-shown-peeks-pass-mop268-2026-11-26.md)
 - Docs hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-peer-ratchet-undo-protocol-mop-286)
+- Resume order: [`usb-resume-order-tip-mop287-2026-11-26.md`](usb-resume-order-tip-mop287-2026-11-26.md)

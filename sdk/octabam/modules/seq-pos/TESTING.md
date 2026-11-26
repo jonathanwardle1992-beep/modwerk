@@ -1,5 +1,17 @@
 # Seq Pos testing
 
+### MOP-287 USB resume order tip (pointer)
+
+Tip-docs: Keep-safe USB resume order after tip-only window — prefer peer
+ratchet [mop286](evidence/peer-ratchet-undo-protocol-mop286-2026-11-26.md)
+first under latch-only; dens
+[mop285](evidence/dens-loud-proof-protocol-mop285-2026-11-26.md) optional
+second. ASK JON PC / sample. dens/ratchet Proven **not** claimed. No
+USB/Accept this tip. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-usb-resume-order-tip-mop-287).
+Evidence:
+[`evidence/usb-resume-order-tip-mop287-2026-11-26.md`](evidence/usb-resume-order-tip-mop287-2026-11-26.md).
+
 ### MOP-286 peer ratchet Undo protocol (pointer)
 
 Tip-docs: Keep-safe Undo peer TEMPO/TSPD → SPOS ratchet/reverse/stage
