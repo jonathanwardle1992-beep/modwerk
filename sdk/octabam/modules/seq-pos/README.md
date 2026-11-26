@@ -113,7 +113,10 @@ Proven **No**;
 [mop309](evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)
 tip — concrete dens unmute / MAIN recipe after mop307 (pad≠AMP VOL; LEVEL;
 AB→MAIN; host bus; peak ≥ ~0.01 before mop285); dens stays parked; no dens
-PASS invent.
+PASS invent;
+[mop310](evidence/publishability-gates-hub-mop310-2026-11-26.md) hub tip
+— dens **parked** until unmute peak ≥ ~0.01; latch/ratchet PASS reconfirm
+(mop308); reverse still Open; overall Open (not Proven).
 Stock PLAYHEAD marches by design; judge remapped UI via `sp_ui_shown` /
 toast.
 Peer TEMPO/TSPD → SPOS ratchet/reverse tip dig **landed** under

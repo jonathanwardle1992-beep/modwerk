@@ -3096,6 +3096,33 @@ dens/ratchet Proven **not** claimed. No USB/Accept this tip. Evidence:
 | Latch-only / dial-39 | **stands** (independent of dens) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+Hub tip refresh after mop309 unmute + mop308 latch USB:
+[MOP-310](#spos-publishability-gates-after-mop309-unmute--mop308-latch-usb-mop-310).
+
+### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
+
+Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
+unmute recipe tip + [MOP-308](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308)
+latch/ratchet reconfirm USB + dens park chain mop306/307. **dens
+parked** until ASK JON unmute recipe clears peak ≥ ~0.01. Latch stage
+**PASS**; rising ratchet **PASS** reconfirm (highUnique **18**);
+reverse/iso **skipped** (mop302 reverse A **Open** stands); overall
+**Open** / Proven **No**. Latch-only stands; LED/PLAYHEAD firmware gap
+**stands**; catalog already **PINNED**. Tip-named next dens USB only
+after ASK JON unmute recipe ready (then mop285); optional reverse A
+reconfirm on dial-39 after **ASK JON PC** (dens stays parked). **No USB
+this tip. No Accept. No Proven invent.** Evidence:
+[`publishability-gates-hub-mop310-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop310-2026-11-26.md).
+
+| Gate | Status after mop310 |
+| --- | --- |
+| dens | **parked** until unmute recipe peak gate (mop309) |
+| mop308 latch / rising ratchet | **PASS** / **PASS** (highUnique **18**) |
+| Reverse / isolation (mop308) | **skipped** (mop302 reverse Open stands) |
+| Overall / Proven | **Open** / **No** |
+| Tip-named next dens USB | mop285 only after ASK JON unmute recipe |
+| Accept | **none** |
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh

@@ -661,6 +661,16 @@ tip dens unmute / MAIN routing recipe after mop307 — ordered unmute
 (pad≠AMP VOL, solo, scene/AB, LEVEL, MAIN/CUE, host bus) then peak ≥
 ~0.01 before mop285; dens stays parked; no USB/Accept / dens Proven
 invent;
+[MOP-308](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308)
+Keep-safe non-dens latch + dial-39 rising ratchet reconfirm — stage
+PASS; rising ratchet PASS (highUnique 18); reverse/iso skipped; dens
+parked; overall Proven No; Undo `[]`; ASK JON PC; no Accept / Proven
+invent;
+[MOP-310](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mop309-unmute--mop308-latch-usb-mop-310)
+tip publishability/latch hub after mop309 unmute + mop308 latch USB —
+dens parked until unmute peak ≥ ~0.01; latch/ratchet PASS reconfirm;
+reverse still Open; overall Open (not Proven); tip-named next dens USB
+only after ASK JON unmute (then mop285); no USB/Accept / Proven invent;
 [MOP-288](OCTATRACK_LFO_PMTR_EXTENSION.md#spos-catalog-gate-honesty-mop-288)
 tip catalog-gate honesty — dens optional; latch-only ratchet tip digs;
 LED gap stands; catalog PINNED; no Proven invent;
