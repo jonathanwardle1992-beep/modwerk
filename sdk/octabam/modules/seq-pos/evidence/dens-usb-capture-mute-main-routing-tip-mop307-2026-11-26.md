@@ -71,6 +71,9 @@ next dens Undo. Tip cannot invent mute state, MAIN level, or host routing.
 | Routing ready + peak ≥ ~0.01 | optional dens Undo (mop285) | USB only; still no invent |
 | Peak still noise | stay **parked** | do not dens |
 
+Concrete ordered unmute recipe that consumes this checklist:
+[`dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md).
+
 Peer latch-only dial-39 path (mop302/305) **stands** independently.
 
 ## What this tip does **not** claim
@@ -92,3 +95,4 @@ Peer latch-only dial-39 path (mop302/305) **stands** independently.
 - mop285 Undo protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
 - mop269 loud floor (capture works): [`usb-dens-ab-reopen-open-mop269-2026-11-26.md`](usb-dens-ab-reopen-open-mop269-2026-11-26.md)
 - Hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-dens-usb-capture-mute-main-routing-tip-mop-307)
+- Concrete unmute recipe (mop309): [`dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)

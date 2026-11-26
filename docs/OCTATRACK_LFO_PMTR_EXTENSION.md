@@ -3046,6 +3046,29 @@ tip. Evidence:
 | Latch-only / dial-39 | **stands** (independent of dens) |
 | dens / ratchet Proven / Accept | **No** / **no** / **none** |
 
+Concrete unmute recipe that consumes that checklist:
+[MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309).
+
+### SPOS dens unmute / MAIN routing recipe tip (MOP-309)
+
+Tip-docs after [MOP-307](#spos-dens-usb-capture-mute-main-routing-tip-mop-307)
+classed mute / MAIN / USB capture as the remaining leave. **Finding:**
+mop307 checklist was high-level; dens still needs an ordered unmute
+recipe — T1 mute pad (not AMP VOL), solo clear, scene/AB park, Mute
+Modes honesty, track LEVEL, AB→MAIN, MAIN/CUE up, host bus map MAIN/T1/HOT,
+then mop303 Flex panel + TRIG1+TRIG16 peak ≥ ~0.01 before mop285. dens
+stays **parked** until that clears. Latch-only dial-39 path **stands**.
+dens/ratchet Proven **not** claimed. No USB/Accept this tip. Evidence:
+[`dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md).
+
+| Gate | Status after mop309 |
+| --- | --- |
+| dens | **parked** until unmute recipe peak gate |
+| mop306 loud-proof / mop307 class | **FAIL** / mute·MAIN class **stand** |
+| Next dens USB | mop285 only after ASK JON unmute recipe ready |
+| Latch-only / dial-39 | **stands** (independent of dens) |
+| dens / ratchet Proven / Accept | **No** / **no** / **none** |
+
 ### SPOS catalog-gate honesty (MOP-288)
 
 Tip-docs: refresh

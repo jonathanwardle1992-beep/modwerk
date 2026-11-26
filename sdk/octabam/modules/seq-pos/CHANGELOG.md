@@ -1,5 +1,16 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-309)
+
+- Docs/evidence tip: concrete dens unmute / MAIN routing recipe after
+  mop307 mute/MAIN class tip — ordered unmute (T1 mute pad ≠ AMP VOL;
+  solo clear; scene/AB park; Mute Modes honesty; track LEVEL; AB→MAIN;
+  MAIN/CUE up; host bus map MAIN/T1/HOT) then mop303 Flex panel +
+  TRIG1+TRIG16 peak ≥ ~0.01 before mop285. dens stays **parked** until
+  that clears. Latch-only stands. No USB / Accept / dens Proven invent
+  this tip. Evidence
+  `dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-307)
 
 - Docs/evidence tip: USB capture / mute / MAIN routing after mop306 dens

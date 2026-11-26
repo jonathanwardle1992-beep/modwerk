@@ -58,6 +58,7 @@ Not invent dens PASS. Not invent 0/0/0 after loud-proof FAIL.
 - Protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
 - Sample tip: [`dens-sample-mixer-recipe-tip-mop303-2026-11-26.md`](dens-sample-mixer-recipe-tip-mop303-2026-11-26.md)
 - Capture/mute/MAIN tip: [`dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)
+- Concrete unmute recipe: [`dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)
 - Prior dens Open: [`usb-dens-loud-proof-open-mop304-2026-11-26.md`](usb-dens-loud-proof-open-mop304-2026-11-26.md),
   [`usb-dens-loud-proof-open-mop294-2026-11-26.md`](usb-dens-loud-proof-open-mop294-2026-11-26.md),
   [`usb-dens-audible-body-open-mop282-2026-11-26.md`](usb-dens-audible-body-open-mop282-2026-11-26.md)

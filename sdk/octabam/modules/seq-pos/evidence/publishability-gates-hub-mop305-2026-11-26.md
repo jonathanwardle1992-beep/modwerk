@@ -132,5 +132,6 @@ After **ASK JON PC** (twin still on RAM from mop304):
 - Dens loud-proof FAIL: [`usb-dens-loud-proof-open-mop304-2026-11-26.md`](usb-dens-loud-proof-open-mop304-2026-11-26.md)
 - Dens protocol: [`dens-loud-proof-protocol-mop285-2026-11-26.md`](dens-loud-proof-protocol-mop285-2026-11-26.md)
 - After mop306 Jon-sample FAIL — mute/MAIN routing tip: [`dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md`](dens-usb-capture-mute-main-routing-tip-mop307-2026-11-26.md)
+- Concrete unmute recipe (mop309): [`dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md)
 - Latch hub: [`publishability-gates-hub-mop284-2026-11-26.md`](publishability-gates-hub-mop284-2026-11-26.md)
 - Docs hub: [`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-publishability-gates-after-mop304-dens-fail-mop-305)
