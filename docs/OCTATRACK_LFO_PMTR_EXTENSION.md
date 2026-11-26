@@ -2539,6 +2539,37 @@ dead-end [MOP-216](#spos-jump-colour-fixture-deadend-tip-mop-216);
 prior PTCH Open [MOP-211](#spos-jump-colour-ptch-mute-isolation-open-mop-211);
 gate [MOP-83](../sdk/octabam/modules/seq-pos/evidence/catalog-gate-mop83-2026-11-24.md).
 
+### SPOS playhead / LED firmware dig (MOP-261)
+
+Tip investigation only after [MOP-260](#spos-playhead-remapper-firmware-gap-mop-260).
+Pin LED/UI call site stock `0x4009b2b0` (Play Modes `pm_step_getter` —
+trig LEDs, live recording, lock editing). SPOS 0.1.x remaps audio via
+`ev_audio_step` / `sp_map` only; it does **not** claim that UI site, so
+stock PLAYHEAD / LEDs keep marching under address mode. Smallest next
+firmware change: owner-reviewed base **`ev_ui_step`** at `0x4009b2b0`
+(mirror `ev_audio_step`; Play Modes order 40 → SPOS order 50 via
+`sp_map`). Reject writing the remapped step into `PLAYHEAD`
+`0x800064d0[t]` (corrupts stock counter). Private Detour alone hard-
+conflicts with Play Modes dual-install — not this pass. **No**
+`unit.s` / Detour / runtime wiring. **No** USB dens re-dig. **No**
+Accept invent. Dens digs stay parked. Catalog already **PINNED**.
+Evidence:
+[`playhead-led-firmware-dig-mop261-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).
+
+| Gate | Status after mop261 |
+| --- | --- |
+| LED/UI hook identified | **Yes** — `0x4009b2b0` (Play Modes cite; stock_guard known) |
+| Firmware behaviour change this tip | **No** (investigation-only) |
+| Preferred next patch | Base `ev_ui_step` + migrate Play Modes + SPOS `sp_map` subscribe |
+| PLAYHEAD write-back | **Rejected** |
+| Dens digs / ratchet USB | Still **parked** / **blocked** until LED remap lands + USB proof |
+| Accept / catalog | Unchanged — no invent |
+
+**Sources:** dig
+[mop261](../sdk/octabam/modules/seq-pos/evidence/playhead-led-firmware-dig-mop261-2026-11-26.md);
+gap [MOP-260](#spos-playhead-remapper-firmware-gap-mop-260);
+Play Modes `hooks.s` `pm_step_getter` / INVESTIGATION § UI playhead.
+
 ### SPOS playhead remapper firmware gap (MOP-260)
 
 Tip-docs only. Jon **DECIDES**: park dens digs; treat SPOS playhead
@@ -2551,7 +2582,8 @@ remapping as a **0.1.x firmware gap**. Cite dens A/B **Open**
 through pattern **blocked** until firmware LED/playhead remap under
 address mode. Catalog already **PINNED** ([MOP-248](#spos-catalog-pin-mop-248))
 — honesty only. No USB dens re-dig. No Accept invent. No playhead-motion
-Proven invent. Evidence:
+Proven invent. Call-site dig:
+[MOP-261](#spos-playhead-led-firmware-dig-mop-261). Evidence:
 [`publishability-gates-hub-mop260-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop260-2026-11-26.md).
 
 | Gate | Status after mop260 |
@@ -2567,7 +2599,8 @@ Proven invent. Evidence:
 **Sources:** hub
 [mop260](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop260-2026-11-26.md);
 dens Open mop258/259; catalog pin [MOP-248](#spos-catalog-pin-mop-248);
-jump waive [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243).
+jump waive [MOP-243](#spos-publishability-gates-after-jump-colour-waive-mop-243);
+call-site dig [MOP-261](#spos-playhead-led-firmware-dig-mop-261).
 
 ### SPOS catalog pin (MOP-248)
 

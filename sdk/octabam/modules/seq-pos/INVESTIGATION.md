@@ -69,10 +69,11 @@ base change).
 
 | what | address | note |
 | --- | --- | --- |
-| tick audio step load | `0x400a2d6a` | playmodes `pm_audio_step`; **sp_audio_step** |
-| playhead bytes | `0x800064d0[t]` | stock raw step |
+| tick audio step load | `0x400a2d6a` | playmodes `pm_audio_step`; **sp_audio_step** / base `ev_audio_step` |
+| playhead bytes | `0x800064d0[t]` | stock raw step (**marches** under address; do not write remapped) |
 | step handler | `0x4009d1e8` | consumes the remapped step |
 | MIDI tick step | `0x400a39b6` | optional; v0.1 audio-only |
+| UI step(track) LEDs | `0x4009b2b0` | playmodes `pm_step_getter`; **not** wired by SPOS in 0.1.x |
 
 v0.1 uses the audio tick site and **conflicts with playmodes** while both
 would own that remap (identical stock_guard
@@ -81,6 +82,24 @@ a base-owned `ev_audio_step` in a separate owner-reviewed PR rather than
 stacking patches — see
 `evidence/playmodes-audio-step-conflict-mop92-2026-11-24.md`. MIDI remap and
 rebuild/look-ahead sites (playmodes §4) are **not** wired in 0.1.0.
+
+## LED / UI playhead (MOP-261 dig — not implemented)
+
+Stock LEDs, live recording and lock editing call `0x4009b2b0(track)`
+(Play Modes INVESTIGATION round 3). Play Modes Detours that site to
+`pm_step_getter` so the panel shows the *played* step while
+`0x800064d0[t]` keeps counting. SPOS 0.1.x remaps audio only
+(`ev_audio_step` / `sp_map`); it does **not** claim `0x4009b2b0`, so
+under address mode the stock PLAYHEAD / LEDs keep marching (mop258).
+
+| Preferred next change | Base-owned `ev_ui_step` @ `0x4009b2b0` (mirror `ev_audio_step`); Play Modes order 40 → SPOS order 50 via existing `sp_map` |
+| --- | --- |
+| Reject | Writing the mapped step into `0x800064d0[t]` (corrupts stock counter) |
+| Reject as first patch | SPOS-alone private Detour @ `0x4009b2b0` without base event (hard conflict with Play Modes dual-install) |
+| Stock guard (Play Modes cite) | `0x4009b2b0` length 6 → `6b9dc784b6d9954576ec3076f47f503b7e820106be6e2052c973c3ae96b761d0` |
+| Evidence | `evidence/playhead-led-firmware-dig-mop261-2026-11-26.md` |
+
+No firmware behaviour change in MOP-261 tip — call sites + plan only.
 
 ## Panel gestures
 

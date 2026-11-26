@@ -1,6 +1,6 @@
 {
   "moduleVersion": "0.1.0-experimental",
-  "sourceSha256": "ddd42e78b8ca06a6325628ee1a20f2dbc0a6964ec8524d3527ec95a11e20243e",
+  "sourceSha256": "c09df15a6317f7303911ceae001251cfef83cbf8338f0c5e7467abbfca3006a8",
   "imageSha256": "34695b606eb00e1b4dded5fd0c4b66f3a460522a632e47d7416dbd220599e1ad",
   "cycles": [
     {
@@ -100,7 +100,7 @@
       "Memory integers tip-wired after MOP-202 sp_len .data init: linked image 892 + bss 52 = 944 sharedBytes (mop195 was 908; mop192 was 372). Detours omitted (sites 0; tip remapper unevented).",
       "imageSha256 binds the mop172 SETUP capture OS image (1.40C / 34695b60\u2026) on tip twin 775d9322\u2026 lineage. Tip subscribe package digest 97de37e6\u2026 (1224 B file; 892+52 payload) measured mop202; mop195 digest 5c1b28d9\u2026 was pre-sp_len-init; mop192 digest 2c56e500\u2026 was pre-toast-wire.",
       "FUNC+TRACK toast USB Proven (mop196 / #166) after tip wire mop195 \u2014 T1 SPOS 127 / T1 SPOS OFF publication PNGs. TRACK page key compare remains AMP SETUP (mop185; not the recipe gesture).",
-      "Jump-colour / distinct-step colour under address mode Unproven/waived (mop243 owner waive — not Proven). mop219 Open fixture retained (SLICE/STRT S0\u2248S15; abort C/D); mop211 PTCH mute-isolation Open (S0\u2248S15); mop216 shared-Flex-attr-lock dead-end; mop223 protocol consumed; mop209 remapper-colour not reached; mop203 sp_len=16 + toast bound / C\u2248D cited; mop157 peaks near-null / timing-lag audible only. Cite mop227/mop242 decision path. Keep Accept + reboot PASS (mop245/247). Catalog PINNED (mop248). Address-mode dens playhead + LED = 0.1.x firmware gap (mop260 after mop258/259 dens Open + stock PLAYHEAD marches — remapper does not own audible/LED; dens digs parked; full ratchet/reverse blocked until firmware LED/playhead remap). Tip honesty only; no Accept invent.",
+      "Jump-colour / distinct-step colour under address mode Unproven/waived (mop243 owner waive — not Proven). mop219 Open fixture retained (SLICE/STRT S0\u2248S15; abort C/D); mop211 PTCH mute-isolation Open (S0\u2248S15); mop216 shared-Flex-attr-lock dead-end; mop223 protocol consumed; mop209 remapper-colour not reached; mop203 sp_len=16 + toast bound / C\u2248D cited; mop157 peaks near-null / timing-lag audible only. Cite mop227/mop242 decision path. Keep Accept + reboot PASS (mop245/247). Catalog PINNED (mop248). Address-mode dens playhead + LED = 0.1.x firmware gap (mop260 after mop258/259 dens Open + stock PLAYHEAD marches — remapper does not own audible/LED; dens digs parked; full ratchet/reverse blocked until firmware LED/playhead remap). MOP-261 pins LED/UI hook 0x4009b2b0 / proposes base ev_ui_step (investigation-only; no Detour wire). Tip honesty only; no Accept invent.",
       "Enable / SPOS are DRAM-only in 0.1.0 \u2014 reboot survival is an expected gap until a store is designed.",
       "Emulator instruction counts and mop181 stress are not chip wall-clock timing.",
       "mop157 audible used a Detour-on-twin package (620 B); tip-matched remapper coexistence is from mop167/184/189/196, not that twin.",

@@ -1,5 +1,19 @@
 # Seq Pos testing
 
+### MOP-261 playhead / LED firmware dig (pointer, tip-only)
+
+Investigation after mop260 park: pin UI/LED call site
+`0x4009b2b0` (Play Modes `pm_step_getter`) and propose smallest next
+change = base `ev_ui_step` (mirror `ev_audio_step`; order 40 → SPOS 50
+via `sp_map`). Reject `PLAYHEAD` write-back. **No** firmware behaviour
+change / Detour / USB dens re-dig / Accept invent this tip. Dens digs
+stay parked. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-playhead-led-firmware-dig-mop-261).
+Evidence:
+[`evidence/playhead-led-firmware-dig-mop261-2026-11-26.md`](evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).
+Prior gap stamp:
+[MOP-260](#mop-260-playhead-remapper-firmware-gap-pointer-tip-only).
+
 ### MOP-260 playhead remapper firmware gap (pointer, tip-only)
 
 Jon **DECIDES**: park dens digs; treat SPOS playhead remapping as a

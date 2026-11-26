@@ -195,7 +195,11 @@ store for SPOS in 0.1.0.
   gap after mop258/259 dens Open + stock PLAYHEAD marches — tip remapper
   does **not** own audible/LED playhead; dens digs parked; full
   ratchet/reverse blocked until firmware LED/playhead remap under
-  address mode).
+  address mode). MOP-261 pins the LED/UI hook at stock `0x4009b2b0`
+  (Play Modes `pm_step_getter`) and proposes a base-owned `ev_ui_step`
+  (mirror `ev_audio_step`); writing the remapped step into
+  `PLAYHEAD` is rejected — see
+  [playhead-led dig](evidence/playhead-led-firmware-dig-mop261-2026-11-26.md).
 - Opening a project that somehow stored PMTR=37 without the module is
   undefined until the label/count behaviour without the module is
   measured (expected: stock clamps or draws an empty label).
@@ -211,7 +215,8 @@ measured **752**, load 287.8/287.8, stress **62 s REACHED** (mop178/179/181).
 (mop245/247). Jump-colour **Unproven/waived** (mop243). Catalog **PINNED**
 (mop248) — [catalog-pin](evidence/catalog-pin-mop248-2026-11-25.md).
 Playhead remapper audible/LED = **0.1.x firmware gap** (mop260; dens
-parked after mop258/259).
+parked after mop258/259). LED/UI call-site dig mop261 (investigation-
+only; no firmware wire).
 
 ## Authorship and licences
 

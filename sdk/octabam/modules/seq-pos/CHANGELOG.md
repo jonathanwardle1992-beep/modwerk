@@ -1,5 +1,22 @@
 # Seq Pos changelog
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-261)
+
+- Tip investigation only: pin LED/UI playhead call site
+  `0x4009b2b0` (Play Modes `pm_step_getter`) and propose smallest next
+  firmware change = base-owned `ev_ui_step` (mirror `ev_audio_step`;
+  Play Modes 40 → SPOS 50 via `sp_map`). Reject writing remapped step
+  into stock `PLAYHEAD` `0x800064d0`. **No** `unit.s` / Detour / runtime
+  wiring this pass — private Detour alone hard-conflicts with Play
+  Modes dual-install; full remap needs owner-reviewed base event.
+  Dens digs stay parked (mop260). No Accept invent. Evidence
+  `playhead-led-firmware-dig-mop261-2026-11-26.md`.
+- Also: correct stale `tests.qualification.sourceSha256` fingerprint to
+  the current native inventory hash (`c09df15a…`) — native `unit.s` /
+  runtime unchanged; mop248 pin `ddd42e78…` never matched
+  `moduleNativeSourceSha256` on this tree. Not a remeasure / not new
+  hardware evidence.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-260)
 
 - Tip-docs hub honesty after Jon decision: park dens digs; treat SPOS
