@@ -11,6 +11,16 @@
   this tip. Evidence
   `dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`.
 
+## 0.1.0-experimental — docs note 2026-11-26 (MOP-308)
+
+- Docs/evidence note: Keep-safe Undo **non-dens** reconfirm of mop302
+  latch + dial-39 rising ratchet after dens park (mop306/307) — stage
+  **PASS** (`sp_ui_shown` 0 then 15 @ len=16); rising ratchet **PASS**
+  (highUnique **18**; forwardish ≈54.6→≈68.1); reverse/iso **skipped**;
+  dens **parked**; overall Proven **No** (not invented). Undo `[]`;
+  **ASK JON PC**; no Accept / Proven invent. Evidence
+  `usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md`.
+
 ## 0.1.0-experimental — docs note 2026-11-26 (MOP-307)
 
 - Docs/evidence tip: USB capture / mute / MAIN routing after mop306 dens

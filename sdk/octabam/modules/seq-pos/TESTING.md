@@ -13,6 +13,18 @@ claimed. No USB / Accept this tip. Hub:
 Evidence:
 [`evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md`](evidence/dens-unmute-main-routing-recipe-tip-mop309-2026-11-26.md).
 
+### MOP-308 latch + dial-39 rising ratchet reconfirm USB
+
+Keep-safe Undo **non-dens** on DESKTOP-JH92J0W after dens park
+(mop306/307). Reconfirm mop302 latch + dial-39 rising ratchet only.
+Stage **PASS** (`sp_ui_shown` 0 then 15 @ len=16). Rising ratchet
+**PASS** (highUnique **18**; forwardish). Reverse / isolation
+**skipped**. dens **parked**. Overall Proven **No** (scoped reconfirm;
+not invent). Undo `[]`; ASK JON PC; no Accept. Hub:
+[`docs/OCTATRACK_LFO_PMTR_EXTENSION.md`](../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308).
+Evidence:
+[`evidence/usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md`](evidence/usb-latch-ratchet-reconfirm-pass-mop308-2026-11-26.md).
+
 ### MOP-307 dens USB capture / mute / MAIN routing tip
 
 Tip-docs only. After mop306 dens loud-proof **FAIL** with Jon samples
