@@ -3454,6 +3454,41 @@ Proven invent.**
 Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
 [`usb-latch-ratchet-reconfirm-open-mop322-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-open-mop322-2026-11-26.md).
 
+Non-dens Keep-safe mop315–322-class reconfirm again while dens stays parked:
+[MOP-323](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-323).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-323)
+
+Keep-safe Undo **non-dens** mop315–322-class after dens park
+([MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313)).
+Reconfirm [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302) /
+[MOP-308](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308) /
+[MOP-315](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-315) /
+[MOP-316](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-316) /
+[MOP-317](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-317) /
+[MOP-318](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-318) /
+[MOP-319](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-319) /
+[MOP-320](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-320) /
+[MOP-321](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-321) /
+[MOP-322](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-322)
+latch + dial-39 rising ratchet only. Twin `cdfb0c2755afedfd…`
+(RAM-booted from tip Keep `eb667962…`; dig-start Keep tip active).
+Inventory SPOS + Tempo + Trig Prob (**no** Play Modes). Reverse /
+TEMPO·TSPD isolation **skipped**. dens **parked**. **No Accept. No
+Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **22**; flat-ish this dig; mop308/315/318/320/321 PASS align; mop316/317/319/322 Open reverseish stand as prior only) |
+| Reverse / isolation | **skipped** |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** (latch PASS scoped; ratchet PASS scoped; not invent overall Proven) |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON PC**. Evidence:
+[`usb-latch-ratchet-reconfirm-pass-mop323-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop323-2026-11-26.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
