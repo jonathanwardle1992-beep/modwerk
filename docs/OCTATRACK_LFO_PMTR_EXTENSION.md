@@ -5179,6 +5179,29 @@ Evidence:
 [`cycles-protocol-honesty-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/cycles-protocol-honesty-mop358-2026-11-27.md),
 [`upstream-index63-hygiene-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop358-2026-11-27.md).
 
+### SPOS tip-only publishability after mop358 (MOP-359)
+
+Tip-only while USB digs resume on a separate arm. Continues mop358: after
+`repeat98/main` moved, rebase only CLEAN upstream tips and stamp what now
+waits on Jannik. **No USB. No tip24. No Accept. No Proven invent. No
+upstream merge. No cycle reinvent. No conflicted rebase.**
+
+| Lane | Stamp after mop359 |
+| --- | --- |
+| Latch / rising (mop357) | **41/41** / **21/41** — stands; not Proven |
+| Cycles / `performance.json` | **Filled (emulator)** mop178/179/181 — **unchanged** |
+| Undo-only cpuPrice on listing tips | **0** — do not invent non-zero |
+| Index-63 clash | **Still open** — upstream max still **62**; #2261/#2271 both @63 |
+| Rebased CLEAN | Seq Pos [#2269](https://github.com/repeat98/modwerk/pull/2269) → `fe26d2017f4a…` (behind 0 / ahead 1) |
+| Newly DIRTY (left alone) | Tempo [#2268](https://github.com/repeat98/modwerk/pull/2268) · Base [#2271](https://github.com/repeat98/modwerk/pull/2271) |
+| Still DIRTY / wrong target | [#2193](https://github.com/repeat98/modwerk/pull/2193) · [#2261](https://github.com/repeat98/modwerk/pull/2261) · fork [#243](https://github.com/jonathanwardle1992-beep/modwerk/pull/243) |
+| dens / Accept / overall Proven | **parked** / **none** / **No** |
+
+Evidence:
+[`publishability-gates-hub-mop359-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop359-2026-11-27.md),
+[`upstream-index63-hygiene-mop359-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop359-2026-11-27.md),
+[`jannik-handoff-waits-mop359-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/jannik-handoff-waits-mop359-2026-11-27.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
