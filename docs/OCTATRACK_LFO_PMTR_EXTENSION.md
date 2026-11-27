@@ -5281,6 +5281,34 @@ Evidence:
 [`upstream-index63-hygiene-mop359-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop359-2026-11-27.md),
 [`jannik-handoff-waits-mop359-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/jannik-handoff-waits-mop359-2026-11-27.md).
 
+### SPOS tip-only publishability after mop359 (MOP-364)
+
+Tip-only while USB digs continue on a separate arm (USB mop360+). Continues
+mop359: after fork [#325](https://github.com/jonathanwardle1992-beep/modwerk/pull/325)
++ mop356 USB [#326](https://github.com/jonathanwardle1992-beep/modwerk/pull/326)
+landed and `repeat98/main` moved again, rebase only CLEAN upstream tips and
+refresh what waits on Jannik. Tip tracker briefly collided with USB
+[MOP-361](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-361); tip
+arm renumbered to **MOP-364**. **No USB. No tip24. No Accept. No Proven
+invent. No upstream merge. No cycle reinvent. No conflicted rebase.**
+
+| Lane | Stamp after mop364 |
+| --- | --- |
+| Latch / rising (mop357) | **41/41** / **21/41** — stands; not Proven |
+| mop356 USB latch/rising on fork main | **Landed** (#326) — still not overall Proven |
+| USB mop360/361 latch digs on fork main | **Landed** (#327/#328) — separate arm; not tip Proven |
+| Cycles / `performance.json` | **Filled (emulator)** mop178/179/181 — **752/752** + stress 62 s unchanged |
+| Undo-only cpuPrice on listing tips | **0** — do not invent non-zero |
+| Index-63 clash | **Still open** — upstream max still **62**; #2261/#2271 both @63 |
+| Rebased CLEAN | Seq Pos [#2269](https://github.com/repeat98/modwerk/pull/2269) → `5f1808bf687a…` (behind 0 / ahead 1; was `fe26d2017f4a…` behind 3) |
+| Still DIRTY / wrong target | [#2193](https://github.com/repeat98/modwerk/pull/2193) · [#2261](https://github.com/repeat98/modwerk/pull/2261) · [#2268](https://github.com/repeat98/modwerk/pull/2268) · [#2271](https://github.com/repeat98/modwerk/pull/2271) · fork [#243](https://github.com/jonathanwardle1992-beep/modwerk/pull/243) |
+| dens / Accept / overall Proven | **parked** / **none** / **No** |
+
+Evidence:
+[`publishability-gates-hub-mop364-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop364-2026-11-27.md),
+[`upstream-index63-hygiene-mop364-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop364-2026-11-27.md),
+[`jannik-handoff-waits-mop364-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/jannik-handoff-waits-mop364-2026-11-27.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
@@ -5501,17 +5529,17 @@ Jon pastes bodies from the Project pack. Dest lea still deferred —
 
 | Upstream PR | Role | Tip index / note |
 | --- | --- | --- |
-| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred → [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279)); tip still **DIRTY** / behind 208 ([MOP-358](#spos-tip-only-publishability-after-mop357-mop-358)) |
-| [#2268](https://github.com/repeat98/modwerk/pull/2268) | Tempo LFO listing | needs #2261; cpuPrice **0**; tip `bcfe24cc1d15…` behind 0 |
-| [#2269](https://github.com/repeat98/modwerk/pull/2269) | Seq Pos listing | needs #2271; doctor cross-compat ✗ until Base lands; tip `6976b14e3218…` behind 0 |
-| [#2271](https://github.com/repeat98/modwerk/pull/2271) | Base `ev_audio_step` | **63** at `0x400a2d6a`; tip `2619cb02cb4c…` behind 0 |
+| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred → [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279)); tip still **DIRTY** / behind 394 ([MOP-364](#spos-tip-only-publishability-after-mop359-mop-364)) |
+| [#2268](https://github.com/repeat98/modwerk/pull/2268) | Tempo LFO listing | needs #2261; cpuPrice **0**; tip `bcfe24cc1d15…` **DIRTY** / behind 186 |
+| [#2269](https://github.com/repeat98/modwerk/pull/2269) | Seq Pos listing | needs #2271; doctor cross-compat ✗ until Base lands; tip `5f1808bf687a…` behind 0 ([MOP-364](#spos-tip-only-publishability-after-mop359-mop-364)) |
+| [#2271](https://github.com/repeat98/modwerk/pull/2271) | Base `ev_audio_step` | **63** at `0x400a2d6a`; tip `2619cb02cb4c…` **DIRTY** / behind 186 |
 
 **Clash:** #2261 and #2271 both claim the next free upstream hook after
 `ev_frame_deadline` (**62**). Contiguous `events.json` indexes — whichever
 Base merges second rebases **63 → 64**. Fork tip still uses
 `ot_lfo_pmtr_dest` **31** / `ev_audio_step` **32**; do not confuse fork
 indexes with upstream drafts. Rechecked tip-only
-[MOP-358](#spos-tip-only-publishability-after-mop357-mop-358) — clash
+[MOP-364](#spos-tip-only-publishability-after-mop359-mop-364) — clash
 **stands**; do not renumber while both open.
 
 Project store (hand Jon):
@@ -5524,7 +5552,7 @@ Project store (hand Jon):
 Repo mirrors:
 [`upstream-pr-body-paste-pack-mop276-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md),
 [`upstream-index63-rebase-mop277-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-rebase-mop277-2026-11-26.md),
-[`upstream-index63-hygiene-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop358-2026-11-27.md).
+[`upstream-index63-hygiene-mop364-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop364-2026-11-27.md).
 
 ### SPOS dens A/B fixture tip (MOP-270)
 

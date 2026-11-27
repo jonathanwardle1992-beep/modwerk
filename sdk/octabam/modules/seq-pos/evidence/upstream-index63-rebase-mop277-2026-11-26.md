@@ -2,11 +2,11 @@
 
 Europe/London · 26 November 2026. Tip-docs only. **No USB. Do not merge.**
 
-Freshness (MOP-359 · 27 Nov 2026 Europe/London): clash **still open**;
-upstream max still **62**. mop359 rebased CLEAN Seq Pos [#2269](https://github.com/repeat98/modwerk/pull/2269)
-to `fe26d2017f4a…` (behind 0). #2268/#2271 now **DIRTY** vs moved main —
-left for Jannik. See
-[`upstream-index63-hygiene-mop359-2026-11-27.md`](upstream-index63-hygiene-mop359-2026-11-27.md).
+Freshness (MOP-364 · 27 Nov 2026 Europe/London): clash **still open**;
+upstream max still **62**. mop364 rebased CLEAN Seq Pos [#2269](https://github.com/repeat98/modwerk/pull/2269)
+to `5f1808bf687a…` (behind 0; was mop359 `fe26d2017f4a…` behind 3).
+#2193/#2261/#2268/#2271 stay **DIRTY** — left for Jannik. See
+[`upstream-index63-hygiene-mop364-2026-11-27.md`](upstream-index63-hygiene-mop364-2026-11-27.md).
 
 ## Clash
 
