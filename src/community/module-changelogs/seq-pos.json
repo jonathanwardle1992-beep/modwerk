@@ -3,6 +3,7 @@
     "version": "0.1.0-experimental",
     "date": "2026-11-25",
     "changes": [
+      "Docs/evidence note (MOP-361): Keep-safe Undo non-dens latch + dial-39 rising after mop360 on twin RAM — stage/latch PASS; rising Open (highUnique 21; reverseish ≈73.8→≈55.85); dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-360): Keep-safe Undo non-dens mop315–356-class latch + dial-39 rising ratchet reconfirm after mop356 — stage/latch PASS (sp_ui_shown 0 then 15 @ len=16); rising PASS (highUnique 22; forwardish ≈55.35→≈57.2); reverse/iso skipped; dens parked; Undo []; leave-ask p; no Accept / Proven invent.",
       "Docs/evidence note (MOP-356): Keep-safe Undo non-dens mop315–355-class latch + dial-39 rising ratchet reconfirm after mop355 — stage/latch PASS (sp_ui_shown 0 then 15 @ len=16); rising PASS (highUnique 21; forwardish ≈59.7→≈62.35); reverse/iso skipped; dens parked; Undo []; ASK JON p; no Accept / Proven invent.",
       "First Modwerk catalog release: sequencer position as LFO PMTR destination SPOS (index 37) with per-audio-track address mode. FUNC+TRACK+LEVEL sets SPOS; LFO SETUP PMTR=SPOS modulates the addressed step; FUNC+TRACK+NO restores the stock playhead.",

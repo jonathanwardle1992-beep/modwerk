@@ -5181,6 +5181,27 @@ Proven invent.**
 Leave: Undo `[]`; twin on RAM → leave-ask `p`. Evidence:
 [`usb-latch-ratchet-reconfirm-pass-mop360-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop360-2026-11-27.md).
 
+
+Non-dens Keep-safe mop315–360-class reconfirm again while dens stays parked:
+[MOP-361](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-361).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-361)
+
+Keep-safe Undo **non-dens** after mop360 on twin RAM (no Keep re-boot).
+Latch + dial-39 rising only. Twin `cdfb0c2755afedfd…`. dens **parked**.
+**No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **Open** (highUnique **21**; reverseish ≈73.8→≈55.85; not invent PASS / overall Proven) |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM. Evidence:
+[`usb-latch-ratchet-reconfirm-open-mop361-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-open-mop361-2026-11-27.md).
+
 ### SPOS latch/rising campaign tip-only tally (MOP-357)
 
 Tip-only overnight tally of Keep-safe Undo **non-dens** mop315–355 latch +
