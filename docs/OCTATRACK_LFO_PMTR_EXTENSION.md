@@ -5123,6 +5123,39 @@ Proven invent.**
 Leave: Undo `[]`; twin on RAM → **ASK JON `p`**. Evidence:
 [`usb-latch-ratchet-reconfirm-open-mop355-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-open-mop355-2026-11-26.md).
 
+### SPOS latch/rising campaign tip-only tally (MOP-357)
+
+Tip-only overnight tally of Keep-safe Undo **non-dens** mop315–355 latch +
+dial-39 rising ratchet reconfirms while dens stays parked and the unit is
+off. **No USB. No tip24. No Accept. No Proven invent.** Sourced from Project
+store `internal/mop*-spos-*.md` + `media/mop*/summary.json` and the already
+landed evidence rows under `sdk/octabam/modules/seq-pos/evidence/`.
+
+| Gate | Rate (n=41) |
+| --- | --- |
+| Stage / latch stick | **PASS 41/41 (100%)** — 0 then 15 @ len=16 on every dig |
+| Rising ratchet | **PASS 21/41 (51.2%)** · **Open 20/41 (48.8%)** |
+| Open rising cause | **20/20 reverseish** (meanEarly ≰ meanLate); none forwardish |
+| PASS rising | **19/21 forwardish**; highUnique band **16–23** (median **20**) |
+| Both latch+rising PASS | **21/41 (51.2%)** |
+| Reverse / isolation | **skipped** every dig (out of campaign scope) |
+| dens | **parked** every dig (host USB silence) |
+| Overall Proven / Accept | **No / none** — do **not** invent Proven from rate alone |
+
+PASS rising: mop315, 318, 320, 321, 323, 325–327, 330, 333, 336, 337,
+339–343, 349, 350, 352, 353.
+
+Open rising (all reverseish): mop316, 317, 319, 322, 324, 328, 329, 331,
+332, 334, 335, 338, 344–348, 351, 354, 355.
+
+Twin class `cdfb0c2755afedfd…` / tip Keep `eb667962…`; inventory SPOS +
+Tempo + Trig Prob (**no** Play Modes); tipMatchedPackage true on every
+summary. Catalog already **PINNED**. Latch-only stands; rising remains a
+~coin-flip reconfirm under the same arm — still **not** overall Proven.
+
+Evidence:
+[`tip-latch-rising-tally-mop315-355-mop357-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/tip-latch-rising-tally-mop315-355-mop357-2026-11-27.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
