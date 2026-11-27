@@ -3,6 +3,7 @@
     "version": "0.1.0-experimental",
     "date": "2026-11-25",
     "changes": [
+      "Docs/evidence note (MOP-643–646 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop643/646 PASS (hu21/25; mop646 flatish), mop644/645 Open reverseish (hu21/23); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-639–642 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop640/642 PASS (hu20/22), mop639/641 Open reverseish (hu18/21); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-635–638 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop635/636/638 PASS (hu22/23/21), mop637 Open reverseish (hu22); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-631–634 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop632/634 PASS (hu21/22), mop631/633 Open reverseish (hu19/19); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
