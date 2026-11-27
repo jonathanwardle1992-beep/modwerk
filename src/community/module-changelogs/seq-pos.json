@@ -3,6 +3,7 @@
     "version": "0.1.0-experimental",
     "date": "2026-11-25",
     "changes": [
+      "Docs/evidence note (MOP-356): Keep-safe Undo non-dens mop315–355-class latch + dial-39 rising ratchet reconfirm after mop355 — stage/latch PASS (sp_ui_shown 0 then 15 @ len=16); rising PASS (highUnique 21; forwardish ≈59.7→≈62.35); reverse/iso skipped; dens parked; Undo []; ASK JON p; no Accept / Proven invent.",
       "First Modwerk catalog release: sequencer position as LFO PMTR destination SPOS (index 37) with per-audio-track address mode. FUNC+TRACK+LEVEL sets SPOS; LFO SETUP PMTR=SPOS modulates the addressed step; FUNC+TRACK+NO restores the stock playhead.",
       "Publication cites Keep Accept inventory/card-save + physical reboot persistence on tip package 97de37e6… (MOP-245/247), owner-waived jump-colour publish gate remaining Unproven (MOP-243; mop219 Open fixture retained), and tests.qualification place with measured 752 cycles/event, budget 4790, and tip-wired memory 944 bytes (MOP-197/202). Catalog pin authorized separately (MOP-248).",
       "Limitations remain honest: jump-colour under address mode is Unproven/waived (not Proven); Enable/SPOS words are DRAM-only in 0.1.0 and do not survive reboot; MIDI step remap unwired; conflicts with Play Modes and peer LFO drafts on shared sites; emulator instruction counts are not chip wall-clock.",
