@@ -7700,6 +7700,62 @@ Keep-safe Undo **non-dens** on twin `cdfb0c2755afedfd…` (RAM). dens **parked**
 
 Leave: Undo `[]`; twin on RAM. Evidence: [`usb-latch-ratchet-reconfirm-open-mop538-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-open-mop538-2026-11-27.md).
 
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-539)
+
+Keep-safe Undo **non-dens** on twin `cdfb0c2755afedfd…` (RAM). dens **parked**. **No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **20**; forwardish/flatish ≈59.35→≈60.15) |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM. Evidence: [`usb-latch-ratchet-reconfirm-pass-mop539-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop539-2026-11-27.md).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-540)
+
+Keep-safe Undo **non-dens** on twin `cdfb0c2755afedfd…` (RAM). dens **parked**. **No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **18**; forwardish/flatish ≈57.35→≈59.75) |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM. Evidence: [`usb-latch-ratchet-reconfirm-pass-mop540-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop540-2026-11-27.md).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-541)
+
+Keep-safe Undo **non-dens** on twin `cdfb0c2755afedfd…` (RAM). dens **parked**. **No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **20**; forwardish/flatish ≈58.65→≈71.6) |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM. Evidence: [`usb-latch-ratchet-reconfirm-pass-mop541-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop541-2026-11-27.md).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-542)
+
+Keep-safe Undo **non-dens** on twin `cdfb0c2755afedfd…` (RAM). dens **parked**. **No Accept. No Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **Open** (highUnique **19**; reverseish ≈66.9→≈60.3; not invent PASS) |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** |
+
+Leave: Undo `[]`; twin on RAM. Evidence: [`usb-latch-ratchet-reconfirm-open-mop542-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-open-mop542-2026-11-27.md).
+
 ### SPOS latch/rising campaign tip-only tally (MOP-357)
 
 Tip-only overnight tally of Keep-safe Undo **non-dens** mop315–355 latch +
