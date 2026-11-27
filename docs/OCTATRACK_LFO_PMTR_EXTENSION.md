@@ -4925,6 +4925,71 @@ Accept. No Proven invent.**
 Leave: Undo `[]`; twin on RAM → **ASK JON `p`**. Evidence:
 [`usb-latch-ratchet-reconfirm-pass-mop352-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop352-2026-11-26.md).
 
+Non-dens Keep-safe mop315–352-class reconfirm again while dens stays parked:
+[MOP-353](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-353).
+
+### SPOS latch + dial-39 rising ratchet reconfirm USB (MOP-353)
+
+Keep-safe Undo **non-dens** mop315–352-class after dens park
+([MOP-313](#spos-dens-twin-live-main-unmute-loud-proof-usb-open-mop-313)).
+Reconfirm [MOP-302](#spos-dial-39-same-set-closeout-usb-open-mop-302) /
+[MOP-308](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-308) /
+[MOP-315](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-315) /
+[MOP-316](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-316) /
+[MOP-317](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-317) /
+[MOP-318](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-318) /
+[MOP-319](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-319) /
+[MOP-320](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-320) /
+[MOP-321](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-321) /
+[MOP-322](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-322) /
+[MOP-323](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-323) /
+[MOP-324](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-324) /
+[MOP-325](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-325) /
+[MOP-326](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-326) /
+[MOP-327](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-327) /
+[MOP-328](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-328) /
+[MOP-329](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-329) /
+[MOP-330](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-330) /
+[MOP-331](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-331) /
+[MOP-332](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-332) /
+[MOP-333](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-333) /
+[MOP-334](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-334) /
+[MOP-335](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-335) /
+[MOP-336](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-336) /
+[MOP-337](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-337) /
+[MOP-338](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-338) /
+[MOP-339](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-339) /
+[MOP-340](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-340) /
+[MOP-341](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-341) /
+[MOP-342](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-342) /
+[MOP-343](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-343) /
+[MOP-344](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-344) /
+[MOP-345](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-345) /
+[MOP-346](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-346) /
+[MOP-347](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-347) /
+[MOP-348](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-348) /
+[MOP-349](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-349) /
+[MOP-350](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-350) /
+[MOP-351](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-351) /
+[MOP-352](#spos-latch--dial-39-rising-ratchet-reconfirm-usb-mop-352)
+latch + dial-39 rising ratchet only. Twin `cdfb0c2755afedfd…`
+(RAM-booted from tip Keep `eb667962…`; dig-start Keep tip active after Jon
+`p`). Inventory SPOS + Tempo + Trig Prob (**no** Play Modes). Reverse /
+TEMPO·TSPD isolation **skipped**. dens **parked**. **No Accept. No
+Proven invent.**
+
+| Gate | Result |
+| --- | --- |
+| Dial-max | **39** |
+| Stage / latch stick | **PASS** (0 then 15 @ len=16) |
+| Rising ratchet | **PASS** (highUnique **17**; forwardish this dig ≈57.45→≈69.8; mop308/315/318/320/321/323/325/326/327/330/333/336/337/339/340/341/342/343/349/350/352 PASS align; mop316/317/319/322/324/328/329/331/332/334/335/338/344/345/346/347/348/351 Open reverseish stand as prior only) |
+| Reverse / isolation | **skipped** |
+| dens / Accept | **parked** / **none** |
+| Overall Proven | **No** (latch PASS scoped; ratchet PASS scoped; not invent overall Proven) |
+
+Leave: Undo `[]`; twin on RAM → **ASK JON `p`**. Evidence:
+[`usb-latch-ratchet-reconfirm-pass-mop353-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/usb-latch-ratchet-reconfirm-pass-mop353-2026-11-26.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
