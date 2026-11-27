@@ -41,3 +41,9 @@ Paste pack:
 [`upstream-pr-body-paste-pack-mop276-2026-11-26.md`](../../tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md).
 Hub:
 [MOP-276/277](../../../../docs/OCTATRACK_LFO_PMTR_EXTENSION.md#upstream-pr-body-paste-pack-and-index-63-clash-mop-276277).
+
+Freshness (MOP-358 tip-only recheck, Europe/London · 27 November 2026):
+both Bases still claim **63**; upstream max still **62**; clean tips
+#2268/#2269/#2271 behind 0 after mop357 rebase; #2261 still DIRTY —
+[`upstream-index63-hygiene-mop358-2026-11-27.md`](upstream-index63-hygiene-mop358-2026-11-27.md).
+Plan above **stands**; do not renumber while both open.

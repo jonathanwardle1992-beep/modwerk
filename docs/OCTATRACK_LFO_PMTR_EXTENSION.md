@@ -5156,6 +5156,29 @@ summary. Catalog already **PINNED**. Latch-only stands; rising remains a
 Evidence:
 [`tip-latch-rising-tally-mop315-355-mop357-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/tip-latch-rising-tally-mop315-355-mop357-2026-11-27.md).
 
+### SPOS tip-only publishability after mop357 (MOP-358)
+
+Tip-only while the unit is off. Continues mop357: refresh
+**docs / protocols / cycles** honesty and recheck the index-63 clash after
+the mop357 rebase hygiene. **No USB. No tip24. No Accept. No Proven invent.
+No upstream merge. No cycle reinvent.**
+
+| Lane | Stamp after mop358 |
+| --- | --- |
+| Latch campaign (mop357) | **PASS 41/41** — stands |
+| Rising campaign (mop357) | **PASS 21/41 · Open 20/41** — stands; not Proven |
+| Cycles / `performance.json` | **Filled (emulator)** mop178/179/181 — **unchanged**; latch/rising rates are not cycle evidence |
+| Undo-only cpuPrice on listing tips | **0** (#2268 / #2269) — do not invent non-zero |
+| Index-63 clash | **Still open** — #2261 DIRTY @63; #2271 clean tip `2619cb02cb4c…` @63; upstream max still **62** |
+| Clean upstream tips | #2268 `bcfe24cc1d15…` · #2269 `6976b14e3218…` · #2271 `2619cb02cb4c…` (behind 0) |
+| Left alone | #2193 DIRTY · #2261 DIRTY · fork #243 DIRTY (wrong target) |
+| dens / Accept / overall Proven | **parked** / **none** / **No** |
+
+Evidence:
+[`publishability-gates-hub-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/publishability-gates-hub-mop358-2026-11-27.md),
+[`cycles-protocol-honesty-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/cycles-protocol-honesty-mop358-2026-11-27.md),
+[`upstream-index63-hygiene-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop358-2026-11-27.md).
+
 ### SPOS publishability gates after mop309 unmute + mop308 latch USB (MOP-310)
 
 Tip hub after [MOP-309](#spos-dens-unmute-main-routing-recipe-tip-mop-309)
@@ -5376,16 +5399,18 @@ Jon pastes bodies from the Project pack. Dest lea still deferred —
 
 | Upstream PR | Role | Tip index / note |
 | --- | --- | --- |
-| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred → [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279)) |
-| [#2268](https://github.com/repeat98/modwerk/pull/2268) | Tempo LFO listing | needs #2261; cpuPrice **0** |
-| [#2269](https://github.com/repeat98/modwerk/pull/2269) | Seq Pos listing | needs #2271; doctor cross-compat ✗ until Base lands |
-| [#2271](https://github.com/repeat98/modwerk/pull/2271) | Base `ev_audio_step` | **63** at `0x400a2d6a` |
+| [#2261](https://github.com/repeat98/modwerk/pull/2261) | Base `ot_lfo_pmtr_dest` | **63** (lea deferred → [MOP-279](#fm-synth-polfo3b-lea-migrate-plan-mop-279)); tip still **DIRTY** / behind 208 ([MOP-358](#spos-tip-only-publishability-after-mop357-mop-358)) |
+| [#2268](https://github.com/repeat98/modwerk/pull/2268) | Tempo LFO listing | needs #2261; cpuPrice **0**; tip `bcfe24cc1d15…` behind 0 |
+| [#2269](https://github.com/repeat98/modwerk/pull/2269) | Seq Pos listing | needs #2271; doctor cross-compat ✗ until Base lands; tip `6976b14e3218…` behind 0 |
+| [#2271](https://github.com/repeat98/modwerk/pull/2271) | Base `ev_audio_step` | **63** at `0x400a2d6a`; tip `2619cb02cb4c…` behind 0 |
 
 **Clash:** #2261 and #2271 both claim the next free upstream hook after
 `ev_frame_deadline` (**62**). Contiguous `events.json` indexes — whichever
 Base merges second rebases **63 → 64**. Fork tip still uses
 `ot_lfo_pmtr_dest` **31** / `ev_audio_step` **32**; do not confuse fork
-indexes with upstream drafts.
+indexes with upstream drafts. Rechecked tip-only
+[MOP-358](#spos-tip-only-publishability-after-mop357-mop-358) — clash
+**stands**; do not renumber while both open.
 
 Project store (hand Jon):
 
@@ -5396,7 +5421,8 @@ Project store (hand Jon):
 
 Repo mirrors:
 [`upstream-pr-body-paste-pack-mop276-2026-11-26.md`](../sdk/octabam/modules/tempo-lfo/evidence/upstream-pr-body-paste-pack-mop276-2026-11-26.md),
-[`upstream-index63-rebase-mop277-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-rebase-mop277-2026-11-26.md).
+[`upstream-index63-rebase-mop277-2026-11-26.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-rebase-mop277-2026-11-26.md),
+[`upstream-index63-hygiene-mop358-2026-11-27.md`](../sdk/octabam/modules/seq-pos/evidence/upstream-index63-hygiene-mop358-2026-11-27.md).
 
 ### SPOS dens A/B fixture tip (MOP-270)
 
