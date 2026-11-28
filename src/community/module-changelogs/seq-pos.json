@@ -3,6 +3,7 @@
     "version": "0.1.0-experimental",
     "date": "2026-11-25",
     "changes": [
+      "Docs/evidence note (MOP-895–899 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop895 Open reverseish (hu24); mop896–899 Open no-move (hu1 flat, dial39 after MIDI→audio T1 fix); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-891–894 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop891/892 PASS (hu21/21), mop893/894 Open reverseish (hu18/20); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-887–890 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop887/889 PASS (hu23/20), mop888/890 Open reverseish (hu18/21); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",
       "Docs/evidence note (MOP-883–886 batch): Keep-safe Undo non-dens latch + dial-39 rising — mop883/885 PASS (hu18/21), mop884/886 Open reverseish (hu21/20); latch PASS each; dens parked; Undo []; no Accept / Proven invent.",

@@ -175,3 +175,7 @@ To compare a Part's working and saved copies: `mem:` both addresses with length 
   Recording costs the ColdFire about 15 CPU points while it runs (20 October 2026, base `908f0107`: playing 61-64 %,
   recording 77-78 %), so read CPU without it. A dropout shows as a run of exact zeros or a block of 16-64 samples
   played twice inside sound; the `gap` step (longest time between frames, normally 380-420 us) is the DSP-side check.
+
+## MIDI mode vs audio LFO SETUP (dig trap)
+
+After MT or other MIDI-page work, the unit can remain in **MIDI sequencer edit**. `FUNC+LFO` then opens **MIDI LFO SETUP** (CTL/CC destinations) and LFO DEST `dial-max` stays **0**, so SPOS dial-39 latch/rising digs fail the fixture gate. Exit MIDI (`MIDI` key toggle), select audio **T1**, then open audio **LFO SETUP**. Dig scripts should `ensureAudioT1` before dial-max and flip once if `dial-max` is still low (`MIDI` is a toggle). Observed 28 Nov 2026 on tip twin `cdfb0c2755afedfd…` after MT pause (MOP-896).
