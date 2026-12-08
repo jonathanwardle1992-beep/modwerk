@@ -1,6 +1,6 @@
-"""Timestrx's cycle scheduler, as a reference model for the ColdFire render wrapper.
+"""Mashup's cycle scheduler, as a reference model for the ColdFire render wrapper.
 
-Timestrx (working title) builds on AMIGA's cyclic stretch (Jannik Aßfalg, MIT):
+Mashup (working title) builds on AMIGA's cyclic stretch (Jannik Aßfalg, MIT):
 the track's Flex sample plays through stock's own FLEX reader, a second
 position, the *place*, moves at SPD's speed, and once a GRN cycle the reader
 restarts at the place, so pitch and length come apart. AMIGA's word-length,

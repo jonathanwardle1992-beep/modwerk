@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Timestrx's host test: no firmware, no unit, no emulator. The cycle scheduler in timestrx_model.py
+"""Mashup's host test: no firmware, no unit, no emulator. The cycle scheduler in mashup_model.py
 against the developer's plan: SPD 64 at pitch 0 restarts nothing, SPD sets the speed whatever the pitch,
 retrig repeats are identical when ANCHORED and move on when ROLLING, RTIM clamps the cycle, the fade is
 bounded, and ZERO splices on zero crossings with a bounded scan.
 
-    python3 -B test_timestrx.py
+    python3 -B test_mashup.py
 """
 import math
 import pathlib
@@ -13,7 +13,7 @@ import unittest
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import timestrx_model as T  # noqa: E402
+import mashup_model as T  # noqa: E402
 
 FS = T.SAMPLE_RATE
 # An odd length, so no point falls on a whole number of 16-sample calls (docs/module-guides/playback.md).

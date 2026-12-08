@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 2,
+  "id": "mashup",
+  "key": "MASHUP",
+  "name": "MASHUP",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep",
+      "repeat98"
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "Cyclic stretch",
+    "family": "Sample track machine",
+    "summary": "Cyclic time-stretch on a Flex sample, built on AMIGA's stretch, with LEN, retrigs, speed and cycle all lockable on SRC for live mashing.",
+    "overview": "MASHUP plays the track's Flex sample through stock's reader and restarts it once a cycle where the note should be, so PTCH changes the pitch and SPD the length. The SRC page holds what you play live: PTCH, LEN, RTRG, RTIM, SPD and GRN, all with locks, LFOs and scenes.",
+    "highlights": [
+      "SPD sets the speed through the sample at any pitch, per step.",
+      "GRN sets the cycle from 2 ms to 94 ms, per step.",
+      "LEN, RTRG and RTIM sit beside them on SRC, ready for locks."
+    ],
+    "usage": [
+      "Choose MASHUP in the track's machine list, then pick a Flex sample.",
+      "SRC: PTCH, LEN, RTRG, RTIM, SPD, GRN. SRC SETUP: LOOP, SLIC, STRT, RATE, STR, RPT."
+    ]
+  },
+  "controls": [
+    {
+      "name": "SPD",
+      "default": 64,
+      "count": 128,
+      "labels": null,
+      "doc": "How fast the note moves through the sample, whatever the pitch: 64 its own speed, 32 half, 0 holds. SRC knob E; locks, LFOs and scenes."
+    },
+    {
+      "name": "GRN",
+      "default": 64,
+      "count": 128,
+      "labels": null,
+      "doc": "The cycle, 96 + GRN^2/4 samples: 2 ms to 94 ms. SRC knob F; locks, LFOs and scenes."
+    },
+    {
+      "name": "STR",
+      "default": 3,
+      "count": 6,
+      "labels": [
+        "OFF",
+        "ON",
+        "PCH",
+        "SYNC",
+        "HARD",
+        "ZERO"
+      ],
+      "doc": "OFF, ON, PCH and SYNC as on AMIGA (ON, PCH and SYNC splice with a crossfade of at most 96 frames); HARD splices with no fade; ZERO with no fade on the nearest rising zero crossing. SRC SETUP knob E."
+    },
+    {
+      "name": "RPT",
+      "default": 0,
+      "count": 2,
+      "labels": [
+        "ANCH",
+        "ROLL"
+      ],
+      "doc": "ANCH or ROLL: retrig repeats start the stretch from the trig's start or from where it has got to. SRC SETUP knob F."
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "location": "Track machine",
+    "conflicts": [],
+    "uiClaims": [],
+    "limitations": [
+      "Private prototype: built and host-tested, not yet run on a unit or in the emulator.",
+      "USB only, on a base with the machine table, START dispatch and NATIVE_FLEX.",
+      "Today's base clears a NATIVE_FLEX track's retrig count before every render, so stock RTRG does nothing on a MASHUP track until the base keeps it.",
+      "STRT and RATE are on SRC SETUP: one value a Part, without per-step locks, LFOs or scenes.",
+      "RATE backwards may crawl: stock reads RATE between the machine's calls too, and there it finds RTIM (seen on AMIGA, MKII, November 2026).",
+      "Stock's own length mode, time-stretch (TSTR) and TSNS have no knob: the track always plays with LEN as TIME and TSTR off.",
+      "It takes the eighth and last place in the base's ot_machines table as of December 2026.",
+      "ZERO on a long unsliced sample lands within a STRT step of the crossing (9 frames on a 4-second sample), not on it."
+    ],
+    "effectId": null
+  },
+  "resources": {
+    "recorded": "Not measured",
+    "storage": {
+      "label": "Storage",
+      "display": "Not measured",
+      "value": null,
+      "unit": "unknown",
+      "method": "unmeasured",
+      "conditions": "No measurements exist yet. Add exact conditions and source evidence when available.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "CPU / DSP load",
+      "display": "Not measured",
+      "value": null,
+      "unit": "unknown",
+      "method": "unmeasured",
+      "conditions": "No measurements exist yet. Add exact conditions and source evidence when available.",
+      "source": "TESTING.md"
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Host gate only: verify.py runs the engine in mashup.c (26 checks: cycle, stretch, retrig, crossfade, ZERO) and the cycle scheduler model (10 tests). Nothing has run on a unit or in the emulator.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "b8deefc88b2c3e5f3c6158e364eb741df1924e1d",
+    "gates": [
+      "Worst-case cycles under parameter modulation and maximum load",
+      "Exact memory region and maximum-instance totals",
+      "Owner-reviewed real-hardware evidence with actual coverage and limitations"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "Adapted from AMIGA by Jannik Aßfalg (MIT): its copyright and permission notice are kept in LICENSE and mashup.c. MASHUP's changes are the author's own, under MIT. No Elektron firmware, extracted routines or tables."
+  },
+  "media": [],
+  "access": {
+    "location": "The track's machine list (double-tap TRACK, or SRC SETUP)",
+    "steps": [
+      "Choose MASHUP in the track's machine list and press YES, then double-tap again and pick a Flex sample.",
+      "On SRC: PTCH (A), LEN (B), RTRG (C), RTIM (D), SPD (E), GRN (F); lock any of them per step.",
+      "On SRC SETUP: LOOP (A), SLIC (B), STRT (C), RATE (D), STR (E), RPT (F)."
+    ],
+    "screenshots": []
+  }
+}

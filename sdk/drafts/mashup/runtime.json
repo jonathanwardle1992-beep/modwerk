@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "contribute": [
+    {"to": "ot_machines", "order": 72, "data": "mashup_machine"},
+    {"to": "ot_machine_starts", "order": 72, "data": "mashup_machine_start"}
+  ]
+}

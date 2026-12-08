@@ -1,14 +1,16 @@
 /* SPDX-License-Identifier: MIT
  * Copyright (C) 2026 Jannik Aßfalg (AMIGA, sdk/octatrack/modules/amiga/amiga.c: the stretch, the crossfade, the
  *   declick, the START and render glue, the page and the pool glue this file is adapted from)
- * Copyright (C) 2026 jonathanwardle1992-beep (Timestrx's changes)
+ * Copyright (C) 2026 jonathanwardle1992-beep (Mashup's changes)
  *
- * TIMESTRX (working title): a track machine for cyclic time-stretch, built on AMIGA's. Stock's FLEX reader plays
- * the track's Flex sample (PTCH, STRT, LEN, RATE, RTRG, RTIM, slices, loops as stock), and every cycle (GRN) the
- * reader restarts where the sample would be at speed SPD, whatever PTCH is, so pitch and time come apart. What
- * changes from AMIGA: no lo-fi stage (SRR, BITS and LED are gone); SRC E and F stay stock's RTRG and RTIM; SPD and
- * GRN move to SRC SETUP D and F, STR to E with two more splices (HARD, ZERO), and RPT on C says where a retrig
- * repeat starts the stretch; the crossfade after a restart is at most TSX_XFADE frames, not half a cycle.
+ * MASHUP: a track machine for cyclic time-stretch, built on AMIGA's. Stock's FLEX reader plays the track's Flex
+ * sample (PTCH, STRT, LEN, RATE, RTRG, RTIM, slices, loops as stock), and every cycle (GRN) the reader restarts where
+ * the sample would be at speed SPD, whatever PTCH is, so pitch and time come apart. What changes from AMIGA: no lo-fi
+ * stage (SRR, BITS and LED are gone); the knobs that play live sit on SRC, where they take locks, LFOs and scenes:
+ * PTCH, LEN, RTRG, RTIM, SPD, GRN. STRT and RATE move to SRC SETUP C and D (one value a Part), beside stock's LOOP and
+ * SLIC; STR on E gains two splices (HARD, ZERO) and RPT on F says where a retrig repeat starts the stretch. Stock's
+ * length mode is shown as TIME, so SRC LEN shortens the note. The crossfade after a restart is at most MSH_XFADE
+ * frames, not half a cycle.
  *
  * Retrigs: stock repeats a FLEX note inside its own render, not through START, so the wrapper sees a repeat as the
  * reader jumping back on a forward, unlooped note. A base that clears a NATIVE_FLEX track's retrig count before every
@@ -17,11 +19,11 @@
  * Stock must never read ours as its own: START and render show stock a plain FLEX for the call and put the bytes
  * back (the base's NATIVE_FLEX contract, sdk/machines/octatrack/HOOKS.md ot_machines / ot_machine_starts). No stock
  * code is patched and no stock bytes are stored: the page is cloned from stock's FLEX page at run time.
- * generate.py compiles this into timestrx_core.s; verify.py runs the engine on the host. */
+ * generate.py compiles this into mashup_core.s; verify.py runs the engine on the host. */
 #include <stdint.h>
 
 typedef struct {
-    uint32_t rest;          /* 1: the note plays at its own speed and pitch, in step, nothing fading (tsx_rest takes the call); 2: it is not stretched */
+    uint32_t rest;          /* 1: the note plays at its own speed and pitch, in step, nothing fading (msh_rest takes the call); 2: it is not stretched */
     uint32_t left;          /* output samples until a note at rest reaches its end */
     uint32_t rem;           /* the place's remainder below a Q6 frame while RATE slows the note */
     uint32_t back;          /* the reader runs backwards: every frame here is counted from the note's end */
@@ -32,7 +34,7 @@ typedef struct {
     uint32_t first, length; /* the note's start within the sample, and the sample's length, in frames */
     uint32_t sample, flags; /* the trig's START arguments, for the restarts */
     uint32_t origin, end;   /* the note's first and last frame as stock counts them */
-    int32_t last[2], off[2]; /* the last frame read, and the step a restart left (>> 9), which runs out over TSX_FADE frames */
+    int32_t last[2], off[2]; /* the last frame read, and the step a restart left (>> 9), which runs out over MSH_FADE frames */
     uint32_t fade, jump;
     uint32_t tail, down, xk, xlen, xstep, xnext; /* the crossfade after a restart: the last grain goes on from `tail` */
     uintptr_t page;         /* the sample page read last: its address, first frame and frames */
@@ -41,13 +43,13 @@ typedef struct {
     uint32_t repeat;        /* output samples between the last two retrig repeats (0: none yet): a longer cycle is clamped to it */
     uint32_t heard;         /* output samples since the trig or the last repeat */
     uint32_t reader;        /* stock's reader before this render call, to see a repeat by */
-} TsxVoice;
+} MshVoice;
 #define KEEP (-1)
 #define OVER (-2)
 #define NONE 0xffffffffu
-#define TSX_FADE 32u   /* the declick: the step a restart leaves runs out over this many frames */
-#define TSX_XFADE 96u  /* the crossfade's longest: about 2 ms */
-#define TSX_ZERO 32u   /* ZERO looks at most this many frames either side */
+#define MSH_FADE 32u   /* the declick: the step a restart leaves runs out over this many frames */
+#define MSH_XFADE 96u  /* the crossfade's longest: about 2 ms */
+#define MSH_ZERO 32u   /* ZERO looks at most this many frames either side */
 #define TOLERANCE 16
 
 /* STR: how the stretch runs and how it splices. */
@@ -65,9 +67,9 @@ typedef struct {
     uintptr_t (*locate)(const void *ctx, uint32_t frame, uint32_t *first, uint32_t *count);
     const void *ctx;
     uint32_t frames, bytes, channels;
-} TsxSample;
+} MshSample;
 
-#ifdef TSX_HOST
+#ifdef MSH_HOST
 static inline int16_t top(const int32_t *a) { return (int16_t)(*a >> 16); }
 #else
 typedef int16_t __attribute__((may_alias)) Top;
@@ -75,7 +77,7 @@ static inline int16_t top(const int32_t *a) { return *(const Top *)a; }
 #endif
 
 /* Frame `frame` of the sample, top 16 bits a channel; silence outside it. */
-static inline void sample_frame(TsxVoice *v, const TsxSample *s, uint32_t frame, int32_t *o)
+static inline void sample_frame(MshVoice *v, const MshSample *s, uint32_t frame, int32_t *o)
 {
     o[0] = o[1] = 0;
     if (frame >= s->frames) return;
@@ -91,7 +93,7 @@ static inline void sample_frame(TsxVoice *v, const TsxSample *s, uint32_t frame,
 }
 
 /* After a restart, the last grain's continuation under the new one, fading out over xlen frames. */
-void tsx_cross(TsxVoice *v, int32_t *a, unsigned n, const TsxSample *s)
+void msh_cross(MshVoice *v, int32_t *a, unsigned n, const MshSample *s)
 {
     uint32_t k = v->xk, len = v->xlen, step = v->xstep, w = k * step, frame = v->tail, dir = v->down ? 0xffffffffu : 1u;
     if (k >= len) { v->xlen = 0; return; }
@@ -108,32 +110,32 @@ void tsx_cross(TsxVoice *v, int32_t *a, unsigned n, const TsxSample *s)
 
 /* The reader was restarted at `frame` of the note. `tail`: the sample frame the last grain would have read next,
  * NONE when the sample cannot be read; `down`: it read downwards. `str` picks the splice: ON, PCH and SYNC cross over
- * at most TSX_XFADE frames (half the last cycle's frames when that is shorter); HARD and ZERO splice with no fade. */
-void tsx_seek(TsxVoice *v, uint32_t frame, uint32_t tail, unsigned down, unsigned str)
+ * at most MSH_XFADE frames (half the last cycle's frames when that is shorter); HARD and ZERO splice with no fade. */
+void msh_seek(MshVoice *v, uint32_t frame, uint32_t tail, unsigned down, unsigned str)
 {
     v->grain = frame; v->played = 0;
     if (str == STR_HARD || str == STR_ZERO) { v->jump = 0; v->fade = 0; v->xlen = 0; return; }
     if (tail == NONE || v->xlen) v->jump = 1;
     v->xlen = 0;
     if (tail == NONE) return;
-    uint32_t len = v->xnext < 16u ? 16u : v->xnext > TSX_XFADE ? TSX_XFADE : v->xnext;
+    uint32_t len = v->xnext < 16u ? 16u : v->xnext > MSH_XFADE ? MSH_XFADE : v->xnext;
     v->tail = tail; v->down = down != 0; v->xk = 0; v->xlen = len; v->xstep = 0x7fff0000u / len; v->pcount = 0;
 }
 
-static __attribute__((noinline)) void declick_fade(TsxVoice *v, int32_t *a, unsigned n)
+static __attribute__((noinline)) void declick_fade(MshVoice *v, int32_t *a, unsigned n)
 {
     if (v->jump) {
-        v->jump = 0; v->fade = TSX_FADE;
+        v->jump = 0; v->fade = MSH_FADE;
         v->off[0] = (v->last[0] >> 9) - (a[0] >> 9); v->off[1] = (v->last[1] >> 9) - (a[1] >> 9);
     }
-    if (v->fade > TSX_FADE) v->fade = 0;
+    if (v->fade > MSH_FADE) v->fade = 0;
     for (unsigned i = 0; i < n && v->fade; ++i, --v->fade)
         for (unsigned c = 0; c < 2; ++c) {
-            int32_t s = (a[2 * i + c] >> 2) + v->off[c] * (int32_t)(v->fade * 128u / TSX_FADE);
+            int32_t s = (a[2 * i + c] >> 2) + v->off[c] * (int32_t)(v->fade * 128u / MSH_FADE);
             a[2 * i + c] = (s > 0x1fffffff ? 0x1fffffff : s < -0x20000000 ? -0x20000000 : s) * 4;
         }
 }
-void tsx_declick(TsxVoice *v, int32_t *a, unsigned n)
+void msh_declick(MshVoice *v, int32_t *a, unsigned n)
 {
     if (!n) return;
     if (v->jump || v->fade) declick_fade(v, a, n);
@@ -141,9 +143,9 @@ void tsx_declick(TsxVoice *v, int32_t *a, unsigned n)
 }
 
 /* ZERO: the frame nearest `frame` within `window` where the sample's left channel crosses zero going up. */
-uint32_t tsx_zero(TsxVoice *v, const TsxSample *s, uint32_t frame, uint32_t window)
+uint32_t msh_zero(MshVoice *v, const MshSample *s, uint32_t frame, uint32_t window)
 {
-    if (window > TSX_ZERO) window = TSX_ZERO;
+    if (window > MSH_ZERO) window = MSH_ZERO;
     if (frame <= window || frame + window >= s->frames) return frame;
     uint32_t best = frame, dist = window + 1u;
     int32_t prev[2], cur[2];
@@ -161,7 +163,7 @@ uint32_t tsx_zero(TsxVoice *v, const TsxSample *s, uint32_t frame, uint32_t wind
 }
 
 /* A new note of `window` frames: a trig, not a repeat. */
-void tsx_note(TsxVoice *v, uint32_t window)
+void msh_note(MshVoice *v, uint32_t window)
 {
     v->rest = v->left = v->rem = v->back = 0;
     v->pos = v->grain = v->played = v->since = v->got = v->fade = v->jump = v->xlen = v->xnext = v->pcount = 0;
@@ -170,7 +172,7 @@ void tsx_note(TsxVoice *v, uint32_t window)
 }
 
 /* The cycle in output samples: GRN's (96 + GRN^2/4, AMIGA's scale), clamped to the time between retrig repeats. */
-uint32_t tsx_cycle(const TsxVoice *v, unsigned grn)
+uint32_t msh_cycle(const MshVoice *v, unsigned grn)
 {
     if (grn > 127) grn = 127;
     uint32_t cycle = 96u + grn * grn / 4u;
@@ -179,7 +181,7 @@ uint32_t tsx_cycle(const TsxVoice *v, unsigned grn)
 
 /* Stock repeated the note (a retrig): the stretch starts again. ANCH from the note's start, so every repeat is the
  * same; ROLL from where the stretch had got to. Returns the frame of the note to restart the reader at. */
-int32_t tsx_retrig(TsxVoice *v, unsigned rpt)
+int32_t msh_retrig(MshVoice *v, unsigned rpt)
 {
     if (!v->window) return KEEP;
     v->repeat = v->heard; v->heard = 0;
@@ -189,7 +191,7 @@ int32_t tsx_retrig(TsxVoice *v, unsigned rpt)
     return at < v->window ? (int32_t)at : KEEP;
 }
 
-int tsx_face(TsxVoice *v, int back, unsigned loop)
+int msh_face(MshVoice *v, int back, unsigned loop)
 {
     if (!v->window || (v->back != 0u) == (back != 0)) return 0;
     uint32_t reader = v->grain + v->played;
@@ -201,7 +203,7 @@ int tsx_face(TsxVoice *v, int back, unsigned loop)
     return 1;
 }
 
-static int32_t stretch_step(TsxVoice *v, unsigned out, unsigned src, uint32_t advance, uint32_t cycle, unsigned loop)
+static int32_t stretch_step(MshVoice *v, unsigned out, unsigned src, uint32_t advance, uint32_t cycle, unsigned loop)
 {
     if (!v->window) return KEEP;
     v->pos += advance; v->played += src; v->since += out; v->got += src;
@@ -221,11 +223,11 @@ static int32_t stretch_step(TsxVoice *v, unsigned out, unsigned src, uint32_t ad
     return (int32_t)at;
 }
 
-int32_t tsx_stretch(TsxVoice *v, unsigned out, unsigned src, unsigned spd, unsigned grn, unsigned loop)
+int32_t msh_stretch(MshVoice *v, unsigned out, unsigned src, unsigned spd, unsigned grn, unsigned loop)
 {
     if (spd > 127) spd = 127;
     v->heard += out;
-    int32_t at = stretch_step(v, out, src, spd * out, tsx_cycle(v, grn), loop);
+    int32_t at = stretch_step(v, out, src, spd * out, msh_cycle(v, grn), loop);
     v->rest = 0;
     if (!v->window) { v->rest = 2; return at; }
     if (at != KEEP || spd != 64u || v->xlen || v->jump || v->fade || v->got != v->since || (v->pos & 63u)) return at;
@@ -234,7 +236,7 @@ int32_t tsx_stretch(TsxVoice *v, unsigned out, unsigned src, unsigned spd, unsig
         v->rest = 1, v->left = v->window - place;
     return at;
 }
-int32_t tsx_stretch_rate(TsxVoice *v, unsigned out, unsigned src, unsigned spd, unsigned grn, unsigned loop, uint32_t rate, uint32_t full, int level)
+int32_t msh_stretch_rate(MshVoice *v, unsigned out, unsigned src, unsigned spd, unsigned grn, unsigned loop, uint32_t rate, uint32_t full, int level)
 {
     if (spd > 127) spd = 127;
     if (!full) full = 1;
@@ -245,24 +247,24 @@ int32_t tsx_stretch_rate(TsxVoice *v, unsigned out, unsigned src, unsigned spd, 
     }
     v->rest = 0;
     v->heard += out;
-    return stretch_step(v, out, src, advance, tsx_cycle(v, grn), loop);
+    return stretch_step(v, out, src, advance, msh_cycle(v, grn), loop);
 }
-int tsx_rest(TsxVoice *v, unsigned out, unsigned src, unsigned spd)
+int msh_rest(MshVoice *v, unsigned out, unsigned src, unsigned spd)
 {
     if (v->rest == 2u) return 2;
     if (v->rest && spd == 64u && src == out && out < v->left) return 1;
     v->rest = 0;
     return 0;
 }
-void tsx_pass(TsxVoice *v, unsigned out, unsigned grn)
+void msh_pass(MshVoice *v, unsigned out, unsigned grn)
 {
-    uint32_t cycle = tsx_cycle(v, grn);
+    uint32_t cycle = msh_cycle(v, grn);
     v->pos += 64u * out; v->played += out; v->since += out; v->got += out; v->left -= out; v->heard += out;
     if (v->since >= cycle) v->since = v->got = 0;
 }
 
 /* STR's PCH: the stretch as a pitch shift (AMIGA's). */
-int tsx_shift(unsigned percent)
+int msh_shift(unsigned percent)
 {
     static const uint8_t semitone[13] = {100, 106, 112, 119, 126, 133, 141, 150, 159, 168, 178, 189, 200};
     int down = percent < 100u;
@@ -275,15 +277,15 @@ int tsx_shift(unsigned percent)
     return (int)(k * 1280u + (percent - semitone[k]) * 1280u / (semitone[k + 1] - semitone[k])) - (down ? 15360 : 0);
 }
 
-uint32_t tsx_strt(uint32_t at, uint32_t length)
+uint32_t msh_strt(uint32_t at, uint32_t length)
 {
     while (length >> 16) length >>= 1, at >>= 1;
     uint32_t f = length ? (at << 15) / length : 0;
     return f > 0x7fffu ? 0x7fffu : f;
 }
-uint32_t tsx_frame(uint32_t strt, uint32_t length) { return (length >> 15) * strt + (((length & 32767u) * strt) >> 15); }
+uint32_t msh_frame(uint32_t strt, uint32_t length) { return (length >> 15) * strt + (((length & 32767u) * strt) >> 15); }
 
-#ifndef TSX_HOST
+#ifndef MSH_HOST
 #include "modwerk_events.h"
 #include "modwerk_page.h"
 
@@ -298,12 +300,12 @@ uint32_t tsx_frame(uint32_t strt, uint32_t length) { return (length >> 15) * str
 #define VOICE 0x800049d8u      /* stock's voice records, 168 bytes a track: +0 sounding, +8 its sample's record, +40/+44 the note's first and last frame, +68 the reader */
 #define FLEX_SETUP 0x400d320cu /* stock's FLEX defaults, 12 bytes */
 
-static TsxVoice voices[8];
+static MshVoice voices[8];
 
 /* The track's Flex sample in stock's sample memory, for the crossfade and ZERO (AMIGA's, after FRACT's Flex adapter, ex1010, MIT). */
 typedef struct { uint32_t slot, perpage; } Pages;
 static Pages pages[8];
-static TsxSample samples[8];
+static MshSample samples[8];
 static uintptr_t flex_page(const void *ctx, uint32_t frame, uint32_t *first, uint32_t *count)
 {
     const Pages *p = ctx;
@@ -328,7 +330,7 @@ static int flex_sample(unsigned track, uintptr_t voice)
     uintptr_t at = 0x46c922c4u + m;
     uint32_t mode = U32(at), frames = U32(at + 16u), id = U32(at + 20u);
     if (mode > 3u || U32(at + 8u) || frames - 1u >= 44860416u || !id || id != U32(0x46c920a4u + 4u * slot)) return 0;
-    TsxSample *s = &samples[track];
+    MshSample *s = &samples[track];
     s->bytes = mode < 2u ? 3u : 2u; s->channels = (mode & 1u) + 1u; s->frames = frames; s->locate = flex_page; s->ctx = &pages[track];
     pages[track].slot = slot; pages[track].perpage = 6144u / (s->bytes * s->channels);
     return 1;
@@ -340,28 +342,39 @@ static uintptr_t lane(unsigned track)
     return track < 8 && (fp == at || fp == at + 384u) ? fp : 0;
 }
 
-/* Our SETUP bytes (C to F: RPT, SPD, STR, GRN) taken out of the lane while stock reads a plain FLEX there: FLEX's own
- * SETUP defaults for LEN, RATE, TSTR and TSNS. SRC is stock's own, RTRG and RTIM included, and stays as it is. */
-typedef struct { uint16_t ptch, strt, rate; uint8_t rpt, spd, str, grn; } View;
+/* The lane as MASHUP lays it out (locks, LFOs and scenes applied), and as stock reads a plain FLEX there for START and
+ * render. SRC words (the value in the high byte): MASHUP's A PTCH, B LEN, C RTRG, D RTIM, E SPD, F GRN; stock's
+ * PTCH, STRT, LEN, RATE, RTRG, RTIM. SETUP bytes: A LOOP and B SLIC are stock's own and stay; MASHUP's C STRT, D RATE,
+ * E STR, F RPT; stock's LEN (length mode), RATE (mode), TSTR, TSNS. Between our calls stock finds our layout: its
+ * frame builder latches slot E (SPD) as RTRG at a trig, which the base clears; and Amiga saw a backward note crawl when
+ * RATE was shown to stock only during the calls (MKII, 11 November 2026), which RATE on SETUP risks here. */
+#define LEN_TIME 1u /* stock's length mode TIME: SRC LEN sets the note's length (assumed value; check on the unit) */
+typedef struct { uint16_t src[6]; uint8_t setup[4]; uint16_t ptch, strt, rate; uint8_t spd, grn, str, rpt; } View;
 static void view_open(uintptr_t fp, View *w)
 {
-    w->ptch = U16(fp); w->strt = U16(fp + 2u); w->rate = U16(fp + 6u);
-    w->rpt = U8(fp + 26u); w->spd = U8(fp + 27u); w->str = U8(fp + 28u); w->grn = U8(fp + 29u);
-    if (w->str >= STR_COUNT) w->str = STR_ON;
+    for (unsigned k = 0; k < 6; ++k) w->src[k] = U16(fp + 2u * k);
+    for (unsigned k = 0; k < 4; ++k) w->setup[k] = U8(fp + 26u + k);
+    w->ptch = w->src[0]; w->spd = (uint8_t)(w->src[4] >> 8); w->grn = (uint8_t)(w->src[5] >> 8);
+    w->strt = (uint16_t)(w->setup[0] << 8); w->rate = (uint16_t)(w->setup[1] << 8);
+    w->str = w->setup[2] < STR_COUNT ? w->setup[2] : STR_ON; w->rpt = w->setup[3];
+    if (w->spd > 127u) w->spd = 127u;
+    if (w->grn > 127u) w->grn = 127u;
+    unsigned ptch = w->ptch;
     if (w->str == STR_PCH) {
-        unsigned spd = w->spd;
-        int ptch = (int)w->ptch + tsx_shift(spd ? 6400u / spd : 0u);
-        U16(fp) = (uint16_t)(ptch < 0x0400 ? 0x0400 : ptch > 0x7c00 ? 0x7c00 : ptch);
+        int shifted = (int)ptch + msh_shift(w->spd ? 6400u / w->spd : 0u);
+        ptch = (unsigned)(shifted < 0x0400 ? 0x0400 : shifted > 0x7c00 ? 0x7c00 : shifted);
     }
-    U8(fp + 26u) = U8(FLEX_SETUP + 8u); U8(fp + 27u) = 0; U8(fp + 28u) = 0; U8(fp + 29u) = U8(FLEX_SETUP + 11u);
+    U16(fp) = (uint16_t)ptch; U16(fp + 2u) = w->strt; U16(fp + 4u) = w->src[1]; U16(fp + 6u) = w->rate;
+    U16(fp + 8u) = w->src[2]; U16(fp + 10u) = w->src[3];
+    U8(fp + 26u) = LEN_TIME; U8(fp + 27u) = 0; U8(fp + 28u) = 0; U8(fp + 29u) = U8(FLEX_SETUP + 11u); /* RATE by pitch, TSTR off, TSNS as FLEX starts */
 }
 static void view_close(uintptr_t fp, const View *w)
 {
-    U16(fp) = w->ptch; U16(fp + 2u) = w->strt;
-    U8(fp + 26u) = w->rpt; U8(fp + 27u) = w->spd; U8(fp + 28u) = w->str; U8(fp + 29u) = w->grn;
+    for (unsigned k = 0; k < 6; ++k) U16(fp + 2u * k) = w->src[k];
+    for (unsigned k = 0; k < 4; ++k) U8(fp + 26u + k) = w->setup[k];
 }
 
-int tsx_start(unsigned track, unsigned sample, unsigned flags)
+int msh_start(unsigned track, unsigned sample, unsigned flags)
 {
     uintptr_t fp = lane(track);
     if (!fp) return 0;
@@ -369,7 +382,7 @@ int tsx_start(unsigned track, unsigned sample, unsigned flags)
     view_open(fp, &w);
     int result = FLEX_START(track, sample, flags);
     view_close(fp, &w);
-    TsxVoice *v = &voices[track];
+    MshVoice *v = &voices[track];
     v->sample = sample; v->flags = flags;
     uintptr_t voice = VOICE + track * 168u, record = U32(voice + 8u);
     uint32_t window = 0, slice = 0;
@@ -384,7 +397,7 @@ int tsx_start(unsigned track, unsigned sample, unsigned flags)
             v->first = first - from; v->length = to - from; window = last - first;
         }
     }
-    tsx_note(v, window);
+    msh_note(v, window);
     v->slice = slice; v->strt = w.strt;
     v->origin = U32(voice + 40u); v->end = U32(voice + 44u);
     v->back = w.rate < 0x4000u;
@@ -406,14 +419,14 @@ static unsigned packet(unsigned track, uintptr_t fp, uintptr_t before, int32_t *
 }
 
 /* Restart the reader at frame `at` of the note, as stock's retrig restarts a note: AMIGA's three ways. */
-static void restart(unsigned track, uintptr_t fp, uintptr_t voice, TsxVoice *v, uint32_t at, int back, unsigned str, unsigned grn)
+static void restart(unsigned track, uintptr_t fp, uintptr_t voice, MshVoice *v, uint32_t at, int back, unsigned str, unsigned grn)
 {
     uint32_t window = v->window, rel = back ? window - at : at, place = v->origin + rel;
     uint32_t tail = NONE;
     int readable = flex_sample(track, voice);
     if (readable && str != STR_HARD && str != STR_ZERO) tail = U32(voice + 68u);
     if (readable && str == STR_ZERO && !back) { /* the nearest rising zero crossing, within a quarter of the cycle */
-        uint32_t near = tsx_zero(v, &samples[track], place, tsx_cycle(v, grn) / 4u);
+        uint32_t near = msh_zero(v, &samples[track], place, msh_cycle(v, grn) / 4u);
         if (near >= v->origin && near - v->origin < window) rel = near - v->origin, place = near;
     }
     uintptr_t record = U32(voice + 8u), slice = v->slice && record >> 20 == 0x100u ? record + 300u + 12u * v->slice : 0;
@@ -424,13 +437,13 @@ static void restart(unsigned track, uintptr_t fp, uintptr_t voice, TsxVoice *v, 
             FLEX_START(track, v->sample, v->flags);
             U32(slice) = start;
             uint32_t reader = U32(voice + 40u) - v->origin;
-            tsx_seek(v, reader < window ? reader : rel, tail, 0, str);
+            msh_seek(v, reader < window ? reader : rel, tail, 0, str);
         }
     } else if (!back && !v->slice) {
-        uint32_t strt = tsx_strt(v->first + rel, v->length), frame = tsx_frame(strt, v->length);
+        uint32_t strt = msh_strt(v->first + rel, v->length), frame = msh_frame(strt, v->length);
         U16(fp + 2u) = (uint16_t)strt;
         FLEX_START(track, v->sample, v->flags);
-        tsx_seek(v, frame > v->first ? frame - v->first : 0, tail, 0, str);
+        msh_seek(v, frame > v->first ? frame - v->first : 0, tail, 0, str);
     } else if (record >> 20 == 0x100u && (!slice || place > U32(slice) + 64u)) {
         uintptr_t ends = slice ? slice + 4u : record + 304u;
         uint32_t to = U32(ends);
@@ -441,17 +454,17 @@ static void restart(unsigned track, uintptr_t fp, uintptr_t voice, TsxVoice *v, 
         uint32_t reader = U32(voice + 68u);
         U32(voice + 44u) = v->end;
         if (reader < v->origin || reader > v->end) reader = place;
-        tsx_seek(v, window > reader - v->origin ? window - (reader - v->origin) : 0, tail, 1, str);
+        msh_seek(v, window > reader - v->origin ? window - (reader - v->origin) : 0, tail, 1, str);
     }
 }
 
 /* Frame interrupt, twice a frame for each owned track: at most 16 output frames a call. */
-int tsx_render(unsigned track, unsigned ping, unsigned start, unsigned end)
+int msh_render(unsigned track, unsigned ping, unsigned start, unsigned end)
 {
     uintptr_t fp = lane(track);
     if (!fp || start > end || end > 16) return 0;
     View w;
-    TsxVoice *v = &voices[track];
+    MshVoice *v = &voices[track];
     uintptr_t before = U32(CURSOR), voice = VOICE + track * 168u;
     view_open(fp, &w);
     uint32_t reader_was = U32(voice + 68u);
@@ -465,26 +478,26 @@ int tsx_render(unsigned track, unsigned ping, unsigned start, unsigned end)
         int stretch = str != STR_OFF, back = rate < 0x4000u;
         uint32_t record = U32(voice + 8u), tempo = U32(TEMPO24), bpm = str == STR_SYNC && record >> 20 == 0x100u ? U32(record + 0x114u) : 0;
         int sync = bpm - 720u <= 6480u && tempo - 720u <= 6480u && bpm != tempo, full = rate >= 0x7f00u && !sync;
-        if (stretch && tsx_face(v, back, loop) && back) U32(voice + 40u) = U32(voice + 48u) = v->origin;
+        if (stretch && msh_face(v, back, loop) && back) U32(voice + 40u) = U32(voice + 48u) = v->origin;
         /* A retrig repeat: stock restarted a forward, unlooped reader by itself, so it jumped back. */
         uint32_t reader_now = U32(voice + 68u);
         int repeated = stretch && v->window && !back && !loop && reader_was == v->reader && reader_now < reader_was;
         v->reader = reader_now;
-        int rest = !stretch || repeated ? 0 : full ? tsx_rest(v, out, sources, spd) : v->rest == 2u ? 2 : 0;
+        int rest = !stretch || repeated ? 0 : full ? msh_rest(v, out, sources, spd) : v->rest == 2u ? 2 : 0;
         if (pcm) {
-            if (v->xlen) tsx_cross(v, pcm, sources, &samples[track]);
-            if (!rest) tsx_declick(v, pcm, sources);
+            if (v->xlen) msh_cross(v, pcm, sources, &samples[track]);
+            if (!rest) msh_declick(v, pcm, sources);
         }
         if (repeated) {
-            int32_t at = tsx_retrig(v, w.rpt);
+            int32_t at = msh_retrig(v, w.rpt);
             if (at >= 0) restart(track, fp, voice, v, (uint32_t)at, 0, str, grn);
-        } else if (rest == 1) tsx_pass(v, out, grn);
+        } else if (rest == 1) msh_pass(v, out, grn);
         else if (stretch && !rest) {
             uint32_t whole = back ? 0x4000u : 0x3f00u, part = back ? 0x4000u - rate : rate - 0x4000u;
             if (part > whole) part = whole;
             if (sync) part = (part >> 6) * tempo, whole = (whole >> 6) * bpm;
-            int32_t at = full ? tsx_stretch(v, out, sources, spd, grn, loop) :
-                tsx_stretch_rate(v, out, sources, spd, grn, loop, part, whole, !sync && spd == 64u && U16(fp) == 0x4000u);
+            int32_t at = full ? msh_stretch(v, out, sources, spd, grn, loop) :
+                msh_stretch_rate(v, out, sources, spd, grn, loop, part, whole, !sync && spd == 64u && U16(fp) == 0x4000u);
             if (at == OVER) U8(voice) = 0;
             else if (at >= 0) restart(track, fp, voice, v, (uint32_t)at, back, str, grn);
         }
@@ -494,7 +507,8 @@ int tsx_render(unsigned track, unsigned ping, unsigned start, unsigned end)
     return result;
 }
 
-/* SRC SETUP C to F, and the words their values show as. SRC is stock FLEX's, RTRG and RTIM included. */
+/* The page: SRC A PTCH, B LEN, C RTRG, D RTIM (stock's own controls, moved), E SPD, F GRN; SRC SETUP A LOOP, B SLIC
+ * (stock's), C STRT, D RATE (stock's, moved), E STR, F RPT. */
 static void word(char *out, const char *text) { while ((*out++ = *text++)) {} }
 static void rpt_text(char *out, int value) { word(out, value <= 0 ? "ANCH" : "ROLL"); }
 static void str_text(char *out, int value)
@@ -505,58 +519,80 @@ static void str_text(char *out, int value)
 }
 #define KNOBS 4u
 static const struct { uint8_t slot, start, count; char name[6]; void (*text)(char *, int); } knobs[KNOBS] = {
-    {8, RPT_ANCH, 2, "RPT", rpt_text}, {9, 64, 128, "SPD", 0}, {10, STR_SYNC, STR_COUNT, "STR", str_text}, {11, 64, 128, "GRN", 0}};
+    {4, 64, 128, "SPD", 0}, {5, 64, 128, "GRN", 0}, {10, STR_SYNC, STR_COUNT, "STR", str_text}, {11, RPT_ANCH, 2, "RPT", rpt_text}};
+/* Stock's controls in their new places: {MASHUP's slot, stock FLEX's slot}. */
+#define MOVED 5u
+static const uint8_t moved[MOVED][2] = {{1, 2}, {2, 4}, {3, 5}, {8, 1}, {9, 3}};
+#define STOCK_PAGE 0x400d3176u
+/* One slot of stock's FLEX page into another slot of ours: name, default, minimum, count, formatter and widget (the
+ * descriptor's tables, P = desc + 0x38: names P+0x16, defaults P+0x5e, minimums P+0x6a, counts P+0x9a, formatters
+ * P+0xca, widgets P+0xfa; synth's README); the edit handler is stock's bounded editor, as modwerk_page_control sets. */
+static void move_slot(uint8_t *desc, unsigned to, unsigned from)
+{
+    for (unsigned i = 0; i < 6u; ++i) desc[0x4eu + 6u * to + i] = U8(STOCK_PAGE + 0x4eu + 6u * from + i);
+    desc[0x96u + to] = U8(STOCK_PAGE + 0x96u + from);
+    for (unsigned table = 0xa2u; table <= 0x132u; table += 0x30u)
+        for (unsigned i = 0; i < 4u; ++i) desc[table + 4u * to + i] = U8(STOCK_PAGE + table + 4u * from + i);
+    for (unsigned i = 0; i < 4u; ++i) desc[0x162u + 4u * to + i] = 0;
+}
 static uint8_t defaults[12];
 static uint8_t page[0x1ca] __attribute__((aligned(4)));
 static uint32_t page_built;
-#define BUILT 0x54535258u
+#define BUILT 0x4d415348u
 
-static uint32_t tsx_page(const volatile uint8_t *slot)
+static uint32_t msh_page(const volatile uint8_t *slot)
 {
     (void)slot;
     if (page_built != BUILT) {
-        static const char title[5] = "TSRX", kind[13] = "CYC STRETCH";
-        for (unsigned i = 0; i < sizeof page; ++i) page[i] = U8(0x400d3176u + i);
+        static const char title[5] = "MASH", kind[13] = "CYC STRETCH";
+        for (unsigned i = 0; i < sizeof page; ++i) page[i] = U8(STOCK_PAGE + i);
         for (unsigned i = 0; i < 5; ++i) page[0x3c + i] = (uint8_t)title[i];
         for (unsigned i = 0; i < 13; ++i) page[0x41 + i] = (uint8_t)kind[i];
+        for (unsigned k = 0; k < MOVED; ++k) move_slot(page, moved[k][0], moved[k][1]);
         for (unsigned k = 0; k < KNOBS; ++k)
             modwerk_page_control(page, knobs[k].slot, knobs[k].name, knobs[k].start, knobs[k].count, knobs[k].text);
+        /* The drawing nibbles (P+0x18e: slots 0-7, slot 0 lowest; P+0x18a: slots 8-11): 1 draws a knob, 3 draws it
+         * joined to its left neighbour, as stock joins STRT to LEN and RTRG to RTIM. Here only RTIM (D) joins RTRG (C);
+         * STRT and RATE on SETUP C and D draw as plain knobs. */
+        page[0x38 + 0x18e + 1] = 0x11; page[0x38 + 0x18e + 2] = 0x31; page[0x38 + 0x18e + 3] = 0x11;
+        page[0x38 + 0x18a + 3] = 0x11;
         page_built = BUILT;
     }
     return (uint32_t)(uintptr_t)(page + 0x38);
 }
-static uint32_t tsx_setup_page(uint32_t stock) { (void)stock; return tsx_page(0); }
-static unsigned tsx_admit(const volatile uint8_t *part, unsigned track)
+static uint32_t msh_setup_page(uint32_t stock) { (void)stock; return msh_page(0); }
+static unsigned msh_admit(const volatile uint8_t *part, unsigned track)
 {
     (void)part; (void)track;
     for (unsigned k = 0; k < 12; ++k) defaults[k] = U8(FLEX_SETUP + k);
+    for (unsigned k = 0; k < MOVED; ++k) defaults[moved[k][0]] = U8(FLEX_SETUP + moved[k][1]);
     for (unsigned k = 0; k < KNOBS; ++k) defaults[knobs[k].slot] = knobs[k].start;
     return 1;
 }
 
-/* The sample pool: stock's own Flex slot list, opened on a TIMESTRX track (AMIGA's glue, after FRACT's sample_pool.h
+/* The sample pool: stock's own Flex slot list, opened on a MASHUP track (AMIGA's glue, after FRACT's sample_pool.h
  * and POLY8's browser convention, MIT, ex1010, Sam Banks / repeat98). */
 #define BANK 0x46c82456u
 #define POOL_WINDOW 0x460e70e0u
 static uint32_t pool_bank, publish_bank;
 static uint8_t pool_part, pool_track, pool_direct, publish_part, publish_tracks;
 
-__asm__(".text\n\t.even\ntsx_stock_pool:\n\tmove.l %a2,-(%sp)\n\ttst.l 0x460e70e0\n\tjmp 0x400791ec\n");
-extern void tsx_stock_pool(void);
+__asm__(".text\n\t.even\nmsh_stock_pool:\n\tmove.l %a2,-(%sp)\n\ttst.l 0x460e70e0\n\tjmp 0x400791ec\n");
+extern void msh_stock_pool(void);
 
 static int bank_ok(void) { uint32_t b = U32(BANK); return b >= 0x40000000u && b < 0x47f00000u; }
 static volatile uint8_t *part_at(unsigned i) { return (volatile uint8_t *)(uintptr_t)(U32(BANK) + 0x8ed80u + i * 6322u); }
 static int ours(const volatile uint8_t *p, unsigned t)
 {
     const volatile uint8_t *s = p + 60u + 30u * t;
-    return t < 8 && p[0x22u + t] == 1 && s[0] == 'T' && s[1] == 'X' && s[2] == 1;
+    return t < 8 && p[0x22u + t] == 1 && s[0] == 'M' && s[1] == 'U' && s[2] == 1;
 }
 static int pool_ours(void)
 {
     return pool_direct && bank_ok() && U32(BANK) == pool_bank && (U8(0x100b14cfu) & 3u) == pool_part &&
         U8(0x100b14ccu) == pool_track && !U8(0x80000015u) && ours(part_at(pool_part), pool_track);
 }
-static unsigned tsx_chooser(unsigned type, const volatile uint8_t *slot)
+static unsigned msh_chooser(unsigned type, const volatile uint8_t *slot)
 {
     return pool_ours() && slot == part_at(pool_part) + 0x22u + pool_track ? type : 5;
 }
@@ -567,7 +603,7 @@ static void put12(volatile uint8_t *part, volatile uint8_t *mirror, unsigned t, 
         part[at] = mirror[at] = from[k];
     }
 }
-static unsigned tsx_assign(volatile uint8_t *part, unsigned t, unsigned on)
+static unsigned msh_assign(volatile uint8_t *part, unsigned t, unsigned on)
 {
     unsigned index = 0;
     if (!bank_ok() || t >= 8) return (unsigned)-1;
@@ -579,7 +615,7 @@ static unsigned tsx_assign(volatile uint8_t *part, unsigned t, unsigned on)
     if ((on || keep) && !was) put12(part, mirror, t, defaults);
     if (!on && !keep) put12(part, mirror, t, (const volatile uint8_t *)(uintptr_t)FLEX_SETUP);
     for (unsigned k = 0; k < 3; ++k) {
-        uint8_t v = on || keep ? (uint8_t)"TX\1"[k] : 0;
+        uint8_t v = on || keep ? (uint8_t)"MU\1"[k] : 0;
         sig[k] = v; mirror[60u + 30u * t + k] = v;
     }
     if (!was || (!on && !keep)) {
@@ -588,22 +624,22 @@ static unsigned tsx_assign(volatile uint8_t *part, unsigned t, unsigned on)
     }
     return 1;
 }
-static void tsx_pool_open(void)
+static void msh_pool_open(void)
 {
     if (!bank_ok() || U8(0x80000015u) || U32(0x460e5e30u) || U32(POOL_WINDOW)) return;
     unsigned part = U8(0x100b14cfu) & 3u, t = U8(0x100b14ccu);
     if (!ours(part_at(part), t)) return;
     pool_bank = U32(BANK); pool_part = (uint8_t)part; pool_track = (uint8_t)t; pool_direct = 1;
-    tsx_stock_pool();
+    msh_stock_pool();
     if (!U32(POOL_WINDOW)) pool_direct = 0;
     ((void (*)(int))(uintptr_t)0x4004d948u)(-1);
 }
-static void tsx_pool_left(unsigned key, unsigned edge)
+static void msh_pool_left(unsigned key, unsigned edge)
 {
     pool_direct = 0;
     ((void (*)(unsigned, unsigned))(uintptr_t)0x4007893cu)(key, edge);
 }
-static void tsx_ui_tick(void)
+static void msh_ui_tick(void)
 {
     if (pool_direct && (!U32(POOL_WINDOW) || !pool_ours())) pool_direct = 0;
     unsigned tracks = publish_tracks;
@@ -618,16 +654,16 @@ static void tsx_ui_tick(void)
             }
 }
 
-const struct modwerk_machine_setup timestrx_machine = {.machine = {
-    .abi = MODWERK_MACHINE_ABI, .sig = {'T', 'X'}, .sig_lo = 1, .sig_hi = 1, .label = "TIMESTRX",
+const struct modwerk_machine_setup mashup_machine = {.machine = {
+    .abi = MODWERK_MACHINE_ABI, .sig = {'M', 'U'}, .sig_lo = 1, .sig_hi = 1, .label = "MASHUP",
     .flags = MODWERK_MACHINE_PROTECT | MODWERK_MACHINE_POOL | MODWERK_MACHINE_START | MODWERK_MACHINE_NATIVE_FLEX |
         MODWERK_MACHINE_SETUP_ALL | MODWERK_MACHINE_SETUP_PAGE,
-    .defaults = defaults, .admit_track = tsx_admit, .assign = tsx_assign, .chooser_type = tsx_chooser,
-    .track_page = tsx_page, .ui_tick = tsx_ui_tick, .pool_open = tsx_pool_open, .pool_left = tsx_pool_left,
-    .render = tsx_render,
-}, .page = tsx_setup_page};
-const struct modwerk_machine_start timestrx_machine_start = {
+    .defaults = defaults, .admit_track = msh_admit, .assign = msh_assign, .chooser_type = msh_chooser,
+    .track_page = msh_page, .ui_tick = msh_ui_tick, .pool_open = msh_pool_open, .pool_left = msh_pool_left,
+    .render = msh_render,
+}, .page = msh_setup_page};
+const struct modwerk_machine_start mashup_machine_start = {
     .abi = MODWERK_MACHINE_START_ABI, .bytes = sizeof(struct modwerk_machine_start),
-    .machine = &timestrx_machine.machine, .start = tsx_start,
+    .machine = &mashup_machine.machine, .start = msh_start,
 };
 #endif
