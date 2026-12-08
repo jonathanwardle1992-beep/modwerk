@@ -1,6 +1,6 @@
 # Timestrx
 
-Version 0.1.0-experimental · by @jonathanwardle1992-beep · a private prototype (working title): the plan and the cycle scheduler's model exist, and the build is still an empty scaffold.
+Version 0.1.0-experimental · by @jonathanwardle1992-beep · a private prototype (working title): built and host-tested, not yet tried on a unit.
 
 ## Overview
 
@@ -16,14 +16,14 @@ The SRC page is stock FLEX's: PTCH, STRT, LEN, RATE, RTRG and RTIM. LOOP and SLI
 | --- | --- | --- | --- | --- |
 | C | RPT | ANCH, ROLL | ANCH | Retrig repeats start the stretch from the trig's start (ANCH) or from where it has got to (ROLL). |
 | D | SPD | 0..127 | 64 | How fast the note moves through the sample, whatever the pitch: 64 its own speed, 32 half, 0 holds. |
-| E | STR | OFF, ON, PCH, SYNC and character modes | SYNC | How the stretch works and sounds (PLAN.md). |
+| E | STR | OFF, ON, PCH, SYNC, HARD, ZERO | SYNC | How the stretch works and sounds: HARD and ZERO splice with no fade (PLAN.md). |
 | F | GRN | 0..127 | 64 | The cycle, 2 ms to 94 ms. |
 
 These are SETUP values, one setting a Part, without locks or LFOs.
 
 ## Usage
 
-Planned, not built yet:
+Built, not yet tried on a unit:
 
 1. Double-tap a track key (or open SRC SETUP), choose the machine in the machine list and press YES.
 2. Double-tap the track key again and pick a Flex sample.
@@ -40,15 +40,16 @@ Planned, not built yet:
 - USB only, on a base with the machine table, START dispatch and NATIVE_FLEX.
 - It takes the eighth and last place in the base's machine table today.
 - SPD, GRN, STR and RPT are SETUP values: no locks or LFOs.
+- On today's base RTRG does nothing on a Timestrx track: the base clears the retrig count of this kind of machine (PLAN.md, Retrigs).
 - No hardware results yet.
 
 ## Tests and measurements
 
-See [TESTING.md](TESTING.md). `python3 -B test_timestrx.py` runs the cycle scheduler's host test.
+See [TESTING.md](TESTING.md). `python3 -B verify.py` runs the engine's host gate and the cycle scheduler's model test.
 
 ## Authorship and licences
 
-@jonathanwardle1992-beep's own code under the licence in LICENSE. The stretch builds on AMIGA by Jannik Aßfalg (MIT): when its code comes in, its notice and credit come with it. No firmware, stock routines or tables.
+Adapted from AMIGA by Jannik Aßfalg (MIT): its notice is kept in LICENSE and timestrx.c. @jonathanwardle1992-beep's changes are under the same licence. No firmware, stock routines or tables.
 
 ## Screens and audio
 

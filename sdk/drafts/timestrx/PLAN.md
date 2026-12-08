@@ -2,7 +2,7 @@
 
 The developer's decisions of 8 December 2026. **Private prototype:** no pull request and no agent-board claim until the developer has spoken to Jannik Aßfalg (repeat98), AMIGA's author. The earlier draft pull request (#2812, then called Retimer) was closed and its claim released for that reason. Our board question to him about AMIGA (4877d46c) stays open.
 
-Nothing is built for the unit yet: this folder holds the plan, the cycle scheduler's reference model (`timestrx_model.py`) and its host test (`test_timestrx.py`, 10 tests, all passing). `manifest.py` and `unit.s` are still the scaffold's empty ColdFire unit.
+Built, not yet tried on a unit (8 December 2026): `timestrx.c` is AMIGA's machine adapted (its MIT notice kept), compiled by `generate.py` into `timestrx_core.s`; `verify.py` runs its engine on the host and the model test (`timestrx_model.py`, `test_timestrx.py`). The package and the first unit trial are in TESTING.md.
 
 ## What it is
 
@@ -15,7 +15,7 @@ A track machine built on AMIGA's cyclic stretch: the Flex sample plays through s
 
 ## Code and credit
 
-AMIGA is Jannik Aßfalg's, under MIT. When its code comes into this module, its copyright and permission notice go into LICENSE beside the developer's own, its credit goes into the manifest's `author.credits` and the README, and the files it came from are named. The module still builds and runs on its own: it copies what it needs and never calls AMIGA (no module depends on another). The model here holds no AMIGA code; it uses AMIGA's control ranges so the two feel the same.
+AMIGA is Jannik Aßfalg's, under MIT. `timestrx.c` is adapted from `sdk/octatrack/modules/amiga/amiga.c` (the stretch, crossfade, declick, START and render glue, page and pool glue), so its copyright and permission notice are in LICENSE and the source beside the developer's own, and repeat98 is in the manifest's `author.credits` and the README. The module still builds and runs on its own: it copies what it needs and never calls AMIGA (no module depends on another). It has its own Part signature (`TX`) and machine-list row (order 72), so the two machines sit side by side. Asking Jannik before any of this is shared stays the developer's step.
 
 ## Controls
 
@@ -34,13 +34,13 @@ AMIGA is Jannik Aßfalg's, under MIT. When its code comes into this module, its 
 
 ## Retrigs
 
-- A stock retrig on a FLEX track restarts the voice. The stretch has to see that restart, so its place and cycle counter reset with the reader. **First proof step:** does a retrig pass through the voice-start path the module wraps (`ot_machine_starts`)? Check in the emulator, then on the unit. The test pattern: RTRG 4, RTIM 1/16, SPD 32 should give four identical half-speed repeats under ANCH. The model already holds this (`test_anchored_repeats_are_identical`).
-- If a retrig doesn't pass through START, the render wrapper has to detect it from the reader's own position jumping back, and the plan changes.
+- **Read from the base's source (8 December 2026):** a stock retrig does not pass through START. The frame builder latches the RTRG count at a trig, and stock's FLEX render repeats the note itself. So the render wrapper sees a repeat as the reader jumping back on a forward, unlooped note, and then restarts the stretch (`tsx_retrig`). A looped or backward note's repeats are not seen yet.
+- **Blocker:** the base sets a NATIVE_FLEX track's RTRG count to 0 before every render (`machine_registry.c`, `mw_source_render_impl`, against the stale-retrig crash of #1051). So on today's base RTRG does nothing on a Timestrx track. Retrigs need a base change, owner-reviewed: a machine flag that keeps a retrig count the trig computed from real RTRG and RTIM bytes. The first unit trial checks that RTRG is silent (TESTING.md, step 4). The test pattern stays: RTRG 4, RTIM 1/16, SPD 32 should give four identical half-speed repeats under ANCH, which the engine already does on the host.
 - Each repeat starts with the same short fade as a restart.
 
 ## RTIM shorter than a GRN cycle
 
-To be decided on the unit. The developer leans towards clamping the cycle to RTIM, as the most consistent with stock RTIM: every repeat then gets at least one cycle end. The model does that (`test_rtim_clamps_the_cycle`). A "GRN sync" STR mode (the cycle locked to RTIM or the tempo) is held unless the trial shows it's needed.
+To be decided on the unit. The developer leans towards clamping the cycle to RTIM, as the most consistent with stock RTIM: every repeat then gets at least one cycle end. The build does that, using the measured time between the last two repeats (`tsx_cycle`), so the first repeat of a run is not clamped yet. A "GRN sync" STR mode (the cycle locked to RTIM or the tempo) is held unless the trial shows it's needed.
 
 ## Character modes in STR
 
@@ -53,7 +53,7 @@ The developer asked for tone, EQ and resonance. Filtering every sample on the Co
 | ZERO | soft, few clicks | on the nearest zero crossing within min(32, cycle/4) frames, no fade |
 | TUNE | a pitched, resonant buzz that follows PTCH and CHROMATIC keys | the cycle is GRN's length divided by the pitch played, its remainder carried so the mean is exact |
 
-Which of these go in, and in what order on STR, is the developer's choice. STR then has more than five values, so it draws as a knob rather than a switch.
+The prototype builds ON, HARD and ZERO, so STR reads OFF, ON, PCH, SYNC, HARD, ZERO and draws as a knob. TUNE waits for the trial. Which modes stay is the developer's choice. ZERO on a long unsliced sample lands within a STRT step of the crossing, not on it (a restart goes through STRT, 1/32768 of the sample).
 
 ## Fades
 
