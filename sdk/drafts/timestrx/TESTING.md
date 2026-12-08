@@ -1,10 +1,10 @@
-# Retimer testing
+# Timestrx testing
 
 Record what you ran, on which build and which unit, and what you saw. "Not tested" is a valid answer; never write a result you did not observe, and keep emulator runs apart from hardware ones.
 
 ## Host
 
-8 December 2026, Windows, Python 3: `python3 -B test_retimer.py`, 17 tests of the cycle scheduler model (`retimer_model.py`), all passed. This tests the model only: no build of the module exists yet.
+8 December 2026, Windows, Python 3: `python3 -B test_timestrx.py`, 10 tests of the cycle scheduler model (`timestrx_model.py`), all passed. This tests the model only: no build of the module exists yet.
 
 ## On the unit
 

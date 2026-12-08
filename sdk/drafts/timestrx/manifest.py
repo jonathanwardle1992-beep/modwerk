@@ -22,8 +22,8 @@ from remix.stock_guard import stock_guard
 MODULE = Module(
     # `name` MUST equal the directory name. `key` is the build identifier and
     # appears in the build report, which other tools parse -- so it is API.
-    name="retimer",
-    key="RETIMER",
+    name="timestrx",
+    key="TIMESTRX",
     kind=Kind.CF_PATCH,             # no DSP code, no chooser row
     doc="One line, shown in the build report.",
     category=Category.TRACK, author="jonathanwardle1992-beep", author_url="https://github.com/jonathanwardle1992-beep",
@@ -40,7 +40,7 @@ MODULE = Module(
     # for code that must be ROM-resident. Sources are `.s` for m68k-elf-as;
     # `cpu="5407"` and "5475" encode this ISA subset identically.
     linked=(
-        Linked("unit", "modules/retimer/unit.s", dram=True),
+        Linked("unit", "modules/timestrx/unit.s", dram=True),
         # Building from someone else's repository? Add it as a submodule
         # under modules/<name>/upstream and point `source` into it; the
         # sources stay theirs and an update is a submodule bump.
@@ -67,7 +67,7 @@ MODULE = Module(
         #      write=bytes.fromhex("6012"), note="bne -> bra: never re-apply"),
     ),
 
-    gates=(Gate("modules/retimer/verify.py", remix_arg=False),),
+    gates=(Gate("modules/timestrx/verify.py", remix_arg=False),),
 
     # A stock pointer array that needs more entries: TableGrow relocates it
     # into free space with your symbols appended and repoints every

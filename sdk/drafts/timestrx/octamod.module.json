@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 2,
+  "id": "timestrx",
+  "key": "TIMESTRX",
+  "name": "Timestrx",
+  "version": "0.1.0-experimental",
+  "category": "machines",
+  "author": {
+    "github": "jonathanwardle1992-beep",
+    "credits": [
+      "jonathanwardle1992-beep"
+    ]
+  },
+  "nativeManifest": "manifest.py",
+  "presentation": {
+    "label": "Cyclic stretch",
+    "family": "Sample track machine",
+    "summary": "Cyclic time-stretch on a Flex sample, built on AMIGA's stretch, without the lo-fi stage and with stock retrigs that restart the stretch.",
+    "overview": "Timestrx plays the track's Flex sample through stock's reader and restarts it once a cycle where the note should be, so PTCH changes the pitch and SPD the length. Stock RTRG and RTIM stay, and every retrig repeat restarts the stretch.",
+    "highlights": [
+      "SPD sets the speed through the sample at any pitch.",
+      "GRN sets the cycle from 2 ms to 94 ms.",
+      "Stock RTRG and RTIM stay: each repeat restarts the stretch, anchored or rolling."
+    ],
+    "usage": [
+      "Choose the machine in the track's machine list, then pick a Flex sample.",
+      "On SRC SETUP: RPT (C), SPD (D), STR (E), GRN (F)."
+    ]
+  },
+  "controls": [
+    {
+      "name": "RPT",
+      "default": 0,
+      "count": 2,
+      "doc": "ANCH or ROLL: retrig repeats start the stretch from the trig's start or from where it has got to. SRC SETUP knob C.",
+      "labels": [
+        "ANCH",
+        "ROLL"
+      ]
+    },
+    {
+      "name": "SPD",
+      "default": 64,
+      "count": 128,
+      "doc": "How fast the note moves through the sample, whatever the pitch: 64 its own speed, 32 half, 0 holds. SRC SETUP knob D.",
+      "labels": null
+    },
+    {
+      "name": "STR",
+      "default": 3,
+      "count": 4,
+      "doc": "OFF, ON, PCH or SYNC; character modes to be added. SRC SETUP knob E.",
+      "labels": [
+        "OFF",
+        "ON",
+        "PCH",
+        "SYNC"
+      ]
+    },
+    {
+      "name": "GRN",
+      "default": 64,
+      "count": 128,
+      "doc": "The cycle, 96 + GRN^2/4 samples: 2 ms to 94 ms. SRC SETUP knob F.",
+      "labels": null
+    }
+  ],
+  "compatibility": {
+    "firmware": "1.40C",
+    "location": "Track machine",
+    "conflicts": [],
+    "uiClaims": [],
+    "limitations": [
+      "Private prototype: the plan and the cycle scheduler's host model exist; the unit build is still an empty scaffold and nothing has run on a unit.",
+      "USB only, on a base with the machine table, START dispatch and NATIVE_FLEX.",
+      "It takes the eighth and last place in the base's ot_machines table as of December 2026.",
+      "SPD, GRN, STR and RPT are SETUP values without locks or LFOs, so stock RTRG and RTIM stay."
+    ],
+    "effectId": null
+  },
+  "resources": {
+    "recorded": "Not measured",
+    "storage": {
+      "label": "Storage",
+      "display": "Not measured",
+      "value": null,
+      "unit": "unknown",
+      "method": "unmeasured",
+      "conditions": "No measurements exist yet. Add exact conditions and source evidence when available.",
+      "source": "TESTING.md"
+    },
+    "processing": {
+      "label": "CPU / DSP load",
+      "display": "Not measured",
+      "value": null,
+      "unit": "unknown",
+      "method": "unmeasured",
+      "conditions": "No measurements exist yet. Add exact conditions and source evidence when available.",
+      "source": "TESTING.md"
+    }
+  },
+  "tests": {
+    "report": "TESTING.md",
+    "summary": "Host test only: test_timestrx.py holds the cycle scheduler model to the plan (10 tests). Nothing has run on a unit or in the emulator.",
+    "hardwareStatus": "untested",
+    "evidenceRevision": "b8deefc88b2c3e5f3c6158e364eb741df1924e1d",
+    "gates": [
+      "Worst-case cycles under parameter modulation and maximum load",
+      "Exact memory region and maximum-instance totals",
+      "Owner-reviewed real-hardware evidence with actual coverage and limitations"
+    ]
+  },
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "declaration": "The author's own code under MIT. The stretch builds on AMIGA by Jannik Aßfalg (MIT); when its code is used, its notice and credit are kept. No Elektron firmware, extracted routines or tables."
+  },
+  "media": [],
+  "access": {
+    "location": "The track's machine list (double-tap TRACK, or SRC SETUP)",
+    "steps": [
+      "Choose the machine in the track's machine list and press YES, then double-tap again and pick a Flex sample.",
+      "On SRC SETUP, set RPT (C), SPD (D), STR (E) and GRN (F).",
+      "On SRC, PTCH transposes; RTRG and RTIM repeat the stretched note."
+    ],
+    "screenshots": []
+  }
+}
