@@ -36,7 +36,10 @@ void msh_view_close(unsigned track, const MshView *v)
 
 uint32_t msh_retrig_interval(unsigned rtim)
 {
-    return rtim > 127u ? 0 : MSH_U32(MSH_RETRIG_TABLE + 4u * rtim); /* H2 */
+    if (rtim > 127u) return 0;
+    unsigned index = 4u * rtim, shift = 0;          /* H2: 12 RTIM values an octave, 48 table entries an octave */
+    while (index > 127u) index -= 48u, ++shift;
+    return MSH_U32(MSH_RETRIG_TABLE + 4u * index) << shift;
 }
 
 void msh_retrig_trig(unsigned track, MshRetrig *r, const MshView *v)
@@ -63,9 +66,4 @@ void msh_retrig_after(unsigned track, MshRetrig *r)
     if (!r->armed) return;
     r->count = MSH_U32(MSH_STATE(track) + MSH_STATE_COUNT);
     if (!r->count) r->armed = 0;
-}
-
-void msh_rate_mirror(unsigned track, const MshView *v)
-{
-    MSH_U16(MSH_DSP_SRC(track) + 2u * 3u) = (uint16_t)(v->setup[MS_RATE] << 8); /* H3 */
 }

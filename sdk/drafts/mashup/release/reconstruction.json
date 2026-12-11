@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "imageSha256": "482ed4190f01e24a917b9bf6c1f8e5f96b27f6c4b65bbdbf4d4c8e53848dbcc5",
+  "imageSha256": "2cb63e0bc1b9125ab8bb41859ffaacb10443372b1b4977c114f5ee877fe42e85",
   "sources": {
-    "module/glue/glue.c": "a2c050b981d852707512443bdbef16ca4861207d2c709a8950f710e1a89e0a09",
-    "module/glue/glue.h": "acfa2194ac30847ddaec46e4e8459d461eaa61c1a7796f7dfdb7f860307efb0c",
-    "module/glue/machine.c": "a5cb37ad7d775c10e8646f72be6edf0ec913fe763882fd0158608d4f4843a424",
+    "module/glue/glue.c": "d1704f7837bf2f08bc64ebffa022de5a589dd134cf69918ee13bd7a7639a8c32",
+    "module/glue/glue.h": "51934ba6a7705d16d1904d98e28085c677bb87751a4e241b75e112e0734308b6",
+    "module/glue/machine.c": "25cb8524853913335ea3f03a7f419a7c4bc72effab790044257a5ba393c15aaf",
     "module/glue/registration.c": "d1e8df039969f7a68f2d269afd40b9e87287c2e8982b892c8270df3243267f12",
     "module/runtime-build.json": "ef83d2e0a55ad8459412476898a45da63e7ceb325eaec118dc6febd38d9278ea",
     "module/runtime.json": "968f83fbad82cc425bf1f304474b8b617ef222de0cc243bb7217475e0465691b"
@@ -22,13 +22,6 @@
       "length": 17,
       "address": 1073759224,
       "sha256": "4c6e384ca61b6fae09ee0ca28ad915efd60828e63db1b9e905bf896ac82b8851",
-      "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
-    },
-    {
-      "offset": 320,
-      "length": 14,
-      "address": 1073941058,
-      "sha256": "9f3fa22c86f8d74895fe4070aa99197a724652007a8f0079a8219369776b4310",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     }
   ],

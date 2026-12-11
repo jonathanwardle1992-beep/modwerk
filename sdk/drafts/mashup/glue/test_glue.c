@@ -20,8 +20,8 @@ static uint8_t *at(uint32_t a)
 #define MSH_U16(a) (*(volatile uint16_t *)at((uint32_t)(a)))
 #define MSH_U32(a) (*(volatile uint32_t *)at((uint32_t)(a)))
 
-/* Stock, as far as these tests need: START and render record the view they were shown; render runs the
- * retrig count down by one when it has one, as a stock that counts would. */
+/* Stock, as far as these tests need: START and render record the view they were shown; a render with a target
+ * at +4 counts one repeat up at +8 and zeroes the target when the run ends (ot_emu, 11 December 2026). */
 static uint16_t seen_main[6]; static uint8_t seen_setup[6]; static uint32_t seen_count, seen_interval;
 static unsigned starts, renders;
 static void seen(unsigned t)
@@ -34,8 +34,11 @@ static int fake_start(unsigned t, unsigned s, unsigned f) { (void)s, (void)f; se
 static int fake_render(unsigned t, unsigned p, unsigned s, unsigned e)
 {
     (void)p, (void)s; seen(t); ++renders;
-    uint32_t c = MSH_U32(0x80004898u + 40 * t + 4);
-    if (c) MSH_U32(0x80004898u + 40 * t + 4) = c - 1;
+    uint32_t c = MSH_U32(0x80004898u + 40 * t + 4), done = MSH_U32(0x80004898u + 40 * t + 8);
+    if (c) {
+        MSH_U32(0x80004898u + 40 * t + 8) = ++done;
+        if (done >= c >> 8) MSH_U32(0x80004898u + 40 * t + 4) = 0;
+    }
     return (int)e;
 }
 #define MSH_FLEX_START(t, s, f) fake_start(t, s, f)
@@ -65,6 +68,11 @@ static int lane_is_mashup(unsigned ping, unsigned t)
 
 int main(void)
 {
+    /* H2: stock's interval is table[4 r - 48 k] << k (measured at RTIM 31, 43, 47, 63, 79, 91). */
+    for (unsigned r = 0; r < 128; ++r) MSH_U32(0x400aae0cu + 4 * r) = 1000u + r;
+    CHECK(msh_retrig_interval(0) == 1000u && msh_retrig_interval(31) == 1124u && msh_retrig_interval(43) == 1124u << 1);
+    CHECK(msh_retrig_interval(63) == 1108u << 3 && msh_retrig_interval(91) == 1124u << 5);
+    CHECK(msh_retrig_interval(127) == 1124u << 8 && msh_retrig_interval(128) == 0);
     for (unsigned r = 0; r < 128; ++r) MSH_U32(0x400aae0cu + 4 * r) = r ? 1000u + r : 0;
     for (unsigned ping = 0; ping < 2; ++ping) for (unsigned t = 0; t < 8; ++t) {
         memset(states, 0, sizeof states); memset(dsp, 0, sizeof dsp); memset(retrig, 0, sizeof retrig);
@@ -77,16 +85,21 @@ int main(void)
         CHECK(!memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, fsetup, sizeof fsetup));
         CHECK(lane_is_mashup(ping, t) && !MSH_U8(0x800049d8u + 168 * t + 24));
         /* Its retrigs are its own: the count from RTRG (not SPD's 0x2000, which stock latched from SRC+8),
-         * the interval from RTIM's table entry, and stock's countdown carries over between calls. */
+         * the interval stock derives from RTIM 16 (table[64]), and the target stays while the run lasts. */
         MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;
         CHECK(mashup_render(t, ping, 0, 8) == 8);
-        CHECK(seen_count == 0x0400 && seen_interval == 1016u);
+        CHECK(seen_count == 0x0400 && seen_interval == 1064u);
         MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;              /* the builder latches SPD again: ignored */
         CHECK(mashup_render(t, ping, 8, 16) == 16);
-        CHECK(seen_count == 0x03ff && seen_interval == 1016u);
+        CHECK(seen_count == 0x0400 && seen_interval == 1064u);
         CHECK(lane_is_mashup(ping, t));
-        /* RATE for the DSP: the real RATE in slot 3, not RTIM's 0x1000. */
-        CHECK(MSH_U16(0x80000a50u + 64 * t + 6) == (0x51 << 8));
+        /* The halfwords behind the lane are never written: a write there replaced RTIM (H3). */
+        CHECK(MSH_U16(0x80000a50u + 64 * t + 6) == 0);
+        /* The run ends after four repeats: the target is zeroed and stays so. */
+        mashup_render(t, ping, 16, 24), mashup_render(t, ping, 24, 32);
+        CHECK(MSH_U32(0x80004898u + 40 * t + 4) == 0 && !retrig[t].armed);
+        mashup_render(t, ping, 32, 40);
+        CHECK(seen_count == 0);
         /* A trig with RTRG 0: no retrigs, and the latched SPD never reaches stock as a count. */
         MSH_U16(*(uint32_t *)now + 4) = 0;
         mashup_start(t, 3, 0);

@@ -3,8 +3,8 @@
  *
  * MASHUP's START and render callbacks (ot_machine_starts, ot_machines render), clean-room (glue.h).
  *
- * This slice plays a MASHUP track through stock's FLEX reader with MASHUP's own layout, its own retrigs
- * (MODWERK_MACHINE_OWN_RETRIG) and the real RATE mirrored for the DSP. The stretch itself (engine.c: the place,
+ * This slice plays a MASHUP track through stock's FLEX reader with MASHUP's own layout and its own retrigs
+ * (MODWERK_MACHINE_OWN_RETRIG). The RATE mirror is gone: it overwrote MASHUP's RTIM (glue.h, H3). The stretch itself (engine.c: the place,
  * restarts and fades) is wired in by msh_stretch(), a no-op until the reader plumbing (sample length and the
  * reader's position) is settled: PLAN.md, Render glue.
  */
@@ -44,6 +44,5 @@ int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end)
     msh_retrig_after(track, &retrig[track]);
     msh_stretch(track, &v, start, end);
     msh_view_close(track, &v);
-    msh_rate_mirror(track, &v);
     return result;
 }
