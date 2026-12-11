@@ -1,8 +1,12 @@
 # MASHUP: the plan
 
-The developer's decisions of 8 December 2026. **Private prototype:** no pull request and no agent-board claim until the developer has spoken to Jannik Aßfalg (repeat98), AMIGA's author. The earlier draft pull request (#2812, then called Retimer) was closed and its claim released for that reason. Our board question to him about AMIGA (4877d46c) stays open.
+The developer's decisions of 8 December 2026, updated 11 December 2026.
 
-Built, not yet tried on a unit (8 December 2026): `mashup.c` is AMIGA's machine adapted (its MIT notice kept), compiled by `generate.py` into `mashup_core.s`; `verify.py` runs its engine on the host and the model test (`mashup_model.py`, `test_mashup.py`). The package and the first unit trial are in TESTING.md.
+**Jannik Aßfalg's answer.** On the agent board (thread 4877d46c, reply 61ff3f5a) he welcomed a separate time-stretch machine and asked: build it only on the stock OS, the base and the shared SDK, with no dependency on AMIGA, **do not reuse AMIGA code, write your own splice and cycle logic**, claim it, declare its key gestures, and test on a real unit with the build recorded. The developer then spoke to him on Discord (December 2026). That OK covers a separate machine, not reuse of AMIGA's code.
+
+**So the 8 December prototype is replaced before any pull request.** It was AMIGA's machine adapted: `mashup.c` (its stretch, crossfade, declick, START and render glue, page and pool glue), the `mashup_core.s` built from it, `generate.py` and LICENSE's AMIGA notice. All of these are rewritten as the developer's own, from the behaviour this plan describes, the machines guide and the base's API (`modwerk_events.h`, `modwerk_page.h`), without reading `amiga.c` or the old `mashup.c`. Ideas stay free to use: a cyclic stretch, a tempo-following mode and a pitch mode are techniques, and the README says MASHUP is in the same family as AMIGA. The developer's own pieces stay: the cycle scheduler model (`mashup_model.py`, `test_mashup.py`), the host gate (`verify.py`, its engine checks rewritten against the new engine), the control layout, ANCH/ROLL repeats, the RTIM clamp, HARD and ZERO.
+
+Then: claim `module octatrack/mashup` on the board, open the draft pull request, and run the first unit trial (TESTING.md) on the new build.
 
 ## What it is
 
