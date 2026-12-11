@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "mashup",
+  "title": "MASHUP",
+  "layout": 1,
+  "sources": [
+    {
+      "path": "glue/glue.c"
+    },
+    {
+      "path": "glue/machine.c"
+    },
+    {
+      "path": "glue/registration.c"
+    }
+  ],
+  "includes": [
+    "glue",
+    "@/sdk/machines/octatrack/include"
+  ],
+  "defines": [],
+  "runtime": "runtime.json",
+  "base": {
+    "runOrigin": 1084839424,
+    "imports": []
+  },
+  "reconstruction": "release/reconstruction.json",
+  "forbiddenPrefixes": []
+}
