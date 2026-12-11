@@ -1,0 +1,110 @@
+/* SPDX-License-Identifier: MIT
+ * Host check of MASHUP's glue (glue.c, machine.c) over a synthetic model of the memory it touches. */
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4];
+static uint8_t *at(uint32_t a)
+{
+    struct { uint32_t base, size; uint8_t *bytes; } seg[] = {
+        {0x80000510u, sizeof lanes, lanes}, {0x80004898u, sizeof states, states}, {0x800049d8u, sizeof voices, voices},
+        {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now},
+    };
+    for (unsigned i = 0; i < sizeof seg / sizeof *seg; ++i)
+        if (a - seg[i].base < seg[i].size) return seg[i].bytes + (a - seg[i].base);
+    fprintf(stderr, "unmapped %#x\n", a); exit(2);
+}
+#define MSH_U8(a) (*(volatile uint8_t *)at((uint32_t)(a)))
+#define MSH_U16(a) (*(volatile uint16_t *)at((uint32_t)(a)))
+#define MSH_U32(a) (*(volatile uint32_t *)at((uint32_t)(a)))
+
+/* Stock, as far as these tests need: START and render record the view they were shown; render runs the
+ * retrig count down by one when it has one, as a stock that counts would. */
+static uint16_t seen_main[6]; static uint8_t seen_setup[6]; static uint32_t seen_count, seen_interval;
+static unsigned starts, renders;
+static void seen(unsigned t)
+{
+    uint32_t fp = *(uint32_t *)now;
+    for (unsigned i = 0; i < 6; ++i) seen_main[i] = MSH_U16(fp + 2 * i), seen_setup[i] = MSH_U8(fp + 24 + i);
+    seen_count = MSH_U32(0x80004898u + 40 * t + 4), seen_interval = MSH_U32(0x80004898u + 40 * t + 24);
+}
+static int fake_start(unsigned t, unsigned s, unsigned f) { (void)s, (void)f; seen(t); ++starts; return 7; }
+static int fake_render(unsigned t, unsigned p, unsigned s, unsigned e)
+{
+    (void)p, (void)s; seen(t); ++renders;
+    uint32_t c = MSH_U32(0x80004898u + 40 * t + 4);
+    if (c) MSH_U32(0x80004898u + 40 * t + 4) = c - 1;
+    return (int)e;
+}
+#define MSH_FLEX_START(t, s, f) fake_start(t, s, f)
+#define MSH_FLEX_RENDER(t, p, s, e) fake_render(t, p, s, e)
+#include "glue.c"
+#include "machine.c"
+
+static unsigned failures;
+#define CHECK(x) do { if (!(x)) { failures++; fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); } } while (0)
+
+/* MASHUP's bytes: PTCH +0, LEN 0x5500, RTRG 0x0400 (4), RTIM 0x1000 (16), SPD 0x2000 (32), GRN 0x4000 (64);
+ * LOOP 1, SLIC 0, STRT 10, RATE 0x51 (backwards), STR 3, RPT 1. */
+static const uint16_t MAIN[6] = {0x4000, 0x5500, 0x0400, 0x1000, 0x2000, 0x4000};
+static const uint8_t SETUP[6] = {1, 0, 10, 0x51, 3, 1};
+static void lane(unsigned ping, unsigned t)
+{
+    uint32_t fp = 0x80000510u + 384 * ping + 48 * t;
+    for (unsigned i = 0; i < 6; ++i) MSH_U16(fp + 2 * i) = MAIN[i], MSH_U8(fp + 24 + i) = SETUP[i];
+    *(uint32_t *)now = fp;
+}
+static int lane_is_mashup(unsigned ping, unsigned t)
+{
+    uint32_t fp = 0x80000510u + 384 * ping + 48 * t;
+    for (unsigned i = 0; i < 6; ++i) if (MSH_U16(fp + 2 * i) != MAIN[i] || MSH_U8(fp + 24 + i) != SETUP[i]) return 0;
+    return 1;
+}
+
+int main(void)
+{
+    for (unsigned r = 0; r < 128; ++r) MSH_U32(0x400aae0cu + 4 * r) = r ? 1000u + r : 0;
+    for (unsigned ping = 0; ping < 2; ++ping) for (unsigned t = 0; t < 8; ++t) {
+        memset(states, 0, sizeof states); memset(dsp, 0, sizeof dsp); memset(retrig, 0, sizeof retrig);
+        lane(ping, t);
+        MSH_U8(0x800049d8u + 168 * t + 24) = 2;                 /* a stale cached TSTR */
+        /* START: stock sees plain FLEX in its own places, and MASHUP's bytes come back exactly. */
+        CHECK(mashup_start(t, 3, 0x20) == 7);
+        const uint16_t flex[6] = {0x4000, 10 << 8, 0x5500, 0x51 << 8, 0x0400, 0x1000};
+        const uint8_t fsetup[6] = {1, 0, MSH_LEN_TIME, MSH_RATE_PITCH, 0, 0};
+        CHECK(!memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, fsetup, sizeof fsetup));
+        CHECK(lane_is_mashup(ping, t) && !MSH_U8(0x800049d8u + 168 * t + 24));
+        /* Its retrigs are its own: the count from RTRG (not SPD's 0x2000, which stock latched from SRC+8),
+         * the interval from RTIM's table entry, and stock's countdown carries over between calls. */
+        MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;
+        CHECK(mashup_render(t, ping, 0, 8) == 8);
+        CHECK(seen_count == 0x0400 && seen_interval == 1016u);
+        MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;              /* the builder latches SPD again: ignored */
+        CHECK(mashup_render(t, ping, 8, 16) == 16);
+        CHECK(seen_count == 0x03ff && seen_interval == 1016u);
+        CHECK(lane_is_mashup(ping, t));
+        /* RATE for the DSP: the real RATE in slot 3, not RTIM's 0x1000. */
+        CHECK(MSH_U16(0x80000a50u + 64 * t + 6) == (0x51 << 8));
+        /* A trig with RTRG 0: no retrigs, and the latched SPD never reaches stock as a count. */
+        MSH_U16(*(uint32_t *)now + 4) = 0;
+        mashup_start(t, 3, 0);
+        MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;
+        mashup_render(t, ping, 0, 16);
+        CHECK(seen_count == 0);
+        /* RTIM whose interval reads 0 (#1051's case): not armed, count 0. */
+        lane(ping, t); MSH_U16(*(uint32_t *)now + 6) = 0;
+        mashup_start(t, 3, 0);
+        MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;
+        mashup_render(t, ping, 0, 16);
+        CHECK(seen_count == 0);
+        /* Not this track's lane: nothing is touched and stock is not called. */
+        lane(ping, t); *(uint32_t *)now = 0x80000510u + 384 * ping + 48 * ((t + 1) % 8);
+        unsigned s = starts, r = renders;
+        CHECK(mashup_start(t, 3, 0) == 0 && mashup_render(t, ping, 0, 16) == 0 && starts == s && renders == r);
+        CHECK(lane_is_mashup(ping, t));
+    }
+    if (failures) fprintf(stderr, "%u failed\n", failures); else puts("glue: all checks pass");
+    return failures != 0;
+}
