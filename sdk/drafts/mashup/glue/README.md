@@ -6,7 +6,7 @@ Clean-room, 11 December 2026: written from PLAN.md, `docs/module-guides/machines
 
 - **The view** (`glue.c`): around stock's START and render, stock sees a plain FLEX track (MASHUP's PTCH, STRT, LEN, RATE, RTRG, RTIM in stock's places; LEN as TIME; RATE on pitch; TSTR and TSNS off), and MASHUP's bytes are put back exactly afterwards.
 - **Own retrigs:** at a trig the count comes from MASHUP's RTRG (SRC C) and the interval from its RTIM (SRC D). Before each native render they go into stock's render state; after it the count is taken back, so a countdown carries over. The SPD value stock latches from SRC+8 never reaches stock as a count. With the base flag the base keeps the count; an interval of 0 never arms (#1051).
-- **The reverse crawl:** after each render the real RATE goes into the DSP's SRC slot 3 halfword, where MASHUP keeps RTIM.
+- **The reverse crawl:** the first slice mirrored the real RATE into the halfword at `0x80000a50 + 64 t + 6`. In ot_emu that halfword backs the lane, so the mirror replaced MASHUP's RTIM with RATE and retrigs ran at RATE's interval; it is removed (11 December 2026).
 - `machine.c`: `mashup_start` and `mashup_render` put the pieces together. `msh_stretch()` is a no-op in this slice: until the reader plumbing (sample length, reader position) is settled, a MASHUP track plays as FLEX with MASHUP's layout and its own retrigs. This is enough to check the two fixes on a unit before the stretch is wired.
 
 ## Slice 2 (11 December 2026)
@@ -17,19 +17,19 @@ Clean-room, 11 December 2026: written from PLAN.md, `docs/module-guides/machines
 
 ## Still not done
 
-- The stretch: `msh_stretch()` is a no-op. The engine needs the sample's length in frames and stock's reader position, which no doc or base API gives: Jannik's reader-plumbing answer, or an emulator session that finds them.
+- The stretch: `msh_stretch()` is a no-op. The engine needs the sample's length in frames and stock's reader position, which no doc or base API gives. ot_emu found candidates on a stock FLEX track (11 December 2026, not yet on a unit): the sample's length in frames at `*(voice + 4) + 16` (voice + 4 points at the slot's record, 44 bytes a slot; LOOPA 176400, LOOPB 100000), the play start at voice +0x28/+0x30/+0x40 and the play end at +0x2c/+0x34/+0x3c (both after STRT and LEN), and the reader at voice +0x44 (frames from the sample's start, +0x48 a copy, +0x50 likely its fraction), with voice = `0x800049d8 + 168 t`. Jannik's reader-plumbing answer should still confirm them.
 - Retrig-repeat detection for `msh_repeat`, and the stock sample pool on MASHUP's row (no POOL flag: the track's double tap is expected to open stock's pool; check it).
 
-## Hypotheses to check first (emulator, then unit)
+## Hypotheses, checked in ot_emu (11 December 2026, emulator only; the unit still has to confirm)
 
-| | Hypothesis | Check |
+| | Hypothesis | Result |
 | --- | --- | --- |
-| H1 | LEN mode byte 1 is TIME | LEN on SRC B shortens a note |
-| H2 | `0x400aae0c` holds one long per RTIM value | on a stock FLEX track, render state +24 equals the table entry for its RTIM at 1/16, 1/32 and 1 step |
-| H3 | the crawl is the DSP reading slot 3 as RATE | RATE backwards on a MASHUP track plays at normal speed |
-| H4 | stock runs the count down between renders, or not | with RTRG 4, RTIM 1/16: four repeats, then none |
+| H1 | LEN mode byte 1 is TIME | Confirmed on stock FLEX: SRC SETUP shows TIME, and the play end becomes (LEN + 1) / 4 steps (LEN 0, 16, 32: 1378, 23428, 45478 frames at 120 BPM). LEN 127 is 32 steps, so a longer sample is cut there. |
+| H2 | `0x400aae0c` holds one long per RTIM value | False. It is an exponential table, 48 entries an octave. Render state +24 is `table[4 RTIM - 48 k] << k`, exact at RTIM 31 (1/32), 43 (1/16), 47, 63, 79 (1/2) and 91 (1.0). `msh_retrig_interval()` computes that now. |
+| H3 | the crawl is the DSP reading slot 3 as RATE | The mirror was harmful (above) and is removed. Reverse RATE: see the emulator report for the reader's speed. |
+| H4 | stock runs the count down between renders, or not | Stock does not count +4 down: +4 holds the RTRG target halfword (0x0400 for four repeats) and is zeroed when the run ends; +8 counts repeats up; +12 is a phase, +28 its step a frame, and a repeat restarts the reader when the phase passes +24. |
 
 ## Host and ColdFire checks
 
-- `gcc -std=c11 -Wall -Wextra test_glue.c && ./a.out`: the view, its exact restore on both pings and all eight tracks, own retrigs (count, interval, countdown, RTRG 0, interval 0), the RATE mirror, and a lane that is not the track's. All pass (11 December 2026).
+- `gcc -std=c11 -Wall -Wextra test_glue.c && ./a.out`: the view, its exact restore on both pings and all eight tracks, own retrigs (target, the measured interval formula, the end of a run, RTRG 0, interval 0), the halfwords behind the lane left alone, and a lane that is not the track's. All pass (11 December 2026, after the emulator fixes).
 - `m68k-linux-gnu-gcc -mcpu=54455 -Os -ffreestanding -c glue.c machine.c`: builds, 834 bytes of text, no libgcc calls.
