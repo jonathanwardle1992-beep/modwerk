@@ -16,7 +16,7 @@ Record what you ran, on which build and which unit, and what you saw. "Not teste
 
 ## Before the first trial: what is known or assumed
 
-- **Today's base clears the retrig count on this kind of track.** On every render call of a NATIVE_FLEX machine, the base sets the track's RTRG count to 0 (`sdk/machines/octatrack/elekloader/machine_registry.c`, `mw_source_render_impl`). It does that to stop a stale-retrig DSP crash (#1051). So on today's base RTRG should do nothing on a MASHUP track. Step 5 checks that. Making retrigs work needs an owner-reviewed base change.
+- **(8 December build; the render glue's base keeps retrigs: `glue/README.md`.) Today's base clears the retrig count on this kind of track.** On every render call of a NATIVE_FLEX machine, the base sets the track's RTRG count to 0 (`sdk/machines/octatrack/elekloader/machine_registry.c`, `mw_source_render_impl`). It does that to stop a stale-retrig DSP crash (#1051). So on today's base RTRG should do nothing on a MASHUP track. Step 5 checks that. Making retrigs work needs an owner-reviewed base change.
 - **LEN mode is assumed.** The machine shows stock its length mode as value 1, taken to be TIME, so that SRC LEN acts. Step 3 checks that LEN shortens the note.
 - **RATE backwards may crawl.** Between the machine's calls, stock finds RTIM where RATE was. Step 7 checks it.
 - **The page is built from stock's at run time, with stock's controls moved.** Step 2 checks that every knob reads its name and values.
@@ -34,7 +34,7 @@ You need the Octatrack connected over USB, on a Modwerk base that AMIGA runs on 
 2. **Make a MASHUP track and check the pages.**
    - Make a new Part, or use a spare one.
    - On T1, open SRC SETUP and choose MASHUP in the machine list. Press YES.
-   - Double-tap T1 and pick a Flex sample: a drum loop of one or two bars, with LOOP off.
+   - Double-tap T1 and pick a Flex sample: a drum loop of one or two bars, with LOOP off. (Render glue rc2: the double tap opens MASHUP's pool window, which lists no slots and loads only into FLEX slot 1, replacing what is there; load the sample with T1 as FLEX first, then choose MASHUP. See `glue/README.md`.)
    - Put a trig on step 1 of a 16-step pattern at 120 BPM. Press PLAY.
    - SRC should read PTCH, LEN, RTRG, RTIM, SPD (64), GRN (64). RTRG and RTIM should show stock's values and be drawn joined, as stock joins them.
    - SRC SETUP should read LOOP, SLIC, STRT, RATE, STR (SYNC), RPT (ANCH). STRT should read 0 and RATE full forwards.
@@ -50,19 +50,37 @@ You need the Octatrack connected over USB, on a Modwerk base that AMIGA runs on 
    - Put trigs on steps 1, 5, 9 and 13, and lock different SPD, GRN and LEN values on each. Each step should play with its own values.
    - Assign an LFO to SPD (SRC E): the speed should sweep.
    - Try STR HARD and then ZERO against ON, at GRN 0 and at GRN 64. HARD should be brighter and clickier. ZERO should be softer, with fewer clicks.
-   - Try STR SYNC on a sample whose ORIGINAL TEMPO is set in the audio editor: change the project tempo, and the loop should follow it.
+   - Try STR SYNC on a sample whose ORIGINAL TEMPO is set in the audio editor: change the project tempo, and the loop should follow it. (Render glue rc2 plays SYNC as ON: it does not read ORIGINAL TEMPO yet.)
 5. **The retrig check: RTRG is silent on today's base.**
-   - On the step-1 trig, set SPD 32, RPT ANCH, RTRG 4 (SRC C) and RTIM 1/16 (SRC D).
+   - On the step-1 trig, set SPD 32, RPT ANCH, RTRG 4 (SRC C) and RTIM 1/16 (SRC D). RTIM counts fractions of a step: in ot_emu 1/16 repeated every 7.8 ms at 120 BPM, 1/2 every 62 ms and 1.0 every step (125 ms). Use 1.0 to hear the repeats apart.
    - On today's base, expect no repeats at all: one stretched note per trig. Write down whether you hear repeats.
    - If you do hear repeats, the base keeps the retrig count after all. Then check:
      - ANCH: four identical half-speed repeats, each starting from the trig's start.
      - Set RPT (SETUP F) to ROLL: each repeat goes on from where the last one got to, so the four are different.
-     - Set GRN 127 (94 ms) and RTIM 1/32 (about 31 ms at 120 BPM). MASHUP clamps the cycle to the time between repeats, so every repeat still flutters. The alternative, a "GRN sync" mode that follows the tempo, is not built. Note which you would rather have.
+     - Set GRN 127 (94 ms) and RTIM 1/32 (about 4 ms at 120 BPM in ot_emu; 1/2 is about 62 ms). MASHUP clamps the cycle to the time between repeats, so every repeat still flutters. The alternative, a "GRN sync" mode that follows the tempo, is not built. Note which you would rather have.
 6. **A slice.** Turn SLIC on (SETUP B) with a sliced sample and play SPD 32: the stretch should stay inside the slice.
 7. **RATE backwards.** Set RATE below 0 on SETUP D. The note should play backwards at its normal speed, and the stretch should follow. A crawl here is the known risk: note it.
 8. **Undo it.** Let the trial end, or power-cycle the unit. Then check that T1 opens as FLEX and the project plays as before.
 
 Write here, for each step: the date, the base build, package `19fda536`, and what you heard or saw.
+
+## Render glue rc2 in ot_emu (11 December 2026, emulator only)
+
+Package `mashup-glue-rc2.mwrm` (sha256 `bcfaffe2…429de9c`, from `runtime-build.json`) and the same source built with `MSH_DEBUG` for the probe; development twin of OS 1.40C, synthetic 120 BPM drum loop on T1, trig on step 1. Not hardware evidence, and nothing here was listened to.
+
+| Check | Result in ot_emu |
+| --- | --- |
+| SPD 64, PTCH 0 (STR SYNC, played as ON) | no restarts; the reader moves at 1.000 frames a sample, as FLEX |
+| SPD 32 | the note moves at 0.497 frames a sample, reader pitch 1.000 |
+| PTCH about +11 semitones, SPD 64 and 32 | reader pitch 1.91; the note still moves at 0.497 (SPD 32) and 1.000 (SPD 64): length kept |
+| GRN 0 / 64 / 127 at SPD 32 | 359 / 31 / 9 restarts in 0.78 s (cycles of 96, 1120 and 4128 samples) |
+| ON against HARD at GRN 64 | mean jump at a splice 49 (ON) and 1919 (HARD); between ordinary packets 46 |
+| ZERO | as HARD on this loop (1905): its ±32-frame window rarely holds a crossing of the kick |
+| ANCH / ROLL, RTRG 4, RTIM 43 | ANCH restarts each repeat at the note's start; ROLL goes on from the place (351, 543, …) |
+| STRT 64, LEN 7, LOOP on | the reader stays in frames 88200..99225 and wraps there |
+| RATE full backwards | the note moves at −0.497 (SPD 32) and −1.000 (SPD 64) frames a sample |
+
+Not checked there: slices (the synthetic sample has none), audio as heard, and the frame interrupt's cost (no profiled run).
 
 ## On the unit
 

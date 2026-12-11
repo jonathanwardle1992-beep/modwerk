@@ -1,12 +1,15 @@
 {
   "schema": 1,
-  "imageSha256": "2cb63e0bc1b9125ab8bb41859ffaacb10443372b1b4977c114f5ee877fe42e85",
+  "imageSha256": "b2a680e159f29a0443f18d882b130c7b19b389dd47b6ab4e5ce2b92248159e7b",
   "sources": {
+    "module/engine.c": "d7601938ab2af558020768b0f71548c5a1880d50f2f0577d01876609c82e3187",
+    "module/engine.h": "c9ceb314dc8b1e190afde497ba64bbdd61ba1b6d464018a84c97696d1816722f",
     "module/glue/glue.c": "3283a85e5d22af3ee7f407ec1d85f6948f32f410e3ae7cd12874d236b2cc3ec0",
-    "module/glue/glue.h": "f97ad13d3167ffe86c3d52b0fbc8752c24fdf312edd0215eb05c8b6cec2e829d",
-    "module/glue/machine.c": "ea6164849e19fc8a6b599b5c5955e57a9a3adc9f0b414f95eb3b0d43ba144243",
-    "module/glue/registration.c": "d1e8df039969f7a68f2d269afd40b9e87287c2e8982b892c8270df3243267f12",
-    "module/runtime-build.json": "ef83d2e0a55ad8459412476898a45da63e7ceb325eaec118dc6febd38d9278ea",
+    "module/glue/glue.h": "e87728db2da12048ffd82d6006a473c130d99a9d82d020b8d084c3595819e1d0",
+    "module/glue/machine.c": "6c71d1db6ef9dfbf290605f29e96403de66b49dcba4f0e82cb15087d38052956",
+    "module/glue/registration.c": "485156cc2bb81bfa35530a6a6fa7fd4ad19ccf2a96daa8e83519718ab788e601",
+    "module/glue/stretch.c": "6ce915e9eae11cf484ae299d6ac18d48489ae41beb18015ada9aa0525ede9451",
+    "module/runtime-build.json": "041050ed154db42589ef59aeefd69da3f0b78f48141ec4dcdcd5f5f3afb7a91b",
     "module/runtime.json": "968f83fbad82cc425bf1f304474b8b617ef222de0cc243bb7217475e0465691b"
   },
   "copies": [
@@ -22,6 +25,27 @@
       "length": 17,
       "address": 1073759224,
       "sha256": "4c6e384ca61b6fae09ee0ca28ad915efd60828e63db1b9e905bf896ac82b8851",
+      "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
+    },
+    {
+      "offset": 2210,
+      "length": 13,
+      "address": 1073855226,
+      "sha256": "a29f2cec82c8eef7ff208c35cdd7c4fa8f096a516bd8c41607e855139effdc10",
+      "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
+    },
+    {
+      "offset": 3062,
+      "length": 14,
+      "address": 1073883418,
+      "sha256": "b74bf1593ba452c0a5be2a7c6226dbbe686b160eb36bee83e53aa20b1621731c",
+      "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
+    },
+    {
+      "offset": 3404,
+      "length": 13,
+      "address": 1073876730,
+      "sha256": "00d4839f60698c5587514986c4d5ff09e4b94f0e01350ee72322b1106a26c466",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     }
   ],

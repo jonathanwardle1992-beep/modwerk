@@ -4,9 +4,8 @@
  * MASHUP's START and render callbacks (ot_machine_starts, ot_machines render), clean-room (glue.h).
  *
  * This slice plays a MASHUP track through stock's FLEX reader with MASHUP's own layout and its own retrigs
- * (MODWERK_MACHINE_OWN_RETRIG). The RATE mirror is gone: it overwrote MASHUP's RTIM (glue.h, H3). The stretch itself (engine.c: the place,
- * restarts and fades) is wired in by msh_stretch(), a no-op until the reader plumbing (sample length and the
- * reader's position) is settled: PLAN.md, Render glue.
+ * (MODWERK_MACHINE_OWN_RETRIG). The RATE mirror is gone: it overwrote MASHUP's RTIM (glue.h, H3). The stretch
+ * (engine.c: the place, restarts and fades) acts after each native render through msh_stretch() (stretch.c).
  */
 #include "glue.h"
 
@@ -19,11 +18,15 @@
 
 static MshRetrig retrig[8];
 
-/* The stretch, between the native render and the view's close: nothing in this slice. */
-__attribute__((weak)) void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end)
-{
-    (void)track, (void)v, (void)start, (void)end;
-}
+#ifdef MSH_DEBUG
+/* Emulator probe only (never in a release build): the last packet and the stretch's state for track 0. */
+volatile struct {
+    uint32_t magic, seq, start, end, cur0, cur1, hdr[4], pos0, pos1, restarts, last_target;
+    uint32_t jump_sum, jump_n, step_sum, step_n, at_sum; int32_t data[8];   /* splices: |jump| after a restart, else */
+} msh_dbg = {.magic = 0x4d534844u, .seq = 0};
+static int16_t dbg_last;
+static uint8_t dbg_spliced;
+#endif
 
 int mashup_start(unsigned track, unsigned sample, unsigned flags)
 {
@@ -31,6 +34,7 @@ int mashup_start(unsigned track, unsigned sample, unsigned flags)
     if (!msh_view_open(track, &v)) return 0;      /* not this track's lane: stock never sees MASHUP's bytes */
     int result = MSH_FLEX_START(track, sample, flags);
     msh_retrig_trig(track, &retrig[track], &v);
+    msh_stretch_trig(track, &v);
     msh_view_close(track, &v);
     return result;
 }
@@ -40,9 +44,32 @@ int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end)
     MshView v;
     if (!msh_view_open(track, &v)) return 0;
     msh_retrig_before(track, &retrig[track], &v);
+    uintptr_t packet = MSH_U32(MSH_CURSOR);
+    int32_t was = (int32_t)MSH_U32(MSH_VOICE(track) + MSH_VOICE_READ);
     int result = MSH_FLEX_RENDER(track, ping, start, end);
     msh_retrig_after(track, &retrig[track]);
-    msh_stretch(track, &v, start, end);
+    msh_stretch(track, &v, start, end, packet, was);
+#ifdef MSH_DEBUG
+    if (track == 0u) {
+        uint32_t now = MSH_U32(MSH_VOICE(track) + MSH_VOICE_READ);
+        msh_dbg.start = start, msh_dbg.end = end, msh_dbg.cur0 = packet, msh_dbg.cur1 = MSH_U32(MSH_CURSOR);
+        for (unsigned i = 0; i < 4u; ++i) msh_dbg.hdr[i] = MSH_U32(packet + 4u * i);
+        for (unsigned i = 0; i < 8u; ++i) msh_dbg.data[i] = (int32_t)MSH_U32(packet + 16u + 4u * i);
+        unsigned n = msh_dbg.hdr[0] & 0xffu;
+        if (n && msh_dbg.cur1 - packet == 16u + 8u * n) {
+            int16_t first = (int16_t)(MSH_U32(packet + 16u) >> 16);
+            int32_t d = first - dbg_last;
+            if (d < 0) d = -d;
+            if (dbg_spliced) msh_dbg.jump_sum += (uint32_t)d, msh_dbg.jump_n++, msh_dbg.at_sum += (uint32_t)(first < 0 ? -first : first);
+            else msh_dbg.step_sum += (uint32_t)d, msh_dbg.step_n++;
+            dbg_last = (int16_t)(MSH_U32(packet + 8u + 8u * n) >> 16);
+            dbg_spliced = now != (uint32_t)was + ((int16_t)MSH_U16(MSH_VOICE(track) + 0x24u) < 0 ? -n : n);
+            if (dbg_spliced) msh_dbg.restarts++, msh_dbg.last_target = now;
+        }
+        msh_dbg.pos0 = (uint32_t)was, msh_dbg.pos1 = now;
+        msh_dbg.seq++;
+    }
+#endif
     msh_view_close(track, &v);
     return result;
 }

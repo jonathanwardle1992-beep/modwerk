@@ -5,12 +5,13 @@
 #include <stdlib.h>
 #include <string.h>
 
-static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4];
+static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4];
 static uint8_t *at(uint32_t a)
 {
     struct { uint32_t base, size; uint8_t *bytes; } seg[] = {
         {0x80000510u, sizeof lanes, lanes}, {0x80004898u, sizeof states, states}, {0x800049d8u, sizeof voices, voices},
         {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now},
+        {0x80001c80u, 4, cursor},
     };
     for (unsigned i = 0; i < sizeof seg / sizeof *seg; ++i)
         if (a - seg[i].base < seg[i].size) return seg[i].bytes + (a - seg[i].base);
@@ -45,6 +46,8 @@ static int fake_render(unsigned t, unsigned p, unsigned s, unsigned e)
 #define MSH_FLEX_RENDER(t, p, s, e) fake_render(t, p, s, e)
 #include "glue.c"
 #include "machine.c"
+#include "../engine.c"
+#include "stretch.c"
 
 static unsigned failures;
 #define CHECK(x) do { if (!(x)) { failures++; fprintf(stderr, "%s:%d: %s\n", __FILE__, __LINE__, #x); } } while (0)

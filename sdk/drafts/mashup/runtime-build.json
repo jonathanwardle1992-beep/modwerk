@@ -12,10 +12,17 @@
     },
     {
       "path": "glue/registration.c"
+    },
+    {
+      "path": "engine.c"
+    },
+    {
+      "path": "glue/stretch.c"
     }
   ],
   "includes": [
     "glue",
+    ".",
     "@/sdk/machines/octatrack/include"
   ],
   "defines": [],

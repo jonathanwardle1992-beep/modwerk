@@ -51,6 +51,7 @@ int main(void)
     CHECK(mashup_machine_start.machine == &mashup_machine && mashup_machine_start.start == mashup_start);
     CHECK(mashup_machine.flags & MODWERK_MACHINE_OWN_RETRIG && mashup_machine.flags & MODWERK_MACHINE_NATIVE_FLEX);
     CHECK(mashup_machine.sig[0] == 'M' && mashup_machine.sig[1] == 'U' && mashup_machine.defaults[10] == 3);
+    CHECK(mashup_machine.defaults[3] == 43 && mashup_machine.flags & MODWERK_MACHINE_POOL && !mashup_machine.pool_open);
     if (failures) fprintf(stderr, "%u failed\n", failures); else puts("registration: all checks pass");
     return failures != 0;
 }

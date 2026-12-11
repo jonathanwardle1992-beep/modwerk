@@ -55,6 +55,8 @@
 #define MSH_VOICE_TSTR 24u
 #define MSH_DSP_SRC(t) (0x80000a50u + 64u * (t))
 #define MSH_RETRIG_TABLE 0x400aae0cu
+#define MSH_CURSOR 0x80001c80u   /* the packer's cursor: where the next track's packet goes (stretch.c) */
+#define MSH_VOICE_READ 0x44u     /* the next frame stock's reader reads */
 
 #define MSH_LEN_TIME 1u     /* H1 */
 #define MSH_RATE_PITCH 0u
@@ -92,5 +94,10 @@ void msh_retrig_trig(unsigned track, MshRetrig *r, const MshView *v);
  * target back after (stock zeroes it when the run ends). The base keeps them under MODWERK_MACHINE_OWN_RETRIG. */
 void msh_retrig_before(unsigned track, MshRetrig *r, const MshView *v); /* RTIM read live: locks and LFOs act */
 void msh_retrig_after(unsigned track, MshRetrig *r);
+
+/* The stretch (stretch.c, engine.c): a trig after stock's START (the view still open), and each render after stock's,
+ * given the packet stock appended at `packet` and where its reader was (`was`) before the call. */
+void msh_stretch_trig(unsigned track, const MshView *v);
+void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end, uintptr_t packet, int32_t was);
 
 #endif
