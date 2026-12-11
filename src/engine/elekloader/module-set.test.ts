@@ -195,6 +195,26 @@ describe('preparing a module set', () => {
     await expect(subscriber({ [index('ev_mute_keep')]: raise(8) }, 96, 0, 524288 - 96)).resolves.toBeDefined()
     await expect(subscriber({ [index('ev_mute_keep')]: raise(8) }, 96, 0, 524288 - 95)).rejects.toThrow('inconsistent')
   })
+  it('refuses an LFO destination whose MORE run reads past the image or past four records', async () => {
+    const lfo = siteEvents.events.find(event => event.event === 'ot_lfo_pmtr_dest')!.index
+    const events = { abi: 8, features: 7 | 128, maxSites: 128, maxCopies: 128 }
+    // Authored synthetic bytes only: an ABI 8 header, one table hook word and 16-byte records whose flags say MORE.
+    function destinations(offset: number, more: number[], image = 96) {
+      const hooks = lfo + 1, data = new Uint8Array(76 + 4 * hooks + image), v = new DataView(data.buffer)
+      v.setUint32(0, 0x4d57524d); v.setUint16(4, 8); v.setUint32(8, image); v.setUint32(20, hooks); v.setUint32(28, Number.parseInt(runtimeId('mute-modes'), 16))
+      for (let i = 0; i < hooks; i++) v.setUint32(76 + 4 * i, i === lfo ? 50 << 24 | offset : 0xffffffff)
+      for (const record of more) v.setUint16(76 + 4 * hooks + offset + 16 * record + 2, 0x8001)
+      const entry = { id: 'mute-modes', name: 'Mute Modes', abi: 8, features: 128, sites: 0, copies: 0, fills: 0, bytes: data.length, sha256: sha(data), path: 'test/lfo.mwrm' }
+      return createRuntimeCatalogue({ packages: [entry] }).prepare({ name: 'Set', moduleIds: ['mute-modes'] }, empty, async () => data, events)
+    }
+    await expect(destinations(80, [])).resolves.toBeDefined() // one record, the last 16 bytes of the image
+    await expect(destinations(48, [0])).resolves.toBeDefined() // two records, the second ends the image
+    await expect(destinations(16, [0, 1, 2])).resolves.toBeDefined() // four, the most a run may hold
+    await expect(destinations(84, [])).rejects.toThrow('inconsistent') // its after_store lies past the image
+    await expect(destinations(80, [0])).rejects.toThrow('inconsistent') // MORE on the image's last record
+    await expect(destinations(64, [0, 1])).rejects.toThrow('inconsistent') // the third record would start at the image end
+    await expect(destinations(0, [0, 1, 2, 3])).rejects.toThrow('inconsistent') // the fourth asks for a fifth
+  })
   it('fetches the site’s copy and refuses one that did not arrive intact', async () => {
     const entry = manifest.packages[0], data = file(entry.path)
     vi.stubGlobal('fetch', async (url: string) => { expect(url).toBe('/' + entry.path + '?sha256=' + entry.sha256); return new Response(data) })
@@ -426,6 +446,11 @@ describe('machine groups over USB', () => {
     expect(off).toEqual({ moduleIds: [], removedStockFx: [], offIds: ['vector', 'synth'] })
     expect(catalogue.review({ name: 'Set', moduleIds: ['synth', 'vector'] }, off, capable)).toMatchObject({ needsSync: false, problem: undefined })
     expect((await catalogue.prepare({ name: 'Set', moduleIds: [] }, off, fetched, capable)).changes).toEqual([{ module: 'Machines', data: removalPackage('octatrack-machines'), undo: undefined, replaces: true, heldAs: 'machine', removes: true }])
+  })
+  it('keeps the name the unit gives a module the site doesn’t list, so a sync can say which it removes (#2850)', () => {
+    const { catalogue } = machineCatalogue([groupPackage(['vector', 'synth'], 14)])
+    expect(catalogue.inventory([{ handle: 255, layout: 14, module: runtimeId('octatrack-machines'), name: 'Machines' }, { handle: 3, layout: 1, module: '1a2b3c4d', name: 'Play Start' }], [{ handle: 255, layout: 1, module: '5e6f7a8b', name: 'Tempo LFO' }]))
+      .toEqual({ moduleIds: ['vector', 'synth', '1a2b3c4d'], removedStockFx: [], runtimeGroups: [{ id: 'octatrack-machines', layout: 14 }], offIds: ['5e6f7a8b'], localNames: { '1a2b3c4d': 'Play Start', '5e6f7a8b': 'Tempo LFO' } })
   })
   it('updates the same member IDs from a retained layout and restores that exact package on Undo', async () => {
     const old = groupPackage(['vector', 'synth'], 14, false), next = groupPackage(['vector', 'synth'], 29)
