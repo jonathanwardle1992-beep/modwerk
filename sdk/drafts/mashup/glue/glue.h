@@ -29,7 +29,7 @@
  *   H1 LEN mode 1 is TIME: confirmed, the note ends at (LEN + 1) / 4 steps;
  *   H2 0x400aae0c holds one long per RTIM value: false. It is an exponential table, 48 entries an octave, and stock's
  *      interval is table[4 RTIM - 48 k] << k (k the least that keeps the index within 127): RTIM 31, 43, 47, 63, 79
- *      and 91 matched exactly; msh_retrig_interval() computes that;
+ *      and 91 matched exactly, 47 and 63 within 2 (stock keeps lower bits); msh_retrig_interval() computes that;
  *   H3 mirroring RATE into slot 3's halfword cured the crawl: it overwrote MASHUP's RTIM in the lane instead, so the
  *      mirror is gone. Reverse RATE on a MASHUP track moved stock's reader at full speed backwards in ot_emu; the
  *      audible rate was not measured.

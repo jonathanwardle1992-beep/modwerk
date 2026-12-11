@@ -25,7 +25,7 @@ Clean-room, 11 December 2026: written from PLAN.md, `docs/module-guides/machines
 | | Hypothesis | Result |
 | --- | --- | --- |
 | H1 | LEN mode byte 1 is TIME | Confirmed on stock FLEX: SRC SETUP shows TIME, and the play end becomes (LEN + 1) / 4 steps (LEN 0, 16, 32: 1378, 23428, 45478 frames at 120 BPM). LEN 127 is 32 steps, so a longer sample is cut there. |
-| H2 | `0x400aae0c` holds one long per RTIM value | False. It is an exponential table, 48 entries an octave. Render state +24 is `table[4 RTIM - 48 k] << k`, exact at RTIM 31 (1/32), 43 (1/16), 47, 63, 79 (1/2) and 91 (1.0). `msh_retrig_interval()` computes that now. |
+| H2 | `0x400aae0c` holds one long per RTIM value | False. It is an exponential table, 48 entries an octave. Render state +24 is `table[4 RTIM - 48 k] << k`, exact at RTIM 31 (1/32), 43 (1/16), 79 (1/2) and 91 (1.0), and within 2 at 47 and 63 (stock keeps lower bits). `msh_retrig_interval()` computes that now. |
 | H3 | the crawl is the DSP reading slot 3 as RATE | The mirror was harmful (above) and is removed. Reverse RATE: see the emulator report for the reader's speed. |
 | H4 | stock runs the count down between renders, or not | Stock does not count +4 down: +4 holds the RTRG target halfword (0x0400 for four repeats) and is zeroed when the run ends; +8 counts repeats up; +12 is a phase, +28 its step a frame, and a repeat restarts the reader when the phase passes +24. |
 
