@@ -11,7 +11,7 @@ Clean-room, 11 December 2026: written from PLAN.md, `docs/module-guides/machines
 
 ## Slice 2 (11 December 2026)
 
-- `registration.c`: the `ot_machines` descriptor (signature `MU`, flags PROTECT, POOL, SETUP_ALL, START, NATIVE_FLEX, OWN_RETRIG), the START record, and the page: stock's FLEX page cloned at run time, LEN, RTRG, RTIM, STRT and RATE moved to MASHUP's places with stock's ranges and drawing, SPD, GRN, STR and RPT from `modwerk_page_control()`. New tracks start at PTCH 0, LEN 127 (H1), RTRG 0, RTIM 43 (1/16 of a step), SPD 64, GRN 64, STRT 0, RATE 127, STR SYNC, RPT ANCH.
+- `registration.c`: the `ot_machines` descriptor (signature `MU`, flags PROTECT, POOL, SETUP_ALL, START, NATIVE_FLEX, OWN_RETRIG), the START record, and the page: stock's FLEX page cloned at run time, LEN, RTRG, RTIM, STRT and RATE moved to MASHUP's places with stock's ranges and drawing, SPD, GRN, STR and RPT from `modwerk_page_control()`. New tracks start at PTCH 0, LEN 127 (H1), RTRG 0, RTIM 91 (one step: 125 ms at 120 BPM), SPD 64, GRN 64, STRT 0, RATE 127, STR SYNC, RPT ANCH.
 - `../runtime-build.json`: builds these three files into the package `runtime.json` names, with `python3 scripts/source-runtime-package.py --recipe sdk/drafts/mashup/runtime-build.json --output FILE`. It needs the repo's GCC 15 m68k toolchain (WSL); the old `generate.py` and `mashup.c` are not used by it.
 - The base branch `base/native-flex-own-retrig` is merged in, so the header has the flag.
 
@@ -48,5 +48,5 @@ Clean-room, 11 December 2026: written from PLAN.md, `docs/module-guides/machines
 ## Host and ColdFire checks
 
 - `gcc -std=c11 -Wall -Wextra test_glue.c && ./a.out`: the view, its exact restore on both pings and all eight tracks, own retrigs (target, the measured interval formula, the end of a run, RTRG 0, interval 0), the halfwords behind the lane left alone, and a lane that is not the track's. All pass (11 December 2026, after the emulator fixes).
-- `gcc -std=c11 -Wall -Wextra -Werror -I. -I.. test_stretch.c && ./a.out`: the stretch against a model of stock's reader and packets: SPD 64 restarts nothing, SPD 32 half speed, PTCH +12 keeps the length, fewer restarts as GRN grows, ON fades and HARD does not, ZERO lands on a crossing, ANCH and ROLL, a range with and without LOOP, RATE backwards, STR OFF, a loading slot, and a call without a packet. `test_glue.c` and `test_registration.c` (RTIM 43, POOL with no `pool_open`) also pass (11 December 2026).
+- `gcc -std=c11 -Wall -Wextra -Werror -I. -I.. test_stretch.c && ./a.out`: the stretch against a model of stock's reader and packets: SPD 64 restarts nothing, SPD 32 half speed, PTCH +12 keeps the length, fewer restarts as GRN grows, ON fades and HARD does not, ZERO lands on a crossing, ANCH and ROLL, a range with and without LOOP, RATE backwards, STR OFF, a loading slot, and a call without a packet. `test_glue.c` and `test_registration.c` (RTIM 91, POOL with no `pool_open`) also pass (11 December 2026).
 - `m68k-elf-gcc -mcpu=54455 -Os -ffreestanding -c glue.c machine.c stretch.c ../engine.c`: text 564 + 308 + 914 + 1040 bytes, no libgcc calls.

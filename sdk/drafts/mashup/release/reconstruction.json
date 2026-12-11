@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "imageSha256": "b2a680e159f29a0443f18d882b130c7b19b389dd47b6ab4e5ce2b92248159e7b",
+  "imageSha256": "5b0baefca41c59c122ad74c6bf7d24436094cc647e9aa5d2b502f421de5f57bf",
   "sources": {
     "module/engine.c": "d7601938ab2af558020768b0f71548c5a1880d50f2f0577d01876609c82e3187",
     "module/engine.h": "c9ceb314dc8b1e190afde497ba64bbdd61ba1b6d464018a84c97696d1816722f",
     "module/glue/glue.c": "3283a85e5d22af3ee7f407ec1d85f6948f32f410e3ae7cd12874d236b2cc3ec0",
     "module/glue/glue.h": "e87728db2da12048ffd82d6006a473c130d99a9d82d020b8d084c3595819e1d0",
     "module/glue/machine.c": "6c71d1db6ef9dfbf290605f29e96403de66b49dcba4f0e82cb15087d38052956",
-    "module/glue/registration.c": "485156cc2bb81bfa35530a6a6fa7fd4ad19ccf2a96daa8e83519718ab788e601",
+    "module/glue/registration.c": "15d24248e6e421cfbbab4fa7a5baea2dd71af42a7f37880f8b6eaef484a3d014",
     "module/glue/stretch.c": "6ce915e9eae11cf484ae299d6ac18d48489ae41beb18015ada9aa0525ede9451",
     "module/runtime-build.json": "041050ed154db42589ef59aeefd69da3f0b78f48141ec4dcdcd5f5f3afb7a91b",
     "module/runtime.json": "968f83fbad82cc425bf1f304474b8b617ef222de0cc243bb7217475e0465691b"

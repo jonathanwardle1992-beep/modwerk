@@ -52,7 +52,7 @@ You need the Octatrack connected over USB, on a Modwerk base that AMIGA runs on 
    - Try STR HARD and then ZERO against ON, at GRN 0 and at GRN 64. HARD should be brighter and clickier. ZERO should be softer, with fewer clicks.
    - Try STR SYNC on a sample whose ORIGINAL TEMPO is set in the audio editor: change the project tempo, and the loop should follow it. (Render glue rc2 plays SYNC as ON: it does not read ORIGINAL TEMPO yet.)
 5. **The retrig check: RTRG is silent on today's base.**
-   - On the step-1 trig, set SPD 32, RPT ANCH, RTRG 4 (SRC C) and RTIM 1/16 (SRC D). RTIM counts fractions of a step: in ot_emu 1/16 repeated every 7.8 ms at 120 BPM, 1/2 every 62 ms and 1.0 every step (125 ms). Use 1.0 to hear the repeats apart.
+   - On the step-1 trig, set SPD 32, RPT ANCH, RTRG 4 (SRC C) and RTIM 1.0 (SRC D, a new track's default: one step). RTIM counts fractions of a step: in ot_emu 1/16 repeated every 7.8 ms at 120 BPM, 1/2 every 62 ms and 1.0 every step (125 ms).
    - On today's base, expect no repeats at all: one stretched note per trig. Write down whether you hear repeats.
    - If you do hear repeats, the base keeps the retrig count after all. Then check:
      - ANCH: four identical half-speed repeats, each starting from the trig's start.

@@ -22,9 +22,9 @@
 int mashup_start(unsigned track, unsigned sample, unsigned flags);
 int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end);
 
-/* A new MASHUP track: MAIN PTCH 0, LEN full, RTRG 0, RTIM 43 (1/16 step: 79 is 1/2, measured in ot_emu), SPD 64, GRN 64; SETUP LOOP off, SLIC off,
+/* A new MASHUP track: MAIN PTCH 0, LEN full, RTRG 0, RTIM 91 (one step, 125 ms at 120 BPM; 43 is 1/16 of a step, measured in ot_emu), SPD 64, GRN 64; SETUP LOOP off, SLIC off,
  * STRT 0, RATE full forwards, STR SYNC, RPT ANCH. LEN 127 is a guess at "the whole note" under TIME (H1). */
-const uint8_t mashup_defaults[12] = {64, 127, 0, 43, 64, 64, 0, 0, 0, 127, 3, 0};
+const uint8_t mashup_defaults[12] = {64, 127, 0, 91, 64, 64, 0, 0, 0, 127, 3, 0};
 
 static uint8_t page[MODWERK_PAGE_BYTES] __attribute__((aligned(4)));
 static unsigned page_ready;
