@@ -36,7 +36,7 @@ The developer's layout of 8 December 2026: what is played live sits on SRC, wher
 | SETUP | A, B | LOOP, SLIC | stock's | stock's | Stock FLEX's, in place. With SLIC on the stretch stays inside the slice. | no |
 | SETUP | C | STRT | stock's | stock's | Stock's STRT, moved from SRC B. | no |
 | SETUP | D | RATE | stock's | stock's | Stock's RATE, moved from SRC D: forwards, backwards, slower; the stretch follows. | no |
-| SETUP | E | STR | OFF, ON, PCH, SYNC, HARD, ZERO | SYNC | AMIGA's four modes and the splices below. | no |
+| SETUP | E | STR | OFF, ON, SYNC, HARD, ZERO | SYNC | The splices below; PCH dropped (11 December 2026, the developer's choice: PTCH already shifts pitch at fixed length). | no |
 | SETUP | F | RPT | ANCH, ROLL | ANCH | ANCH: every repeat starts the stretch again from the trig's start. ROLL: from where it has got to. | no |
 
 **Dropped:** stock's SETUP length mode (always TIME here), its RATE mode (always by pitch), TSTR (always off) and TSNS. **Moved:** STRT and RATE lose per-step locks, LFOs and scenes; the developer accepts that.
@@ -61,10 +61,10 @@ The developer asked for tone, EQ and resonance. Filtering every sample on the Co
 | --- | --- | --- |
 | ON (AMIGA's) | smooth | at the place, with the short fade |
 | HARD | bright, clicky | at the place, no fade |
-| ZERO | soft, few clicks | on the nearest zero crossing within min(32, cycle/4) frames, no fade |
+| ZERO | soft, few clicks | on the nearest zero crossing within min(256, cycle/2) frames, no fade; with none there, the short fade |
 | TUNE | a pitched, resonant buzz that follows PTCH and CHROMATIC keys | the cycle is GRN's length divided by the pitch played, its remainder carried so the mean is exact |
 
-The prototype builds ON, HARD and ZERO, so STR reads OFF, ON, PCH, SYNC, HARD, ZERO and draws as a knob. TUNE waits for the trial. Which modes stay is the developer's choice. ZERO on a long unsliced sample lands within a STRT step of the crossing, not on it (a restart goes through STRT, 1/32768 of the sample).
+The build has ON, SYNC, HARD and ZERO, so STR reads OFF, ON, SYNC, HARD, ZERO and draws as stock's five-position switch. TUNE waits for the trial. Which modes stay is the developer's choice. ZERO on a long unsliced sample lands within a STRT step of the crossing, not on it (a restart goes through STRT, 1/32768 of the sample).
 
 ## Fades
 

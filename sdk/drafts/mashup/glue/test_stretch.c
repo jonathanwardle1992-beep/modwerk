@@ -8,7 +8,7 @@
 
 #define LEN 48000
 static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4];
-static uint8_t packets[4096], slot[44];
+static uint8_t packets[4096], slot[44], settings[0x118], bpm24[4];
 static int16_t pcm_mem[LEN * 2];
 static uint8_t *at(uint32_t a)
 {
@@ -16,7 +16,8 @@ static uint8_t *at(uint32_t a)
         {0x80000510u, sizeof lanes, lanes}, {0x80004898u, sizeof states, states}, {0x800049d8u, sizeof voices, voices},
         {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now},
         {0x80001c80u, 4, cursor}, {0x80001ca0u, sizeof packets, packets}, {0x46c922c4u, sizeof slot, slot},
-        {0x41100000u, sizeof pcm_mem, (uint8_t *)pcm_mem},
+        {0x41100000u, sizeof pcm_mem, (uint8_t *)pcm_mem}, {0x100b14f0u, sizeof settings, settings},
+        {0x8000181cu, 4, bpm24},
     };
     for (unsigned i = 0; i < sizeof seg / sizeof *seg; ++i)
         if (a - seg[i].base < seg[i].size) return seg[i].bytes + (a - seg[i].base);
@@ -50,7 +51,7 @@ static int fake_start(unsigned t, unsigned s, unsigned f)
 {
     (void)s, (void)f;
     uint32_t v = VOICE + 168 * t;
-    MSH_U8(v) = 0xff, MSH_U32(v + 4) = 0x46c922c4u, MSH_U32(v + 0x10) = 11, MSH_U8(v + 0x14) = 1;
+    MSH_U8(v) = 0xff, MSH_U32(v + 4) = 0x46c922c4u, MSH_U32(v + 8) = 0x100b14f0u, MSH_U32(v + 0x10) = 11, MSH_U8(v + 0x14) = 1;
     MSH_U16(v + 0x24) = pitch < 0 ? (uint16_t)0xc000 : 0x4000;
     MSH_U32(v + 0x28) = (uint32_t)first, MSH_U32(v + 0x2c) = (uint32_t)end_;
     MSH_U32(v + 0x44) = MSH_U32(v + 0x48) = (uint32_t)(pitch < 0 ? end_ - 1 : first);
@@ -206,6 +207,24 @@ int main(void)
     CHECK(engine[0].back && engine[0].speed < 0);
     CHECK(engine[0].place < LEN - 7000 && engine[0].place > LEN - 9000);
     pitch = 65536;
+
+    /* SYNC: the place follows project / ORIGINAL TEMPO; the pitch stays. 60 BPM against a 120 BPM sample: half. */
+    MSH_U32(0x100b14f0u + 0x114) = 120 * 24, MSH_U32(0x8000181cu) = 60 * 24;
+    setup(64, 64, 0, 127, MSH_SYNC, MSH_ANCH);
+    (void)run(1000, &restarts);
+    CHECK(engine[0].place >= 7900 && engine[0].place <= 8100 && restarts > 10);
+    MSH_U32(0x8000181cu) = 180 * 24;      /* 180 BPM: one and a half */
+    setup(64, 64, 0, 127, MSH_SYNC, MSH_ANCH);
+    (void)run(1000, &restarts);
+    CHECK(engine[0].place >= 23900 && engine[0].place <= 24100);
+    MSH_U32(0x100b14f0u + 0x114) = 0;     /* no ORIGINAL TEMPO: as ON */
+    setup(64, 64, 0, 127, MSH_SYNC, MSH_ANCH);
+    (void)run(1000, &restarts);
+    CHECK(restarts == 0 && engine[0].place >= 15900 && engine[0].place <= 16100);
+    MSH_U32(0x8000181cu) = 120 * 24, MSH_U32(0x100b14f0u + 0x114) = 120 * 24;   /* SYNC at the sample's tempo: as ON */
+    setup(64, 64, 0, 127, MSH_SYNC, MSH_ANCH);
+    (void)run(1000, &restarts);
+    CHECK(restarts == 0);
 
     /* STR OFF: plain FLEX, never touched. */
     setup(32, 64, 0, 127, MSH_OFF, MSH_ANCH);

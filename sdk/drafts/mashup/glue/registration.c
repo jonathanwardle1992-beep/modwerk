@@ -23,8 +23,8 @@ int mashup_start(unsigned track, unsigned sample, unsigned flags);
 int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end);
 
 /* A new MASHUP track: MAIN PTCH 0, LEN full, RTRG 0, RTIM 91 (one step, 125 ms at 120 BPM; 43 is 1/16 of a step, measured in ot_emu), SPD 64, GRN 64; SETUP LOOP off, SLIC off,
- * STRT 0, RATE full forwards, STR SYNC, RPT ANCH. LEN 127 is a guess at "the whole note" under TIME (H1). */
-const uint8_t mashup_defaults[12] = {64, 127, 0, 91, 64, 64, 0, 0, 0, 127, 3, 0};
+ * STRT 0, RATE full forwards, STR SYNC (2 of OFF ON SYNC HARD ZERO), RPT ANCH. LEN 127 is a guess at "the whole note" under TIME (H1). */
+const uint8_t mashup_defaults[12] = {64, 127, 0, 91, 64, 64, 0, 0, 0, 127, 2, 0};
 
 static uint8_t page[MODWERK_PAGE_BYTES] __attribute__((aligned(4)));
 static unsigned page_ready;
@@ -55,7 +55,7 @@ static void words(char *out, const char *list, int value)
     for (unsigned i = 0; i < 4u; ++i) out[i] = w[i];
     out[4] = 0;
 }
-static void str_text(char *out, int value) { words(out, "OFF ON  PCH SYNCHARDZERO", value > 5 ? 5 : value); }
+static void str_text(char *out, int value) { words(out, "OFF ON  SYNCHARDZERO", value > 4 ? 4 : value); }
 static void rpt_text(char *out, int value) { words(out, "ANCHROLL", value ? 1 : 0); }
 
 static uint32_t mashup_page(const volatile uint8_t *slot)
@@ -69,7 +69,7 @@ static uint32_t mashup_page(const volatile uint8_t *slot)
         move_slot(8, 1), move_slot(9, 3);                              /* STRT, RATE to SETUP C, D (from the clone) */
         modwerk_page_control(page, 4, "SPD", 64, 128, 0);
         modwerk_page_control(page, 5, "GRN", 64, 128, 0);
-        modwerk_page_control(page, 10, "STR", 3, 6, str_text);
+        modwerk_page_control(page, 10, "STR", 2, 5, str_text);   /* OFF ON SYNC HARD ZERO, default SYNC: the five-position switch */
         modwerk_page_control(page, 11, "RPT", 0, 2, rpt_text);
         /* Shown: stock's drawing of each moved control (RTRG and RTIM joined, as stock joins them), 1 for ours. */
         static const uint8_t from[12] = {0, 2, 4, 5, 0xff, 0xff, 6, 7, 1, 3, 0xff, 0xff};

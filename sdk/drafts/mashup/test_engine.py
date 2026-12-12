@@ -29,7 +29,7 @@ class Engine(C.Structure):
 
 
 READ = C.CFUNCTYPE(C.c_int16, C.c_void_p, C.c_int32, C.c_uint)
-OFF, ON, PCH, SYNC, HARD, ZERO = range(6)
+OFF, ON, SYNC, HARD, ZERO = range(5)
 ANCH, ROLL = 0, 1
 KEEP, RESTART, OVER = 0, 1, 2
 
@@ -205,6 +205,7 @@ class Zero(unittest.TestCase):
         run = play(flat, FS // 2, semis=12, str_=ZERO)
         model = M.play(flat, FS // 2, ptch_semitones=12)
         self.assertEqual(len(run.restarts), len(model.restarts))
+        self.assertGreater(run.fade_samples, 0)  # with no crossing it splices with the fade, not hard
 
 
 class Fade(unittest.TestCase):

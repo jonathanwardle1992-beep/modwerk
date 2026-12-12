@@ -25,7 +25,7 @@ The plan, with the open decisions, is in [PLAN.md](PLAN.md).
 | B | SLIC | Stock's. With slices on, the stretch stays inside the slice. |
 | C | STRT | Stock's start, moved here from SRC. |
 | D | RATE | Stock's rate (forwards, backwards, slower), moved here from SRC. The stretch follows it. |
-| E | STR | OFF, ON, PCH, SYNC, HARD or ZERO (default SYNC). ON, PCH and SYNC are AMIGA's, with a crossfade of at most 2 ms. HARD splices with no fade. ZERO splices with no fade on a zero crossing. |
+| E | STR | OFF, ON, SYNC, HARD or ZERO (default SYNC), a five-position switch. ON splices with a crossfade of at most 2 ms. SYNC does the same and follows the project tempo against the sample's ORIGINAL TEMPO (set in the audio editor's ATTRIBUTES); with none set it plays as ON. HARD splices with no fade. ZERO splices with no fade on a zero crossing within half a cycle, and with the fade when there is none. There is no PCH mode: PTCH already shifts the pitch at a fixed length. Projects saved with the unreleased 0.1.0 builds, which had six STR values, are not migrated. |
 | F | RPT | ANCH or ROLL (default ANCH). Retrig repeats start the stretch from the trig's start (ANCH) or from where it has got to (ROLL). |
 
 ## Usage

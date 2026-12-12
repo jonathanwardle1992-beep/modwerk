@@ -14,6 +14,9 @@
  *     nonzero while it loads, +0x10 its length in frames, +0x14 its load count, which the voice's +0x10 must match);
  *   - the sample is paged in Flex RAM, so a frame's address comes from stock's own lookup (MSH_FRAME_AT: the voice
  *     and a frame in; the address in d0 and the frames that follow it in the same page run in d1).
+ *   - SYNC's tempos (Repitch's facts, sdk/octatrack/modules/repitch/repitch.s): the project's tempo x24 at
+ *     0x8000181c, and the sample's ORIGINAL TEMPO x24 at +0x114 of the voice's bound sample settings (voice +0x08);
+ *     30..300 BPM (720..7200) is the firmware's range, anything else means no tempo.
  * So: the reader's pitch is the header's speed; a restart writes +0x44 and +0x48 and the next packet starts there;
  * the fade mixes the packet's frames (the incoming reader) with the outgoing reader's frames, one frame a step.
  */
@@ -29,6 +32,11 @@
 
 #define V_PLAYING 0x00u
 #define V_SLOT 0x04u
+#define V_SETTINGS 0x08u  /* the bound sample's settings: +0x114 its ORIGINAL TEMPO x24 */
+#define SETTINGS_BPM24 0x114u
+#define PROJECT_BPM24 0x8000181cu
+#define BPM24_MIN 720u
+#define BPM24_MAX 7200u
 #define V_LOADS 0x10u
 #define V_FLEX 0x14u      /* a byte: nonzero on a FLEX voice, the only kind MSH_FRAME_AT serves */
 #define V_DIR 0x24u
@@ -76,6 +84,17 @@ static int16_t sample_read(const void *ctx, int32_t frame, unsigned ch)
     return (int16_t)MSH_U16(s->addr + 4u * (uint32_t)d + 2u * ch);
 }
 
+/* SYNC's tempo ratio, project / ORIGINAL TEMPO in Q16 (one division a call); 0 when either has no tempo. */
+static uint32_t tempo_ratio(uintptr_t v)
+{
+    uint32_t project = MSH_U32(PROJECT_BPM24);
+    uintptr_t settings = MSH_U32(v + V_SETTINGS);
+    if (!settings || project < BPM24_MIN || project > BPM24_MAX) return 0;
+    uint32_t sample = MSH_U32(settings + SETTINGS_BPM24);
+    if (sample < BPM24_MIN || sample > BPM24_MAX) return 0;
+    return (project << 16) / sample;      /* 7200 << 16 fits 32 bits */
+}
+
 /* RATE as stock shows it (64 stopped, 127 full forwards, 0 full backwards): its size in Q16. */
 static uint32_t rate_size(unsigned rate)
 {
@@ -110,7 +129,8 @@ void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end,
     if ((int16_t)MSH_U16(voice + V_DIR) < 0) pitch = -pitch;
 
     unsigned rate = v->setup[MS_RATE], back = rate < 64u;
-    int32_t speed = msh_speed(v->main[MS_SPD] >> 8, 65536u, back);   /* SYNC as ON: no ORIGINAL TEMPO yet */
+    uint32_t tempo = v->setup[MS_STR] == MSH_SYNC ? tempo_ratio(voice) : 0;   /* SYNC without a tempo: ON */
+    int32_t speed = msh_speed(v->main[MS_SPD] >> 8, tempo ? tempo : 65536u, back);
     speed = ((speed >> 2) * (int32_t)(rate_size(rate) >> 2)) >> 12;    /* |speed| <= 4.0: fits 32 bits */
     msh_controls(e, speed, v->main[MS_GRN] >> 8, v->setup[MS_STR], v->setup[MS_RPT]);
 

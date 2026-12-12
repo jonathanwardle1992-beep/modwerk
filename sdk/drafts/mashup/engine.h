@@ -17,9 +17,10 @@
 
 #define MSH_FADE 96         /* output samples mixed after a restart or a repeat (about 2 ms): the only per-sample work */
 #define MSH_TOLERANCE 16    /* a reader this close to the place is left alone: SPD 64 at pitch 0 restarts nothing */
-#define MSH_ZERO_WINDOW 32  /* ZERO looks at most this many frames either side of the place */
+#define MSH_ZERO_WINDOW 256 /* ZERO looks at most half a cycle, and at most this many frames, either side of the place;
+                                   with no crossing there it splices with the fade (11 December 2026: 32 found few on drums) */
 
-enum { MSH_OFF, MSH_ON, MSH_PCH, MSH_SYNC, MSH_HARD, MSH_ZERO };   /* STR, as stored */
+enum { MSH_OFF, MSH_ON, MSH_SYNC, MSH_HARD, MSH_ZERO };   /* STR, as stored (PCH dropped 11 December 2026) */
 enum { MSH_ANCH, MSH_ROLL };                                       /* RPT */
 enum { MSH_KEEP, MSH_RESTART, MSH_OVER };                          /* what msh_advance answers */
 

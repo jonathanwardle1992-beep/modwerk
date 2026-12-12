@@ -42,15 +42,15 @@ int main(void)
             for (unsigned f = 0xa2; f <= 0x162; f += 0x30) CHECK(be(p, f + 4 * s) == 0x1000u * f + (unsigned)from[s]);
     }
     CHECK(be(p, 0xd2 + 4 * 4) == 128 && be(p, 0xd2 + 4 * 5) == 128 && p[0x96 + 4] == 64 && p[0x96 + 5] == 64);
-    CHECK(be(p, 0xd2 + 4 * 10) == 6 && p[0x96 + 10] == 3 && be(p, 0x102 + 4 * 10) == (uint32_t)(uintptr_t)str_text);
+    CHECK(be(p, 0xd2 + 4 * 10) == 5 && p[0x96 + 10] == 2 && mashup_defaults[10] == 2 && be(p, 0x102 + 4 * 10) == (uint32_t)(uintptr_t)str_text);
     CHECK(be(p, 0xd2 + 4 * 11) == 2 && be(p, 0x102 + 4 * 11) == (uint32_t)(uintptr_t)rpt_text);
     CHECK(be(p, 0x1c6) == 0x11112211u && be(p, 0x1c2) == 0x1111u); /* C and D drawn joined, as stock's RTRG/RTIM */
     char w[8];
-    str_text(w, 0); CHECK(!strcmp(w, "OFF ")); str_text(w, 5); CHECK(!strcmp(w, "ZERO"));
+    str_text(w, 0); CHECK(!strcmp(w, "OFF ")); str_text(w, 2); CHECK(!strcmp(w, "SYNC")); str_text(w, 4); CHECK(!strcmp(w, "ZERO"));
     rpt_text(w, 1); CHECK(!strcmp(w, "ROLL"));
     CHECK(mashup_machine_start.machine == &mashup_machine && mashup_machine_start.start == mashup_start);
     CHECK(mashup_machine.flags & MODWERK_MACHINE_OWN_RETRIG && mashup_machine.flags & MODWERK_MACHINE_NATIVE_FLEX);
-    CHECK(mashup_machine.sig[0] == 'M' && mashup_machine.sig[1] == 'U' && mashup_machine.defaults[10] == 3);
+    CHECK(mashup_machine.sig[0] == 'M' && mashup_machine.sig[1] == 'U' && mashup_machine.defaults[10] == 2);
     CHECK(mashup_machine.defaults[3] == 91 && mashup_machine.flags & MODWERK_MACHINE_POOL && !mashup_machine.pool_open);
     if (failures) fprintf(stderr, "%u failed\n", failures); else puts("registration: all checks pass");
     return failures != 0;

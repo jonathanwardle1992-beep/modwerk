@@ -45,17 +45,16 @@
     },
     {
       "name": "STR",
-      "default": 3,
-      "count": 6,
+      "default": 2,
+      "count": 5,
       "labels": [
         "OFF",
         "ON",
-        "PCH",
         "SYNC",
         "HARD",
         "ZERO"
       ],
-      "doc": "OFF, ON, PCH and SYNC as on AMIGA (ON, PCH and SYNC splice with a crossfade of at most 96 frames); HARD splices with no fade; ZERO with no fade on the nearest rising zero crossing. SRC SETUP knob E."
+      "doc": "OFF, ON, SYNC, HARD or ZERO, a five-position switch. ON and SYNC splice with a crossfade of at most 96 frames; SYNC follows the project tempo against the sample's ORIGINAL TEMPO; HARD splices with no fade; ZERO on the nearest rising zero crossing within half a cycle (at most 256 frames), with the fade when there is none. SRC SETUP knob E."
     },
     {
       "name": "RPT",

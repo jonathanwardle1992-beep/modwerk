@@ -58,8 +58,8 @@ static int32_t wrap(const MshEngine *e, int32_t p)
     return e->first + (p < 0 ? p + len : p);
 }
 
-/* The frame nearest p where the sample crosses zero in the reader's direction, within w frames; p if none. */
-static int32_t zero_near(const MshEngine *e, int32_t p, int32_t w, int rising, MshRead *read, const void *ctx)
+/* The frame nearest p where the sample crosses zero in the reader's direction, within w frames; p if none (*found 0). */
+static int32_t zero_near(const MshEngine *e, int32_t p, int32_t w, int rising, MshRead *read, const void *ctx, int *found)
 {
     int32_t lo = p - w, hi = p + w, best = p, dist = w + 1;
     if (lo < e->first + 1) lo = e->first + 1;
@@ -73,15 +73,16 @@ static int32_t zero_near(const MshEngine *e, int32_t p, int32_t w, int rising, M
         }
         a = b;
     }
+    *found = dist <= w;
     return best;
 }
 
 /* Hand the reader to a new frame: remember the outgoing one for the fade, and fade unless the splice is hard. */
-static int restart(MshEngine *e, int32_t at, int32_t pitch)
+static int restart(MshEngine *e, int32_t at, int32_t pitch, int hard)
 {
     e->out_at = e->reader, e->out_f = e->reader_f, e->out_step = pitch;
     e->reader = e->target = at, e->reader_f = 0;
-    e->fading = e->str == MSH_HARD || e->str == MSH_ZERO ? 0 : MSH_FADE;
+    e->fading = hard ? 0 : MSH_FADE;
     return MSH_RESTART;
 }
 
@@ -106,11 +107,12 @@ int msh_advance(MshEngine *e, unsigned n, int32_t pitch, MshRead *read, const vo
     if (e->loop && (e->reader < e->first || e->reader > e->last)) e->reader = wrap(e, e->reader);
     int32_t d = p - e->reader;
     if (d <= MSH_TOLERANCE && d >= -MSH_TOLERANCE) return MSH_KEEP;
-    if (e->str == MSH_ZERO) {
-        int32_t w = (int32_t)(cycle >> 2);
-        p = zero_near(e, p, w < MSH_ZERO_WINDOW ? w : MSH_ZERO_WINDOW, pitch >= 0, read, ctx);
+    int hard = e->str == MSH_HARD;
+    if (e->str == MSH_ZERO) {     /* on a crossing, hard; none near enough: the fade */
+        int32_t w = (int32_t)(cycle >> 1);
+        p = zero_near(e, p, w < MSH_ZERO_WINDOW ? w : MSH_ZERO_WINDOW, pitch >= 0, read, ctx, &hard);
     }
-    return restart(e, p, pitch);
+    return restart(e, p, pitch, hard);
 }
 
 int msh_repeat(MshEngine *e, int32_t pitch)
@@ -118,7 +120,7 @@ int msh_repeat(MshEngine *e, int32_t pitch)
     if (e->since_repeat) e->gap = e->since_repeat;
     e->since_repeat = 0, e->since = 0;
     if (e->rpt == MSH_ANCH) e->place = e->anchor, e->place_f = 0;
-    return restart(e, e->place, pitch);
+    return restart(e, e->place, pitch, e->str == MSH_HARD || e->str == MSH_ZERO);
 }
 
 void msh_fade(MshEngine *e, int32_t *pcm, unsigned n, MshRead *read, const void *ctx)
