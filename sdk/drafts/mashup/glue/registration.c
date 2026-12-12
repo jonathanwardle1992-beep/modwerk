@@ -88,11 +88,8 @@ static uint32_t mashup_page(const volatile uint8_t *slot)
 const struct modwerk_machine mashup_machine = {
     .abi = MODWERK_MACHINE_ABI, .sig = {'M', 'U'}, .sig_lo = 1, .sig_hi = 1,
     .label = "MASHUP",
-    /* POOL with no pool_open: RIGHT on its row, like a TRACK double tap, opens stock's sample pool window. In ot_emu
-     * (11 December 2026) that window, with or without POOL, listed one empty row instead of the FLEX slots (the base
-     * hands stock's list the machine's row as the type) and its RIGHT opened LOAD FILE TO FLEX 1: a load there kept
-     * MASHUP and played, but replaced slot 1's sample for every track using it. A fix is the base's, or FRACT's own
-     * chooser_type and assign (README, Still not done). */
+    /* POOL with no pool_open, chooser_type or assign: the base opens stock's Flex slot list for the track (it needs
+     * base/machine-flex-pool; an older base lists one empty row and loads into FLEX slot 1). */
     .flags = MODWERK_MACHINE_PROTECT | MODWERK_MACHINE_POOL | MODWERK_MACHINE_SETUP_ALL | MODWERK_MACHINE_START |
              MODWERK_MACHINE_NATIVE_FLEX | MODWERK_MACHINE_OWN_RETRIG,
     .defaults = mashup_defaults,

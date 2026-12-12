@@ -52,6 +52,7 @@ typedef struct MshSource {
     uintptr_t voice;
     int32_t from, run;   /* the frames from..from+run-1 sit at addr, four bytes apart */
     uintptr_t addr;
+    int32_t length;      /* sample_length(), asked once a call: ZERO reads hundreds of frames */
 } MshSource;
 
 static MshEngine engine[8];
@@ -71,7 +72,7 @@ static int32_t sample_length(uintptr_t v)
 static int16_t sample_read(const void *ctx, int32_t frame, unsigned ch)
 {
     MshSource *s = (MshSource *)(uintptr_t)ctx;
-    if (frame < 0 || frame >= sample_length(s->voice)) return 0;
+    if (frame < 0 || frame >= s->length) return 0;
     int32_t d = frame - s->from;
     if (d < 0 || d >= s->run) {
         uint64_t r = MSH_FRAME_AT(s->voice, frame);
@@ -120,7 +121,8 @@ void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end,
     uintptr_t voice = MSH_VOICE(track);
     MshEngine *e = &engine[track];
     if (!live[track]) return;
-    if (!MSH_U8(voice + V_PLAYING) || !sample_length(voice)) { live[track] = 0; return; }
+    int32_t length = MSH_U8(voice + V_PLAYING) ? sample_length(voice) : 0;
+    if (!length) { live[track] = 0; return; }
     unsigned n = end - start;
     uint32_t head = MSH_U32(packet), frames = head & 0xffu;
     int ours = (head >> 8 & 0xffu) == n && MSH_U32(MSH_CURSOR) - packet == 16u + 8u * frames;
@@ -134,7 +136,7 @@ void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end,
     speed = ((speed >> 2) * (int32_t)(rate_size(rate) >> 2)) >> 12;    /* |speed| <= 4.0: fits 32 bits */
     msh_controls(e, speed, v->main[MS_GRN] >> 8, v->setup[MS_STR], v->setup[MS_RPT]);
 
-    MshSource src = {voice, 0, 0, 0};
+    MshSource src = {voice, 0, 0, 0, length};
     int32_t *pcm = (int32_t *)MSH_PTR(packet + 16u);
     /* A fade owed by the last restart mixes into this packet, the first that holds the incoming frames. */
     if (e->fading) msh_fade(e, pcm, frames, sample_read, &src);

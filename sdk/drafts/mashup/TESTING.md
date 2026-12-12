@@ -34,7 +34,7 @@ You need the Octatrack connected over USB, on a Modwerk base that AMIGA runs on 
 2. **Make a MASHUP track and check the pages.**
    - Make a new Part, or use a spare one.
    - On T1, open SRC SETUP and choose MASHUP in the machine list. Press YES.
-   - Double-tap T1 and pick a Flex sample: a drum loop of one or two bars, with LOOP off. (Render glue rc2: the double tap opens MASHUP's pool window, which lists no slots and loads only into FLEX slot 1, replacing what is there; load the sample with T1 as FLEX first, then choose MASHUP. See `glue/README.md`.)
+   - Double-tap T1 and pick a Flex sample: a drum loop of one or two bars, with LOOP off. (Needs a base with `base/machine-flex-pool`; on an older base the window lists no slots and loads only into FLEX slot 1, so load the sample with T1 as FLEX first. See `glue/README.md`.)
    - Put a trig on step 1 of a 16-step pattern at 120 BPM. Press PLAY.
    - SRC should read PTCH, LEN, RTRG, RTIM, SPD (64), GRN (64). RTRG and RTIM should show stock's values and be drawn joined, as stock joins them.
    - SRC SETUP should read LOOP, SLIC, STRT, RATE, STR (SYNC), RPT (ANCH). STRT should read 0 and RATE full forwards.
@@ -50,7 +50,7 @@ You need the Octatrack connected over USB, on a Modwerk base that AMIGA runs on 
    - Put trigs on steps 1, 5, 9 and 13, and lock different SPD, GRN and LEN values on each. Each step should play with its own values.
    - Assign an LFO to SPD (SRC E): the speed should sweep.
    - Try STR HARD and then ZERO against ON, at GRN 0 and at GRN 64. HARD should be brighter and clickier. ZERO should be softer, with fewer clicks.
-   - Try STR SYNC on a sample whose ORIGINAL TEMPO is set in the audio editor: change the project tempo, and the loop should follow it. (Render glue rc2 plays SYNC as ON: it does not read ORIGINAL TEMPO yet.)
+   - Try STR SYNC on a sample whose ORIGINAL TEMPO is set in the audio editor: change the project tempo, and the loop should follow it.
 5. **The retrig check: RTRG is silent on today's base.**
    - On the step-1 trig, set SPD 32, RPT ANCH, RTRG 4 (SRC C) and RTIM 1.0 (SRC D, a new track's default: one step). RTIM counts fractions of a step: in ot_emu 1/16 repeated every 7.8 ms at 120 BPM, 1/2 every 62 ms and 1.0 every step (125 ms).
    - On today's base, expect no repeats at all: one stretched note per trig. Write down whether you hear repeats.
@@ -93,3 +93,17 @@ Not tested. List the stock flows you compared with and without the module (docs/
 ## Performance
 
 Not measured. Listing it needs evidence/performance.json: `npm run perf:audit -- template coldfire` (docs/MODULE_PERFORMANCE.md). Measure the price once it plays: `npm run device:price -- --curve T1,T3,T6,T7 <package>`.
+
+## Render glue rc4 in ot_emu (11-12 December 2026, emulator only)
+
+The source of rc4 built with `MSH_DEBUG`, on a development twin of OS 1.40C whose base has `base/machine-flex-pool`. Two synthetic drum loops. Not hardware evidence, and nothing here was listened to. rc4 replaces rc2's SYNC, ZERO and STR rows above: STR is now OFF, ON, SYNC, HARD, ZERO.
+
+| Check | Result |
+| --- | --- |
+| ORIGINAL TEMPO | AED > ATTR from 105.83 to 106.75 moved the word at +0x114 of the sample's settings from 2540 to 2562 (106.75 x 24) |
+| SYNC, sample at 106.75 | place speed 1.125 at project 120.0, 1.220 at 130.2, 0.560 at 60.2 (expected 1.124, 1.220, 0.564); the pitch did not move |
+| ON at project 60.2 | 0.999: only SYNC follows the tempo |
+| Mean jump at a splice, SPD 32, GRN 64 | ON 49, HARD 1919, ZERO 583 (1905 in rc2); the loop itself moves 46 a frame |
+| Mean jump at a splice, SPD 32, GRN 0 | ON 61, HARD 343, ZERO 150 (333 in rc2) |
+| STR | draws as a five-position switch and steps OFF, ON, SYNC, HARD, ZERO |
+| Sample window on MASHUP | lists the Flex slots; LOOPB loaded into slot 2 and was picked, slot 1 kept LOOPA for a FLEX track 2, and the track stayed MASHUP; FLEX from the machine list still leaves MASHUP |

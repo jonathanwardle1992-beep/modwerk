@@ -65,7 +65,7 @@ static int32_t zero_near(const MshEngine *e, int32_t p, int32_t w, int rising, M
     if (lo < e->first + 1) lo = e->first + 1;
     if (hi > e->last) hi = e->last;
     int16_t a = lo <= hi ? read(ctx, lo - 1, 0) : 0;
-    for (int32_t f = lo; f <= hi; ++f) {
+    for (int32_t f = lo; f <= hi && f - p < dist; ++f) {   /* nothing further off can be nearer */
         int16_t b = read(ctx, f, 0);
         if (rising ? a < 0 && b >= 0 : a >= 0 && b < 0) {
             int32_t d = f < p ? p - f : f - p;
