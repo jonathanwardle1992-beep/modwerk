@@ -93,7 +93,15 @@ Not checked there: slices (the synthetic sample has none), audio as heard, and t
 | CPU meter | 74.9 % | 74.9 % | 0 |
 | skipped renders | 0 | 0 | 0 |
 
-In use (a MASHUP track playing, the curve): not measured, it needs a scratch project with empty tracks. Nothing was listened to.
+In use, the same day and twin: `npm run device:price -- --curve T1,T3,T6,T7 --limit 115`, a scratch project the owner loaded, pattern A01 grid-recorded by the tool (trigs on T1-T6 on steps 1, 5, 9, 13, unsaved), samples on T2 and T5 only, so MASHUP's tracks trig with no sample (the test bank's medium pattern). Longest frame gained, 1 to 4 MASHUP tracks:
+
+| package | run | 1 | 2 | 3 | 4 | fit |
+| --- | --- | --- | --- | --- | --- | --- |
+| `04faea0c`, glue before `modwerk_flex.h` | 1 | +10.2 | +17.6 | +21.2 | +23.9 | first 14, each 3.6 |
+| `5b433d14`, glue on `modwerk_flex.h` | 1 | +19.3 | +25 | +27 | +26.5 | first 23, each 2 |
+| `5b433d14` | 2 | +13.6 | +21.5 | +26.5 | +25.6 | first 16.5, each 5 |
+
+Every run: admission held on the empty and medium patterns, 0 dropped renders, 0 stalls; at rest 0 to +0.1. Every run is **NOT RELEASABLE**: the first instance takes the medium pattern to 101.5-106.3 % of a frame. The two builds differ by two loads a render on these sampleless tracks (the stretch returns at `live`), so the gap at one track is within the readings' scatter as far as three runs show; it is not settled. A track playing a sample (the stretch's real work) was not measured. Nothing was listened to.
 
 ## Stock flows
 
