@@ -47,6 +47,7 @@
 
 #define MSH_LANE(ping, t) (0x80000510u + 384u * (ping) + 48u * (t))
 #define MSH_LANE_NOW 0x800062a8u
+#define MSH_PING 0x800000e0u   /* the lane stock's START reads: MSH_LANE([MSH_PING], track), from the UI's auditions too */
 #define MSH_STATE(t) (0x80004898u + 40u * (t))
 #define MSH_STATE_COUNT 4u    /* the RTRG target halfword; stock zeroes it when the run ends */
 #define MSH_STATE_DONE 8u     /* repeats done, counting up */
@@ -79,10 +80,10 @@ typedef struct MshRetrig {
 } MshRetrig;
 
 /* The track's lane in the frame being built, or 0 when the packer is not on it. */
-uintptr_t msh_lane(unsigned track);
+uintptr_t msh_lane(unsigned track, unsigned ping);
 /* Show stock a plain FLEX track: MASHUP's values moved to stock's places, LEN as TIME, RATE on pitch, TSTR and
  * TSNS off. Returns 0 (nothing touched) when the packer is not on this track's lane. */
-int msh_view_open(unsigned track, MshView *v);
+int msh_view_open(unsigned track, unsigned ping, MshView *v);
 /* Put MASHUP's bytes back exactly, and keep stock's cached TSTR off. */
 void msh_view_close(unsigned track, const MshView *v);
 

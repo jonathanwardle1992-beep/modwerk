@@ -32,7 +32,10 @@ static uint8_t dbg_spliced;
 int mashup_start(unsigned track, unsigned sample, unsigned flags)
 {
     MshView v;
-    if (!msh_view_open(track, &v)) return 0;      /* not this track's lane: stock never sees MASHUP's bytes */
+    /* START reads the lane its ping names, also for the UI's starts (the audition on a pick, AED's TRIM playback), where the
+     * packer's lane pointer names no lane of this track: so the view goes there, or stock would read MASHUP's own bytes
+     * (RTRG as LEN: a 1/128 loop) */
+    if (!msh_view_open(track, MSH_U32(MSH_PING), &v)) return 0;
     int result = MSH_FLEX_START(track, sample, flags);
     msh_retrig_trig(track, &retrig[track], &v);
     msh_stretch_trig(track, &v);
@@ -43,7 +46,7 @@ int mashup_start(unsigned track, unsigned sample, unsigned flags)
 int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end)
 {
     MshView v;
-    if (!msh_view_open(track, &v)) return 0;
+    if (!msh_view_open(track, ping, &v)) return 0;
     msh_retrig_before(track, &retrig[track], &v);
     struct modwerk_flex_render wrap;
     modwerk_flex_render_begin(modwerk_flex_voice(track), &wrap);

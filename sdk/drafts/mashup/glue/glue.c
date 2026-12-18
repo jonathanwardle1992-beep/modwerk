@@ -5,16 +5,14 @@
  */
 #include "glue.h"
 
-uintptr_t msh_lane(unsigned track)
+uintptr_t msh_lane(unsigned track, unsigned ping)
 {
-    if (track >= 8u) return 0;
-    uintptr_t fp = MSH_U32(MSH_LANE_NOW);
-    return fp == MSH_LANE(0u, track) || fp == MSH_LANE(1u, track) ? fp : 0;
+    return track < 8u && ping < 2u ? MSH_LANE(ping, track) : 0;
 }
 
-int msh_view_open(unsigned track, MshView *v)
+int msh_view_open(unsigned track, unsigned ping, MshView *v)
 {
-    uintptr_t fp = msh_lane(track);
+    uintptr_t fp = msh_lane(track, ping);
     if (!fp) return 0;
     v->fp = fp;
     for (unsigned i = 0; i < 6u; ++i) v->main[i] = MSH_U16(fp + 2u * i), v->setup[i] = MSH_U8(fp + 24u + i);

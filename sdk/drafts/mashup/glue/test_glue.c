@@ -5,13 +5,13 @@
 #include <stdlib.h>
 #include <string.h>
 
-static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4];
+static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4], pingw[4];
 static uint8_t *at(uint32_t a)
 {
     struct { uint32_t base, size; uint8_t *bytes; } seg[] = {
         {0x80000510u, sizeof lanes, lanes}, {0x80004898u, sizeof states, states}, {0x800049d8u, sizeof voices, voices},
         {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now},
-        {0x80001c80u, 4, cursor},
+        {0x80001c80u, 4, cursor}, {0x800000e0u, 4, pingw},
     };
     for (unsigned i = 0; i < sizeof seg / sizeof *seg; ++i)
         if (a - seg[i].base < seg[i].size) return seg[i].bytes + (a - seg[i].base);
@@ -28,7 +28,7 @@ static uint16_t seen_main[6]; static uint8_t seen_setup[6]; static uint32_t seen
 static unsigned starts, renders;
 static void seen(unsigned t)
 {
-    uint32_t fp = *(uint32_t *)now;
+    uint32_t fp = 0x80000510u + 384 * *(uint32_t *)pingw + 48 * t;   /* the lane stock reads: its ping's */
     for (unsigned i = 0; i < 6; ++i) seen_main[i] = MSH_U16(fp + 2 * i), seen_setup[i] = MSH_U8(fp + 24 + i);
     seen_count = MSH_U32(0x80004898u + 40 * t + 4), seen_interval = MSH_U32(0x80004898u + 40 * t + 24);
 }
@@ -61,7 +61,7 @@ static void lane(unsigned ping, unsigned t)
 {
     uint32_t fp = 0x80000510u + 384 * ping + 48 * t;
     for (unsigned i = 0; i < 6; ++i) MSH_U16(fp + 2 * i) = MAIN[i], MSH_U8(fp + 24 + i) = SETUP[i];
-    *(uint32_t *)now = fp;
+    *(uint32_t *)now = fp, *(uint32_t *)pingw = ping;
 }
 static int lane_is_mashup(unsigned ping, unsigned t)
 {
@@ -116,10 +116,18 @@ int main(void)
         MSH_U32(0x80004898u + 40 * t + 4) = 0x2000;
         mashup_render(t, ping, 0, 16);
         CHECK(seen_count == 0);
-        /* Not this track's lane: nothing is touched and stock is not called. */
+        /* A start from the UI (the audition on a pick, AED's TRIM playback): the packer's lane pointer names another
+         * track's lane, or none, and stock still reads its ping's lane: it sees the FLEX view there (on the unit, 18
+         * December 2026, RTRG 0 read as LEN gave a 1/128 loop). */
         lane(ping, t); *(uint32_t *)now = 0x80000510u + 384 * ping + 48 * ((t + 1) % 8);
+        CHECK(mashup_start(t, 3, 0x20) == 7);
+        CHECK(!memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, fsetup, sizeof fsetup) && lane_is_mashup(ping, t));
+        lane(ping, t); *(uint32_t *)now = 0;
+        CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_main, flex, sizeof flex) && lane_is_mashup(ping, t));
+        /* A ping that names no lane: nothing is touched and stock is not called. */
+        lane(ping, t); *(uint32_t *)pingw = 2;
         unsigned s = starts, r = renders;
-        CHECK(mashup_start(t, 3, 0) == 0 && mashup_render(t, ping, 0, 16) == 0 && starts == s && renders == r);
+        CHECK(mashup_start(t, 3, 0) == 0 && mashup_render(t, 2, 0, 16) == 0 && starts == s && renders == r);
         CHECK(lane_is_mashup(ping, t));
     }
     if (failures) fprintf(stderr, "%u failed\n", failures); else puts("glue: all checks pass");

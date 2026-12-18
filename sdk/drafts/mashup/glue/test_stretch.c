@@ -7,14 +7,14 @@
 #include <string.h>
 
 #define LEN 48000
-static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4];
+static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4], pingw[4];
 static uint8_t packets[4096], slot[44], settings[0x118], bpm24[4];
 static int16_t pcm_mem[LEN * 2];
 static uint8_t *at(uint32_t a)
 {
     struct { uint32_t base, size; uint8_t *bytes; } seg[] = {
         {0x80000510u, sizeof lanes, lanes}, {0x80004898u, sizeof states, states}, {0x800049d8u, sizeof voices, voices},
-        {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now},
+        {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now}, {0x800000e0u, 4, pingw},
         {0x80001c80u, 4, cursor}, {0x80001ca0u, sizeof packets, packets}, {0x46c922c4u, sizeof slot, slot},
         {0x41100000u, sizeof pcm_mem, (uint8_t *)pcm_mem}, {0x100b14f0u, sizeof settings, settings},
         {0x8000181cu, 4, bpm24},
