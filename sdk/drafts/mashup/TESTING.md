@@ -124,3 +124,7 @@ The source of rc4 built with `MSH_DEBUG`, on a development twin of OS 1.40C whos
 | Mean jump at a splice, SPD 32, GRN 0 | ON 61, HARD 343, ZERO 150 (333 in rc2) |
 | STR | draws as a five-position switch and steps OFF, ON, SYNC, HARD, ZERO |
 | Sample window on MASHUP | lists the Flex slots; LOOPB loaded into slot 2 and was picked, slot 1 kept LOOPA for a FLEX track 2, and the track stayed MASHUP; FLEX from the machine list still leaves MASHUP |
+
+### AED on a MASHUP track (18 December 2026)
+
+On the owner's MKII, twin `4b45c1a0`, AED did nothing on a MASHUP track and worked on other machines. Cause, read from the OS image: the audio editor takes its sample from SRC SETUP's machine-list row (STATIC, FLEX or a recorder) and ignores the AED key for any other row, and MASHUP's row is 5. The base on `base/machine-flex-pool` now reports FLEX there for a machine whose pool is stock's Flex list. In ot_emu (MKII panel, no card, package `75ffdb52`): MASHUP picked on T1, SRC SETUP's list moved off and back to MASHUP's row, then AED. Twin `4b45c1a0`: the editor's type 5, slot -1, AED did nothing, as on the unit. Twin `f5fd8cd7` (with the fix): type FLEX, AED opened. Not yet run on a unit, and with no card no sample was in the editor.
