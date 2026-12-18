@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "imageSha256": "d6eae8ec3c03a22e208ba14b2eb50fad759f871a5d2fab141e970f5afbf543b7",
+  "imageSha256": "58fd3d826ee4e3eba50b153b2a9a45b4f1daeab0a5c9213cafd4ceb7627e1a85",
   "sources": {
     "module/engine.c": "cbf26dbd36c530833b0eae9856eab476bc89b7431c19c34aa910515184ede67b",
     "module/engine.h": "62c8922142c7abfbc304a7fdaa1c39ed8f808ffc063cedb6215bf11a4b92dc2d",
     "module/glue/glue.c": "3283a85e5d22af3ee7f407ec1d85f6948f32f410e3ae7cd12874d236b2cc3ec0",
-    "module/glue/glue.h": "e87728db2da12048ffd82d6006a473c130d99a9d82d020b8d084c3595819e1d0",
-    "module/glue/machine.c": "6c71d1db6ef9dfbf290605f29e96403de66b49dcba4f0e82cb15087d38052956",
+    "module/glue/glue.h": "1cc9cdc7a47232cb61ff91b66ab6823786f013ca67b8991c99c6eb25aacae472",
+    "module/glue/machine.c": "6fd42410b84816234f6169363bf6cab86ccc403c1bd3529ece487b2d18d25c0d",
     "module/glue/registration.c": "133bf059eb3055aa90d7956cc1b699082453834f74c38925f6d7f6d07cc77c61",
-    "module/glue/stretch.c": "6e0f02e7d4f049cfde711888f53c2ef4f70efb40b2592fccf1d36325aaca7bf4",
+    "module/glue/stretch.c": "ae64f002b1f44c566e98c0bfb660c0c3e086b91d227efa8f8f88c58e39a57432",
     "module/runtime-build.json": "041050ed154db42589ef59aeefd69da3f0b78f48141ec4dcdcd5f5f3afb7a91b",
     "module/runtime.json": "968f83fbad82cc425bf1f304474b8b617ef222de0cc243bb7217475e0465691b"
   },
@@ -28,10 +28,10 @@
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     },
     {
-      "offset": 3446,
-      "length": 13,
-      "address": 1073876730,
-      "sha256": "00d4839f60698c5587514986c4d5ff09e4b94f0e01350ee72322b1106a26c466",
+      "offset": 778,
+      "length": 18,
+      "address": 1073759224,
+      "sha256": "81f0cf4da993927f1642400661b08e048d3abd0d6b8254079b36771f150297ff",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     }
   ],

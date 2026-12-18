@@ -96,8 +96,9 @@ void msh_retrig_before(unsigned track, MshRetrig *r, const MshView *v); /* RTIM 
 void msh_retrig_after(unsigned track, MshRetrig *r);
 
 /* The stretch (stretch.c, engine.c): a trig after stock's START (the view still open), and each render after stock's,
- * given the packet stock appended at `packet` and where its reader was (`was`) before the call. */
+ * given the render wrap begun before it (modwerk_flex.h: where the packet goes and where the reader was). */
+struct modwerk_flex_render;
 void msh_stretch_trig(unsigned track, const MshView *v);
-void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end, uintptr_t packet, int32_t was);
+void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end, struct modwerk_flex_render *r);
 
 #endif

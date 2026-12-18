@@ -20,6 +20,7 @@ static uint8_t *at(uint32_t a)
 #define MSH_U8(a) (*(volatile uint8_t *)at((uint32_t)(a)))
 #define MSH_U16(a) (*(volatile uint16_t *)at((uint32_t)(a)))
 #define MSH_U32(a) (*(volatile uint32_t *)at((uint32_t)(a)))
+#define MODWERK_FLEX_ADDR(a) ((uintptr_t)at((uint32_t)(a)))
 
 /* Stock, as far as these tests need: START and render record the view they were shown; a render with a target
  * at +4 counts one repeat up at +8 and zeroes the target when the run ends (ot_emu, 11 December 2026). */

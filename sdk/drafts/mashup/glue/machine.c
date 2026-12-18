@@ -8,6 +8,7 @@
  * (engine.c: the place, restarts and fades) acts after each native render through msh_stretch() (stretch.c).
  */
 #include "glue.h"
+#include "modwerk_flex.h"
 
 #ifndef MSH_FLEX_START
 #define MSH_FLEX_START(t, s, f) ((int (*)(unsigned, unsigned, unsigned))(uintptr_t)0x4000f450u)(t, s, f)
@@ -44,13 +45,15 @@ int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end)
     MshView v;
     if (!msh_view_open(track, &v)) return 0;
     msh_retrig_before(track, &retrig[track], &v);
-    uintptr_t packet = MSH_U32(MSH_CURSOR);
-    int32_t was = (int32_t)MSH_U32(MSH_VOICE(track) + MSH_VOICE_READ);
+    struct modwerk_flex_render wrap;
+    modwerk_flex_render_begin(modwerk_flex_voice(track), &wrap);
     int result = MSH_FLEX_RENDER(track, ping, start, end);
     msh_retrig_after(track, &retrig[track]);
-    msh_stretch(track, &v, start, end, packet, was);
+    msh_stretch(track, &v, start, end, &wrap);
 #ifdef MSH_DEBUG
     if (track == 0u) {
+        uintptr_t packet = wrap.packet;
+        int32_t was = wrap.was;
         uint32_t now = MSH_U32(MSH_VOICE(track) + MSH_VOICE_READ);
         msh_dbg.start = start, msh_dbg.end = end, msh_dbg.cur0 = packet, msh_dbg.cur1 = MSH_U32(MSH_CURSOR);
         for (unsigned i = 0; i < 4u; ++i) msh_dbg.hdr[i] = MSH_U32(packet + 4u * i);

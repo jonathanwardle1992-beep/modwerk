@@ -26,6 +26,7 @@ static uint8_t *at(uint32_t a)
 #define MSH_U8(a) (*(volatile uint8_t *)at((uint32_t)(a)))
 #define MSH_U16(a) (*(volatile uint16_t *)at((uint32_t)(a)))
 #define MSH_U32(a) (*(volatile uint32_t *)at((uint32_t)(a)))
+#define MODWERK_FLEX_ADDR(a) ((uintptr_t)at((uint32_t)(a)))
 
 #define VOICE 0x800049d8u
 #define PACKET 0x80001ca0u
@@ -40,6 +41,7 @@ static uint64_t frame_at(uintptr_t v, int32_t f)
     return (uint64_t)(0x41100000u + 4u * (uint32_t)f) << 32 | (uint32_t)run;
 }
 #define MSH_FRAME_AT(v, f) frame_at(v, f)
+#define MODWERK_FLEX_FRAME_AT(v, f) frame_at(v, f)
 #define MSH_PTR(a) ((void *)at((uint32_t)(a)))
 
 /* Stock's FLEX reader, modelled: START puts the reader at the note's first frame; each render packs the frames it
