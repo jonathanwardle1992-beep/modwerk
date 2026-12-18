@@ -84,7 +84,16 @@ Not checked there: slices (the synthetic sample has none), audio as heard, and t
 
 ## On the unit
 
-Not tested.
+18 December 2026, owner's MKII, RAM-booted development twin `4b45c1a0` (built with `build_core.py --dev` and the beta flags without controller rows, from `module/mashup-glue` with `base/machine-flex-pool`), package `5b433d14` (glue on `modwerk_flex.h`). `npm run device:price` without `--curve`, 3 readings of 8 s on the owner's Part 2 as it was, trial rolled back:
+
+| | before | MASHUP installed, on no track | adds |
+| --- | --- | --- | --- |
+| frame interrupt, mean | 65.1 % | 65.2 % | +0.1 |
+| longest frame | 94.8 % | 94.9 % | +0.1 |
+| CPU meter | 74.9 % | 74.9 % | 0 |
+| skipped renders | 0 | 0 | 0 |
+
+In use (a MASHUP track playing, the curve): not measured, it needs a scratch project with empty tracks. Nothing was listened to.
 
 ## Stock flows
 
