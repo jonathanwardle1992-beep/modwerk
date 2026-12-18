@@ -18,6 +18,11 @@
 #define FLEX_PAGE 0x400d3176u   /* stock's FLEX page descriptor, read at run time */
 #define PAGE_SHOWN_LO 0x1c6u    /* a nibble a slot: slots 0-7, lowest first */
 #define PAGE_SHOWN_HI 0x1c2u    /* slots 8-11 */
+#define PAGE_EDITOR 0x162u      /* a word a slot: the edit handler, what FUNC + turn does */
+/* Stock's edit handler that jumps between 0 and 127 with FUNC held (docs/module-guides/effects.md: DARK REV's TIME,
+ * the MIX of PHASER and CHORUS; OS 1.40C). MASHUP's knobs take it so FUNC + turn snaps each to its ends, as PTCH's own
+ * handler does. Not the switches (LOOP, SLIC, STR, RPT): a 128-value jump into a 2- to 5-value control is unproven. */
+#define EDIT_ENDS 0x40032814u
 
 int mashup_start(unsigned track, unsigned sample, unsigned flags);
 int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end);
@@ -71,6 +76,8 @@ static uint32_t mashup_page(const volatile uint8_t *slot)
         modwerk_page_control(page, 5, "GRN", 64, 128, 0);
         modwerk_page_control(page, 10, "STR", 2, 5, str_text);   /* OFF ON SYNC HARD ZERO, default SYNC: the five-position switch */
         modwerk_page_control(page, 11, "RPT", 0, 2, rpt_text);
+        static const uint8_t knobs[7] = {1, 2, 3, 4, 5, 8, 9};        /* LEN RTRG RTIM SPD GRN STRT RATE */
+        for (unsigned i = 0; i < sizeof knobs; ++i) modwerk_page_put32(page, PAGE_EDITOR + 4u * knobs[i], EDIT_ENDS);
         /* Shown: stock's drawing of each moved control (RTRG and RTIM joined, as stock joins them), 1 for ours. */
         static const uint8_t from[12] = {0, 2, 4, 5, 0xff, 0xff, 6, 7, 1, 3, 0xff, 0xff};
         uint32_t lo = 0, hi = 0;

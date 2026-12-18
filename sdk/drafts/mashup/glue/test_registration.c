@@ -39,7 +39,12 @@ int main(void)
     for (unsigned s = 0; s < 12; ++s) {
         CHECK(!strncmp((const char *)p + 0x4e + 6 * s, ours[s], 6));
         if (from[s] >= 0)
-            for (unsigned f = 0xa2; f <= 0x162; f += 0x30) CHECK(be(p, f + 4 * s) == 0x1000u * f + (unsigned)from[s]);
+            for (unsigned f = 0xa2; f < 0x162; f += 0x30) CHECK(be(p, f + 4 * s) == 0x1000u * f + (unsigned)from[s]);
+    }
+    /* FUNC + turn: every knob jumps to its ends; PTCH keeps stock's handler, the switches keep theirs (0 here). */
+    for (unsigned s = 0; s < 12; ++s) {
+        unsigned knob = s >= 1 && s <= 5 ? 1 : s == 8 || s == 9;
+        CHECK(be(p, 0x162 + 4 * s) == (knob ? 0x40032814u : s == 0 ? 0x1000u * 0x162 : s == 6 || s == 7 ? 0x1000u * 0x162 + (unsigned)from[s] : 0u));
     }
     CHECK(be(p, 0xd2 + 4 * 4) == 128 && be(p, 0xd2 + 4 * 5) == 128 && p[0x96 + 4] == 64 && p[0x96 + 5] == 64);
     CHECK(be(p, 0xd2 + 4 * 10) == 5 && p[0x96 + 10] == 2 && mashup_defaults[10] == 2 && be(p, 0x102 + 4 * 10) == (uint32_t)(uintptr_t)str_text);
