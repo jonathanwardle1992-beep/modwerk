@@ -59,6 +59,7 @@
 #define MSH_CURSOR 0x80001c80u   /* the packer's cursor: where the next track's packet goes (stretch.c) */
 #define MSH_VOICE_READ 0x44u     /* the next frame stock's reader reads */
 
+#define MSH_LEN_OFF 0u
 #define MSH_LEN_TIME 1u     /* H1 */
 #define MSH_RATE_PITCH 0u
 
@@ -83,7 +84,7 @@ typedef struct MshRetrig {
 uintptr_t msh_lane(unsigned track, unsigned ping);
 /* Show stock a plain FLEX track: MASHUP's values moved to stock's places, LEN as TIME, RATE on pitch, TSTR and
  * TSNS off. Returns 0 (nothing touched) when the packer is not on this track's lane. */
-int msh_view_open(unsigned track, unsigned ping, MshView *v);
+int msh_view_open(unsigned track, unsigned ping, int sequenced, MshView *v);
 /* Put MASHUP's bytes back exactly, and keep stock's cached TSTR off. */
 void msh_view_close(unsigned track, const MshView *v);
 

@@ -10,7 +10,7 @@ uintptr_t msh_lane(unsigned track, unsigned ping)
     return track < 8u && ping < 2u ? MSH_LANE(ping, track) : 0;
 }
 
-int msh_view_open(unsigned track, unsigned ping, MshView *v)
+int msh_view_open(unsigned track, unsigned ping, int sequenced, MshView *v)
 {
     uintptr_t fp = msh_lane(track, ping);
     if (!fp) return 0;
@@ -20,7 +20,10 @@ int msh_view_open(unsigned track, unsigned ping, MshView *v)
         v->main[MS_PTCH], (uint16_t)(v->setup[MS_STRT] << 8), v->main[MS_LEN],
         (uint16_t)(v->setup[MS_RATE] << 8), v->main[MS_RTRG], v->main[MS_RTIM],
     };
-    const uint8_t setup[6] = {v->setup[MS_LOOP], v->setup[MS_SLIC], MSH_LEN_TIME, MSH_RATE_PITCH, 0, 0};
+    /* LEN is a note length for the sequencer's trigs. A start the UI makes (the audition on a pick, AED's TRIM playback)
+     * has no note: in TIME it stopped after LEN 0's quarter step (the owner's MKII, 18 December 2026: voice +22 was 1,
+     * end 0x632 of 0x31951), so it gets LEN off and plays to the end, as on a FLEX track. */
+    const uint8_t setup[6] = {v->setup[MS_LOOP], v->setup[MS_SLIC], sequenced ? MSH_LEN_TIME : MSH_LEN_OFF, MSH_RATE_PITCH, 0, 0};
     for (unsigned i = 0; i < 6u; ++i) MSH_U16(fp + 2u * i) = flex[i], MSH_U8(fp + 24u + i) = setup[i];
     MSH_U8(MSH_VOICE(track) + MSH_VOICE_TSTR) = 0;
     return 1;

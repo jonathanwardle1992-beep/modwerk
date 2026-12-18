@@ -119,11 +119,13 @@ int main(void)
         /* A start from the UI (the audition on a pick, AED's TRIM playback): the packer's lane pointer names another
          * track's lane, or none, and stock still reads its ping's lane: it sees the FLEX view there (on the unit, 18
          * December 2026, RTRG 0 read as LEN gave a 1/128 loop). */
+        const uint8_t usetup[6] = {1, 0, MSH_LEN_OFF, MSH_RATE_PITCH, 0, 0};   /* no note: LEN off, the whole sample */
         lane(ping, t); *(uint32_t *)now = 0x80000510u + 384 * ping + 48 * ((t + 1) % 8);
         CHECK(mashup_start(t, 3, 0x20) == 7);
-        CHECK(!memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, fsetup, sizeof fsetup) && lane_is_mashup(ping, t));
+        CHECK(!memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, usetup, sizeof usetup) && lane_is_mashup(ping, t));
         lane(ping, t); *(uint32_t *)now = 0;
-        CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_main, flex, sizeof flex) && lane_is_mashup(ping, t));
+        CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, usetup, sizeof usetup));
+        CHECK(lane_is_mashup(ping, t));
         /* A ping that names no lane: nothing is touched and stock is not called. */
         lane(ping, t); *(uint32_t *)pingw = 2;
         unsigned s = starts, r = renders;
