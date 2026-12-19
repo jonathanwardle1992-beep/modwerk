@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "imageSha256": "4e6e4dc4de7bfac469e1b05adb12c656856313c6b9c736207f2e1b5d0030bd58",
+  "imageSha256": "5676316d3f73c333ebf0555f68d384cad434716384fa99e467396d0b07b939dc",
   "sources": {
     "module/engine.c": "cbf26dbd36c530833b0eae9856eab476bc89b7431c19c34aa910515184ede67b",
     "module/engine.h": "62c8922142c7abfbc304a7fdaa1c39ed8f808ffc063cedb6215bf11a4b92dc2d",
-    "module/glue/glue.c": "7d0f43bd2bb703d160d4cf9753807bfe7793cb0321b7740eb2651fd2b916a6d7",
-    "module/glue/glue.h": "1518d6a25ab8d0631a6b64ec894eff2d090d6844d7bf90274f9be4bef861eaef",
+    "module/glue/glue.c": "552d0dd8bff02b6eaaa79d122ad93aec4e686c76e8e8fa1aef32d45200cdc088",
+    "module/glue/glue.h": "4e21f3c366be21ec59088810b051f826b228ffb7b929aed879b7f5089a863784",
     "module/glue/machine.c": "d9a83fe61c9711d74ae6e06c572f629950d243c826a8f71069919d6d974bcfd3",
     "module/glue/registration.c": "4a4fd65b5e8320a8beacd0ef93e024ac91f45d5dfc2e07c66dc79febf1bec3c8",
     "module/glue/stretch.c": "cc6895ea345e49905e9ac1aa48dd2188ac2f383bfcf224595047c8ebb01ab20f",
@@ -14,21 +14,21 @@
   },
   "copies": [
     {
-      "offset": 270,
+      "offset": 278,
       "length": 17,
       "address": 1073759224,
       "sha256": "4c6e384ca61b6fae09ee0ca28ad915efd60828e63db1b9e905bf896ac82b8851",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     },
     {
-      "offset": 358,
+      "offset": 366,
       "length": 17,
       "address": 1073759224,
       "sha256": "4c6e384ca61b6fae09ee0ca28ad915efd60828e63db1b9e905bf896ac82b8851",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     },
     {
-      "offset": 1040,
+      "offset": 1048,
       "length": 18,
       "address": 1073759224,
       "sha256": "81f0cf4da993927f1642400661b08e048d3abd0d6b8254079b36771f150297ff",
