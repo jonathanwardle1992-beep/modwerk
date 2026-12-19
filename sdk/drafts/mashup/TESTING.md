@@ -128,3 +128,12 @@ The source of rc4 built with `MSH_DEBUG`, on a development twin of OS 1.40C whos
 ### AED on a MASHUP track (18 December 2026)
 
 On the owner's MKII, twin `4b45c1a0`, AED did nothing on a MASHUP track and worked on other machines. Cause, read from the OS image: the audio editor takes its sample from SRC SETUP's machine-list row (STATIC, FLEX or a recorder) and ignores the AED key for any other row, and MASHUP's row is 5. The base on `base/machine-flex-pool` now reports FLEX there for a machine whose pool is stock's Flex list. In ot_emu (MKII panel, no card, package `75ffdb52`): MASHUP picked on T1, SRC SETUP's list moved off and back to MASHUP's row, then AED. Twin `4b45c1a0`: the editor's type 5, slot -1, AED did nothing, as on the unit. Twin `f5fd8cd7` (with the fix): type FLEX, AED opened. Not yet run on a unit, and with no card no sample was in the editor.
+
+### Previews on a MASHUP track (19 December 2026)
+
+Owner's MKII, RAM-booted development twin `a4116d46` (from `module/mashup-glue` with `base/machine-flex-pool`), 30-minute trials through a shared session, T1's voice record read every 2 s. Hardware results, by ear and by reading memory; nothing measured beyond that.
+
+- **AED straight after a pick:** opens with the new base (`mw_aed_type` decides from the picked row's machine). Before, it stayed on "no sample" until a double tap on T1 reopened the Flex list.
+- **SRC double tap from AED:** does not open SRC SETUP on a stock FLEX track either: stock behaviour, left as it is.
+- **The Flex list's audition and AED's TRIM playback:** while a preview plays, stock writes plain FLEX values into the track's lane in place of MASHUP's and writes MASHUP's back after. MASHUP's view had read those as its own: LEN mode TIME with LEN 0 ended the voice at 0x632 of 0x31951 (a quarter-step loop), then RATE 0 ran it backwards (voice +0x24 0xc000). Package `09a757bd` leaves the lane and stock's START and render alone during a preview on its track (AED or the SRC list window open on it): both previews played the whole sample forwards (end 0x31951, +0x24 0x4000), as on stock FLEX.
+- Not checked: a preview while the sequencer plays the same track, and sequenced trigs while AED is open on the track (they now play as stock's, without MASHUP's retrigs or stretch).
