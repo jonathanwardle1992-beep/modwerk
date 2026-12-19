@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "imageSha256": "6488e98a68274259d200abe4d37cf265542588660ded1aad8538c667d50a2634",
+  "imageSha256": "336386a749bb59c31fab102dbe5e511fdf1836233e6211d14a4fafc7f68700a3",
   "sources": {
     "module/engine.c": "cbf26dbd36c530833b0eae9856eab476bc89b7431c19c34aa910515184ede67b",
     "module/engine.h": "62c8922142c7abfbc304a7fdaa1c39ed8f808ffc063cedb6215bf11a4b92dc2d",
     "module/glue/glue.c": "5b9a93d32f6c2bcea9250d4a845cf1ee06cc30d918df937786354de832af2c17",
-    "module/glue/glue.h": "52eb5b795f8db9b39891fd3de7812cf48b4175f94f80bae6c6eb67233cb5a2e8",
-    "module/glue/machine.c": "b398f7771ba6a842b66c5487fb06c9e799ab3b626b792b5c3fb39a83261d14d4",
+    "module/glue/glue.h": "80dfd83e0bf58e5cbef9389e1b78163b696c9355069bf51d559d69ae8204394a",
+    "module/glue/machine.c": "8061552789e50ec57e9a75d438c388652a910a4a6660e59e1179dfbe21a6d651",
     "module/glue/registration.c": "4a4fd65b5e8320a8beacd0ef93e024ac91f45d5dfc2e07c66dc79febf1bec3c8",
     "module/glue/stretch.c": "ae64f002b1f44c566e98c0bfb660c0c3e086b91d227efa8f8f88c58e39a57432",
     "module/runtime-build.json": "041050ed154db42589ef59aeefd69da3f0b78f48141ec4dcdcd5f5f3afb7a91b",
@@ -28,7 +28,7 @@
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     },
     {
-      "offset": 854,
+      "offset": 898,
       "length": 18,
       "address": 1073759224,
       "sha256": "81f0cf4da993927f1642400661b08e048d3abd0d6b8254079b36771f150297ff",

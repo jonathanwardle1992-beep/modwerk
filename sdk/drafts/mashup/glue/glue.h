@@ -47,6 +47,8 @@
 
 #define MSH_LANE(ping, t) (0x80000510u + 384u * (ping) + 48u * (t))
 #define MSH_LANE_NOW 0x800062a8u
+#define MSH_AED_OPEN 0x460e5e4cu       /* nonzero while the audio editor is open (stock's AED key handler 0x4006e274) */
+#define MSH_CURRENT_TRACK 0x100b14ccu  /* the selected track, low 3 bits */
 #define MSH_PING 0x800000e0u   /* the lane stock's START reads: MSH_LANE([MSH_PING], track), from the UI's auditions too */
 #define MSH_STATE(t) (0x80004898u + 40u * (t))
 #define MSH_STATE_COUNT 4u    /* the RTRG target halfword; stock zeroes it when the run ends */
