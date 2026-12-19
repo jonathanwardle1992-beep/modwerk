@@ -7,7 +7,10 @@
 
 int msh_preview(unsigned track)
 {
-    return (MSH_U32(MSH_AED_OPEN) || MSH_U32(MSH_SRC_LIST_OPEN)) && (MSH_U8(MSH_CURRENT_TRACK) & 7u) == track;
+    /* Only while stopped: with the sequencer playing, the track's trigs are MASHUP's own, and stock played MASHUP's bytes
+     * as FLEX's (RATE from RTIM: backwards) when this held then (the owner's MKII, 19 December 2026). */
+    return MSH_U32(MSH_TRANSPORT) == 0u && (MSH_U32(MSH_AED_OPEN) || MSH_U32(MSH_SRC_LIST_OPEN)) &&
+        (MSH_U8(MSH_CURRENT_TRACK) & 7u) == track;
 }
 
 uintptr_t msh_lane(unsigned track, unsigned ping)

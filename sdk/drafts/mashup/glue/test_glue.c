@@ -5,13 +5,13 @@
 #include <stdlib.h>
 #include <string.h>
 
-static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4], pingw[4], aedw[4], curw[1], listw[4];
+static uint8_t lanes[2 * 384], states[8 * 40], voices[8 * 168], dsp[8 * 64], table[128 * 4], now[4], cursor[4], pingw[4], aedw[4], curw[1], listw[4], transw[4];
 static uint8_t *at(uint32_t a)
 {
     struct { uint32_t base, size; uint8_t *bytes; } seg[] = {
         {0x80000510u, sizeof lanes, lanes}, {0x80004898u, sizeof states, states}, {0x800049d8u, sizeof voices, voices},
         {0x80000a50u, sizeof dsp, dsp}, {0x400aae0cu, sizeof table, table}, {0x800062a8u, 4, now},
-        {0x80001c80u, 4, cursor}, {0x800000e0u, 4, pingw}, {0x460e5e4cu, 4, aedw}, {0x100b14ccu, 1, curw}, {0x460e70e0u, 4, listw},
+        {0x80001c80u, 4, cursor}, {0x800000e0u, 4, pingw}, {0x460e5e4cu, 4, aedw}, {0x100b14ccu, 1, curw}, {0x460e70e0u, 4, listw}, {0x800065b8u, 4, transw},
     };
     for (unsigned i = 0; i < sizeof seg / sizeof *seg; ++i)
         if (a - seg[i].base < seg[i].size) return seg[i].bytes + (a - seg[i].base);
@@ -138,7 +138,10 @@ int main(void)
             CHECK(mashup_render(t, ping, 0, 8) == 8 && renders == r0 + 1 && !memcmp(seen_main, flex, sizeof flex));
             lane(ping, t); curw[0] = (uint8_t)((t + 1) % 8);
             CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_setup, fsetup, sizeof fsetup) && lane_is_mashup(ping, t));
-            MSH_U32(0x460e5e4cu) = 0, MSH_U32(0x460e70e0u) = 0;
+            /* The sequencer playing: the trigs are MASHUP's own, with the window open or not. */
+            lane(ping, t); curw[0] = (uint8_t)t; MSH_U32(0x800065b8u) = 1;
+            CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_setup, fsetup, sizeof fsetup) && lane_is_mashup(ping, t));
+            MSH_U32(0x800065b8u) = 0, MSH_U32(0x460e5e4cu) = 0, MSH_U32(0x460e70e0u) = 0;
         }
         /* A ping that names no lane: nothing is touched and stock is not called. */
         lane(ping, t); *(uint32_t *)pingw = 2;

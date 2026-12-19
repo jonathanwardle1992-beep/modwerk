@@ -49,6 +49,7 @@
 #define MSH_LANE_NOW 0x800062a8u
 #define MSH_AED_OPEN 0x460e5e4cu       /* nonzero while the audio editor is open (stock's AED key handler 0x4006e274) */
 #define MSH_SRC_LIST_OPEN 0x460e70e0u  /* nonzero while SRC SETUP's list window is open (the base's pool window test) */
+#define MSH_TRANSPORT 0x800065b8u      /* 1 playing, 0 stopped, 2 paused (docs/OCTATRACK_DRIVING.md) */
 #define MSH_CURRENT_TRACK 0x100b14ccu  /* the selected track, low 3 bits */
 #define MSH_PING 0x800000e0u   /* the lane stock's START reads: MSH_LANE([MSH_PING], track), from the UI's auditions too */
 #define MSH_STATE(t) (0x80004898u + 40u * (t))
