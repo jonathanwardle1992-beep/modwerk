@@ -126,16 +126,20 @@ int main(void)
         lane(ping, t); *(uint32_t *)now = 0;
         CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_main, flex, sizeof flex) && !memcmp(seen_setup, usetup, sizeof usetup));
         CHECK(lane_is_mashup(ping, t));
-        /* AED's TRIM playback starts in the packer: with the editor open on this track, LEN is off; on another, TIME. */
-        lane(ping, t); MSH_U32(0x460e5e4cu) = 0x46c7d34cu; curw[0] = (uint8_t)(0x10 | t);
-        CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_setup, usetup, sizeof usetup) && lane_is_mashup(ping, t));
-        curw[0] = (uint8_t)((t + 1) % 8);
-        CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_setup, fsetup, sizeof fsetup));
-        MSH_U32(0x460e5e4cu) = 0;
-        /* The SRC list's audition on this track: LEN off, and no retrigs armed. */
-        lane(ping, t); MSH_U32(0x460e70e0u) = 1; curw[0] = (uint8_t)t;
-        CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_setup, usetup, sizeof usetup) && !retrig[t].armed);
-        MSH_U32(0x460e70e0u) = 0;
+        /* A preview (AED open, or the SRC list, on this track): stock's own values stay in the lane untouched, START and
+         * render run as stock's, and no retrigs arm. On another track MASHUP's view applies as usual. */
+        for (unsigned k = 0; k < 2; ++k) {
+            lane(ping, t); if (k) MSH_U32(0x460e70e0u) = 1; else MSH_U32(0x460e5e4cu) = 0x46c7d34cu;
+            curw[0] = (uint8_t)(0x10 | t);
+            uint32_t fp = 0x80000510u + 384 * ping + 48 * t;
+            for (unsigned i = 0; i < 6; ++i) MSH_U16(fp + 2 * i) = flex[i], MSH_U8(fp + 24 + i) = 0;   /* stock's values */
+            unsigned s0 = starts, r0 = renders;
+            CHECK(mashup_start(t, 3, 0x20) == 7 && starts == s0 + 1 && !memcmp(seen_main, flex, sizeof flex) && !retrig[t].armed);
+            CHECK(mashup_render(t, ping, 0, 8) == 8 && renders == r0 + 1 && !memcmp(seen_main, flex, sizeof flex));
+            lane(ping, t); curw[0] = (uint8_t)((t + 1) % 8);
+            CHECK(mashup_start(t, 3, 0x20) == 7 && !memcmp(seen_setup, fsetup, sizeof fsetup) && lane_is_mashup(ping, t));
+            MSH_U32(0x460e5e4cu) = 0, MSH_U32(0x460e70e0u) = 0;
+        }
         /* A ping that names no lane: nothing is touched and stock is not called. */
         lane(ping, t); *(uint32_t *)pingw = 2;
         unsigned s = starts, r = renders;

@@ -32,21 +32,20 @@ static uint8_t dbg_spliced;
 int mashup_start(unsigned track, unsigned sample, unsigned flags)
 {
     MshView v;
-    /* START reads the lane its ping names, also for the UI's starts, so the view goes there. A preview (AED's TRIM playback,
-     * the audition in the sample list) starts in the packer like a trig but has no note: while AED or the SRC list is open
-     * on this track it plays the sample as it is, as on a FLEX track: LEN off, no stretch, no retrigs (the owner's MKII, 19
-     * December 2026: TIME cut both previews to a quarter step, and with LEN off AED's played backwards under the stretch). */
-    unsigned ping = MSH_U32(MSH_PING);
-    int preview = (MSH_U32(MSH_AED_OPEN) || MSH_U32(MSH_SRC_LIST_OPEN)) && (MSH_U8(MSH_CURRENT_TRACK) & 7u) == track;
-    if (!msh_view_open(track, ping, MSH_U32(MSH_LANE_NOW) == MSH_LANE(ping, track) && !preview, &v)) return 0;
-    int result = MSH_FLEX_START(track, sample, flags);
-    if (preview) {
+    /* A preview (the SRC list's audition, AED's TRIM playback) is stock's own: while it plays, stock puts plain FLEX values
+     * in the lane in place of MASHUP's, so MASHUP's view must not touch them, and nothing of MASHUP's runs (the owner's
+     * MKII, 19 December 2026: the view read them as MASHUP's bytes: LEN mode TIME with LEN 0 cut the previews to a quarter
+     * step, then RATE 0 played them backwards). */
+    if (msh_preview(track)) {
         retrig[track].armed = 0;
         msh_stretch_off(track);
-    } else {
-        msh_retrig_trig(track, &retrig[track], &v);
-        msh_stretch_trig(track, &v);
+        return MSH_FLEX_START(track, sample, flags);
     }
+    unsigned ping = MSH_U32(MSH_PING);
+    if (!msh_view_open(track, ping, MSH_U32(MSH_LANE_NOW) == MSH_LANE(ping, track), &v)) return 0;
+    int result = MSH_FLEX_START(track, sample, flags);
+    msh_retrig_trig(track, &retrig[track], &v);
+    msh_stretch_trig(track, &v);
     msh_view_close(track, &v);
     return result;
 }
@@ -54,6 +53,7 @@ int mashup_start(unsigned track, unsigned sample, unsigned flags)
 int mashup_render(unsigned track, unsigned ping, unsigned start, unsigned end)
 {
     MshView v;
+    if (msh_preview(track)) return MSH_FLEX_RENDER(track, ping, start, end);
     if (!msh_view_open(track, ping, 1, &v)) return 0;
     msh_retrig_before(track, &retrig[track], &v);
     struct modwerk_flex_render wrap;

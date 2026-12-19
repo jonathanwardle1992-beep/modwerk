@@ -5,6 +5,11 @@
  */
 #include "glue.h"
 
+int msh_preview(unsigned track)
+{
+    return (MSH_U32(MSH_AED_OPEN) || MSH_U32(MSH_SRC_LIST_OPEN)) && (MSH_U8(MSH_CURRENT_TRACK) & 7u) == track;
+}
+
 uintptr_t msh_lane(unsigned track, unsigned ping)
 {
     return track < 8u && ping < 2u ? MSH_LANE(ping, track) : 0;

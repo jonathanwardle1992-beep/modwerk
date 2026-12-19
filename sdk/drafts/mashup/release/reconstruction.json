@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "imageSha256": "ffe9f82525de73fc9723a658a935f31896201e7d1dfcb93d2f2520429d297615",
+  "imageSha256": "4e6e4dc4de7bfac469e1b05adb12c656856313c6b9c736207f2e1b5d0030bd58",
   "sources": {
     "module/engine.c": "cbf26dbd36c530833b0eae9856eab476bc89b7431c19c34aa910515184ede67b",
     "module/engine.h": "62c8922142c7abfbc304a7fdaa1c39ed8f808ffc063cedb6215bf11a4b92dc2d",
-    "module/glue/glue.c": "5b9a93d32f6c2bcea9250d4a845cf1ee06cc30d918df937786354de832af2c17",
-    "module/glue/glue.h": "39762d610ff49d6b3fb936f2897ceeaafaa17e541eddf756e9d5564eb79cd163",
-    "module/glue/machine.c": "c9c2c258bdc5714a297d7e7105c0ef9af7b0d0b953236f30d7ea8c1c6f30ed29",
+    "module/glue/glue.c": "7d0f43bd2bb703d160d4cf9753807bfe7793cb0321b7740eb2651fd2b916a6d7",
+    "module/glue/glue.h": "1518d6a25ab8d0631a6b64ec894eff2d090d6844d7bf90274f9be4bef861eaef",
+    "module/glue/machine.c": "d9a83fe61c9711d74ae6e06c572f629950d243c826a8f71069919d6d974bcfd3",
     "module/glue/registration.c": "4a4fd65b5e8320a8beacd0ef93e024ac91f45d5dfc2e07c66dc79febf1bec3c8",
     "module/glue/stretch.c": "cc6895ea345e49905e9ac1aa48dd2188ac2f383bfcf224595047c8ebb01ab20f",
     "module/runtime-build.json": "041050ed154db42589ef59aeefd69da3f0b78f48141ec4dcdcd5f5f3afb7a91b",
@@ -14,21 +14,21 @@
   },
   "copies": [
     {
-      "offset": 228,
+      "offset": 270,
       "length": 17,
       "address": 1073759224,
       "sha256": "4c6e384ca61b6fae09ee0ca28ad915efd60828e63db1b9e905bf896ac82b8851",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     },
     {
-      "offset": 316,
+      "offset": 358,
       "length": 17,
       "address": 1073759224,
       "sha256": "4c6e384ca61b6fae09ee0ca28ad915efd60828e63db1b9e905bf896ac82b8851",
       "purpose": "mashup: authored bytes coinciding with stock (strict scan), reconstructed from the identical bytes of the user's OS; review"
     },
     {
-      "offset": 932,
+      "offset": 1040,
       "length": 18,
       "address": 1073759224,
       "sha256": "81f0cf4da993927f1642400661b08e048d3abd0d6b8254079b36771f150297ff",

@@ -84,6 +84,7 @@ typedef struct MshRetrig {
 } MshRetrig;
 
 /* The track's lane in the frame being built, or 0 when the packer is not on it. */
+int msh_preview(unsigned track);
 uintptr_t msh_lane(unsigned track, unsigned ping);
 /* Show stock a plain FLEX track: MASHUP's values moved to stock's places, LEN as TIME, RATE on pitch, TSTR and
  * TSNS off. Returns 0 (nothing touched) when the packer is not on this track's lane. */
