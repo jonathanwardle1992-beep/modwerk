@@ -48,6 +48,7 @@
 #define MSH_LANE(ping, t) (0x80000510u + 384u * (ping) + 48u * (t))
 #define MSH_LANE_NOW 0x800062a8u
 #define MSH_AED_OPEN 0x460e5e4cu       /* nonzero while the audio editor is open (stock's AED key handler 0x4006e274) */
+#define MSH_SRC_LIST_OPEN 0x460e70e0u  /* nonzero while SRC SETUP's list window is open (the base's pool window test) */
 #define MSH_CURRENT_TRACK 0x100b14ccu  /* the selected track, low 3 bits */
 #define MSH_PING 0x800000e0u   /* the lane stock's START reads: MSH_LANE([MSH_PING], track), from the UI's auditions too */
 #define MSH_STATE(t) (0x80004898u + 40u * (t))
@@ -103,6 +104,7 @@ void msh_retrig_after(unsigned track, MshRetrig *r);
  * given the render wrap begun before it (modwerk_flex.h: where the packet goes and where the reader was). */
 struct modwerk_flex_render;
 void msh_stretch_trig(unsigned track, const MshView *v);
+void msh_stretch_off(unsigned track);
 void msh_stretch(unsigned track, const MshView *v, unsigned start, unsigned end, struct modwerk_flex_render *r);
 
 #endif

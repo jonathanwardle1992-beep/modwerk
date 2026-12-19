@@ -60,6 +60,8 @@ static uint32_t rate_size(unsigned rate)
     return q > 65536u ? 65536u : q;
 }
 
+void msh_stretch_off(unsigned track) { live[track] = 0; }
+
 void msh_stretch_trig(unsigned track, const MshView *v)
 {
     uintptr_t voice = modwerk_flex_voice(track);
